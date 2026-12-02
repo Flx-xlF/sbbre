@@ -281,7 +281,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
         <text x="384" y="149" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="9.2" font-weight="700">${t('Belebtes Erdgeschoss (Gewerbe)', 'Rez-de-chaussée animé (activités)', 'Piano terra attivo (attività)')}</text>
 
         <!-- Hof & Freiraum ohne Kollision mit Baumstämmen -->
-        <text x="566" y="96" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.4" font-weight="700">${t('Hof & Freiraum', 'Cour & espace vert', 'Corte & spazio verde')}</text>
+        <text x="566" y="96" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.4" font-weight="700">${t('Freiraum & Grünflächen', 'Espace libre & verdure', 'Spazi aperti & aree verdi')}</text>
         <path d="M540 162V134" stroke="#5A5A5A" stroke-width="1.5"/><circle cx="540" cy="122" r="13.5" fill="#B8D4BA" stroke="#6E9472" stroke-width="1.1"/><circle cx="536" cy="118" r="5.5" fill="#CEE3D0"/>
         <path d="M592 162V138" stroke="#5A5A5A" stroke-width="1.5"/><circle cx="592" cy="128" r="11.5" fill="#B8D4BA" stroke="#6E9472" stroke-width="1.1"/><circle cx="589" cy="125" r="4.8" fill="#CEE3D0"/>
         <path d="M0 162H640" stroke="#212121" stroke-width="1.6"/>
