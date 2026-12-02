@@ -1,0 +1,145 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// This security rules file assumes the following data structures
+// for the MS Word-style collaborative review mode:
+//
+// Collection: review_comments/{commentId}
+// Fields:
+//   - pagePath: string (required, immutable, 1..300 chars)
+//   - lang: string (required, immutable, 'de' | 'fr' | 'it')
+//   - type: string (required, immutable, 'text' | 'svg')
+//   - status: string (required, 'open' on create; 'open' | 'resolved' on update)
+//   - authorName: string (required, immutable, 1..80 chars)
+//   - authorUid: string (required, immutable, matches request.auth.uid on create)
+//   - body: string (required, immutable, 1..2000 chars)
+//   - anchor: map (required, immutable, <= 8 keys)
+//   - createdAt: timestamp (required, immutable)
+//   - resolvedAt: timestamp | null (required, null on create; timestamp | null on update)
+//   - resolvedBy: string | null (required, null on create; string <= 80 chars | null on update)
+//   - teamCode: string (required, immutable, must equal 'SBB2026')
+//
+// Subcollection: review_comments/{commentId}/replies/{replyId}
+// Fields:
+//   - authorName: string (required, immutable, 1..80 chars)
+//   - authorUid: string (required, immutable, matches request.auth.uid on create)
+//   - body: string (required, immutable, 1..2000 chars)
+//   - createdAt: timestamp (required, immutable)
+//   - teamCode: string (required, immutable, must equal 'SBB2026')
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Check if the user is authenticated (including Firebase Anonymous Auth)
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Check if the authenticated user owns the document via authorUid
+    function isAuthor() {
+      return isAuthenticated() && resource.data.authorUid == request.auth.uid;
+    }
+
+    // Validate string type and length bounds
+    function isValidString(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    // ===============================================================
+    // Domain Validators
+    // ===============================================================
+
+    function isValidReviewComment(data) {
+      let allowedFields = [
+        'pagePath', 'lang', 'type', 'status', 'authorName', 'authorUid',
+        'body', 'anchor', 'createdAt', 'resolvedAt', 'resolvedBy', 'teamCode'
+      ];
+      return data.keys().hasOnly(allowedFields) &&
+             data.keys().hasAll(allowedFields) &&
+             isValidString(data.pagePath, 1, 300) &&
+             data.lang in ['de', 'fr', 'it'] &&
+             data.type in ['text', 'svg'] &&
+             data.status in ['open', 'resolved'] &&
+             isValidString(data.authorName, 1, 80) &&
+             isValidString(data.authorUid, 1, 128) &&
+             isValidString(data.body, 1, 2000) &&
+             data.anchor is map && data.anchor.keys().size() <= 8 &&
+             data.createdAt is timestamp &&
+             (data.resolvedAt == null || data.resolvedAt is timestamp) &&
+             (data.resolvedBy == null || (data.resolvedBy is string && data.resolvedBy.size() <= 80)) &&
+             data.teamCode is string && data.teamCode == 'SBB2026';
+    }
+
+    function isValidReply(data) {
+      let allowedFields = [
+        'authorName', 'authorUid', 'body', 'createdAt', 'teamCode'
+      ];
+      return data.keys().hasOnly(allowedFields) &&
+             data.keys().hasAll(allowedFields) &&
+             isValidString(data.authorName, 1, 80) &&
+             isValidString(data.authorUid, 1, 128) &&
+             isValidString(data.body, 1, 2000) &&
+             data.createdAt is timestamp &&
+             data.teamCode is string && data.teamCode == 'SBB2026';
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    match /review_comments/{commentId} {
+      // Authenticated reviewers can read all review comments
+      allow read: if isAuthenticated();
+
+      // Authenticated reviewers can create new open comments with their own UID and valid teamCode
+      allow create: if isAuthenticated() &&
+                       isValidReviewComment(request.resource.data) &&
+                       request.resource.data.status == 'open' &&
+                       request.resource.data.authorUid == request.auth.uid &&
+                       request.resource.data.resolvedAt == null &&
+                       request.resource.data.resolvedBy == null;
+
+      // Any authenticated reviewer can resolve or reopen a comment, without altering any other fields
+      allow update: if isAuthenticated() &&
+                       isValidReviewComment(request.resource.data) &&
+                       request.resource.data.diff(resource.data).affectedKeys()
+                         .hasOnly(['status', 'resolvedAt', 'resolvedBy']);
+
+      // Only the original author can delete their comment
+      allow delete: if isAuthor();
+
+      match /replies/{replyId} {
+        // Authenticated reviewers can read replies
+        allow read: if isAuthenticated();
+
+        // Authenticated reviewers can create replies on existing comments with their own UID and valid teamCode
+        allow create: if isAuthenticated() &&
+                         exists(/databases/$(database)/documents/review_comments/$(commentId)) &&
+                         isValidReply(request.resource.data) &&
+                         request.resource.data.authorUid == request.auth.uid;
+
+        // Replies are immutable once created
+        allow update: if false;
+
+        // Only the original author can delete their reply
+        allow delete: if isAuthor();
+      }
+    }
+
+    // ===============================================================
+    // Default Deny
+    // ===============================================================
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

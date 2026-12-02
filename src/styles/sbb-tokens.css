@@ -1,0 +1,74 @@
+/**
+ * SBB Design Tokens – Offizielle Farb-, Kontrast- und Typografie-Tokens
+ * Ausschliesslich die 22 definierten SBB-Farbwerte.
+ */
+:root {
+  /* 1. Primäre Signal- & Interaktionsfarben (Rot) */
+  --sbb-red: #EB0000;
+  --sbb-red-125: #C60018;
+  --sbb-red-150: #A20013;
+
+  /* 2. Institutioneller & Funktionaler Akzent (Blau) */
+  --sbb-blue: #2D327D;
+
+  /* 3. Weiss, Grau, Schwarz (18 Abstufungen) */
+  --sbb-white: #FFFFFF;
+  --sbb-milk: #F6F6F6;
+  --sbb-paper: var(--sbb-milk);
+  --sbb-cloud: #E5E5E5;
+  --sbb-silver: #DCDCDC;
+  --sbb-aluminum: #D2D2D2;
+  --sbb-platinum: #CDCDCD;
+  --sbb-cement: #BDBDBD;
+  --sbb-graphite: #B7B7B7;
+  --sbb-storm: #A8A8A8;
+  --sbb-smoke: #8D8D8D;
+  --sbb-metal: #767676;
+  --sbb-granite: #686868;
+  --sbb-anthracite: #5A5A5A;
+  --sbb-iron: #444444;
+  --sbb-charcoal: #212121;
+  --sbb-midnight: #151515;
+  --sbb-black: #000000;
+
+  /* Semantische Aliase */
+  --bg-page: var(--sbb-milk);
+  --bg-layer-a: var(--sbb-white);
+  --bg-layer-b: var(--sbb-milk);
+  --bg-layer-c: var(--sbb-cloud);
+  --bg-audit: var(--sbb-midnight);
+
+  --text-primary: var(--sbb-charcoal);
+  --text-heading: var(--sbb-midnight);
+  --text-secondary: var(--sbb-anthracite);
+  --text-meta: var(--sbb-granite);
+  --text-inverse: var(--sbb-white);
+
+  --border-subtle: var(--sbb-silver);
+  --border-control: var(--sbb-aluminum);
+  --border-strong: var(--sbb-black);
+
+  --accent-institution: var(--sbb-blue);
+  --accent-interactive: var(--sbb-red);
+  --accent-hover: var(--sbb-red-125);
+  --accent-active: var(--sbb-red-150);
+
+  /* Typografie (SBB Web / Helvetica Neue / System-UI Fallback) */
+  --font-sans: "SBBWeb", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Abstände & Layout */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  --max-width: 96rem;
+  --reading-width: 46rem;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "factId": "fact_station_passengers",
+    "moduleId": "M02",
+    "label": {
+      "de": "Reisende in den SBB-Bahnhöfen",
+      "fr": "Voyageurs dans les gares CFF",
+      "it": "Viaggiatori nelle stazioni FFS"
+    },
+    "valueFormatted": {
+      "de": "Faktenbaustein in Prüfung",
+      "fr": "Module factuel en cours de vérification",
+      "it": "Modulo fattuale in fase di verifica"
+    },
+    "unit": "Prüfstatus",
+    "referenceYear": "In Prüfung",
+    "definitionScope": {
+      "de": "Veröffentlichung erst nach Abgleich mit dem publizierten Geschäfts- und Finanzbericht und Bestätigung der fachlichen Definition.",
+      "fr": "Publication uniquement après comparaison avec le rapport de gestion et financier publié et confirmation de la définition technique.",
+      "it": "Pubblicazione solo dopo la verifica con il rapporto di gestione e finanziario pubblicato e la conferma della definizione tecnica."
+    },
+    "primarySourceId": "src_sbb_gb",
+    "updatedAt": "In Prüfung",
+    "responsibleOwner": "Fachliche Prüfung ausstehend"
+  },
+  {
+    "factId": "fact_housing_share_ref",
+    "moduleId": "M04",
+    "label": {
+      "de": "Wohnbestand & Nutzungsmix im Portfolio",
+      "fr": "Parc de logements et mixité dans le portefeuille",
+      "it": "Patrimonio abitativo e mix nel portafoglio"
+    },
+    "valueFormatted": {
+      "de": "Faktenbaustein in Prüfung",
+      "fr": "Module factuel en cours de vérification",
+      "it": "Modulo fattuale in fase di verifica"
+    },
+    "unit": "Prüfstatus",
+    "referenceYear": "In Prüfung",
+    "definitionScope": {
+      "de": "Veröffentlichung erst nach Abgleich mit dem publizierten Geschäfts- und Finanzbericht und Bestätigung der fachlichen Definition.",
+      "fr": "Publication uniquement après comparaison avec le rapport de gestion et financier publié et confirmation de la définition technique.",
+      "it": "Pubblicazione solo dopo la verifica con il rapporto di gestione e finanziario pubblicato e la conferma della definizione tecnica."
+    },
+    "primarySourceId": "src_sbb_gb",
+    "updatedAt": "In Prüfung",
+    "responsibleOwner": "Fachliche Prüfung ausstehend"
+  },
+  {
+    "factId": "fact_rental_revenue_third",
+    "moduleId": "M06",
+    "label": {
+      "de": "Erträge & Aufwendungen (Segment Immobilien)",
+      "fr": "Produits et charges (segment Immobilier)",
+      "it": "Ricavi e costi (segmento Immobili)"
+    },
+    "valueFormatted": {
+      "de": "Faktenbaustein in Prüfung",
+      "fr": "Module factuel en cours de vérification",
+      "it": "Modulo fattuale in fase di verifica"
+    },
+    "unit": "Prüfstatus",
+    "referenceYear": "In Prüfung",
+    "definitionScope": {
+      "de": "Veröffentlichung erst nach Abgleich mit dem publizierten Geschäfts- und Finanzbericht und Bestätigung der fachlichen Definition.",
+      "fr": "Publication uniquement après comparaison avec le rapport de gestion et financier publié et confirmation de la définition technique.",
+      "it": "Pubblicazione solo dopo la verifica con il rapporto di gestione e finanziario pubblicato e la conferma della definizione tecnica."
+    },
+    "primarySourceId": "src_sbb_gb",
+    "updatedAt": "In Prüfung",
+    "responsibleOwner": "Fachliche Prüfung ausstehend"
+  },
+  {
+    "factId": "fact_infra_comp_payment",
+    "moduleId": "M06",
+    "label": {
+      "de": "Ausgleichszahlungen an SBB Infrastruktur",
+      "fr": "Paiements compensatoires à CFF Infrastructure",
+      "it": "Pagamenti compensativi a FFS Infrastruttura"
+    },
+    "valueFormatted": {
+      "de": "Faktenbaustein in Prüfung",
+      "fr": "Module factuel en cours de vérification",
+      "it": "Modulo fattuale in fase di verifica"
+    },
+    "unit": "Prüfstatus",
+    "referenceYear": "In Prüfung",
+    "definitionScope": {
+      "de": "Veröffentlichung erst nach Abgleich mit dem publizierten Geschäfts- und Finanzbericht und Bestätigung der fachlichen Definition.",
+      "fr": "Publication uniquement après comparaison avec le rapport de gestion et financier publié et confirmation de la définition technique.",
+      "it": "Pubblicazione solo dopo la verifica con il rapporto di gestione e finanziario pubblicato e la conferma della definizione tecnica."
+    },
+    "primarySourceId": "src_eignerziele",
+    "updatedAt": "In Prüfung",
+    "responsibleOwner": "Fachliche Prüfung ausstehend"
+  },
+  {
+    "factId": "fact_pension_contribution",
+    "moduleId": "M06",
+    "label": {
+      "de": "Beiträge im Zusammenhang mit der Pensionskasse SBB",
+      "fr": "Contributions liées à la Caisse de pensions CFF",
+      "it": "Contributi legati alla Cassa pensioni FFS"
+    },
+    "valueFormatted": {
+      "de": "Faktenbaustein in Prüfung",
+      "fr": "Module factuel en cours de vérification",
+      "it": "Modulo fattuale in fase di verifica"
+    },
+    "unit": "Prüfstatus",
+    "referenceYear": "In Prüfung",
+    "definitionScope": {
+      "de": "Veröffentlichung erst nach Abgleich mit dem publizierten Geschäfts- und Finanzbericht und Bestätigung der fachlichen Definition.",
+      "fr": "Publication uniquement après comparaison avec le rapport de gestion et financier publié et confirmation de la définition technique.",
+      "it": "Pubblicazione solo dopo la verifica con il rapporto di gestione e finanziario pubblicato e la conferma della definizione tecnica."
+    },
+    "primarySourceId": "src_sbb_gb",
+    "updatedAt": "In Prüfung",
+    "responsibleOwner": "Fachliche Prüfung ausstehend"
+  }
+]

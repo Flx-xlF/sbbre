@@ -1,0 +1,1501 @@
+{
+  "lang": "it",
+  "locale": "it-CH",
+  "rootSlug": "ffs-immobili-spiegato",
+  "ui": {
+    "siteTitle": "FFS Immobili spiegato",
+    "seoTitle": "FFS Immobili spiegato: mandato, aree e finanziamento",
+    "seoDescription": "Perché le FFS gestiscono immobili: patrimonio fondiario storico, priorità alla ferrovia, procedure pubbliche e 100 % dei ricavi nel sistema ferroviario.",
+    "siteSubtitle": "Compiti, procedure e distinzioni",
+    "skipToContent": "Vai al contenuto principale",
+    "kurzantwortLabel": "Risposta breve",
+    "soFunktioniertEsLabel": "Come funziona",
+    "haeufigeFrageLabel": "Domanda d’orientamento",
+    "einordnungLabel": "Inquadramento",
+    "entscheidenderPunktLabel": "Punto decisivo",
+    "sourcesLabel": "Fonti",
+    "glossaryTitle": "Glossario",
+    "glossaryLead": "Il glossario riunisce concetti giuridici generali e termini interni di portafoglio e specialistici delle FFS.",
+    "sourcesRegistryTitle": "Elenco delle fonti",
+    "sourcesRegistryLead": "Tutte le basi legali, gli obiettivi del proprietario, i rapporti e le basi tecniche per ambito tematico.",
+    "readModuleLink": "Apri capitolo →",
+    "dependsOnLabel": "↖ Si basa su",
+    "impactsLabel": "↘ Influisce su",
+    "openStandaloneLabel": "Leggi capitolo →",
+    "backToStoryLabel": "← Torna alla panoramica",
+    "chapterCardKicker": "Approfondimento",
+    "prevChapterLabel": "Capitolo precedente",
+    "nextChapterLabel": "Capitolo successivo",
+    "overviewAndFaqsLabel": "Panoramica & 12 domande",
+    "faqFilters": [
+      {
+        "id": "all",
+        "label": "Tutte (12)"
+      },
+      {
+        "id": "origin",
+        "label": "Origine & mandato",
+        "ids": [
+          "F01",
+          "F02",
+          "F03",
+          "F04"
+        ]
+      },
+      {
+        "id": "station",
+        "label": "Stazione & esercizio",
+        "ids": [
+          "F05",
+          "F06"
+        ]
+      },
+      {
+        "id": "sites",
+        "label": "Aree & abitazione",
+        "ids": [
+          "F07",
+          "F08",
+          "F09",
+          "F10"
+        ]
+      },
+      {
+        "id": "finance",
+        "label": "Finanze",
+        "ids": [
+          "F11",
+          "F12"
+        ]
+      }
+    ],
+    "transitionLabel": "Passaggio",
+    "glossaryOverline": "Termini",
+    "standLabel": "Stato",
+    "dateModified": "2026-11-23",
+    "glossaryLinksLabel": "Concetti chiave nel glossario",
+    "expandAllFaqsLabel": "Apri tutto",
+    "collapseAllFaqsLabel": "Chiudi tutto",
+    "storyRail": [
+      {
+        "href": "#einstieg",
+        "label": "Panoramica"
+      },
+      {
+        "href": "#panorama",
+        "label": "Panorama (6 fasi)"
+      },
+      {
+        "href": "#fragen",
+        "label": "12 Domande"
+      },
+      {
+        "href": "#glossary",
+        "label": "Glossario"
+      },
+      {
+        "href": "#quellenverzeichnis",
+        "label": "Fonti"
+      }
+    ],
+    "faqChipLabel": "Domanda frequente",
+    "faqDetailsLabel": "Inquadramento & fonti",
+    "relatedFaqTitle": "Domande correlate nella panoramica",
+    "allChaptersTitle": "Tutti gli otto capitoli di approfondimento",
+    "chapterListLabel": "Capitoli di approfondimento"
+  },
+  "modules": [
+    {
+      "id": "M08",
+      "number": "01",
+      "slug": "origine-ed-evoluzione",
+      "icon": "merge-small",
+      "h1": "Come è nata l’attuale divisione FFS Immobili?",
+      "shortTitle": "Nascita di FFS Immobili",
+      "kurzantwort": "Il ruolo attuale di FFS Immobili si è formato gradualmente. Con il nuovo quadro aziendale di FFS SA, le competenze immobiliari sono state riunite dal 2001 e scorporate da Infrastruttura nel 2003. Dal 2009 FFS Immobili è una divisione del Gruppo. Successivi programmi strategici hanno rafforzato gli investimenti propri, lo sviluppo a lungo termine e i ricavi sostenibili dell’intero portafoglio.",
+      "soFunktioniertEs": {
+        "paragraphs": [
+          "Con la legge sulle FFS (1998/1999) e l’avvio di FFS SA l’azienda ha ricevuto un quadro economico-aziendale. Dal 2001 sono state riunite le competenze immobiliari; nel 2003 è seguito lo scorporo organizzativo da Infrastruttura e dal 2003 al 2006 la rettifica della contabilità degli investimenti.",
+          "Nel 2006 fu deciso il piano di risanamento della Cassa pensioni; dal 2007 seguirono la partecipazione al risanamento CP e il pagamento compensativo annuale a FFS Infrastruttura. Nel 2009 FFS Immobili ottenne lo statuto di divisione del Gruppo.",
+          "Con i programmi strategici e d’investimento «WIWA I» (2011) e «WIWA II» (2017) hanno assunto maggior peso gli investimenti propri, lo sviluppo a lungo termine del portafoglio e la diversificazione dei ricavi. Nel 2019 è stato confermato il mantenimento a lungo termine (pur restando possibili vendite di rettifica). Il ruolo attuale riunisce stazioni, immobili d’esercizio, sviluppo di aree, gestione del portafoglio e ricavi sostenibili."
+        ]
+      },
+      "instrumentId": "timeline-history",
+      "haeufigeFrage": {
+        "question": "Quale ruolo ha avuto la Cassa pensioni nella nascita di FFS Immobili?",
+        "einordnung": "Sul piano organizzativo l’assetto seguì la riforma ferroviaria del 1998/1999, con il raggruppamento delle competenze nel 2001 e lo scorporo da Infrastruttura nel 2003.",
+        "entscheidenderPunkt": "Il piano di risanamento CP (2006) e i relativi contributi dal 2007 si aggiunsero diversi anni dopo il raggruppamento organizzativo del 2001/2003 quale funzione finanziaria definita."
+      },
+      "sourceIds": [
+        "src_sbbg",
+        "src_sbb_geschichte",
+        "src_eignerziele"
+      ],
+      "dependsOn": [],
+      "impacts": [
+        {
+          "id": "M05",
+          "label": "07 Mantenimento"
+        },
+        {
+          "id": "M06",
+          "label": "08 CP & compens."
+        },
+        {
+          "id": "M07",
+          "label": "02 Status divisione"
+        }
+      ],
+      "sourceAttributions": [
+        {
+          "sourceId": "src_sbbg",
+          "role": "Quadro legale 1998/1999",
+          "note": "Attesta forma giuridica, posizione di proprietaria e mandato aziendale di FFS SA."
+        },
+        {
+          "sourceId": "src_sbb_geschichte",
+          "role": "Sviluppo & compensazione",
+          "note": "Attesta pagamento compensativo annuale, risultati settoriali e tappe storiche."
+        },
+        {
+          "sourceId": "src_eignerziele",
+          "role": "Mandato attuale",
+          "note": "Attesta gli obiettivi strategici del Consiglio federale, compensazione e CP."
+        }
+      ],
+      "glossaryKeys": [
+        "term_sbb_ag",
+        "term_sbb_immo"
+      ],
+      "relatedFaqIds": [
+        "F01",
+        "F03"
+      ],
+      "bridgeSummary": "Cronologia dalla riforma ferroviaria del 1998/1999 al raggruppamento e al mantenimento."
+    },
+    {
+      "id": "M07",
+      "number": "02",
+      "slug": "mandato-gestione-e-controllo",
+      "icon": "governance-layers-small",
+      "h1": "Come sono distribuiti mandato, responsabilità e controllo?",
+      "shortTitle": "Guida e controllo",
+      "kurzantwort": "Quale proprietario, il Consiglio federale definisce il quadro strategico delle FFS e ne verifica regolarmente il raggiungimento. Consiglio di amministrazione e direzione del gruppo assumono la responsabilità aziendale secondo le proprie competenze. Per i progetti concreti valgono procedure di pianificazione, approvazione, autorizzazione e vigilanza diverse per funzione e sito. Revisione, vigilanza finanziaria, alta vigilanza parlamentare e controllo giudiziario seguono ciascuno il proprio mandato legale.",
+      "soFunktioniertEs": {
+        "paragraphs": [
+          "Gli obiettivi strategici del Consiglio federale coniugano aspettative di trasporto, territoriali ed economiche: stazioni attrattive, accesso alla ferrovia, coordinamento con le autorità, cultura della costruzione, sviluppo mirato del portafoglio, ricavi sostenibili e contributi definiti a infrastruttura e risanamento della Cassa pensioni. L’attuazione operativa spetta agli organi competenti delle FFS.",
+          "Consiglio di amministrazione, direzione del gruppo e FFS Immobili svolgono i rispettivi compiti secondo legge, statuti e ordine interno delle competenze, in base a natura, entità e rischio dell’operazione.",
+          "Per i progetti concreti Confederazione, Cantoni e Comuni esercitano i compiti di pianificazione, approvazione, autorizzazione o vigilanza assegnati dalla legge. L’Ufficio federale dei trasporti svolge compiti settoriali in ambito ferroviario, senza essere un’autorità generale di vigilanza immobiliare.",
+          "L’ufficio di revisione esterno verifica i conti nel quadro del proprio mandato. Il Controllo federale delle finanze svolge verifiche secondo il proprio mandato legale. Le Camere federali esercitano l’alta vigilanza parlamentare e i tribunali decidono sui ricorsi."
+        ]
+      },
+      "instrumentId": "inst4-governance",
+      "haeufigeFrage": {
+        "question": "Come si articolano vigilanza, revisione e controllo giuridico presso FFS Immobili?",
+        "einordnung": "Indirizzo del proprietario, direzione aziendale, pianificazione e autorizzazione, revisione finanziaria, verifiche mirate, alta vigilanza parlamentare e controllo giudiziario sono livelli distinti.",
+        "entscheidenderPunkt": "L’organo competente dipende dalla questione concreta e dalla procedura applicabile."
+      },
+      "sourceIds": [
+        "src_sbbg",
+        "src_eignerziele",
+        "src_sbb_gb",
+        "src_ebg",
+        "src_rpg"
+      ],
+      "dependsOn": [
+        {
+          "id": "M08",
+          "label": "01 Legge FFS 1998/99"
+        }
+      ],
+      "impacts": [
+        {
+          "id": "M01",
+          "label": "03 Mandato"
+        },
+        {
+          "id": "M03",
+          "label": "05 Autorità"
+        },
+        {
+          "id": "M06",
+          "label": "08 Compensazione"
+        }
+      ],
+      "matrix": {
+        "caption": "Panoramica dei ruoli (nessuna sequenza lineare né gerarchia)",
+        "headers": [
+          "Livello",
+          "Attore",
+          "Compito"
+        ],
+        "groupBreakAt": 4,
+        "rows": [
+          [
+            "Indirizzo del proprietario",
+            "Consiglio federale",
+            "Definire gli obiettivi strategici e verificarne il raggiungimento"
+          ],
+          [
+            "Legislazione e alta vigilanza",
+            "Camere federali",
+            "Legislazione, finanziamento e alta vigilanza parlamentare"
+          ],
+          [
+            "Direzione aziendale",
+            "Consiglio di amministrazione e direzione del gruppo",
+            "Strategia, gestione e decisioni secondo l’ordine delle competenze"
+          ],
+          [
+            "Attuazione",
+            "FFS Immobili",
+            "Compiti immobiliari nel quadro del gruppo"
+          ],
+          [
+            "Pianificazione e autorizzazione",
+            "Confederazione, Cantoni e Comuni",
+            "Compiti secondo progetto e procedura applicabile"
+          ],
+          [
+            "Revisione e vigilanza finanziaria",
+            "Ufficio di revisione e CDF",
+            "Verifiche distinte secondo il rispettivo mandato"
+          ],
+          [
+            "Controllo giuridico",
+            "Tribunali e autorità di ricorso",
+            "Esame delle decisioni impugnate"
+          ]
+        ]
+      },
+      "sourceAttributions": [
+        {
+          "sourceId": "src_sbbg",
+          "role": "Quadro legale",
+          "note": "Attesta forma giuridica e quadro generale di FFS SA."
+        },
+        {
+          "sourceId": "src_eignerziele",
+          "role": "Indirizzo del proprietario",
+          "note": "Attesta gli obiettivi strategici del Consiglio federale e la relativa verifica."
+        },
+        {
+          "sourceId": "src_sbb_gb",
+          "role": "Corporate Governance",
+          "note": "Attesta i dati su consiglio di amministrazione, direzione e revisione."
+        },
+        {
+          "sourceId": "src_ebg",
+          "role": "Diritto ferroviario",
+          "note": "Attesta le competenze settoriali in ambito ferroviario."
+        },
+        {
+          "sourceId": "src_rpg",
+          "role": "Pianificazione territoriale",
+          "note": "Attesta le competenze cantonali e comunali."
+        }
+      ],
+      "glossaryKeys": [
+        "term_sbb_ag",
+        "term_sbb_immo",
+        "term_pgv_rpg"
+      ],
+      "hideClosingBoxInAccordion": true,
+      "relatedFaqIds": [
+        "F08"
+      ],
+      "bridgeSummary": "Guida tramite obiettivi federali, alta vigilanza parlamentare, revisione e CDF."
+    },
+    {
+      "id": "M01",
+      "number": "03",
+      "slug": "mandato-e-portafoglio",
+      "icon": "train-station-small",
+      "h1": "Quali compiti svolgono gli immobili per le FFS?",
+      "shortTitle": "Panoramica del portafoglio immobiliare",
+      "kurzantwort": "Un sistema ferroviario efficiente richiede molto più dei binari: stazioni per i viaggiatori, officine ed edifici tecnici per l’esercizio nonché superfici locate e aree per sviluppi futuri. FFS Immobili cura, gestisce e sviluppa questo patrimonio quale divisione priva di personalità giuridica propria in seno a FFS SA (parte della ferrovia integrata), comprendendo tra l’altro oggetti d’esercizio, immobili d’investimento e oggetti di sviluppo.",
+      "instrumentId": "inst1-portfolio",
+      "haeufigeFrage": {
+        "question": "Come si compone il portafoglio immobiliare delle FFS?",
+        "einordnung": "Il nucleo del portafoglio è formato da stazioni e oggetti d’esercizio come officine, edifici tecnici e uffici, inclusi molti stabili storici e tutelati.",
+        "entscheidenderPunkt": "Immobili d’investimento locati e aree di sviluppo completano questo patrimonio, animano siti centrali sul trasporto pubblico e forniscono un contributo economico all’azienda."
+      },
+      "sourceIds": [
+        "src_sbbg",
+        "src_eignerziele",
+        "src_sbb_gb",
+        "src_story_innenentwicklung"
+      ],
+      "dependsOn": [
+        {
+          "id": "M07",
+          "label": "02 Obiettivi"
+        },
+        {
+          "id": "M08",
+          "label": "01 Origine"
+        }
+      ],
+      "impacts": [
+        {
+          "id": "M02",
+          "label": "04 Stazione"
+        },
+        {
+          "id": "M03",
+          "label": "05 Procedure"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Stazioni, edifici d’esercizio e patrimonio storico",
+          "text": "Il nucleo del patrimonio è costituito dagli oggetti d’esercizio: stazioni per l’accesso alla ferrovia ed edifici specializzati per l’esercizio corrente come officine per treni, apparati centrali o edifici tecnici. Vi rientrano inoltre molti edifici storici e tutelati che le FFS curano con grande attenzione."
+        },
+        {
+          "heading": "Superfici locate e aree in trasformazione",
+          "text": "Questo nucleo è integrato dagli immobili d’investimento: negozi, ristorazione e servizi direttamente in stazione nonché uffici e abitazioni nei dintorni, locati a lungo termine. Animano luoghi centrali serviti dal trasporto pubblico e generano ricavi correnti che rimangono al 100 per cento nel sistema ferroviario. Gli oggetti di sviluppo sono infine superfici non più necessarie all’esercizio ferroviario, il cui nuovo uso viene valutato con comune e cantone."
+        },
+        {
+          "heading": "Quando un edificio svolge più compiti insieme",
+          "text": "Nella vita quotidiana questi ruoli si intrecciano spesso nello stesso edificio: una stazione importante offre accesso ai treni, ospita locali tecnici e accoglie negozi al piano terra. Per le persone sul posto conta che accesso, esercizio e qualità di sosta si integrino in modo affidabile."
+        },
+        {
+          "heading": "Requisiti spaziali diversi tra esercizio ferroviario e sviluppo d’area",
+          "text": "Non ogni particella ferroviaria si presta a qualsiasi funzione del sistema. I moderni impianti di manutenzione, ricovero e servizio per treni lunghi richiedono superfici piane e continue, con geometria dei binari adeguata, scambi performanti e una posizione nella rete che riduca le corse a vuoto e stabilizzi l’orario. Molte ex superfici storiche nel tessuto urbano risultano invece troppo corte, strette o non più ampliabili dal profilo ferroviario. Può quindi accadere che le FFS cerchino terreni idonei per nuovi impianti operativi mentre altrove sviluppano abitazioni e uffici su particelle non più utilizzabili per i treni. La priorità resta invariata: ogni area viene anzitutto verificata rispetto al fabbisogno ferroviario attuale e futuro."
+        }
+      ],
+      "sourceAttributions": [
+        {
+          "sourceId": "src_sbbg",
+          "role": "Quadro giuridico",
+          "note": "Attesta forma giuridica di FFS SA e posizione di proprietaria."
+        },
+        {
+          "sourceId": "src_eignerziele",
+          "role": "Mandato strategico",
+          "note": "Attesta il mandato complessivo secondo gli obiettivi strategici del Consiglio federale."
+        },
+        {
+          "sourceId": "src_sbb_gb",
+          "role": "Inquadramento economico",
+          "note": "Attesta la rendicontazione settoriale e i risultati del portafoglio."
+        },
+        {
+          "sourceId": "src_story_innenentwicklung",
+          "role": "Ruolo nel sistema ferroviario",
+          "note": "Attesta l’appartenenza alla ferrovia integrata e la permanenza dei ricavi."
+        }
+      ],
+      "glossaryKeys": [
+        "term_sbb_immo",
+        "term_betriebsobjekt",
+        "term_anlageobjekt",
+        "term_entwicklungsareal"
+      ],
+      "relatedFaqIds": [
+        "F06"
+      ],
+      "bridgeSummary": "Interazione tra stazioni, edifici d’esercizio, immobili d’investimento e aree entro FFS SA."
+    },
+    {
+      "id": "M02",
+      "number": "04",
+      "slug": "stazioni-e-offerta",
+      "icon": "station-small",
+      "h1": "Come vengono coordinate le esigenze di mobilità e le offerte commerciali in stazione?",
+      "shortTitle": "Stazioni e offerte commerciali",
+      "kurzantwort": "Sicurezza, buona accessibilità e percorsi fluidi verso i treni guidano la progettazione di ogni stazione. A complemento, negozi, ristorazione e servizi riforniscono i viaggiatori e i quartieri circostanti dal mattino alla sera, animando gli spazi. Ampiezza e composizione dell’offerta dipendono da dimensioni, ubicazione, affluenza e funzione della singola stazione.",
+      "instrumentId": "inst1-station",
+      "haeufigeFrage": {
+        "question": "Quale funzione svolgono negozi, ristorazione e servizi nelle stazioni?",
+        "einordnung": "Le offerte commerciali in stazione riforniscono viaggiatori e dintorni nella vita quotidiana e migliorano la qualità di permanenza. Grazie alla loro funzione animatrice possono inoltre rafforzare la percezione di sicurezza, ad esempio nei sottopassaggi o in generale nelle ore marginali.",
+        "entscheidenderPunkt": "Al contempo generano ricavi correnti che confluiscono nel risultato di divisione. Sicurezza e accesso fluido ai treni hanno sempre la precedenza."
+      },
+      "sourceIds": [
+        "src_ebg",
+        "src_sbb_gb",
+        "src_story_einkauf",
+        "src_story_aufenthalt"
+      ],
+      "dependsOn": [
+        {
+          "id": "M01",
+          "label": "03 Mobilità"
+        }
+      ],
+      "impacts": [
+        {
+          "id": "M06",
+          "label": "08 Affitti"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "La mobilità definisce il quadro",
+          "text": "La ripartizione concreta delle superfici dipende dalla singola stazione. I grandi nodi pongono esigenze diverse a flussi e accessi rispetto alle stazioni regionali. Che si tratti di un nuovo sottopasso, accessi ampliati o di un atrio di stazione rinnovato, gli interventi seguono l’evoluzione di viaggiatori, interscambi ed esigenze di città o Comune."
+        },
+        {
+          "heading": "Le offerte completano il sito",
+          "text": "Le offerte commerciali possono fornire approvvigionamento, ristorazione e servizi a viaggiatori e quartiere. FFS Immobili definisce le superfici locative attribuite, il mix d’uso e le condizioni di locazione; i locatari rispondono di assortimento, servizi e prezzi di vendita."
+        },
+        {
+          "heading": "Le superfici locative sono gestite per singolo sito",
+          "text": "L’ammontare dell’affitto per una superficie commerciale o di ristorazione dipende dalle condizioni concrete del sito: una grande stazione molto frequentata offre un potenziale diverso da una stazione regionale. Contano ubicazione in stazione, frequenza di passanti, metratura, tipo d’uso, requisiti edilizi e orari estesi. FFS Immobili conclude contratti adeguati al mercato e al sito."
+        },
+        {
+          "heading": "Come vengono assegnate le superfici commerciali in stazione",
+          "text": "Le stazioni sono nodi del trasporto pubblico molto frequentati, inseriti in un contesto di offerte commerciali e gastronomiche urbane e regionali. Alla scadenza dei contratti o per nuove superfici, FFS Immobili mette di norma a concorso gli spazi commerciali. I criteri di valutazione concreti sono comunicati ai partecipanti nella procedura; su questa base gli interessati presentano offerte che ritengono economicamente sostenibili."
+        }
+      ],
+      "sourceAttributions": [
+        {
+          "sourceId": "src_ebg",
+          "role": "Base di diritto ferroviario",
+          "note": "Attesta l’approvazione dei piani e le aziende accessorie in stazione."
+        },
+        {
+          "sourceId": "src_sbb_gb",
+          "role": "Inquadramento economico",
+          "note": "Attesta i ricavi settoriali e l’inquadramento economico."
+        },
+        {
+          "sourceId": "src_story_einkauf",
+          "role": "Assegnazione & concorsi",
+          "note": "Attesta la messa a concorso alla scadenza dei contratti e per nuove superfici."
+        },
+        {
+          "sourceId": "src_story_aufenthalt",
+          "role": "Bisogni dei viaggiatori & mix",
+          "note": "Attesta qualità di sosta, animazione e percezione di sicurezza in stazione."
+        }
+      ],
+      "glossaryKeys": [
+        "term_sbb_immo",
+        "term_betriebsobjekt",
+        "term_ausschreibung_bahnhof"
+      ],
+      "relatedFaqIds": [
+        "F05"
+      ],
+      "bridgeSummary": "Coordinamento tra flussi di viaggiatori, sicurezza, mix commerciale e gare in stazione."
+    },
+    {
+      "id": "M03",
+      "number": "05",
+      "slug": "suolo-proprieta-e-utilizzazione",
+      "icon": "city-small",
+      "h1": "Chi decide sullo sviluppo delle aree ferroviarie?",
+      "shortTitle": "Procedure e partecipazione",
+      "kurzantwort": "Per le aree ferroviarie vengono chiariti il fabbisogno ferroviario attuale e futuro nonché gli interessi operativi e strategici. Quale proprietaria, FFS SA sviluppa intenzioni progettuali e decide entro le proprie competenze se proseguirle. Le autorità competenti e le vie di partecipazione o ricorso dipendono da funzione, uso e impostazione del progetto.",
+      "instrumentId": "inst2-process",
+      "haeufigeFrage": {
+        "question": "Quando una superficie ferroviaria viene svincolata dal diritto ferroviario e cosa cambia?",
+        "einordnung": "Finché una superficie serve all’esercizio ferroviario vige il diritto ferroviario federale sotto vigilanza dell’UFT. Solo quando non sussiste più fabbisogno ferroviario a lungo termine può essere svincolata dal vincolo ferroviario.",
+        "entscheidenderPunkt": "Da quel momento si applica il diritto ordinario della pianificazione territoriale ed edilizia: comune e cantone stabiliscono zone, densità e usi, con partecipazione legale, opposizioni e verifica giudiziaria."
+      },
+      "sourceIds": [
+        "src_sbbg",
+        "src_ebg",
+        "src_vpve",
+        "src_rpg",
+        "src_story_innenentwicklung"
+      ],
+      "dependsOn": [
+        {
+          "id": "M01",
+          "label": "03 Fabbisogno"
+        }
+      ],
+      "impacts": [
+        {
+          "id": "M04",
+          "label": "06 Abitazione"
+        },
+        {
+          "id": "M05",
+          "label": "07 Strumenti"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Basi legali e competenze",
+          "text": "Per impianti ferroviari come binari, marciapiedi o officine vale il diritto ferroviario federale (Lferr): l’Ufficio federale dei trasporti (UFT) esamina e approva i piani. Se invece devono sorgere abitazioni, uffici o piazze pubbliche, la superficie deve prima essere svincolata dal diritto ferroviario. Segue la pianificazione ordinaria del territorio (LPT): Comune e Cantone stabiliscono tramite piani delle zone o di quartiere cosa si può costruire e rilasciano la licenza edilizia. Nei progetti misti in stazione entrambe le procedure sono coordinate."
+        },
+        {
+          "heading": "Partecipazione e tutela giuridica",
+          "text": "I grandi sviluppi seguono un processo partecipativo in più fasi, dagli studi di fattibilità e urbanistici alla pianificazione di utilizzazione o speciale secondo il cantone, fino a concorsi di architettura, progettazione e realizzazione. FFS e comuni avviano spesso un dialogo precoce prima della partecipazione legale e del deposito pubblico. Chi è toccato giuridicamente può presentare opposizione e ricorrere fino a tribunali indipendenti."
+        }
+      ],
+      "matrix": {
+        "caption": "Ruoli in sintesi (nessuna sequenza universale)",
+        "headers": [
+          "Livello",
+          "Ruolo"
+        ],
+        "rows": [
+          [
+            "FFS SA",
+            "Decisioni di proprietaria e di progetto entro le proprie competenze"
+          ],
+          [
+            "Unità interne FFS",
+            "Fabbisogno ferroviario, esercizio e sviluppo del progetto"
+          ],
+          [
+            "Confederazione",
+            "Compiti di diritto ferroviario o federale"
+          ],
+          [
+            "Cantone / Comune",
+            "Pianificazione direttrice, d’uso e licenze edilizie"
+          ],
+          [
+            "Pubblico / Interessati",
+            "Partecipazione, opposizioni e ricorsi secondo la procedura"
+          ],
+          [
+            "Tribunali",
+            "Controllo giuridico su decisioni impugnate"
+          ]
+        ]
+      },
+      "sourceAttributions": [
+        {
+          "sourceId": "src_sbbg",
+          "role": "Forma giuridica",
+          "note": "Attesta forma giuridica e posizione di proprietaria di FFS SA."
+        },
+        {
+          "sourceId": "src_ebg",
+          "role": "Diritto ferroviario",
+          "note": "Attesta l’approvazione federale dei piani per impianti ferroviari."
+        },
+        {
+          "sourceId": "src_vpve",
+          "role": "Approvazione dei piani",
+          "note": "Regola l’approvazione dei piani e lo svincolo dal diritto ferroviario."
+        },
+        {
+          "sourceId": "src_rpg",
+          "role": "Pianificazione territoriale",
+          "note": "Attesta la pianificazione cantonale/comunale e i cambi di zona."
+        },
+        {
+          "sourceId": "src_story_innenentwicklung",
+          "role": "Iter pianificatorio & dialogo",
+          "note": "Attesta il processo per fasi, i concorsi e il dialogo continuo."
+        }
+      ],
+      "glossaryKeys": [
+        "term_pgv_rpg",
+        "term_bahnbedarf_reserve",
+        "term_sbb_ag"
+      ],
+      "relatedFaqIds": [
+        "F02",
+        "F08"
+      ],
+      "bridgeSummary": "Ripartizione dei ruoli tra proprietaria, Comune, Cantone, Confederazione e popolazione."
+    },
+    {
+      "id": "M04",
+      "number": "06",
+      "slug": "abitazione-mix-e-pigioni",
+      "icon": "building-tree-small",
+      "h1": "Come viene pianificato e regolato l’abitare sulle aree FFS?",
+      "shortTitle": "Mix di utilizzazioni, abitare e pigioni",
+      "kurzantwort": "Sulle aree ferroviarie sorgono spazi abitativi e lavorativi là dove non sussiste più fabbisogno ferroviario a lungo termine e il sito nonché la pianificazione comunale lo consentono. Il mix tra uffici, commerci, spazio pubblico e abitazioni deriva, per ogni sito, da fabbisogno ferroviario, requisiti fonici e di sicurezza, intesa urbanistica con le autorità e sostenibilità economica nel tempo. Sull’intero portafoglio abitativo le FFS mirano a circa metà di alloggi accessibili, sommando abitazioni proprie e abitazioni rese possibili tramite diritti di superficie.",
+      "instrumentId": "inst2-housing",
+      "haeufigeFrage": {
+        "question": "Come attua FFS Immobili la quota perseguita di alloggi accessibili?",
+        "einordnung": "Sull’intero portafoglio abitativo le FFS perseguono l’obiettivo di offrire quasi la metà degli alloggi a condizioni accessibili, sia tramite proprie abitazioni a pigione moderata sia mediante diritti di superficie a cooperative e altri enti di utilità pubblica.",
+        "entscheidenderPunkt": "Poiché ubicazione, domanda e prescrizioni comunali variano da un comune all’altro, la composizione cambia a seconda dell’area; determinante è il contributo sull’insieme del portafoglio."
+      },
+      "sourceIds": [
+        "src_rpg",
+        "src_zgb_baurecht",
+        "src_sbb_gb",
+        "src_story_innenentwicklung"
+      ],
+      "dependsOn": [
+        {
+          "id": "M03",
+          "label": "05 Pianificazione"
+        },
+        {
+          "id": "M05",
+          "label": "07 Mantenimento/Sup."
+        }
+      ],
+      "impacts": [
+        {
+          "id": "M06",
+          "label": "08 Ricavi locativi"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Come nasce il mix tra lavoro, commercio e abitazioni",
+          "text": "La combinazione di destinazioni viene sviluppata per ogni singolo sito d’intesa con Comune e Cantone, partendo dal fabbisogno ferroviario a lungo termine, dal contesto urbano, dal diritto pianificatorio e dalla domanda locale. Lungo le linee ferroviarie sorgono oggi numerose abitazioni: una disposizione mirata dei volumi, piante orientate verso il lato silenzioso e protezioni contro rumore e vibrazioni consentono spesso di abitare anche vicino ai binari. Direttamente sul margine dei binari più trafficati uffici, servizi e commerci al piano terra risultano particolarmente adatti poiché sono vissuti di giorno, meno sensibili al rumore rispetto alle camere da letto, portano posti di lavoro direttamente sul trasporto pubblico e schermano al contempo abitazioni e spazi verdi retrostanti. La sostenibilità economica a lungo termine garantisce costruzione, manutenzione e rinnovo nei decenni in equilibrio con gli obiettivi urbanistici."
+        },
+        {
+          "heading": "Quali modelli abitativi e di pigione nascono sulle aree FFS",
+          "text": "Secondo il sito e l’intesa con città o comune ricorrono tre modelli, soli o combinati (supportati per i diritti di superficie dal contratto quadro con UFAB e Cooperative d’abitazione Svizzera):",
+          "items": [
+            "Abitazioni a libero mercato delle FFS o di partner: seguono posizione, dotazione e mercato locativo locale e contribuiscono alla sostenibilità economica dell’area.",
+            "Abitazioni a pigione moderata di FFS Immobili: appartamenti nel patrimonio proprio FFS la cui pigione rientra nella metà più conveniente delle pigioni comparabili offerte localmente.",
+            "Edilizia di utilità pubblica in diritto di superficie: FFS Immobili mette a disposizione il suolo a lungo termine; cooperative o altri enti di utilità pubblica costruiscono e affittano secondo i propri statuti, spesso a pigione ai costi."
+          ]
+        }
+      ],
+      "sourceAttributions": [
+        {
+          "sourceId": "src_rpg",
+          "role": "Pianificazione territoriale",
+          "note": "Attesta il quadro pianificatorio (non la tipologia delle pigioni)."
+        },
+        {
+          "sourceId": "src_zgb_baurecht",
+          "role": "Diritto di superficie (CC)",
+          "note": "Attesta la separazione tra suolo ed edificio per terzi."
+        },
+        {
+          "sourceId": "src_sbb_gb",
+          "role": "Rendicontazione",
+          "note": "Attesta i ricavi settoriali e il quadro di portafoglio."
+        },
+        {
+          "sourceId": "src_story_innenentwicklung",
+          "role": "Obiettivo abitativo & contratto quadro",
+          "note": "Attesta la visione globale di quasi metà di alloggi a pigione moderata e il contratto quadro UFAB."
+        }
+      ],
+      "glossaryKeys": [
+        "term_preisguenstig",
+        "term_baurecht_zgb",
+        "term_entwicklungsareal"
+      ],
+      "relatedFaqIds": [
+        "F09",
+        "F10"
+      ],
+      "bridgeSummary": "Equilibrio tra lavoro, commerci e abitazioni lungo i binari e modelli abitativi e di pigione."
+    },
+    {
+      "id": "M05",
+      "number": "07",
+      "slug": "sviluppare-diritto-di-superficie-o-vendere",
+      "icon": "leasehold-layers-small",
+      "h1": "Come scelgono le FFS tra mantenimento, partenariato, diritto di superficie e vendita?",
+      "shortTitle": "Mantenimento, diritto di superficie, partenariato e vendita",
+      "kurzantwort": "FFS Immobili può sviluppare e mantenere in proprio i fondi, collaborare con partner, concederli in diritto di superficie oppure, in rari casi eccezionali di ottimizzazione del portafoglio, venderli. La scelta dipende da fabbisogno ferroviario, importanza strategica, pianificazione, influsso auspicato, fabbisogno di capitale, rischi ed effetto sul portafoglio; nessuno strumento è superiore in assoluto.",
+      "instrumentId": "inst2-instruments",
+      "haeufigeFrage": {
+        "question": "Come viene scelto lo strumento di attuazione?",
+        "einordnung": "Sono determinanti fabbisogno ferroviario, importanza del sito, influenza, capitale, rischi, forma di ricavo ed effetto sul portafoglio.",
+        "entscheidenderPunkt": "Nessuno strumento vale per tutti i siti; la scelta è legata al sito e al progetto."
+      },
+      "sourceIds": [
+        "src_sbbg",
+        "src_zgb_baurecht",
+        "src_eignerziele",
+        "src_sbb_gb",
+        "src_story_innenentwicklung"
+      ],
+      "dependsOn": [
+        {
+          "id": "M03",
+          "label": "05 Fabbisogno"
+        },
+        {
+          "id": "M08",
+          "label": "01 Priorità al mantenimento"
+        }
+      ],
+      "impacts": [
+        {
+          "id": "M04",
+          "label": "06 Committenti"
+        },
+        {
+          "id": "M06",
+          "label": "08 Proventi"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Quattro possibili strumenti",
+          "text": "Con il mantenimento le FFS conservano l’influenza a lungo termine; nello sviluppo proprio assumono investimento e rischi, con possibili ricavi ricorrenti secondo l’uso. Nei partenariati competenze, apporti, rischi e influenza sono regolati contrattualmente. Nel diritto di superficie il suolo resta in linea di principio di proprietà di FFS SA contro un canone (Baurechtszins). Con la vendita proprietà, opportunità e rischi passano all’acquirente contro un ricavo unico."
+        },
+        {
+          "heading": "Scelta legata al sito e al progetto",
+          "text": "Dal 2017 vige un chiaro orientamento al mantenimento a lungo termine (confermato nel 2019). Le vendite restano limitate a rari casi mirati di ottimizzazione del portafoglio."
+        },
+        {
+          "heading": "Sequenza di verifica in caso di mutato utilizzo e ponderazione dei criteri",
+          "text": "Ogni mutamento d’uso segue tre tappe successive: verificare prima fabbisogno ferroviario presente e futuro con le riserve, esaminare poi i vincoli giuridici derivanti da acquisto e registro fondiario, e applicare infine le procedure pubbliche pianificatorie ed edilizie. L’economicità è ponderata con cultura edilizia, clima, economia circolare ed esigenze del quartiere."
+        }
+      ],
+      "matrix": {
+        "caption": "Confronto descrittivo delle quattro forme (nessuna graduatoria)",
+        "headers": [
+          "Forma",
+          "Proprietà / Influenza",
+          "Capitale",
+          "Rischi",
+          "Forma di ricavo"
+        ],
+        "rows": [
+          [
+            "Mantenimento / Sviluppo proprio",
+            "a lungo termine presso FFS",
+            "FFS",
+            "presso FFS",
+            "ricorrenti secondo l’uso"
+          ],
+          [
+            "Partenariato",
+            "regolato contrattualmente",
+            "per progetto",
+            "regolati contrattualmente",
+            "per progetto"
+          ],
+          [
+            "Diritto di superficie",
+            "suolo in linea di principio FFS",
+            "terzi / FFS secondo modello",
+            "regolati contrattualmente",
+            "canone di superficie"
+          ],
+          [
+            "Vendita",
+            "nessuna proprietà né influenza diretta a lungo termine delle FFS",
+            "nessun vincolo FFS ulteriore",
+            "trasferiti",
+            "ricavo unico"
+          ]
+        ]
+      },
+      "sourceAttributions": [
+        {
+          "sourceId": "src_sbbg",
+          "role": "Forma giuridica",
+          "note": "Attesta forma giuridica e posizione di proprietaria di FFS SA."
+        },
+        {
+          "sourceId": "src_zgb_baurecht",
+          "role": "Diritto di superficie (CC)",
+          "note": "Attesta lo strumento del diritto di superficie (art. 779 segg. CC)."
+        },
+        {
+          "sourceId": "src_eignerziele",
+          "role": "Quadro strategico",
+          "note": "Attesta il quadro generale secondo gli obiettivi strategici del Consiglio federale."
+        },
+        {
+          "sourceId": "src_sbb_gb",
+          "role": "Rendicontazione",
+          "note": "Attesta i dati sulla rendicontazione del portafoglio."
+        },
+        {
+          "sourceId": "src_story_innenentwicklung",
+          "role": "Criteri & ponderazione",
+          "note": "Attesta la ponderazione tra economicità, cultura della costruzione, sostenibilità e partecipazione."
+        }
+      ],
+      "glossaryKeys": [
+        "term_baurecht_zgb",
+        "term_bahnbedarf_reserve",
+        "term_sbb_ag",
+        "term_entwicklungsareal"
+      ],
+      "relatedFaqIds": [
+        "F04",
+        "F07"
+      ],
+      "bridgeSummary": "Sequenza di verifica e confronto tra sviluppo proprio, partenariato, diritto di superficie e vendita."
+    },
+    {
+      "id": "M06",
+      "number": "08",
+      "slug": "finanziamento-risultato-meccanismi",
+      "icon": "finance-lanes-small",
+      "h1": "Come funzionano finanziamento, risultato e meccanismi di pagamento presso FFS Immobili?",
+      "shortTitle": "Finanziamento, risultato e meccanismi di pagamento",
+      "kurzantwort": "FFS Immobili è finanziata all’interno del Gruppo FFS. I ricavi comprendono in particolare affitti di terzi, ricavi interni, canoni di superficie e altri ricavi immobiliari; a seconda del periodo possono aggiungersi risultati da alienazione. Oneri d’esercizio, ammortamenti e costi di finanziamento determinano con i ricavi il risultato di divisione, parte del risultato del Gruppo FFS. Investimenti, pagamento compensativo e contributi legati alla CP vanno considerati separatamente.",
+      "instrumentId": "inst3-finance",
+      "haeufigeFrage": {
+        "question": "Come sono collegati affitti, risultato di divisione e altri contributi?",
+        "einordnung": "Nessun singolo affitto viene attribuito direttamente a una spesa specifica: ricavi e oneri correnti determinano anzitutto insieme il risultato di divisione nel conto di FFS SA, mentre il pagamento compensativo a FFS Infrastruttura e i contributi legati alla CP seguono regole, basi di calcolo e orizzonti temporali propri."
+      },
+      "sourceIds": [
+        "src_sbb_gb",
+        "src_sbb_geschichte",
+        "src_eignerziele",
+        "src_efk_2012",
+        "src_story_innenentwicklung"
+      ],
+      "dependsOn": [
+        {
+          "id": "M02",
+          "label": "04 Negozi"
+        },
+        {
+          "id": "M04",
+          "label": "06 Abitare"
+        },
+        {
+          "id": "M05",
+          "label": "07 Diritto di superficie/vendita"
+        },
+        {
+          "id": "M08",
+          "label": "01 Genesi & obblighi di sistema"
+        }
+      ],
+      "impacts": [
+        {
+          "id": "M07",
+          "label": "02 Verifica annuale"
+        }
+      ],
+      "financeSchema": {
+        "tierALabel": "A. Conto economico: formazione del risultato di divisione",
+        "ertraege": {
+          "title": "Ricavi",
+          "items": [
+            "Affitti di terzi",
+            "Ricavi interni e addebiti",
+            "Canoni di superficie",
+            "Altri ricavi immobiliari",
+            "A seconda del periodo risultati da alienazione"
+          ]
+        },
+        "aufwendungen": {
+          "title": "Oneri",
+          "items": [
+            "Esercizio e gestione",
+            "Manutenzione",
+            "Ammortamenti",
+            "Costi di finanziamento",
+            "Altri oneri d’esercizio"
+          ]
+        },
+        "ergebnis": {
+          "title": "Risultato di divisione",
+          "sub": "Parte del risultato del Gruppo FFS (rilevante per stabilità finanziaria e riduzione del debito)"
+        },
+        "tierBLabel": "B. Da distinguere · Nessuna ripartizione diretta di singoli affitti",
+        "mechanisms": [
+          {
+            "title": "Investimenti nel portafoglio",
+            "text": "FFS Immobili investe soprattutto in stazioni e oggetti d’esercizio (impianti di manutenzione) nonché in aree dismesse dall’esercizio, finanziati separatamente nel Gruppo o con partner."
+          },
+          {
+            "title": "Pagamento compensativo a FFS Infrastruttura",
+            "text": "Gli obiettivi strategici del Consiglio federale prevedono un pagamento compensativo annuale a FFS Infrastruttura a sostegno del mantenimento della sostanza."
+          },
+          {
+            "title": "Contributi legati alla CP",
+            "text": "Impegni definiti nel tempo legati al risanamento, alla stabilizzazione e alle regolamentazioni del prestito della Cassa pensioni."
+          }
+        ],
+        "footerNote": "Investimenti, pagamento compensativo e contributi legati alla CP poggiano ciascuno su basi di calcolo, regole e periodi propri."
+      },
+      "sections": [
+        {
+          "heading": "Distinzione tra oneri, investimenti e risultato",
+          "text": "Oneri d’esercizio, manutenzione, ammortamenti e costi di finanziamento vanno distinti dagli investimenti nella determinazione del risultato. Gli investimenti sono pianificati e finanziati separatamente e incidono diversamente su bilancio, flussi di cassa e risultato. Il risultato di divisione confluisce per intero nel risultato di FFS SA."
+        },
+        {
+          "heading": "Proprietà federale, fondi pubblici e attività autofinanziata",
+          "text": "Sebbene la Confederazione detenga la totalità delle azioni di FFS SA, FFS Immobili non è finanziata con imposte, bensì opera in autofinanziamento tramite ricavi propri, finanziamento di Gruppo o partner. I fondi pubblici vincolati, come le indennità dei committenti e il Fondo per l’infrastruttura ferroviaria (FIF), finanziano esclusivamente compiti definiti di traffico e infrastruttura. Viceversa, i ricavi generati da FFS Immobili rimangono al 100 per cento nel sistema ferroviario, confluiscono nel risultato di divisione e rafforzano l’azienda."
+        }
+      ],
+      "sourceAttributions": [
+        {
+          "sourceId": "src_sbb_gb",
+          "role": "Rapporto finanziario & settoriale",
+          "note": "Attesta conti settoriali Immobili, ricavi, costi e risultato."
+        },
+        {
+          "sourceId": "src_sbb_geschichte",
+          "role": "Rapporti di gestione FFS SA",
+          "note": "Attesta il pagamento compensativo annuale a FFS Infrastruttura e l’evoluzione settoriale."
+        },
+        {
+          "sourceId": "src_eignerziele",
+          "role": "Quadro del proprietario",
+          "note": "Attesta le direttive federali su compensazione e contributi legati alla CP."
+        },
+        {
+          "sourceId": "src_efk_2012",
+          "role": "Inquadramento storico (2012)",
+          "note": "Attesta garanzie di credito (RailCity) e meccanismi dell’epoca."
+        },
+        {
+          "sourceId": "src_story_innenentwicklung",
+          "role": "Permanenza nel sistema ferroviario",
+          "note": "Attesta che i ricavi di FFS Immobili rimangono al 100 % nel sistema ferroviario."
+        }
+      ],
+      "epistemicNotes": [
+        {
+          "label": "Da verificare per progetto",
+          "text": "Nei progetti misti compiti, costi e finanziamento sono attribuiti ai settori competenti secondo le regole vigenti."
+        }
+      ],
+      "glossaryKeys": [
+        "term_sbb_immo",
+        "term_eigenwirtschaftlich",
+        "term_ausgleichszahlung",
+        "term_anlageobjekt",
+        "term_betriebsobjekt"
+      ],
+      "hideClosingBoxInAccordion": true,
+      "relatedFaqIds": [
+        "F11",
+        "F12"
+      ],
+      "bridgeSummary": "Distinzione tra conto economico, investimenti, pagamento compensativo e fondi pubblici."
+    }
+  ],
+  "casualStory": {
+    "entry": {
+      "h1": "Perché le FFS hanno bisogno di immobili?",
+      "subtitle": "Stazioni, officine, edifici d’esercizio e aree lungo i binari costituiscono la base spaziale del sistema ferroviario svizzero.",
+      "paragraphs": [
+        "Per un esercizio ferroviario affidabile occorrono, oltre ai binari, stazioni, accessi, officine di manutenzione, edifici tecnici e riserve di superficie. All’interno di FFS SA, di proprietà della Confederazione, la divisione FFS Immobili gestisce e sviluppa questo portafoglio."
+      ],
+      "introEyebrow": "INTRODUZIONE · PANORAMICA",
+      "keyPointsTitle": "L’essenziale in breve",
+      "keyPoints": [
+        {
+          "lead": "Patrimonio cresciuto con la ferrovia:",
+          "text": "Le particelle provengono da acquisti, permute, rilevamenti onerosi o espropriazioni pienamente indennizzate e appartengono oggi a FFS SA."
+        },
+        {
+          "lead": "Priorità a esercizio e riserve:",
+          "text": "Altri utilizzi entrano in considerazione solo sulle superfici prive di fabbisogno ferroviario a lungo termine."
+        },
+        {
+          "lead": "Decisioni in procedure pubbliche:",
+          "text": "FFS Immobili non può decidere da sola cosa costruire sulle proprie aree: Comune, Cantone, Confederazione ed elettorato fissano regole e progetti nelle ordinarie procedure pianificatorie ed edilizie."
+        },
+        {
+          "lead": "100 per cento a favore della ferrovia:",
+          "text": "Tutti i ricavi conseguiti confluiscono nel sistema ferroviario, tra l’altro tramite il contributo annuo all’infrastruttura."
+        }
+      ],
+      "keyFigures": [
+        {
+          "value": "100 %",
+          "label": "delle azioni di FFS SA alla Confederazione; tutti i ricavi restano nella ferrovia"
+        },
+        {
+          "value": "ca. 800",
+          "label": "stazioni e ca. 3’500 edifici sull’intera rete ferroviaria svizzera"
+        },
+        {
+          "value": "ca. 80 %",
+          "label": "della superficie fondiaria totale delle FFS serve direttamente a binari ed esercizio"
+        },
+        {
+          "value": "quasi 50 %",
+          "label": "quota mirata di abitazioni a pigione moderata sull’intero portafoglio abitativo"
+        }
+      ],
+      "keyFiguresNote": "Ordini di grandezza strutturali; i valori annuali figurano nel rapporto di gestione di FFS SA (segmento Immobili)."
+    },
+    "step2": {
+      "nr": "2",
+      "id": "step-2",
+      "overline": "4 · OGGI OPERATIVO · QUATTRO COMPITI NEL SITO FERROVIARIO",
+      "title": "Stazione, esercizio, locazione e riserva interagiscono sullo stesso sito",
+      "paragraphs": [
+        "Attorno alla stazione divenuta nodo multimodale tra treno, tram, bus e bici, FFS Immobili assolve quattro compiti coordinati:"
+      ],
+      "functions": [
+        {
+          "nr": "1",
+          "id": "fn-mobility",
+          "title": "Accesso al treno",
+          "sub": "Stazione, accessi e collegamenti di quartiere",
+          "text": "Stazioni e sottopassi conducono ai binari e collegano i quartieri. Dove cresce il traffico, le FFS realizzano accessi performanti con alta cultura edilizia, mitigazione del calore e spazi pubblici curati.",
+          "boundary": "Competenza: FFS Infrastruttura cura binari e marciapiedi; gli edifici seguono le competenze di Gruppo.",
+          "deepDiveId": "M02",
+          "deepDiveLabel": "Approfondimento: Stazioni e offerte commerciali",
+          "icon": "train-station-small",
+          "sourceLink": {
+            "href": "#src_story_drehscheibe",
+            "label": "Fonte: Nodi di traffico (FFS Immobili)"
+          }
+        },
+        {
+          "nr": "2",
+          "id": "fn-rail",
+          "title": "Spazi per compiti d’esercizio",
+          "sub": "Officine, edifici tecnici e d’esercizio",
+          "text": "Oltre ai binari occorrono officine di manutenzione, apparati centrali, edifici tecnici e spazi di lavoro, distribuiti tra capannoni moderni ed edifici ferroviari storici tutelati.",
+          "boundary": "Delimitazione: FFS Immobili gestisce gli edifici; l’esercizio ferroviario spetta alle divisioni operative.",
+          "deepDiveId": "M01",
+          "deepDiveLabel": "Approfondimento: Portafoglio immobiliare in breve",
+          "icon": "workshop-tracks-small"
+        },
+        {
+          "nr": "3",
+          "id": "fn-portfolio",
+          "title": "Gestione e ricavi",
+          "sub": "Negozi, uffici e abitazioni",
+          "text": "Negozi e ristorazione animano la stazione rafforzando sicurezza e comfort con priorità ai flussi ferroviari. Uffici e abitazioni nei dintorni generano affitti correnti.",
+          "deepDiveId": "M02",
+          "deepDiveLabel": "Approfondimento: Stazioni e offerte commerciali",
+          "icon": "city-small"
+        },
+        {
+          "nr": "4",
+          "id": "fn-development",
+          "title": "Sviluppo e riserva",
+          "sub": "Garantire la riserva; abitazioni e spazi commerciali senza nuovo suolo (LPT)",
+          "text": "Sulle superfici prive di fabbisogno ferroviario durevole, FFS Immobili crea abitazioni, spazi commerciali e aree verdi su suolo già edificato, tutelando i terreni agricoli secondo la LPT.",
+          "boundary": "Priorità: impianti attivi e riserve a lungo termine vengono garantiti per primi.",
+          "deepDiveId": "M04",
+          "deepDiveLabel": "Approfondimento: Mix d’uso, abitazione e pigioni",
+          "icon": "building-tree-small"
+        }
+      ],
+      "deepDives": [
+        {
+          "type": "module",
+          "id": "M01",
+          "label": "Approfondimento: Panoramica del portafoglio immobiliare FFS"
+        },
+        {
+          "type": "module",
+          "id": "M02",
+          "label": "Approfondimento: Stazioni e offerte commerciali"
+        }
+      ],
+      "overviewLabel": "PANORAMICA · QUATTRO COMPITI IN UN SITO FERROVIARIO",
+      "overviewResetLabel": "↺ Tutti e 4 i compiti (panoramica)",
+      "overviewTitle": "Quali benefici crea questa interazione",
+      "overviewText": "Interscambi brevi ed edifici d’esercizio affidabili mantengono stabile il traffico ferroviario. Piani terra animati riforniscono i viaggiatori, rafforzano la percezione di sicurezza, ad esempio nei sottopassaggi o nelle ore marginali, e danno un contributo economico alla ferrovia, mentre le superfici liberate creano spazio verso l’interno.",
+      "faqRefs": [
+        "F06"
+      ]
+    },
+    "step3": {
+      "nr": "3",
+      "id": "step-3",
+      "overline": "5 · OGGI PIANIFICATORIO · DECISIONI SULLE AREE LIBERATE",
+      "title": "Sulle superfici liberate: prima il fabbisogno ferroviario, poi la pianificazione pubblica",
+      "paragraphs": [
+        "Dove l’esercizio si ritira da una parte di area, le FFS garantiscono anzitutto fabbisogno futuro e riserve. Solo le superfici eccedenti vengono sviluppate insieme ad autorità e popolazione:"
+      ],
+      "decisionPathTitle": "Come si svolge un progetto d’area",
+      "decisionPath": [
+        {
+          "nr": "1",
+          "title": "Chiarire il fabbisogno ferroviario",
+          "text": "Esigenze operative e riserve attuali e future"
+        },
+        {
+          "nr": "2",
+          "title": "Definire il quadro",
+          "text": "Diritto, pianificazione, sito e autorità competenti"
+        },
+        {
+          "nr": "3",
+          "title": "Esaminare le varianti",
+          "text": "Possibili usi, opportunità e conflitti d’obiettivi"
+        },
+        {
+          "nr": "4",
+          "title": "Pianificare e coinvolgere",
+          "text": "Pianificazione, partecipazione, autorizzazione e ricorsi"
+        },
+        {
+          "nr": "5",
+          "title": "Scegliere l’attuazione",
+          "text": "Sviluppare e mantenere, partenariato o diritto di superficie"
+        }
+      ],
+      "criteriaNote": "Confederazione e UFT verificano il diritto ferroviario; densità, mix d’uso, quote abitative e spazi pubblici secondo la LPT sono decisi da Comune, Cantone e, secondo la procedura, Parlamento o elettorato.",
+      "deepDives": [
+        {
+          "type": "module",
+          "id": "M03",
+          "label": "Comprendere procedure, autorità e partecipazione"
+        },
+        {
+          "type": "module",
+          "id": "M04",
+          "label": "Distinguere modelli abitativi e di pigione"
+        },
+        {
+          "type": "module",
+          "id": "M05",
+          "label": "Confrontare le forme di attuazione"
+        }
+      ],
+      "faqRefs": [
+        "F08",
+        "F09",
+        "F10"
+      ]
+    },
+    "step4": {
+      "nr": "4",
+      "id": "step-4",
+      "overline": "6 · OGGI FINANZIARIO · ECONOMICITÀ & MECCANISMI",
+      "title": "Tutti i ricavi immobiliari rimangono nel sistema ferroviario",
+      "paragraphs": [
+        "All’interno di FFS SA, FFS Immobili opera in autofinanziamento e senza fondi fiscali: i ricavi correnti coprono esercizio, manutenzione e finanziamento del portafoglio e la totalità dei risultati resta nel sistema ferroviario. Conto economico e meccanismi di pagamento sono chiaramente distinti:"
+      ],
+      "levelsTitle": "Come si collegano finanze e contributi",
+      "levels": [
+        {
+          "nr": "1",
+          "title": "Risultato da ricavi e oneri",
+          "text": "Affitti di terzi, ricavi interni e canoni di superficie coprono esercizio, manutenzione, ammortamenti e finanziamento. Il risultato di divisione confluisce nel risultato del Gruppo e contribuisce alla stabilità finanziaria e alla riduzione del debito delle FFS."
+        },
+        {
+          "nr": "2",
+          "title": "Investimenti finanziati separatamente",
+          "text": "Gli investimenti in stazioni, officine e aree di sviluppo sono pianificati e finanziati a parte nel Gruppo o con partner."
+        },
+        {
+          "nr": "3",
+          "title": "Contributi Infrastruttura e CP distinti",
+          "text": "Secondo gli obiettivi federali, FFS Immobili versa un contributo annuo a FFS Infrastruttura e apporti definiti legati alla CP, in equilibrio con il proprio margine d’investimento."
+        }
+      ],
+      "sourceRefs": [
+        "src_sbb_gb",
+        "src_eignerziele",
+        "src_efk_2012"
+      ],
+      "deepDives": [
+        {
+          "type": "module",
+          "id": "M06",
+          "label": "Ricavi, risultato e meccanismi di pagamento in dettaglio"
+        }
+      ],
+      "faqRefs": [
+        "F11",
+        "F12"
+      ]
+    },
+    "panoramaTitle": "Lo stesso sito ferroviario nel corso del tempo",
+    "panoramaLegend": "Rappresentazione schematica: lo stesso sito ferroviario esemplificativo mostra dalle fasi 1 a 6 come origine, crescita urbana, mandato politico nonché compiti e finanze attuali siano collegati.",
+    "panoramaScrubber": [
+      {
+        "stage": "1",
+        "target": "#herkunft",
+        "label": "Origine"
+      },
+      {
+        "stage": "2",
+        "target": "#wertwandel",
+        "label": "Valore"
+      },
+      {
+        "stage": "3",
+        "target": "#entwicklung",
+        "label": "Mandato"
+      },
+      {
+        "stage": "4",
+        "target": "#aufgaben",
+        "label": "Compiti"
+      },
+      {
+        "stage": "5",
+        "target": "#entscheide",
+        "label": "Aree"
+      },
+      {
+        "stage": "6",
+        "target": "#finanzen",
+        "label": "Finanze"
+      }
+    ],
+    "herkunft": {
+      "overline": "1 · ANNI 1850–1950 · ORIGINE DEL SUOLO",
+      "title": "I terreni sono stati acquistati, permutati o pienamente indennizzati",
+      "paragraphs": [
+        "Su un ampio arco di tempo la ferrovia necessitò di superfici continue per linee, stazioni, officine, merci e riserve. Precedenti ferrovie private o statali e poi le FFS acquisirono questi fondi tramite acquisti ordinari, rilevamenti onerosi e permute oppure, in singoli casi, espropriazioni contro piena indennità al valore venale di allora. Oggi appartengono giuridicamente a FFS SA."
+      ],
+      "highlights": [
+        {
+          "title": "Prezzo pattuito, permuta o pieno valore venale",
+          "text": "Gli acquisti a trattativa privata avvenivano ai prezzi pattuiti e le permute contro terreni equivalenti. Laddove occorse un’espropriazione, la legge imponeva piena indennità al prezzo di mercato di allora, come attestano gli atti di Neugasse (2017)."
+        },
+        {
+          "title": "Prezzo di mercato d’allora, valore urbano successivo",
+          "text": "All’epoca fu pagato il reale prezzo di mercato durante la costruzione nel XIX e XX secolo. Gli elevati valori odierni derivano da oltre un secolo di accessibilità ferroviaria, crescita urbana e pianificazione comunale."
+        }
+      ],
+      "sourceRefs": [
+        "src_sbbg",
+        "src_entg",
+        "src_neugasse_gutachten"
+      ],
+      "deepDives": [],
+      "faqRefs": [
+        "F01",
+        "F02"
+      ]
+    },
+    "wertwandel": {
+      "overline": "2 · ANNI 1960–1990 · MUTAMENTO DI POSIZIONE E VALORE",
+      "title": "La crescita urbana attorno alle stazioni ha accresciuto il valore dei siti",
+      "paragraphs": [
+        "Nella seconda metà del Novecento città e comuni in crescita hanno racchiuso sempre più da vicino le aree ferroviarie. Al contempo orari più fitti e treni più lunghi hanno richiesto corridoi a più binari e impianti moderni ben posizionati nella rete. Sulle aree ferroviarie si sono così delineate tre diverse funzioni di superficie:"
+      ],
+      "roles": [
+        {
+          "title": "Necessarie all’esercizio",
+          "text": "Binari, stazioni e officine moderne restano durevolmente al servizio del traffico."
+        },
+        {
+          "title": "Riserva per futuri ampliamenti",
+          "text": "Corridoi adiacenti restano liberi per futuri potenziamenti e tecnica."
+        },
+        {
+          "title": "Superfici non più necessarie",
+          "text": "Solo dove non sussiste più fabbisogno ferroviario a lungo termine diventano possibili nuovi utilizzi su superfici finora operative."
+        }
+      ],
+      "faqRefs": [
+        "F06"
+      ]
+    },
+    "entwicklung": {
+      "overline": "3 · 1998–OGGI · MANDATO POLITICO",
+      "title": "Parlamento e Consiglio federale definiscono mandato e obiettivi",
+      "paragraphs": [
+        "Poiché molte ex superfici d’esercizio nel cuore di città in crescita erano divenute luoghi chiave sul piano urbanistico ed economico, a fine anni Novanta la politica ridefinì il quadro: con la riforma ferroviaria del 1998/1999 (LFFS) Parlamento e Consiglio federale trasformarono le FFS da gestione puramente amministrativa in SA di diritto speciale di proprietà federale, incaricata di riunire professionalmente gli immobili, metterli al servizio della ferrovia e mantenerli a lungo termine."
+      ],
+      "milestones": [
+        {
+          "period": "1998/1999",
+          "title": "Quadro legale (LFFS)",
+          "text": "Riforma ferroviaria e costituzione di FFS SA (100 % Confederazione) con mandato aziendale."
+        },
+        {
+          "period": "2001–2006",
+          "title": "Raggruppamento & riordino",
+          "text": "Competenze riunite (2001), scorporo da Infrastruttura (2003), riordino contabile."
+        },
+        {
+          "period": "2006–2009",
+          "title": "Impegni & divisione",
+          "text": "Risanamento CP (2006), contributo Infrastruttura (dal 2007), status di divisione (2009)."
+        },
+        {
+          "period": "2011–2019",
+          "title": "Investimenti & mantenimento",
+          "text": "Dal 2017 (confermato 2019) vige un chiaro orientamento al mantenimento rispetto alle vendite."
+        },
+        {
+          "period": "Oggi",
+          "title": "Obiettivi & controllo",
+          "text": "Il Consiglio federale fissa gli obiettivi; Parlamento, autorità, revisione, CDF e tribunali controllano."
+        }
+      ],
+      "sourceRefs": [
+        "src_sbbg",
+        "src_eignerziele",
+        "src_sbb_geschichte"
+      ],
+      "deepDives": [
+        {
+          "type": "module",
+          "id": "M08",
+          "label": "Approfondimento: Origine ed evoluzione dal 1998/1999"
+        },
+        {
+          "type": "module",
+          "id": "M07",
+          "label": "Approfondimento: Mandato, guida e controllo in dettaglio"
+        }
+      ],
+      "faqRefs": [
+        "F03",
+        "F04"
+      ]
+    }
+  },
+  "faqHub": {
+    "overline": "INQUADRAMENTO · DODICI DOMANDE FREQUENTI",
+    "title": "Domande frequenti su FFS Immobili",
+    "intro": "Proprietà pubblica, priorità al fabbisogno ferroviario, procedure pubbliche e permanenza dei ricavi nella ferrovia: dodici domande chiave in sintesi.",
+    "items": [
+      {
+        "id": "F01",
+        "anchor": "frage-f01",
+        "stageLabel": "1 · Origine",
+        "moduleId": "M08",
+        "question": "Da dove provengono i terreni delle FFS?",
+        "directAnswer": "Il patrimonio crebbe nel tempo mediante regolari contratti d’acquisto, rilevamenti onerosi di precedenti società ferroviarie, permute di terreni e parziali espropriazioni. Furono pagati i prezzi pattuiti o la piena indennità legale al valore venale di allora; oggi i fondi appartengono a FFS SA.",
+        "deepening": "Dal 1902 la Confederazione riunì nelle FFS gli attivi di precedenti ferrovie private e statali. Vie d’acquisizione e pagamenti sono documentati per particella, come attestano gli studi storici sull’area Neugasse (2017).",
+        "sourceIds": [
+          "src_sbbg",
+          "src_entg",
+          "src_neugasse_gutachten"
+        ]
+      },
+      {
+        "id": "F02",
+        "anchor": "frage-f02",
+        "stageLabel": "1 · Origine",
+        "moduleId": "M03",
+        "question": "Cosa implica l’origine di un terreno per il suo utilizzo attuale?",
+        "directAnswer": "Acquisite tramite compravendita, permuta o piena indennità, le particelle appartengono regolarmente a FFS SA. Ogni nuovo utilizzo dipende dal fabbisogno ferroviario a lungo termine, dalle iscrizioni a registro fondiario e dalle ordinarie procedure pianificatorie ed edilizie.",
+        "deepening": "Finché l’esercizio o futuri potenziamenti richiedono il fondo, vige il diritto ferroviario federale. Se tale fabbisogno cessa durevolmente e il terreno viene svincolato, per FFS SA valgono le stesse norme comunali di zona ed edilizie applicabili agli altri proprietari, inclusi contratti e servitù esistenti.",
+        "sourceIds": [
+          "src_entg",
+          "src_neugasse_gutachten"
+        ]
+      },
+      {
+        "id": "F03",
+        "anchor": "frage-f03",
+        "stageLabel": "3 · Mandato",
+        "moduleId": "M08",
+        "question": "Perché FFS Immobili è stata creata come unità propria?",
+        "directAnswer": "La riforma ferroviaria del 1998/1999 istituì la società anonima speciale FFS SA; nel 2001 l’azienda riunì le competenze immobiliari e nel 2003 le separò da Infrastruttura. I contributi alla Cassa pensioni si aggiunsero dal 2006/2007 quale onere finanziario distinto.",
+        "deepening": "Il risanamento della Cassa pensioni non fu il motivo fondativo del 2001/2003. Prima venne la gestione professionale del portafoglio e il riordino contabile (2003–2006); nel 2009 seguì lo status di divisione priva di personalità giuridica.",
+        "sourceIds": [
+          "src_sbbg",
+          "src_sbb_geschichte"
+        ]
+      },
+      {
+        "id": "F04",
+        "anchor": "frage-f04",
+        "stageLabel": "3 · Mandato",
+        "moduleId": "M05",
+        "question": "Perché le FFS mantengono i loro terreni a lungo termine?",
+        "directAnswer": "Dal 2017/2019 vige per le aree di sviluppo un chiaro orientamento al mantenimento a lungo termine. Ciò tutela le riserve per futuri potenziamenti ferroviari, preserva il controllo sui nodi di traffico e garantisce ricavi ricorrenti per la ferrovia.",
+        "deepening": "Le FFS sviluppano nel proprio portafoglio o concedono diritti di superficie secondo il CC mantenendo la proprietà del suolo. Le vendite si limitano a rare eccezioni di ottimizzazione mirata del portafoglio.",
+        "sourceIds": [
+          "src_eignerziele",
+          "src_sbb_gb"
+        ]
+      },
+      {
+        "id": "F05",
+        "anchor": "frage-f05",
+        "stageLabel": "4 · Compiti",
+        "moduleId": "M02",
+        "question": "Come vengono assegnati negozi e ristorazione in stazione, e chi fissa i prezzi?",
+        "directAnswer": "Alla scadenza dei contratti o per nuove superfici, FFS Immobili procede per quanto possibile tramite concorso rendendo noti ai partecipanti i criteri di valutazione. Le imprese interessate presentano offerte che ritengono economicamente sostenibili e stabiliscono in autonomia assortimento e prezzi di vendita.",
+        "deepening": "Nell’assegnazione contano, oltre alle condizioni locative, la qualità del concetto, gli orari di apertura e un mix equilibrato per la singola stazione. Sulla base della domanda locale e di sondaggi, FFS Immobili cura anche offerte per piccoli budget e stazioni regionali.",
+        "sourceIds": [
+          "src_story_einkauf",
+          "src_story_aufenthalt",
+          "src_story_gastro"
+        ]
+      },
+      {
+        "id": "F06",
+        "anchor": "frage-f06",
+        "stageLabel": "2 · Mutamento",
+        "moduleId": "M01",
+        "question": "Perché le FFS sviluppano abitazioni e uffici su certe aree mentre altrove cercano terreni per impianti d’esercizio?",
+        "directAnswer": "Non tutte le superfici ferroviarie sono intercambiabili: i moderni impianti di manutenzione per treni lunghi fino a 400 metri richiedono lunghi corridoi pianeggianti, geometrie di binario adeguate e allacciamento diretto alla rete. Vecchie particelle troppo corte o frammentate vicino alle stazioni non soddisfano tali requisiti, ma si prestano allo sviluppo centripeto.",
+        "deepening": "L’ubicazione di un nuovo impianto operativo dipende da posizione nella rete, stabilità dell’orario, riduzione delle corse a vuoto e processi tecnici. Viceversa, abitazioni e uffici sorgono solo su fondi non idonei né all’esercizio attuale né alle riserve future, che mantengono sempre la precedenza.",
+        "sourceIds": [
+          "src_sbb_gb",
+          "src_story_innenentwicklung"
+        ]
+      },
+      {
+        "id": "F07",
+        "anchor": "frage-f07",
+        "stageLabel": "5 · Aree",
+        "moduleId": "M05",
+        "question": "Cosa succede alle superfici ferroviarie non più usate allo stesso modo?",
+        "directAnswer": "Al mutare dell’uso operativo, le FFS verificano anzitutto il fabbisogno ferroviario attuale e a lungo termine. Solo dopo si decide se la superficie resta quale riserva, viene sviluppata, concessa in diritto di superficie o eccezionalmente venduta.",
+        "deepening": "Esercizio attivo e riserve ferroviarie a lungo termine hanno sempre la precedenza. Solo le porzioni prive di fabbisogno durevole possono essere svincolate dal diritto ferroviario e pianificate da Comune e Cantone.",
+        "sourceIds": [
+          "src_ebg",
+          "src_vpve",
+          "src_rpg"
+        ]
+      },
+      {
+        "id": "F08",
+        "anchor": "frage-f08",
+        "stageLabel": "5 · Aree",
+        "moduleId": "M03",
+        "question": "Chi decide cosa viene costruito sulle aree FFS, e secondo quali criteri?",
+        "directAnswer": "FFS SA adotta quali proprietaria le scelte d’investimento, ma non può decidere da sola cosa edificare. Le decisioni vincolanti maturano in procedure pubbliche di Comune, Cantone o Confederazione, ponderando fabbisogno ferroviario, urbanistica, cultura edilizia, clima, spazi aperti, domanda ed economicità.",
+        "deepening": "I grandi siti attraversano studi, concorsi, partecipazione, pianificazione e licenza edilizia. Su zone e piani decidono autorità, parlamenti o elettori, con diritti di opposizione e ricorso. La sostenibilità economica finanzia cura e rinnovo nei decenni ma resta uno tra più criteri.",
+        "sourceIds": [
+          "src_rpg",
+          "src_eignerziele",
+          "src_story_innenentwicklung"
+        ]
+      },
+      {
+        "id": "F09",
+        "anchor": "frage-f09",
+        "stageLabel": "5 · Aree",
+        "moduleId": "M04",
+        "question": "Perché sulle aree ferroviarie sorgono spesso uffici e come si definisce il mix d’uso?",
+        "directAnswer": "Il mix d’uso nasce per ogni area da fabbisogno ferroviario, pianificazione comunale, domanda e sostenibilità economica a lungo termine. Direttamente sul bordo di binari molto trafficati uffici e attività si prestano particolarmente bene e fungono spesso da schermo fonico per le abitazioni adiacenti.",
+        "deepening": "Anche le abitazioni sorgono numerose sulle aree ferroviarie: disposizione mirata dei volumi, piante orientate sul lato tranquillo e misure contro rumore e vibrazioni consentono spesso di abitare vicino ai binari, mentre le città richiedono posti di lavoro direttamente presso i nodi del trasporto pubblico.",
+        "sourceIds": [
+          "src_rpg",
+          "src_story_innenentwicklung",
+          "src_sbb_gb"
+        ]
+      },
+      {
+        "id": "F10",
+        "anchor": "frage-f10",
+        "stageLabel": "5 · Aree",
+        "moduleId": "M04",
+        "question": "Quali abitazioni sorgono sulle aree FFS, e cosa significa «a pigione moderata»?",
+        "directAnswer": "Sull’intero portafoglio abitativo le FFS perseguono di offrire quasi metà degli alloggi a pigione moderata: sia tramite proprie abitazioni sia tramite abitazioni rese possibili mediante diritti di superficie. «A pigione moderata» indica da FFS Immobili un affitto nella metà inferiore delle offerte locali comparabili.",
+        "deepening": "Poiché l’obiettivo riguarda l’intero portafoglio, singole offerte di mercato non rappresentano tutto il parco. Un contratto quadro con UFAB e Cooperative d’abitazione Svizzera agevola i diritti di superficie; il modello si distingue da pigione ai costi e sussidi pubblici.",
+        "sourceIds": [
+          "src_story_innenentwicklung",
+          "src_zgb_baurecht"
+        ]
+      },
+      {
+        "id": "F11",
+        "anchor": "frage-f11",
+        "stageLabel": "6 · Finanze",
+        "moduleId": "M06",
+        "question": "Dove confluiscono i ricavi locativi di FFS Immobili?",
+        "directAnswer": "I ricavi conseguiti da FFS Immobili restano al 100 per cento nel sistema ferroviario. I singoli affitti non finanziano voci specifiche: coprono anzitutto esercizio, manutenzione, ammortamenti e costi finanziari; il risultato di divisione rafforza FFS SA.",
+        "deepening": "Dal risultato complessivo secondo regole proprie FFS Immobili versa il contributo annuo a FFS Infrastruttura fissato dagli obiettivi federali nonché contributi definiti legati alla CP, senza ripartizione diretta dei singoli canoni.",
+        "sourceIds": [
+          "src_sbb_gb",
+          "src_eignerziele",
+          "src_efk_2012"
+        ]
+      },
+      {
+        "id": "F12",
+        "anchor": "frage-f12",
+        "stageLabel": "6 · Finanze",
+        "moduleId": "M06",
+        "question": "Come si finanzia FFS Immobili, e che ruolo hanno i fondi pubblici?",
+        "directAnswer": "FFS Immobili si autofinanzia: gli investimenti passano per il finanziamento di Gruppo o partner, non tramite imposte. I fondi pubblici, come le indennità per il traffico regionale o il Fondo infrastruttura ferroviaria (FIF), finanziano esclusivamente compiti di trasporto e infrastruttura.",
+        "deepening": "La proprietà federale di tutte le azioni FFS SA va distinta dai fondi pubblici vincolati. Nei progetti misti in stazione compiti, costi e finanziamenti vengono rigorosamente separati tra infrastruttura ferroviaria e quote immobiliari.",
+        "sourceIds": [
+          "src_sbb_gb",
+          "src_ebg",
+          "src_efk_bericht"
+        ]
+      }
+    ]
+  }
+}

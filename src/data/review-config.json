@@ -1,0 +1,13 @@
+{
+  "projectId": "sbb-immo-review-2026",
+  "region": "europe-west6",
+  "teamCode": "SBB2026",
+  "firebaseConfig": {
+    "projectId": "sbb-immo-review-2026",
+    "appId": "1:960198299915:web:21652fd2f6f8c2adfb120e",
+    "storageBucket": "sbb-immo-review-2026.firebasestorage.app",
+    "apiKey": "AIzaSyDMhdS5cMRYqmsPrZwdS1OsQicojidEEXc",
+    "authDomain": "sbb-immo-review-2026.firebaseapp.com",
+    "messagingSenderId": "960198299915"
+  }
+}

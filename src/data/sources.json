@@ -1,0 +1,614 @@
+{
+  "src_sbbg": {
+    "category": "Recht",
+    "categoryLabel": {
+      "de": "Recht",
+      "fr": "Droit",
+      "it": "Diritto"
+    },
+    "title": {
+      "de": "Bundesgesetz über die Schweizerischen Bundesbahnen (SBBG, SR 742.31)",
+      "fr": "Loi fédérale sur les Chemins de fer fédéraux (LCFF, RS 742.31)",
+      "it": "Legge federale sulle Ferrovie federali svizzere (LFFS, RS 742.31)"
+    },
+    "shortTitle": {
+      "de": "SBBG (SR 742.31)",
+      "fr": "LCFF (RS 742.31)",
+      "it": "LFFS (RS 742.31)"
+    },
+    "publisher": {
+      "de": "Schweizerische Eidgenossenschaft",
+      "fr": "Confédération suisse",
+      "it": "Confederazione Svizzera"
+    },
+    "year": "1998 (Stand laufend)",
+    "url": {
+      "de": "https://www.fedlex.admin.ch/eli/cc/1998/2847_2847_2847/de",
+      "fr": "https://www.fedlex.admin.ch/eli/cc/1998/2847_2847_2847/fr",
+      "it": "https://www.fedlex.admin.ch/eli/cc/1998/2847_2847_2847/it"
+    },
+    "supports": {
+      "de": "Rechtsform der SBB AG, Eigentümerstellung und betriebswirtschaftlicher Auftrag.",
+      "fr": "Forme juridique de CFF SA, statut de propriétaire et mandat de gestion.",
+      "it": "Forma giuridica di FFS SA, posizione di proprietaria e mandato aziendale."
+    }
+  },
+  "src_ebg": {
+    "category": "Recht",
+    "categoryLabel": {
+      "de": "Recht",
+      "fr": "Droit",
+      "it": "Diritto"
+    },
+    "title": {
+      "de": "Eisenbahngesetz (EBG, SR 742.101): Plangenehmigung und Nebenbetriebe",
+      "fr": "Loi sur les chemins de fer (LCdF, RS 742.101) : Approbation des plans et installations annexes",
+      "it": "Legge sulle ferrovie (Lferr, RS 742.101): Approvazione dei piani e aziende accessorie"
+    },
+    "shortTitle": {
+      "de": "EBG (SR 742.101)",
+      "fr": "LCdF (RS 742.101)",
+      "it": "Lferr (RS 742.101)"
+    },
+    "publisher": {
+      "de": "Schweizerische Eidgenossenschaft",
+      "fr": "Confédération suisse",
+      "it": "Confederazione Svizzera"
+    },
+    "year": "1957 (Stand laufend)",
+    "url": {
+      "de": "https://www.fedlex.admin.ch/eli/cc/1958/335_341_347/de",
+      "fr": "https://www.fedlex.admin.ch/eli/cc/1958/335_341_347/fr",
+      "it": "https://www.fedlex.admin.ch/eli/cc/1958/335_341_347/it"
+    },
+    "supports": {
+      "de": "Eisenbahnrechtliche Plangenehmigung, Nebenbetriebe am Bahnhof und Infrastrukturfinanzierung.",
+      "fr": "Approbation des plans ferroviaires, installations annexes en gare et financement de l'infrastructure.",
+      "it": "Approvazione dei piani ferroviari, aziende accessorie in stazione e finanziamento dell'infrastruttura."
+    }
+  },
+  "src_rpg": {
+    "category": "Planung und Bewilligung",
+    "categoryLabel": {
+      "de": "Planung und Bewilligung",
+      "fr": "Aménagement et autorisation",
+      "it": "Pianificazione e autorizzazione"
+    },
+    "title": {
+      "de": "Bundesgesetz über die Raumplanung (RPG, SR 700)",
+      "fr": "Loi fédérale sur l'aménagement du territoire (LAT, RS 700)",
+      "it": "Legge federale sulla pianificazione del territorio (LPT, RS 700)"
+    },
+    "shortTitle": {
+      "de": "RPG (SR 700)",
+      "fr": "LAT (RS 700)",
+      "it": "LPT (RS 700)"
+    },
+    "publisher": {
+      "de": "Schweizerische Eidgenossenschaft",
+      "fr": "Confédération suisse",
+      "it": "Confederazione Svizzera"
+    },
+    "year": "1979 (Stand laufend)",
+    "url": {
+      "de": "https://www.fedlex.admin.ch/eli/cc/1979/1573_1573_1573/de",
+      "fr": "https://www.fedlex.admin.ch/eli/cc/1979/1573_1573_1573/fr",
+      "it": "https://www.fedlex.admin.ch/eli/cc/1979/1573_1573_1573/it"
+    },
+    "supports": {
+      "de": "Siedlungsentwicklung nach innen (Art. 1 Abs. 2 lit. a-bis RPG), kantonale/kommunale Nutzungsplanung und ordentliche Baubewilligungen.",
+      "fr": "Développement de l’urbanisation vers l’intérieur (art. 1, al. 2, let. a-bis LAT), planification cantonale/communale et autorisations de construire.",
+      "it": "Sviluppo centripeto degli insediamenti (art. 1 cpv. 2 lett. a-bis LPT), pianificazione cantonale/comunale e licenze edilizie."
+    }
+  },
+  "src_zgb_baurecht": {
+    "category": "Recht",
+    "categoryLabel": {
+      "de": "Recht",
+      "fr": "Droit",
+      "it": "Diritto"
+    },
+    "title": {
+      "de": "Schweizerisches Zivilgesetzbuch (ZGB, SR 210), Art. 779 ff. (Baurecht)",
+      "fr": "Code civil suisse (CC, RS 210), art. 779 ss (Droit de superficie)",
+      "it": "Codice civile svizzero (CC, RS 210), art. 779 segg. (Diritto di superficie)"
+    },
+    "shortTitle": {
+      "de": "ZGB Baurecht (Art. 779 ff.)",
+      "fr": "CC Superficie (art. 779 ss)",
+      "it": "CC Superficie (art. 779 segg.)"
+    },
+    "publisher": {
+      "de": "Schweizerische Eidgenossenschaft",
+      "fr": "Confédération suisse",
+      "it": "Confederazione Svizzera"
+    },
+    "year": "1907 (Stand laufend)",
+    "url": {
+      "de": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de",
+      "fr": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/fr",
+      "it": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/it"
+    },
+    "supports": {
+      "de": "Trennung von Bodeneigentum und Bauwerkseigentum bei Baurechtsverträgen.",
+      "fr": "Séparation de la propriété du sol et de celle des constructions en droit de superficie.",
+      "it": "Separazione della proprietà del suolo e dell'edificio nei contratti di diritto di superficie."
+    }
+  },
+  "src_eignerziele": {
+    "category": "Eignerziele",
+    "categoryLabel": {
+      "de": "Eignerziele",
+      "fr": "Objectifs du propriétaire",
+      "it": "Obiettivi del proprietario"
+    },
+    "title": {
+      "de": "Strategische Ziele des Bundesrates für die SBB AG",
+      "fr": "Objectifs stratégiques du Conseil fédéral pour CFF SA",
+      "it": "Obiettivi strategici del Consiglio federale per FFS SA"
+    },
+    "shortTitle": {
+      "de": "Strategische Ziele Bundesrat",
+      "fr": "Objectifs Conseil fédéral",
+      "it": "Obiettivi Consiglio federale"
+    },
+    "publisher": {
+      "de": "Schweizerischer Bundesrat / UVEK",
+      "fr": "Conseil fédéral / DETEC",
+      "it": "Consiglio federale / DATEC"
+    },
+    "year": "Geltende Vierjahresperiode",
+    "url": {
+      "de": "https://www.uvek.admin.ch/uvek/de/home/uvek/bundesnahe-betriebe/sbb.html",
+      "fr": "https://www.uvek.admin.ch/uvek/fr/home/uvek/entreprises-liees-a-la-confederation/cff.html",
+      "it": "https://www.uvek.admin.ch/uvek/it/home/uvek/aziende-vicine-alla-confederazione/ffs.html"
+    },
+    "supports": {
+      "de": "Vorgaben zu Verkehrsdrehscheiben, Baukultur, nachhaltigen Erträgen, Infrastruktur-Ausgleich und PK-Beiträgen.",
+      "fr": "Directives sur les plaques tournantes, la culture du bâti, les revenus durables, la compensation et la CP.",
+      "it": "Direttive su nodi di traffico, cultura della costruzione, ricavi sostenibili, compensazione e CP."
+    }
+  },
+  "src_sbb_gb": {
+    "category": "Finanzberichterstattung",
+    "categoryLabel": {
+      "de": "Finanzberichterstattung",
+      "fr": "Rapports financiers",
+      "it": "Rendicontazione finanziaria"
+    },
+    "title": {
+      "de": "Geschäftsbericht und Finanzbericht der SBB AG (Segmentrechnung Immobilien)",
+      "fr": "Rapport de gestion et rapport financier de CFF SA (comptes sectoriels Immobilier)",
+      "it": "Rapporto di gestione e rapporto finanziario di FFS SA (conti settoriali Immobili)"
+    },
+    "shortTitle": {
+      "de": "Geschäftsbericht SBB AG",
+      "fr": "Rapport de gestion CFF SA",
+      "it": "Rapporto di gestione FFS SA"
+    },
+    "publisher": {
+      "de": "SBB AG",
+      "fr": "CFF SA",
+      "it": "FFS SA"
+    },
+    "year": "Jährlich",
+    "url": {
+      "de": "https://reporting.sbb.ch/",
+      "fr": "https://reporting.sbb.ch/fr",
+      "it": "https://reporting.sbb.ch/it"
+    },
+    "supports": {
+      "de": "Segmenterträge, Aufwendungen, Investitionen, Konzernergebnis und Ausgleichszahlungen.",
+      "fr": "Produits sectoriels, charges, investissements, résultat du groupe et paiements compensatoires.",
+      "it": "Ricavi settoriali, costi, investimenti, risultato di gruppo e pagamenti compensativi."
+    }
+  },
+  "src_efk_bericht": {
+    "category": "Aufsicht und Prüfung",
+    "categoryLabel": {
+      "de": "Aufsicht und Prüfung",
+      "fr": "Surveillance et audit",
+      "it": "Vigilanza e verifica"
+    },
+    "title": {
+      "de": "Prüfberichte der Eidgenössischen Finanzkontrolle (EFK) zu Immobilien- und Infrastrukturthemen der SBB",
+      "fr": "Rapports d'audit du Contrôle fédéral des finances (CDF) relatifs aux thèmes immobiliers et d'infrastructure CFF",
+      "it": "Rapporti di verifica del Controllo federale delle finanze (CDF) su temi immobiliari e infrastrutturali FFS"
+    },
+    "shortTitle": {
+      "de": "EFK-Prüfberichte",
+      "fr": "Rapports d’audit CDF",
+      "it": "Rapporti di verifica CDF"
+    },
+    "publisher": {
+      "de": "Eidgenössische Finanzkontrolle (EFK)",
+      "fr": "Contrôle fédéral des finances (CDF)",
+      "it": "Controllo federale delle finanze (CDF)"
+    },
+    "year": "Periodisch",
+    "url": {
+      "de": "https://www.efk.admin.ch/",
+      "fr": "https://www.efk.admin.ch/fr/",
+      "it": "https://www.efk.admin.ch/it/"
+    },
+    "supports": {
+      "de": "Externe Finanz- und Wirtschaftlichkeitsprüfungen im Rahmen des gesetzlichen EFK-Auftrags.",
+      "fr": "Audits financiers et d'économicité externes dans le cadre du mandat légal du CDF.",
+      "it": "Verifiche finanziarie e di economicità esterne nel quadro del mandato legale del CDF."
+    }
+  },
+  "src_efk_2012": {
+    "category": "Aufsicht und Prüfung",
+    "categoryLabel": {
+      "de": "Aufsicht und Prüfung",
+      "fr": "Surveillance et audit",
+      "it": "Vigilanza e verifica"
+    },
+    "title": {
+      "de": "EFK-Prüfbericht 11417: SBB Immobilien (Bewirtschaftung, Infrastrukturbeiträge und PK-Sanierung, 2012)",
+      "fr": "Rapport d’audit CDF 11417 : CFF Immobilier (gestion, contributions et assainissement CP, 2012)",
+      "it": "Rapporto di verifica CDF 11417: FFS Immobili (gestione, contributi e risanamento CP, 2012)"
+    },
+    "shortTitle": {
+      "de": "EFK-Bericht 11417 (2012)",
+      "fr": "Rapport CDF 11417 (2012)",
+      "it": "Rapporto CDF 11417 (2012)"
+    },
+    "publisher": {
+      "de": "Eidgenössische Finanzkontrolle (EFK)",
+      "fr": "Contrôle fédéral des finances (CDF)",
+      "it": "Controllo federale delle finanze (CDF)"
+    },
+    "year": "2012",
+    "url": {
+      "de": "https://www.efk.admin.ch/wp-content/uploads/publikationen/berichte/sicherheit_und_umwelt/verkehr_und_umwelt/11417/11417_be_sbb_immob.pdf",
+      "fr": "https://www.efk.admin.ch/wp-content/uploads/publikationen/berichte/sicherheit_und_umwelt/verkehr_und_umwelt/11417/11417_be_sbb_immob.pdf",
+      "it": "https://www.efk.admin.ch/wp-content/uploads/publikationen/berichte/sicherheit_und_umwelt/verkehr_und_umwelt/11417/11417_be_sbb_immob.pdf"
+    },
+    "supports": {
+      "de": "Periodengerechte Einordnung von Immobilienbewirtschaftung, Ausgleichszahlungen, Kreditsicherheiten (RailCity-Mietforderungen) und PK-Sanierung.",
+      "fr": "Contextualisation périodique de la gestion immobilière, des paiements compensatoires, des garanties de crédit et de l’assainissement CP.",
+      "it": "Contestualizzazione periodica di gestione immobiliare, pagamenti compensativi, garanzie di credito e risanamento CP."
+    }
+  },
+  "src_sbb_geschichte": {
+    "category": "Geschichte",
+    "categoryLabel": {
+      "de": "Geschichte",
+      "fr": "Histoire",
+      "it": "Storia"
+    },
+    "title": {
+      "de": "Geschäftsberichte der SBB AG (Downloads & historische Berichterstattung)",
+      "fr": "Rapports de gestion de CFF SA (téléchargements & archives)",
+      "it": "Rapporti di gestione di FFS SA (download & archivio)"
+    },
+    "shortTitle": {
+      "de": "Geschäftsberichte (Archiv)",
+      "fr": "Rapports (archives)",
+      "it": "Rapporti (archivio)"
+    },
+    "publisher": {
+      "de": "SBB AG",
+      "fr": "CFF SA",
+      "it": "FFS SA"
+    },
+    "year": "1999–laufend",
+    "url": {
+      "de": "https://company.sbb.ch/de/unternehmen/ueber-uns/geschaeftsbericht/downloads.html",
+      "fr": "https://company.sbb.ch/de/unternehmen/ueber-uns/geschaeftsbericht/downloads.html",
+      "it": "https://company.sbb.ch/de/unternehmen/ueber-uns/geschaeftsbericht/downloads.html"
+    },
+    "supports": {
+      "de": "Jährliche Ausgleichszahlung an SBB Infrastruktur, Segmentergebnisse sowie Meilensteine der Organisations- und Portfoliostrategie.",
+      "fr": "Paiement compensatoire annuel à CFF Infrastructure, résultats sectoriels et jalons de la stratégie.",
+      "it": "Pagamento compensativo annuale a FFS Infrastruttura, risultati settoriali e tappe della strategia."
+    }
+  },
+  "src_vpve": {
+    "category": "Recht",
+    "categoryLabel": {
+      "de": "Recht",
+      "fr": "Droit",
+      "it": "Diritto"
+    },
+    "title": {
+      "de": "Verordnung über das Plangenehmigungsverfahren für Eisenbahnanlagen (VPVE, SR 742.142.1)",
+      "fr": "Ordonnance sur la procédure d’approbation des plans pour les installations ferroviaires (OPAPIF, RS 742.142.1)",
+      "it": "Ordinanza sulla procedura d’approvazione dei piani di impianti ferroviari (OPAPIF, RS 742.142.1)"
+    },
+    "shortTitle": {
+      "de": "VPVE (SR 742.142.1)",
+      "fr": "OPAPIF (RS 742.142.1)",
+      "it": "OPAPIF (RS 742.142.1)"
+    },
+    "publisher": {
+      "de": "Schweizerische Eidgenossenschaft",
+      "fr": "Confédération suisse",
+      "it": "Confederazione Svizzera"
+    },
+    "year": "2000 (Stand laufend)",
+    "url": {
+      "de": "https://www.fedlex.admin.ch/eli/cc/2000/135/de",
+      "fr": "https://www.fedlex.admin.ch/eli/cc/2000/135/fr",
+      "it": "https://www.fedlex.admin.ch/eli/cc/2000/135/it"
+    },
+    "supports": {
+      "de": "Verfahren zur Plangenehmigung und Entlassung aus dem Eisenbahnrecht bei nicht mehr betriebsnotwendigen Anlagen.",
+      "fr": "Procédure d’approbation des plans et sortie du droit ferroviaire pour les installations qui ne sont plus nécessaires à l’exploitation.",
+      "it": "Procedura di approvazione dei piani e svincolo dal diritto ferroviario per gli impianti non più necessari all’esercizio."
+    }
+  },
+  "src_sbb_fachgrundlagen": {
+    "category": "Fachgrundlagen von SBB Immobilien",
+    "categoryLabel": {
+      "de": "Fachgrundlagen von SBB Immobilien",
+      "fr": "Bases techniques de CFF Immobilier",
+      "it": "Basi tecniche di FFS Immobili"
+    },
+    "title": {
+      "de": "Fachgrundlagen SBB Immobilien: Bahnhöfe, Arealentwicklung und Wohnraum",
+      "fr": "Bases techniques CFF Immobilier : gares, développement d'aires et logement",
+      "it": "Basi tecniche FFS Immobili: stazioni, sviluppo di aree e abitazione"
+    },
+    "shortTitle": {
+      "de": "Grundlagen SBB Immobilien",
+      "fr": "Bases CFF Immobilier",
+      "it": "Basi FFS Immobili"
+    },
+    "publisher": {
+      "de": "SBB AG, SBB Immobilien",
+      "fr": "CFF SA, CFF Immobilier",
+      "it": "FFS SA, FFS Immobili"
+    },
+    "year": "Laufend",
+    "url": {
+      "de": "https://company.sbb.ch/de/ueber-die-sbb/organisation/divisionen/immobilien.html",
+      "fr": "https://company.sbb.ch/fr/a-propos-des-cff/organisation/divisions/immobilier.html",
+      "it": "https://company.sbb.ch/it/informazioni-sulle-ffs/organizzazione/divisioni/immobili.html"
+    },
+    "supports": {
+      "de": "Aufgabenteilung der Division, Portfolio-Grundsätze und Hinweise zu Arealen und Wohnen.",
+      "fr": "Répartition des tâches de la division, principes de portefeuille et informations sur les aires et le logement.",
+      "it": "Ripartizione dei compiti della divisione, principi di portafoglio e indicazioni su aree e abitazione."
+    }
+  },
+  "src_entg": {
+    "category": "Recht",
+    "categoryLabel": {
+      "de": "Recht",
+      "fr": "Droit",
+      "it": "Diritto"
+    },
+    "title": {
+      "de": "Bundesgesetz über die Enteignung (EntG, SR 711): Volle Entschädigung zum Verkehrswert",
+      "fr": "Loi fédérale sur l’expropriation (LEx, RS 711) : Pleine indemnité à la valeur vénale",
+      "it": "Legge federale sull’espropriazione (LEspr, RS 711): Piena indennità al valore venale"
+    },
+    "shortTitle": {
+      "de": "EntG (SR 711)",
+      "fr": "LEx (RS 711)",
+      "it": "LEspr (RS 711)"
+    },
+    "publisher": {
+      "de": "Schweizerische Eidgenossenschaft",
+      "fr": "Confédération suisse",
+      "it": "Confederazione Svizzera"
+    },
+    "year": "1930 (Stand laufend)",
+    "url": {
+      "de": "https://www.fedlex.admin.ch/eli/cc/47/689_701_723/de",
+      "fr": "https://www.fedlex.admin.ch/eli/cc/47/689_701_723/fr",
+      "it": "https://www.fedlex.admin.ch/eli/cc/47/689_701_723/it"
+    },
+    "supports": {
+      "de": "Grundsatz der vollen Entschädigung zum damaligen Verkehrswert (Marktpreis) bei eisenbahnrechtlichen Enteignungen.",
+      "fr": "Principe de la pleine indemnité à la valeur vénale (prix du marché) lors d’expropriations ferroviaires.",
+      "it": "Principio della piena indennità al valore venale (prezzo di mercato) nelle espropriazioni ferroviarie."
+    }
+  },
+  "src_neugasse_gutachten": {
+    "category": "Geschichte",
+    "categoryLabel": {
+      "de": "Geschichte",
+      "fr": "Histoire",
+      "it": "Storia"
+    },
+    "title": {
+      "de": "Historische Untersuchung: Landkäufe der NOB/SBB am Areal Neugasse (Häusler & Weidmann, 2017)",
+      "fr": "Étude historique : acquisitions foncières NOB/CFF sur le site Neugasse (Häusler & Weidmann, 2017)",
+      "it": "Studio storico: acquisizioni fondiarie NOB/FFS nell’area Neugasse (Häusler & Weidmann, 2017)"
+    },
+    "shortTitle": {
+      "de": "Studie Neugasse (2017)",
+      "fr": "Étude Neugasse (2017)",
+      "it": "Studio Neugasse (2017)"
+    },
+    "publisher": {
+      "de": "Häusler & Weidmann (Zürich)",
+      "fr": "Häusler & Weidmann (Zurich)",
+      "it": "Häusler & Weidmann (Zurigo)"
+    },
+    "year": "2017",
+    "url": {
+      "de": "https://al-zh.ch/wp-content/uploads/2022/09/haeusler-weidmann-171221-landkauefe-nob-sbb-areal-neugasse.pdf",
+      "fr": "https://al-zh.ch/wp-content/uploads/2022/09/haeusler-weidmann-171221-landkauefe-nob-sbb-areal-neugasse.pdf",
+      "it": "https://al-zh.ch/wp-content/uploads/2022/09/haeusler-weidmann-171221-landkauefe-nob-sbb-areal-neugasse.pdf"
+    },
+    "supports": {
+      "de": "Historische Dokumentation zu Erwerbswegen, Kaufpreisen und Entschädigungen im Bahnbau am Beispiel Neugasse.",
+      "fr": "Documentation historique sur les voies d’acquisition, prix d’achat et indemnités ferroviaires (exemple Neugasse).",
+      "it": "Documentazione storica su vie d’acquisizione, prezzi d’acquisto e indennità ferroviarie (esempio Neugasse)."
+    }
+  },
+  "src_story_innenentwicklung": {
+    "category": "Fachgrundlagen von SBB Immobilien",
+    "categoryLabel": {
+      "de": "Fachgrundlagen von SBB Immobilien",
+      "fr": "Bases techniques de CFF Immobilier",
+      "it": "Basi tecniche di FFS Immobili"
+    },
+    "title": {
+      "de": "Herausforderung Innenentwicklung mit Qualität (Interview mit Susanne Zenker)",
+      "fr": "Défi du développement urbain vers l’intérieur de qualité (entretien avec Susanne Zenker, DE)",
+      "it": "Sfida dello sviluppo centripeto di qualità (intervista a Susanne Zenker, DE)"
+    },
+    "shortTitle": {
+      "de": "Story: Innenentwicklung (2023)",
+      "fr": "Story : urbanisme (2023)",
+      "it": "Story: sviluppo centripeto (2023)"
+    },
+    "publisher": {
+      "de": "SBB Immobilien",
+      "fr": "CFF Immobilier",
+      "it": "FFS Immobili"
+    },
+    "year": "2023",
+    "url": {
+      "de": "https://sbb-immobilien.ch/story/herausforderung-innenentwicklung-mit-qualitaet/",
+      "fr": "https://sbb-immobilien.ch/story/herausforderung-innenentwicklung-mit-qualitaet/",
+      "it": "https://sbb-immobilien.ch/story/herausforderung-innenentwicklung-mit-qualitaet/"
+    },
+    "supports": {
+      "de": "Verbleib der Erträge zu 100 Prozent im Bahnsystem, mehrstufige Arealplanung, Baukultur, Mitwirkung und Zielbild eines knapp hälftigen Anteils preisgünstigen Wohnraums im Gesamtportfolio sowie BWO-Rahmenvertrag.",
+      "fr": "Maintien des produits à 100 % dans le système ferroviaire, planification d’aires par étapes, culture du bâti, participation, objectif d’environ la moitié de logements à loyer modéré sur le portefeuille et contrat-cadre OFL.",
+      "it": "Permanenza dei ricavi al 100 % nel sistema ferroviario, pianificazione per fasi, cultura della costruzione, partecipazione, obiettivo di circa metà delle abitazioni a pigione moderata nel portafoglio e contratto quadro UFAB."
+    }
+  },
+  "src_story_einkauf": {
+    "category": "Fachgrundlagen von SBB Immobilien",
+    "categoryLabel": {
+      "de": "Fachgrundlagen von SBB Immobilien",
+      "fr": "Bases techniques de CFF Immobilier",
+      "it": "Basi tecniche di FFS Immobili"
+    },
+    "title": {
+      "de": "Vielfältige Einkaufsmöglichkeiten im Bahnhof (Insights mit Fabian Wengeler)",
+      "fr": "Offres commerciales variées en gare (Insights avec Fabian Wengeler, DE)",
+      "it": "Possibilità d’acquisto variegate in stazione (Insights con Fabian Wengeler, DE)"
+    },
+    "shortTitle": {
+      "de": "Story: Bahnhof-Einkauf (2025)",
+      "fr": "Story : commerces (2025)",
+      "it": "Story: negozi in stazione (2025)"
+    },
+    "publisher": {
+      "de": "SBB Immobilien",
+      "fr": "CFF Immobilier",
+      "it": "FFS Immobili"
+    },
+    "year": "2025",
+    "url": {
+      "de": "https://sbb-immobilien.ch/story/einkaufsmoeglichkeiten-bahnhof/",
+      "fr": "https://sbb-immobilien.ch/story/einkaufsmoeglichkeiten-bahnhof/",
+      "it": "https://sbb-immobilien.ch/story/einkaufsmoeglichkeiten-bahnhof/"
+    },
+    "supports": {
+      "de": "Ausschreibungspraxis bei auslaufenden Mietverträgen und neuen Gewerbeflächen in Bahnhöfen zur Förderung von Vielfalt und lokaler Nachfrage.",
+      "fr": "Pratique d’appel d’offres à l’échéance des baux et pour les nouvelles surfaces commerciales en gare afin de promouvoir la diversité et répondre à la demande locale.",
+      "it": "Prassi di messa a concorso alla scadenza dei contratti e per nuove superfici commerciali in stazione per promuovere varietà e domanda locale."
+    }
+  },
+  "src_story_aufenthalt": {
+    "category": "Fachgrundlagen von SBB Immobilien",
+    "categoryLabel": {
+      "de": "Fachgrundlagen von SBB Immobilien",
+      "fr": "Bases techniques de CFF Immobilier",
+      "it": "Basi tecniche di FFS Immobili"
+    },
+    "title": {
+      "de": "Aufenthaltsqualität in Bahnhöfen steigern",
+      "fr": "Accroître la qualité de séjour dans les gares (DE)",
+      "it": "Aumentare la qualità di permanenza nelle stazioni (DE)"
+    },
+    "shortTitle": {
+      "de": "Story: Aufenthalt (2024)",
+      "fr": "Story : séjour (2024)",
+      "it": "Story: permanenza (2024)"
+    },
+    "publisher": {
+      "de": "SBB Immobilien",
+      "fr": "CFF Immobilier",
+      "it": "FFS Immobili"
+    },
+    "year": "2024",
+    "url": {
+      "de": "https://sbb-immobilien.ch/story/aufenthaltsqualitaet-in-bahnhoefen-steigern/",
+      "fr": "https://sbb-immobilien.ch/story/aufenthaltsqualitaet-in-bahnhoefen-steigern/",
+      "it": "https://sbb-immobilien.ch/story/aufenthaltsqualitaet-in-bahnhoefen-steigern/"
+    },
+    "supports": {
+      "de": "Regelmässige Umfragen zur Kundenzufriedenheit an Bahnhöfen und Anpassung von Mietermix, Verweilzonen und Infrastruktur an lokale Bedürfnisse.",
+      "fr": "Enquêtes régulières sur la satisfaction de la clientèle en gare et adaptation du mix de locataires, des zones d’attente et des équipements aux besoins locaux.",
+      "it": "Sondaggi periodici sulla soddisfazione della clientela in stazione e adeguamento di mix locativo, zone di sosta e infrastrutture ai bisogni locali."
+    }
+  },
+  "src_story_gastro": {
+    "category": "Fachgrundlagen von SBB Immobilien",
+    "categoryLabel": {
+      "de": "Fachgrundlagen von SBB Immobilien",
+      "fr": "Bases techniques de CFF Immobilier",
+      "it": "Basi tecniche di FFS Immobili"
+    },
+    "title": {
+      "de": "Bahnhofgastronomie im Wandel der Zeit",
+      "fr": "La restauration en gare au fil du temps (DE)",
+      "it": "La ristorazione in stazione nel corso del tempo (DE)"
+    },
+    "shortTitle": {
+      "de": "Story: Gastronomie (2025)",
+      "fr": "Story : restauration (2025)",
+      "it": "Story: ristorazione (2025)"
+    },
+    "publisher": {
+      "de": "SBB Immobilien",
+      "fr": "CFF Immobilier",
+      "it": "FFS Immobili"
+    },
+    "year": "2025",
+    "url": {
+      "de": "https://sbb-immobilien.ch/story/bahnhofgastronomie-im-wandel-der-zeit/",
+      "fr": "https://sbb-immobilien.ch/story/bahnhofgastronomie-im-wandel-der-zeit/",
+      "it": "https://sbb-immobilien.ch/story/bahnhofgastronomie-im-wandel-der-zeit/"
+    },
+    "supports": {
+      "de": "Wandel von Bahnhofbuffets zu vielfältiger Gastronomie an grossen und kleineren Bahnhöfen, inklusive Angeboten für kleinere Budgets.",
+      "fr": "Évolution des buffets de gare vers une restauration variée dans les grandes et petites gares, y compris des offres accessibles aux petits budgets.",
+      "it": "Evoluzione dai buffet di stazione a una ristorazione varia nelle grandi e piccole stazioni, incluse offerte per budget contenuti."
+    }
+  },
+  "src_story_drehscheibe": {
+    "category": "Fachgrundlagen von SBB Immobilien",
+    "categoryLabel": {
+      "de": "Fachgrundlagen von SBB Immobilien",
+      "fr": "Bases techniques de CFF Immobilier",
+      "it": "Basi tecniche di FFS Immobili"
+    },
+    "title": {
+      "de": "Verkehrsdrehscheiben: Mobilität und öffentlicher Raum (Interview mit Samira Neuse)",
+      "fr": "Plaques tournantes : mobilité et espace public (entretien avec Samira Neuse, DE)",
+      "it": "Nodi di traffico: mobilità e spazio pubblico (intervista a Samira Neuse, DE)"
+    },
+    "shortTitle": {
+      "de": "Story: Drehscheiben (2024)",
+      "fr": "Story : plaques tournantes (2024)",
+      "it": "Story: nodi di traffico (2024)"
+    },
+    "publisher": {
+      "de": "SBB Immobilien",
+      "fr": "CFF Immobilier",
+      "it": "FFS Immobili"
+    },
+    "year": "2024",
+    "url": {
+      "de": "https://sbb-immobilien.ch/story/verkehrsdrehscheiben-mobilitaet-und-oeffentlicher-raum/",
+      "fr": "https://sbb-immobilien.ch/story/verkehrsdrehscheiben-mobilitaet-und-oeffentlicher-raum/",
+      "it": "https://sbb-immobilien.ch/story/verkehrsdrehscheiben-mobilitaet-und-oeffentlicher-raum/"
+    },
+    "supports": {
+      "de": "Verknüpfung von Verkehrsmitteln, hoher Baukultur, grünem öffentlichem Raum und komplementären Nutzungen an Bahnhöfen im interdisziplinären und partizipativen Dialog.",
+      "fr": "Articulation des modes de transport, haute culture du bâti, espaces publics végétalisés et usages complémentaires autour des gares dans une démarche interdisciplinaire et participative.",
+      "it": "Integrazione dei modi di trasporto, alta cultura della costruzione, spazi pubblici verdi e usi complementari attorno alle stazioni con approccio interdisciplinare e partecipativo."
+    }
+  }
+}

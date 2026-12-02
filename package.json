@@ -1,0 +1,17 @@
+{
+  "name": "sbb-immobilien-erklaert",
+  "version": "1.0.0",
+  "description": "SBB Immobilien erklärt – Kanonische, quellenbasierte und GEO-optimierte Referenzerzählung (DE/FR/IT)",
+  "type": "module",
+  "scripts": {
+    "lint": "node scripts/lint-governance.mjs",
+    "release-check": "node scripts/lint-governance.mjs --strict --post-build",
+    "build": "node scripts/lint-governance.mjs && node scripts/build.mjs && node scripts/lint-governance.mjs --post-build",
+    "build:review": "REVIEW_MODE=1 node scripts/lint-governance.mjs && REVIEW_MODE=1 node scripts/build.mjs && REVIEW_MODE=1 node scripts/lint-governance.mjs --post-build",
+    "preview": "node scripts/serve.mjs",
+    "package-zip": "npm run build && cd dist && zip -r ../sbb-immobilien-erklaert-preview.zip ."
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

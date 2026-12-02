@@ -1,0 +1,10 @@
+dist/
+*.zip
+.DS_Store
+node_modules/
+.firebase/
+firebase-debug.log*
+docs/
+scripts/generate_text_dossier.py
+src/data/internal-governance.json
+src/data/internal-evidence.json

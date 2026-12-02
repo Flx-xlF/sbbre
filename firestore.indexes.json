@@ -1,0 +1,13 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "review_comments",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "pagePath", "order": "ASCENDING" },
+        { "fieldPath": "createdAt", "order": "ASCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}

@@ -1,0 +1,62 @@
+{
+  "term_sbb_ag": {
+    "de": { "term": "SBB AG", "definition": "Spezialgesetzliche Aktiengesellschaft im vollständigen Eigentum des Bundes. Grundstücke und Gebäude im Eigentum der SBB gehören rechtlich der SBB AG. SBB Immobilien ist keine separate Eigentümergesellschaft." },
+    "fr": { "term": "CFF SA", "definition": "Société anonyme de droit spécial entièrement détenue par la Confédération. Les terrains et bâtiments appartenant aux CFF sont juridiquement la propriété de CFF SA. CFF Immobilier n’est pas une société propriétaire distincte." },
+    "it": { "term": "FFS SA", "definition": "Società anonima di diritto speciale interamente di proprietà della Confederazione. I terreni e gli edifici di proprietà delle FFS appartengono giuridicamente a FFS SA. FFS Immobili non è una società proprietaria distinta." }
+  },
+  "term_sbb_immo": {
+    "de": { "term": "SBB Immobilien", "definition": "Division innerhalb der SBB AG ohne eigene Rechtspersönlichkeit. Sie bündelt immobilienbezogene Aufgaben und bewirtschaftet und entwickelt die ihr zugeordneten Immobilien sowie geeignete Bahnareale." },
+    "fr": { "term": "CFF Immobilier", "definition": "Division interne de CFF SA sans personnalité juridique propre. Elle regroupe les tâches immobilières et gère et développe les biens immobiliers ainsi que les aires ferroviaires qui lui sont attribués." },
+    "it": { "term": "FFS Immobili", "definition": "Divisione interna di FFS SA priva di personalità giuridica propria. Riunisce i compiti immobiliari e gestisce e sviluppa gli immobili e le aree ferroviarie idonee che le sono attribuiti." }
+  },
+  "term_betriebsobjekt": {
+    "de": { "term": "Betriebsobjekt", "definition": "Immobilie, die vorwiegend betrieblichen Aufgaben der Bahn dient, beispielsweise eine Werkstätte oder ein Betriebs- beziehungsweise Technikgebäude. Bei gemischt genutzten Anlagen richtet sich die Zuordnung nach den konzerninternen Zuständigkeiten." },
+    "fr": { "term": "Objet d’exploitation", "definition": "Immeuble servant principalement aux tâches d’exploitation ferroviaire, comme un atelier ou un bâtiment d’exploitation ou technique. Pour les installations mixtes, l’attribution suit les compétences internes du groupe." },
+    "it": { "term": "Oggetto d’esercizio", "definition": "Immobile destinato prevalentemente a compiti d’esercizio della ferrovia, ad esempio un’officina o un edificio d’esercizio o tecnico. Per gli impianti misti l’attribuzione segue le competenze interne del Gruppo." }
+  },
+  "term_anlageobjekt": {
+    "de": { "term": "Anlageobjekt", "definition": "Langfristig bewirtschaftete Immobilie, die ganz oder teilweise an Dritte vermietet wird, beispielsweise mit Geschäfts-, Büro- oder Wohnflächen." },
+    "fr": { "term": "Immeuble de placement", "definition": "Immeuble géré à long terme et loué en tout ou partie à des tiers, par exemple avec des surfaces commerciales, de bureaux ou de logements." },
+    "it": { "term": "Immobile d’investimento", "definition": "Immobile gestito a lungo termine e locato in tutto o in parte a terzi, ad esempio con superfici commerciali, uffici o abitazioni." }
+  },
+  "term_entwicklungsareal": {
+    "de": { "term": "Entwicklungsareal", "definition": "Grundstück oder Teilareal, dessen Nutzung sich verändert oder dessen Weiterentwicklung geprüft beziehungsweise geplant wird. Bahnbedarf sowie rechtliche, planerische und wirtschaftliche Voraussetzungen sind projektspezifisch zu klären." },
+    "fr": { "term": "Aire de développement", "definition": "Terrain ou secteur dont l’usage évolue ou dont le développement est examiné ou planifié. Les besoins du rail ainsi que les conditions juridiques, planificatrices et économiques sont clarifiés par projet." },
+    "it": { "term": "Area di sviluppo", "definition": "Fondo o comparto il cui utilizzo cambia o il cui sviluppo viene esaminato o pianificato. Il fabbisogno ferroviario e i presupposti giuridici, pianificatori ed economici vanno chiariti per singolo progetto." }
+  },
+  "term_baurecht_zgb": {
+    "de": { "term": "Baurecht nach ZGB", "definition": "Dingliches Recht nach Art.\u00A0779\u00A0ff.\u00A0ZGB, auf oder unter fremdem Boden ein Bauwerk zu errichten oder beizubehalten. Vergibt die SBB ein Baurecht, bleibt der Boden grundsätzlich im Eigentum der SBB AG. Rechte, Dauer, Baurechtszins und Heimfall werden vertraglich geregelt." },
+    "fr": { "term": "Droit de superficie selon le CC", "definition": "Droit réel (art.\u00A0779\u00A0ss\u00A0CC) permettant d’ériger ou de maintenir une construction sur ou sous le fonds d’autrui. Lorsque les CFF octroient un droit de superficie, le sol reste en principe propriété de CFF SA. Droits, durée, rente de superficie et retour sont réglés par contrat." },
+    "it": { "term": "Diritto di superficie secondo il CC", "definition": "Diritto reale (art.\u00A0779\u00A0segg.\u00A0CC) di erigere o mantenere una costruzione sopra o sotto il fondo altrui. Quando le FFS concedono un diritto di superficie, il suolo resta di norma di proprietà di FFS SA. Diritti, durata, canone di superficie e devoluzione sono regolati contrattualmente." }
+  },
+  "term_preisguenstig": {
+    "de": { "term": "Preisgünstiger Wohnraum bei SBB Immobilien", "definition": "Preisgünstig bedeutet bei SBB Immobilien: Der Mietzins liegt innerhalb der günstigeren Hälfte vergleichbarer lokaler Angebotsmieten. Das Modell ist nicht gleichbedeutend mit Kostenmiete oder gemeinnützigem Wohnungsbau." },
+    "fr": { "term": "Logement à loyer modéré (modèle CFF)", "definition": "Modèle opérationnel de CFF Immobilier : le loyer se situe dans la moitié inférieure des loyers comparables offerts localement. Ce modèle n’équivaut ni au loyer coûtant ni à l’utilité publique." },
+    "it": { "term": "Alloggio a pigione moderata (modello FFS)", "definition": "Modello operativo di FFS Immobili: la pigione rientra nella metà più conveniente delle pigioni comparabili offerte localmente. Il modello non equivale a pigione ai costi né a utilità pubblica." }
+  },
+  "term_pgv_rpg": {
+    "de": { "term": "Eisenbahnrechtliche und raumplanerische Verfahren", "definition": "Welche Vorschriften, Verfahren und Behörden zuständig sind, hängt von Funktion und Ausgestaltung des Vorhabens ab. Eisenbahnrechtliche, raumplanerische und baurechtliche Anforderungen können getrennt, parallel oder koordiniert zur Anwendung kommen." },
+    "fr": { "term": "Procédures de droit ferroviaire et d’aménagement", "definition": "Les prescriptions, procédures et autorités compétentes dépendent de la fonction et de la conception du projet. Les exigences ferroviaires, d’aménagement et de police des constructions peuvent s’appliquer séparément, parallèlement ou de manière coordonnée." },
+    "it": { "term": "Procedure di diritto ferroviario e pianificazione", "definition": "Le prescrizioni, le procedure e le autorità competenti dipendono dalla funzione e dalla concezione del progetto. I requisiti ferroviari, pianificatori ed edilizi possono applicarsi separatamente, parallelamente o in modo coordinato." }
+  },
+  "term_eigenwirtschaftlich": {
+    "de": { "term": "Eigenwirtschaftliche Tätigkeit", "definition": "Unternehmerische Tätigkeit innerhalb der SBB AG, die sich über eigene Erträge und die Konzernfinanzierung trägt und rechnungslegerisch von zweckgebundenen öffentlichen Verkehrs- und Infrastrukturmitteln abgegrenzt ist. Die erwirtschafteten Erträge von SBB Immobilien bleiben im Bahnsystem." },
+    "fr": { "term": "Activité autofinancée", "definition": "Activité entrepreneuriale au sein de CFF SA financée par ses propres produits et le financement du groupe, distincte sur le plan comptable des fonds publics affectés au transport et à l’infrastructure. Les produits générés par CFF Immobilier restent dans le système ferroviaire." },
+    "it": { "term": "Attività autofinanziata", "definition": "Attività imprenditoriale in seno a FFS SA sostenuta dai propri ricavi e dal finanziamento di Gruppo, distinta sul piano contabile dai fondi pubblici vincolati al traffico e all’infrastruttura. I ricavi generati da FFS Immobili rimangono nel sistema ferroviario." }
+  },
+  "term_ausgleichszahlung": {
+    "de": { "term": "Ausgleichszahlung an SBB Infrastruktur", "definition": "Jährlicher Systembeitrag von SBB Immobilien an SBB Infrastruktur gemäss den strategischen Zielen des Bundesrates zum Substanzerhalt des Schienennetzes. Sie wird aus dem Gesamtergebnis nach eigenen Regeln geleistet und nicht direkt aus einzelnen Mieten abgezweigt." },
+    "fr": { "term": "Paiement compensatoire à CFF Infrastructure", "definition": "Contribution annuelle de CFF Immobilier à CFF Infrastructure prévue par les objectifs stratégiques du Conseil fédéral pour maintenir la substance du réseau ferroviaire. Elle suit des règles propres à partir du résultat global et ne provient pas de loyers isolés." },
+    "it": { "term": "Pagamento compensativo a FFS Infrastruttura", "definition": "Contributo annuo di FFS Immobili a FFS Infrastruttura previsto dagli obiettivi strategici del Consiglio federale per preservare la sostanza della rete ferroviaria. Segue regole proprie dal risultato complessivo e non deriva direttamente da singoli affitti." }
+  },
+  "term_bahnbedarf_reserve": {
+    "de": { "term": "Bahnbedarf und Bahnreserve", "definition": "Vorrangige Prüfung bei jeder Nutzungsänderung, welchen Raum der laufende und künftige Bahnbetrieb einschliesslich Ausbaukorridoren benötigt. Erst Flächen ohne langfristigen Bahnbedarf kommen nach Entlassung aus dem Eisenbahnrecht für andere Nutzungen infrage." },
+    "fr": { "term": "Besoins et réserves ferroviaires", "definition": "Examen prioritaire, lors de chaque changement d’usage, des surfaces nécessaires à l’exploitation actuelle et future du rail, corridors d’extension inclus. Seules les surfaces sans besoin ferroviaire à long terme peuvent être envisagées pour d’autres usages après sortie du droit ferroviaire." },
+    "it": { "term": "Fabbisogno e riserve ferroviarie", "definition": "Verifica prioritaria, a ogni cambio d’uso, degli spazi necessari all’esercizio ferroviario attuale e futuro, inclusi i corridoi di potenziamento. Solo le superfici prive di fabbisogno ferroviario a lungo termine entrano in linea di conto per altri usi dopo lo svincolo." }
+  },
+  "term_ausschreibung_bahnhof": {
+    "de": { "term": "Ausschreibung von Bahnhofsflächen", "definition": "Vergabeverfahren, bei dem SBB Immobilien auslaufende Mietverträge und neue Gewerbeflächen in Bahnhöfen in der Regel öffentlich ausschreibt. Die konkreten Bewertungskriterien werden den teilnehmenden Interessenten im Verfahren offengelegt." },
+    "fr": { "term": "Mise au concours de surfaces en gare", "definition": "Procédure par laquelle CFF Immobilier met en règle générale au concours les baux arrivant à échéance et les nouvelles surfaces commerciales en gare. Les critères d’évaluation concrets sont communiqués aux soumissionnaires participant à la procédure." },
+    "it": { "term": "Messa a concorso di superfici in stazione", "definition": "Procedura con cui FFS Immobili mette di norma a concorso i contratti in scadenza e le nuove superfici commerciali in stazione. I criteri di valutazione concreti vengono comunicati ai partecipanti durante la procedura." }
+  }
+}
