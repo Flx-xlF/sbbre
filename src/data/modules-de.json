@@ -980,17 +980,17 @@
         },
         {
           "lead": "Entscheide in öffentlichen Verfahren:",
-          "text": "SBB Immobilien kann nicht allein über die Bebauung ihrer Areale bestimmen: Was auf frei werdenden Flächen entsteht, legen Gemeinde, Kanton, Bund und Stimmberechtigte in ordentlichen Planungs- und Bauverfahren fest."
+          "text": "Was auf frei werdenden Bahnflächen gebaut werden darf, legen Gemeinde, Kanton und je nach Vorhaben Parlament oder Stimmberechtigte in ordentlichen Planungs- und Bauverfahren fest."
         },
         {
           "lead": "100 Prozent zugunsten der Bahn:",
-          "text": "Sämtliche erwirtschafteten Erträge fliessen ins Gesamtsystem Bahn zurück, unter anderem über jährliche Beiträge an die Bahninfrastruktur."
+          "text": "Es gibt keine Gewinnausschüttung an Dritte: Nach Deckung von Betrieb, Unterhalt und Finanzierung stärken sämtliche Überschüsse und Infrastrukturbeiträge die SBB und das Bahnsystem."
         }
       ],
       "keyFigures": [
         {
           "value": "100 %",
-          "label": "Aktien der SBB AG beim Bund; alle Immobilienerträge bleiben im Bahnsystem"
+          "label": "Aktien der SBB AG beim Bund; es gibt keine privaten Aktionäre"
         },
         {
           "value": "rund 800",
@@ -1024,7 +1024,7 @@
           "title": "Zugang zur Bahn",
           "sub": "Bahnhof, Zugänge und Quartierverbindungen",
           "text": "Bahnhöfe und Durchgänge führen Reisende sicher zum Zug und verbinden Quartiere. Wo Frequenzen steigen, baut die SBB leistungsfähige Zugänge mit hoher Baukultur, Hitzeschutz und einladenden Freiräumen.",
-          "boundary": "Zuständigkeit: Gleise und Perrons führt SBB Infrastruktur; Hochbauten und Zugänge teilt das Konzernrecht zu.",
+          "boundary": "Zuständigkeit: Gleise und Perrons betreut SBB Infrastruktur, Bahnhofsgebäude und Zugänge je nach Anlage SBB Immobilien.",
           "deepDiveId": "M02",
           "deepDiveLabel": "Vertiefung: Bahnhöfe und kommerzielle Angebote",
           "icon": "train-station-small",
@@ -1078,7 +1078,7 @@
           "label": "Vertiefung: Bahnhöfe und kommerzielle Angebote"
         }
       ],
-      "overviewLabel": "ÜBERBLICK · VIER AUFGABEN AN EINEM BAHNSTANDORT",
+      "overviewLabel": "ÜBERBLICK · ZUSAMMENSPIEL AM BAHNHOF",
       "overviewResetLabel": "↺ Alle 4 Aufgaben (Übersicht)",
       "overviewTitle": "Warum diese Aufgaben am Bahnhof zusammengehören",
       "overviewText": "Gute Zugänge und verlässliche Betriebsbauten sorgen dafür, dass der Bahnbetrieb reibungslos funktioniert. Gleichzeitig machen Läden und Dienstleistungen den Bahnhof zu einem belebten, sicheren Ort im Alltag, während auf nicht mehr benötigten Betriebsflächen neue Wohnungen, Arbeitsplätze und Freiräume direkt am öffentlichen Verkehr entstehen.",
@@ -1119,7 +1119,7 @@
         {
           "nr": "5",
           "title": "Umsetzungsform wählen",
-          "text": "Selbst entwickeln und halten, Partnerschaft oder Baurecht"
+          "text": "Selbst entwickeln und halten, Partnerschaft, Baurecht oder ausnahmsweise Verkauf"
         }
       ],
       "criteriaNote": "Für Bahnanlagen ist das Bundesamt für Verkehr zuständig. Was dagegen auf frei werdenden Arealen entsteht, also Nutzung, Gebäudehöhen, Wohnanteile und Freiräume, legen Gemeinde, Kanton und je nach Vorhaben Parlament oder Stimmbevölkerung in den regulären Planungsverfahren fest.",
@@ -1168,8 +1168,8 @@
         },
         {
           "nr": "3",
-          "title": "Infrastruktur- und PK-Beiträge getrennt geregelt",
-          "text": "Gemäss Bundesratszielen leistet SBB Immobilien jährliche Beiträge an SBB Infrastruktur sowie zeitlich definierte PK-Beiträge, im Gleichgewicht mit dem eigenen Investitionsspielraum."
+          "title": "Beiträge an Infrastruktur und Pensionskasse getrennt geregelt",
+          "text": "Gemäss Bundesratszielen leistet SBB Immobilien jährliche Beiträge an SBB Infrastruktur sowie zeitlich definierte Beiträge an die Pensionskasse, im Gleichgewicht mit dem eigenen Investitionsspielraum."
         }
       ],
       "sourceRefs": [
@@ -1279,7 +1279,7 @@
       "overline": "3 · 1998–HEUTE · POLITISCHER AUFTRAG",
       "title": "Parlament und Bundesrat geben Auftrag, Ziele und Grenzen vor",
       "paragraphs": [
-        "Weil ehemalige Betriebsflächen inmitten wachsender Städte zu städtebaulich und wirtschaftlich bedeutenden Schlüsselorten geworden waren, stellte die Politik die Weichen Ende der 1990er-Jahre neu: Parlament und Bundesrat schufen einen klaren gesetzlichen Auftrag, um das Immobilienportfolio professionell für das Bahnsystem zu entwickeln und langfristig im Bestand zu halten."
+        "Weil ehemalige Betriebsflächen inmitten wachsender Städte zu städtebaulich und wirtschaftlich bedeutenden Schlüsselorten geworden waren, stellte die Politik die Weichen Ende der 1990er-Jahre neu: Parlament und Bundesrat schufen mit der SBB AG einen klaren gesetzlichen und unternehmerischen Rahmen, aus dem sich schrittweise die heutige langfristige Entwicklungs- und Haltestrategie zugunsten des Bahnsystems entwickelte."
       ],
       "milestones": [
         {
@@ -1290,12 +1290,12 @@
         {
           "period": "2001–2006",
           "title": "Bündelung & Anlagenbereinigung",
-          "text": "Immobilienkompetenz gebündelt (2001), von Infrastruktur getrennt (2003), Anlagen bereinigt."
+          "text": "Immobilienkompetenz gebündelt (2001), von Infrastruktur getrennt (2003), Bestände und Bilanz geordnet."
         },
         {
           "period": "2006–2009",
           "title": "Systempflichten & Division",
-          "text": "PK-Sanierungskonzept (2006), Infrastrukturbeitrag (ab 2007) und Divisionsstatus (2009)."
+          "text": "Sanierungskonzept Pensionskasse (2006), Infrastrukturbeitrag (ab 2007) und Divisionsstatus (2009)."
         },
         {
           "period": "2011–2019",
@@ -1419,7 +1419,7 @@
       {
         "id": "F07",
         "anchor": "frage-f07",
-        "stageLabel": "5 · Entscheide",
+        "stageLabel": "2 · Wertwandel",
         "moduleId": "M05",
         "question": "Was geschieht mit Bahnflächen, die der Bahnbetrieb nicht mehr gleich nutzt?",
         "directAnswer": "Ändert sich die betriebliche Nutzung, prüft die SBB zuerst den laufenden und langfristigen Bahnbedarf. Erst danach wird entschieden, ob eine Fläche als Reserve gesichert bleibt, neu entwickelt, im Baurecht abgegeben oder ausnahmsweise verkauft wird.",
@@ -1465,7 +1465,7 @@
         "moduleId": "M04",
         "question": "Welche Wohnungen entstehen auf Arealen der SBB, und was heisst «preisgünstig»?",
         "directAnswer": "Über ihr gesamtes Wohnportfolio strebt die SBB an, knapp die Hälfte der Wohnungen preisgünstig bereitzustellen: sowohl über eigene Wohnungen als auch über Wohnungen, die durch Baurechtsvergaben ermöglicht wurden. «Preisgünstig» bedeutet bei SBB Immobilien ein Mietzins in der günstigeren Hälfte vergleichbarer lokaler Angebotsmieten.",
-        "deepening": "Da sich das Ziel auf das Gesamtportfolio bezieht, spiegeln einzelne Marktangebote nicht den ganzen Bestand. Ein Rahmenvertrag mit BWO und Wohnbaugenossenschaften Schweiz erleichtert Baurechte an Genossenschaften; das Modell unterscheidet sich von Kostenmiete und staatlicher Subventionierung.",
+        "deepening": "Auch die übrigen eigenen Wohnungen positioniert die SBB moderat (mindestens ein Drittel vergleichbarer lokaler Angebote ist teurer). Für Baurechte an Genossenschaften besteht ein Rahmenvertrag mit dem Bundesamt für Wohnungswesen und Wohnbaugenossenschaften Schweiz; das eigene Modell «preisgünstig» unterscheidet sich dabei von Kostenmiete und Subventionierung.",
         "sourceIds": [
           "src_story_innenentwicklung",
           "src_zgb_baurecht"

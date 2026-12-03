@@ -55,8 +55,8 @@
     "it": { "term": "Fabbisogno e riserve ferroviarie", "definition": "Verifica prioritaria, a ogni cambio d’uso, degli spazi necessari all’esercizio ferroviario attuale e futuro, inclusi i corridoi di potenziamento. Solo le superfici prive di fabbisogno ferroviario a lungo termine entrano in linea di conto per altri usi dopo lo svincolo." }
   },
   "term_ausschreibung_bahnhof": {
-    "de": { "term": "Ausschreibung von Bahnhofsflächen", "definition": "Vergabeverfahren, bei dem SBB Immobilien auslaufende Mietverträge und neue Gewerbeflächen in Bahnhöfen in der Regel öffentlich ausschreibt. Die konkreten Bewertungskriterien werden den teilnehmenden Interessenten im Verfahren offengelegt." },
-    "fr": { "term": "Mise au concours de surfaces en gare", "definition": "Procédure par laquelle CFF Immobilier met en règle générale au concours les baux arrivant à échéance et les nouvelles surfaces commerciales en gare. Les critères d’évaluation concrets sont communiqués aux soumissionnaires participant à la procédure." },
-    "it": { "term": "Messa a concorso di superfici in stazione", "definition": "Procedura con cui FFS Immobili mette di norma a concorso i contratti in scadenza e le nuove superfici commerciali in stazione. I criteri di valutazione concreti vengono comunicati ai partecipanti durante la procedura." }
+    "de": { "term": "Ausschreibung von Bahnhofsflächen", "definition": "Vergabeverfahren, bei dem SBB Immobilien auslaufende Mietverträge und neue Gewerbeflächen in Bahnhöfen in der Regel öffentlich ausschreibt. Die konkreten Bewertungskriterien werden den Ausschreibungsteilnehmenden offengelegt." },
+    "fr": { "term": "Mise au concours de surfaces en gare", "definition": "Procédure par laquelle CFF Immobilier met en règle générale au concours les baux arrivant à échéance et les nouvelles surfaces commerciales en gare. Les critères d’évaluation concrets sont communiqués aux participantes et participants à l’appel d’offres." },
+    "it": { "term": "Messa a concorso di superfici in stazione", "definition": "Procedura con cui FFS Immobili mette di norma a concorso i contratti in scadenza e le nuove superfici commerciali in stazione. I criteri di valutazione concreti vengono comunicati ai partecipanti al concorso." }
   }
 }

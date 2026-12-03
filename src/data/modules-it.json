@@ -980,17 +980,17 @@
         },
         {
           "lead": "Decisioni in procedure pubbliche:",
-          "text": "FFS Immobili non può decidere da sola cosa costruire sulle proprie aree: Comune, Cantone, Confederazione ed elettorato fissano regole e progetti nelle ordinarie procedure pianificatorie ed edilizie."
+          "text": "Ciò che può essere costruito sulle superfici ferroviarie liberate viene stabilito da Comune, Cantone e, a seconda del progetto, dal Parlamento o dagli aventi diritto di voto nelle ordinarie procedure pianificatorie ed edilizie."
         },
         {
           "lead": "100 per cento a favore della ferrovia:",
-          "text": "Tutti i ricavi conseguiti confluiscono nel sistema ferroviario, tra l’altro tramite il contributo annuo all’infrastruttura."
+          "text": "Non vi è alcuna distribuzione di utili a terzi: dopo la copertura di esercizio, manutenzione e finanziamento, tutte le eccedenze e i contributi all’infrastruttura rafforzano le FFS e il sistema ferroviario."
         }
       ],
       "keyFigures": [
         {
           "value": "100 %",
-          "label": "delle azioni di FFS SA alla Confederazione; tutti i ricavi restano nella ferrovia"
+          "label": "delle azioni di FFS SA detenute dalla Confederazione, senza azionisti privati"
         },
         {
           "value": "ca. 800",
@@ -1024,7 +1024,7 @@
           "title": "Accesso al treno",
           "sub": "Stazione, accessi e collegamenti di quartiere",
           "text": "Stazioni e sottopassi conducono ai binari e collegano i quartieri. Dove cresce il traffico, le FFS realizzano accessi performanti con alta cultura edilizia, mitigazione del calore e spazi pubblici curati.",
-          "boundary": "Competenza: FFS Infrastruttura cura binari e marciapiedi; gli edifici seguono le competenze di Gruppo.",
+          "boundary": "Competenza: FFS Infrastruttura cura binari e marciapiedi; FFS Immobili gestisce edifici di stazione e accessi secondo l’impianto.",
           "deepDiveId": "M02",
           "deepDiveLabel": "Approfondimento: Stazioni e offerte commerciali",
           "icon": "train-station-small",
@@ -1078,7 +1078,7 @@
           "label": "Approfondimento: Stazioni e offerte commerciali"
         }
       ],
-      "overviewLabel": "PANORAMICA · QUATTRO COMPITI IN UN SITO FERROVIARIO",
+      "overviewLabel": "PANORAMICA · INTERAZIONE IN STAZIONE",
       "overviewResetLabel": "↺ Tutti e 4 i compiti (panoramica)",
       "overviewTitle": "Perché questi compiti vanno di pari passo in stazione",
       "overviewText": "Accessi ben strutturati ed edifici d’esercizio affidabili garantiscono un esercizio ferroviario regolare. Al contempo negozi e servizi rendono la stazione un luogo vivo e sicuro nella quotidianità, mentre sulle superfici d’esercizio non più necessarie sorgono nuove abitazioni, posti di lavoro e spazi aperti direttamente collegati ai trasporti pubblici.",
@@ -1119,7 +1119,7 @@
         {
           "nr": "5",
           "title": "Scegliere l’attuazione",
-          "text": "Sviluppare e mantenere, partenariato o diritto di superficie"
+          "text": "Sviluppare e mantenere, partenariato, diritto di superficie o vendita eccezionale"
         }
       ],
       "criteriaNote": "Per gli impianti ferroviari è competente l’Ufficio federale dei trasporti. Ciò che sorge invece sulle aree liberate, ossia destinazioni d’uso, volumi edilizi, quote abitative e spazi aperti, viene stabilito da Comune, Cantone e, a seconda del progetto, dal Parlamento o dagli aventi diritto di voto nelle ordinarie procedure pianificatorie.",
@@ -1168,8 +1168,8 @@
         },
         {
           "nr": "3",
-          "title": "Contributi Infrastruttura e CP distinti",
-          "text": "Secondo gli obiettivi federali, FFS Immobili versa un contributo annuo a FFS Infrastruttura e apporti definiti legati alla CP, in equilibrio con il proprio margine d’investimento."
+          "title": "Contributi a infrastruttura e Cassa pensioni regolati separatamente",
+          "text": "Secondo gli obiettivi del Consiglio federale, FFS Immobili versa contributi annuali a FFS Infrastruttura e apporti definiti nel tempo alla Cassa pensioni, in equilibrio con il proprio margine d’investimento."
         }
       ],
       "sourceRefs": [
@@ -1279,7 +1279,7 @@
       "overline": "3 · 1998–OGGI · MANDATO POLITICO",
       "title": "Parlamento e Consiglio federale definiscono mandato e obiettivi",
       "paragraphs": [
-        "Poiché molte ex superfici d’esercizio nel cuore di città in crescita erano divenute luoghi chiave sul piano urbanistico ed economico, a fine anni Novanta la politica ridefinì il quadro: Parlamento e Consiglio federale definirono un chiaro mandato legale per gestire professionalmente il portafoglio immobiliare al servizio della ferrovia e mantenerlo a lungo termine."
+        "Poiché molte ex superfici d’esercizio nel cuore di città in crescita erano divenute luoghi chiave sul piano urbanistico ed economico, a fine anni Novanta la politica ridefinì il quadro: con FFS SA Parlamento e Consiglio federale crearono una chiara base legale e imprenditoriale, da cui si è sviluppata passo dopo passo l’odierna strategia di sviluppo e mantenimento a lungo termine a favore della ferrovia."
       ],
       "milestones": [
         {
@@ -1290,12 +1290,12 @@
         {
           "period": "2001–2006",
           "title": "Raggruppamento & riordino",
-          "text": "Competenze riunite (2001), scorporo da Infrastruttura (2003), riordino contabile."
+          "text": "Competenze riunite (2001), scorporate da Infrastruttura (2003), inventari e bilancio riordinati."
         },
         {
           "period": "2006–2009",
           "title": "Impegni & divisione",
-          "text": "Risanamento CP (2006), contributo Infrastruttura (dal 2007), status di divisione (2009)."
+          "text": "Risanamento della Cassa pensioni (2006), contributo all’infrastruttura (2007) e statuto di divisione (2009)."
         },
         {
           "period": "2011–2019",
@@ -1419,7 +1419,7 @@
       {
         "id": "F07",
         "anchor": "frage-f07",
-        "stageLabel": "5 · Aree",
+        "stageLabel": "2 · Mutamento",
         "moduleId": "M05",
         "question": "Cosa succede alle superfici ferroviarie non più usate allo stesso modo?",
         "directAnswer": "Al mutare dell’uso operativo, le FFS verificano anzitutto il fabbisogno ferroviario attuale e a lungo termine. Solo dopo si decide se la superficie resta quale riserva, viene sviluppata, concessa in diritto di superficie o eccezionalmente venduta.",
@@ -1465,7 +1465,7 @@
         "moduleId": "M04",
         "question": "Quali abitazioni sorgono sulle aree FFS, e cosa significa «a pigione moderata»?",
         "directAnswer": "Sull’intero portafoglio abitativo le FFS perseguono di offrire quasi metà degli alloggi a pigione moderata: sia tramite proprie abitazioni sia tramite abitazioni rese possibili mediante diritti di superficie. «A pigione moderata» indica da FFS Immobili un affitto nella metà inferiore delle offerte locali comparabili.",
-        "deepening": "Poiché l’obiettivo riguarda l’intero portafoglio, singole offerte di mercato non rappresentano tutto il parco. Un contratto quadro con UFAB e Cooperative d’abitazione Svizzera agevola i diritti di superficie; il modello si distingue da pigione ai costi e sussidi pubblici.",
+        "deepening": "Anche le altre abitazioni proprie delle FFS sono posizionate a un livello moderato (almeno un terzo delle offerte locali comparabili è più caro). Un contratto quadro con l’Ufficio federale delle abitazioni e le cooperative agevola i diritti di superficie; il modello FFS si distingue da pigione ai costi e sussidi.",
         "sourceIds": [
           "src_story_innenentwicklung",
           "src_zgb_baurecht"

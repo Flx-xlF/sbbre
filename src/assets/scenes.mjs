@@ -1475,8 +1475,8 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             ${zPoly([[74, 84, 0.7], [102, 84, 0.7], [102, 110, 0.7], [74, 110, 0.7]], '#F6F6F6', '#5A5A5A', 1)}
             ${zPoly([[108, 84, 0.7], [130, 84, 0.7], [130, 126, 0.7], [108, 126, 0.7]], '#F6F6F6', '#5A5A5A', 1, '3 2')}
             ${zCallout(36, 82, 1, 24, 54, t('Gesicherte Bahnreserve', 'Réserve ferroviaire', 'Riserva ferroviaria'), t('Vorrang für künftigen Bahnbedarf', 'Priorité aux besoins futurs', 'Priorità ai fabbisogni futuri'), '#2D327D', 'start')}
-            ${zCallout(84, 52, 14, 656, 54, t('Baukultur & Freiräume', 'Bâti & espaces verts', 'Edifici & spazi verdi'), t('Entsiegelung, Hitze & Schwammstadt', 'Désimperméabilisation & fraîcheur', 'Deimpermeabilizzazione & clima'), '#5A5A5A', 'end')}
-            ${zCallout(104, 106, 1, 656, 552, t('Neuer Wohn- & Geschäftsraum', 'Nouveaux logements & activités', 'Nuove abitazioni & attività'), t('Ohne neues Land zu überbauen (RPG)', 'Sans artificialiser de sol neuf (LAT)', 'Senza nuovo consumo di suolo (LPT)'), '#444444', 'end')}
+            ${zCallout(84, 52, 14, 656, 54, t('Baukultur & Freiräume', 'Bâti & espaces verts', 'Edifici & spazi verdi'), t('Entsiegelung, Bäume & Hitzeschutz', 'Désimperméabilisation, arbres & fraîcheur', 'Deimpermeabilizzazione, alberi & clima'), '#5A5A5A', 'end')}
+            ${zCallout(104, 106, 1, 656, 552, t('Neuer Wohn- & Geschäftsraum', 'Nouveaux logements & activités', 'Nuove abitazioni & attività'), t('Auf bereits bebauten Bahnflächen', 'Sur des terrains ferroviaires déjà bâtis', 'Su superfici ferroviarie già edificate'), '#444444', 'end')}
           </g>` : ''}
         </svg>`;
     }
