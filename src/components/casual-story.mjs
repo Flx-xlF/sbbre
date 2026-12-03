@@ -8,9 +8,11 @@ function esc(str) {
     .replace(/"/g, '&quot;');
 }
 
-export function renderCasualStory(data, lang, getIcon, renderModuleInnerFn, sources = {}) {
+export function renderCasualStory(data, lang, getIcon, renderModuleInnerFn, sources = {}, opts = {}) {
   const cs = data.casualStory;
   const ui = data.ui;
+  const assetBase = opts.assetBase || '../assets/';
+  const modHrefFn = opts.modHref || ((m) => `${m.slug}/index.html`);
   const findMod = (id) => data.modules.find(m => m.id === id);
 
   const renderInlineSources = (refIds) => {
@@ -40,7 +42,7 @@ export function renderCasualStory(data, lang, getIcon, renderModuleInnerFn, sour
             if (!mod) return '';
             return `
               <li>
-                <a class="chapter-bridge-link" href="${esc(mod.slug)}/index.html">
+                <a class="chapter-bridge-link" href="${esc(modHrefFn(mod))}">
                   <span class="chapter-bridge-nr">${esc(mod.number)}</span>
                   <span class="chapter-bridge-q">${esc(mod.h1)}</span>
                   <span class="chapter-bridge-arrow" aria-hidden="true">→</span>
@@ -53,41 +55,47 @@ export function renderCasualStory(data, lang, getIcon, renderModuleInnerFn, sour
     `;
   };
 
-  // 1. INTRODUCTION (Swiss typographic opener + Key Takeaways + Timeless Key Figures)
+  // 1. INTRODUCTION (SBB Lyne editorial opener + aerial hero + Key Takeaways + Timeless Key Figures)
   const e = cs.entry;
   const entryHtml = `
     <section class="band band-white casual-hero-band" id="einstieg">
-      <div class="container">
-        <div class="casual-intro-header">
-          <div class="hero-meta-row">
-            ${e.introEyebrow ? `<div class="intro-eyebrow"><span class="intro-eyebrow-mark" aria-hidden="true"></span>${esc(e.introEyebrow)}</div>` : ''}
-            ${ui.dateModified ? `<time class="hero-updated-badge" datetime="${esc(ui.dateModified)}">${esc(ui.standLabel || 'Stand')}: ${esc(ui.dateModified)}</time>` : ''}
-          </div>
-          <h1 class="casual-h1">${esc(e.h1)}</h1>
-          <p class="casual-subtitle">${esc(e.subtitle)}</p>
-          <div class="casual-direct-answer">
-            ${e.paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}
-          </div>
-          ${Array.isArray(e.keyPoints) && e.keyPoints.length ? `
-            <div class="hero-key-points-wrap">
-              ${e.keyPointsTitle ? `<h2 class="hero-key-points-title">${esc(e.keyPointsTitle)}</h2>` : ''}
-              <ul class="hero-key-points">
-                ${e.keyPoints.map(kp => `<li><strong>${esc(kp.lead)}</strong> ${esc(kp.text)}</li>`).join('')}
-              </ul>
+      <div class="sbb-erklaert-container">
+        <div class="hero-top-split">
+          <div class="casual-intro-header">
+            <div class="hero-meta-row">
+              ${e.introEyebrow ? `<div class="intro-eyebrow"><span class="intro-eyebrow-mark" aria-hidden="true"></span>${esc(e.introEyebrow)}</div>` : ''}
+              ${ui.dateModified ? `<time class="hero-updated-badge" datetime="${esc(ui.dateModified)}">${esc(ui.standLabel || 'Stand')}: ${esc(ui.dateModified)}</time>` : ''}
             </div>
-          ` : ''}
-          ${Array.isArray(e.keyFigures) && e.keyFigures.length ? `
-            <dl class="hero-key-figures">
-              ${e.keyFigures.map(kf => `
-                <div class="hero-figure-item">
-                  <dt>${esc(kf.value)}</dt>
-                  <dd>${esc(kf.label)}</dd>
-                </div>
-              `).join('')}
-            </dl>
-            ${e.keyFiguresNote ? `<p class="hero-figures-note">${esc(e.keyFiguresNote)}</p>` : ''}
-          ` : ''}
+            <h1 class="casual-h1">${esc(e.h1)}</h1>
+            <p class="casual-subtitle">${esc(e.subtitle)}</p>
+            <div class="casual-direct-answer">
+              ${e.paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}
+            </div>
+          </div>
+          <figure class="hero-media-frame">
+            <img src="${esc(assetBase)}hero-bahnhof-areal.jpg" alt="${esc(e.heroImageAlt || e.h1)}" width="1024" height="775" loading="eager" decoding="async">
+            ${e.heroImageCaption ? `<figcaption class="hero-media-caption">${esc(e.heroImageCaption)}</figcaption>` : ''}
+          </figure>
         </div>
+        ${Array.isArray(e.keyPoints) && e.keyPoints.length ? `
+          <div class="hero-key-points-wrap">
+            ${e.keyPointsTitle ? `<h2 class="hero-key-points-title">${esc(e.keyPointsTitle)}</h2>` : ''}
+            <ul class="hero-key-points">
+              ${e.keyPoints.map(kp => `<li><strong>${esc(kp.lead)}</strong> ${esc(kp.text)}</li>`).join('')}
+            </ul>
+          </div>
+        ` : ''}
+        ${Array.isArray(e.keyFigures) && e.keyFigures.length ? `
+          <dl class="hero-key-figures">
+            ${e.keyFigures.map(kf => `
+              <div class="hero-figure-item">
+                <dt>${esc(kf.value)}</dt>
+                <dd>${esc(kf.label)}</dd>
+              </div>
+            `).join('')}
+          </dl>
+          ${e.keyFiguresNote ? `<p class="hero-figures-note">${esc(e.keyFiguresNote)}</p>` : ''}
+        ` : ''}
       </div>
     </section>
   `;
@@ -259,7 +267,7 @@ export function renderCasualStory(data, lang, getIcon, renderModuleInnerFn, sour
                 ${(() => {
                   if (!fn.deepDiveId) return '';
                   const targetMod = findMod(fn.deepDiveId);
-                  const href = targetMod ? `${targetMod.slug}/index.html` : `#${fn.deepDiveId}`;
+                  const href = targetMod ? modHrefFn(targetMod) : `#${fn.deepDiveId}`;
                   return `
                   <div style="margin-top:0.65rem;">
                     <a class="deep-dive-inline-jump" href="${esc(href)}">${esc(fn.deepDiveLabel)} →</a>
@@ -336,7 +344,7 @@ export function renderCasualStory(data, lang, getIcon, renderModuleInnerFn, sour
 
   const panoramaHtml = `
     <section class="band band-paper panorama-band" id="panorama">
-      <div class="container">
+      <div class="sbb-erklaert-container">
         <nav class="pano-mobile-scrubber" aria-label="${esc(cs.panoramaTitle || ui.siteTitle)}">
           ${scrubber.map((st, idx) => `
             <a class="pano-mobile-era-pill ${idx === 0 ? 'is-active' : ''}" href="${esc(st.target)}" data-pano-mob-pill="${esc(st.stage)}">
@@ -383,7 +391,7 @@ export function renderCasualStory(data, lang, getIcon, renderModuleInnerFn, sour
         <nav class="pano-chapter-index" aria-label="${esc(ui.allChaptersTitle || 'Alle acht Vertiefungskapitel im Überblick')}">
           <span class="pano-chapter-index-label">${esc(ui.allChaptersTitle || 'Alle acht Vertiefungskapitel im Überblick')}:</span>
           <div class="pano-chapter-index-pills">
-            ${data.modules.map(m => `<a class="pano-chapter-pill" href="${esc(m.slug)}/index.html"><span class="pano-ch-nr">${esc(m.number)}</span> <span>${esc(m.shortTitle)}</span></a>`).join('')}
+            ${data.modules.map(m => `<a class="pano-chapter-pill" href="${esc(modHrefFn(m))}"><span class="pano-ch-nr">${esc(m.number)}</span> <span>${esc(m.shortTitle)}</span></a>`).join('')}
           </div>
         </nav>
       </div>
@@ -396,7 +404,7 @@ export function renderCasualStory(data, lang, getIcon, renderModuleInnerFn, sour
   const catForFaqId = (fid) => faqFilters.find(f => Array.isArray(f.ids) && f.ids.includes(fid))?.id || 'other';
   const faqHubHtml = fh && Array.isArray(fh.items) && fh.items.length ? `
     <section class="band band-white faq-hub-band" id="fragen">
-      <div class="container">
+      <div class="sbb-erklaert-container">
         <div class="faq-hub-header">
           ${fh.overline ? `<div class="block-overline">${esc(fh.overline)}</div>` : ''}
           <h2>${esc(fh.title)}</h2>
@@ -414,7 +422,7 @@ export function renderCasualStory(data, lang, getIcon, renderModuleInnerFn, sour
         <div class="faq-hub-grid">
           ${fh.items.map(item => {
             const targetMod = findMod(item.moduleId);
-            const modHref = targetMod ? `${targetMod.slug}/index.html` : `#${item.moduleId}`;
+            const modHref = targetMod ? modHrefFn(targetMod) : `#${item.moduleId}`;
             const modLabel = targetMod ? `${targetMod.number} · ${targetMod.shortTitle}` : item.moduleId;
             const srcLinks = (item.sourceIds || [])
               .map(sid => {

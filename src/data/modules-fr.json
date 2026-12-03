@@ -1005,7 +1005,9 @@
           "label": "part visée de logements à loyer modéré sur l’ensemble du portefeuille résidentiel"
         }
       ],
-      "keyFiguresNote": "Ordres de grandeur structurels ; les chiffres annuels figurent dans le rapport de gestion de CFF SA (segment Immobilier)."
+      "keyFiguresNote": "Ordres de grandeur structurels ; les chiffres annuels figurent dans le rapport de gestion de CFF SA (segment Immobilier).",
+      "heroImageAlt": "Vue aérienne d’un nœud ferroviaire suisse avec gare, faisceau de voies, places publiques et quartiers urbains adjacents",
+      "heroImageCaption": "Exploitation ferroviaire, correspondances et quartiers urbains s’imbriquent directement autour du site de la gare."
     },
     "step2": {
       "nr": "2",

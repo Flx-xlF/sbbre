@@ -1005,7 +1005,9 @@
           "label": "Zielanteil preisgünstige Wohnungen über das gesamte Wohnportfolio"
         }
       ],
-      "keyFiguresNote": "Strukturelle Grössenordnungen; aktuelle Jahreswerte weist der Geschäftsbericht der SBB AG (Segment Immobilien) aus."
+      "keyFiguresNote": "Strukturelle Grössenordnungen; aktuelle Jahreswerte weist der Geschäftsbericht der SBB AG (Segment Immobilien) aus.",
+      "heroImageAlt": "Luftaufnahme eines Schweizer Bahnknotens mit Bahnhof, Gleisfeld, öffentlichen Plätzen und angrenzenden Stadtquartieren",
+      "heroImageCaption": "Bahnbetrieb, Umsteigewege und angrenzende Stadtquartiere greifen am Bahnhofstandort unmittelbar ineinander."
     },
     "step2": {
       "nr": "2",

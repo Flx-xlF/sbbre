@@ -15,8 +15,30 @@ html {
   color: var(--text-primary);
   background: var(--sbb-white);
   font-family: var(--font-sans);
-  line-height: 1.6;
+  line-height: 1.7;
   -webkit-font-smoothing: antialiased;
+}
+
+.sbb-erklaert-root {
+  color: var(--sbb-charcoal);
+  font-family: var(--font-sans);
+  line-height: 1.7;
+  overflow-x: clip;
+  --sbb-erklaert-sticky-top: var(--sbb-sticky-top, 6rem);
+}
+
+.sbb-erklaert-root [id] {
+  scroll-margin-top: calc(var(--sbb-erklaert-sticky-top) + 0.75rem);
+}
+
+.sbb-erklaert-root h1,
+.sbb-erklaert-root h2,
+.sbb-erklaert-root h3,
+.sbb-erklaert-root h4 {
+  color: var(--sbb-midnight);
+  padding-right: 0;
+  hyphens: auto;
+  -webkit-hyphens: auto;
 }
 
 [id] {
@@ -37,9 +59,11 @@ dd {
   text-wrap: pretty;
 }
 
+html,
 body {
   margin: 0;
   padding: 0;
+  overflow-x: clip;
 }
 
 .skip-link {
@@ -65,17 +89,18 @@ body {
   outline-offset: 2px;
 }
 
-a {
-  color: var(--sbb-blue);
+.sbb-erklaert-root a {
+  color: var(--sbb-charcoal);
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
 
-a:hover {
-  color: var(--sbb-red);
+.sbb-erklaert-root a:hover {
+  color: var(--sbb-red-125);
 }
 
-.container {
+.container,
+.sbb-erklaert-container {
   width: 100%;
   max-width: var(--max-width);
   margin: 0 auto;
@@ -83,7 +108,8 @@ a:hover {
 }
 
 @media (min-width: 768px) {
-  .container {
+  .container,
+  .sbb-erklaert-container {
     padding: 0 var(--space-8);
   }
 }
@@ -97,15 +123,15 @@ a:hover {
 }
 
 /* ============================================================================
-   1. UNIFIED STICKY SBB WHITE HEADER (Official Signet + Navigation + Langs)
+   1. UNIFIED STICKY SBB WHITE HEADER (Aligned with sbb-immobilien.ch)
    ============================================================================ */
 .sbb-header {
   position: sticky;
   top: 0;
   z-index: 50;
   background: var(--sbb-white);
-  border-top: 3px solid var(--sbb-red);
   border-bottom: 1px solid var(--sbb-cloud);
+  box-shadow: var(--sbb-shadow-soft);
 }
 
 .reading-progress-track {
@@ -127,9 +153,9 @@ a:hover {
   align-items: center;
   justify-content: space-between;
   gap: 1.25rem;
-  min-height: 3.5rem;
-  padding-top: 0.45rem;
-  padding-bottom: 0.45rem;
+  min-height: 4.75rem;
+  padding-top: 0.65rem;
+  padding-bottom: 0.65rem;
   flex-wrap: wrap;
 }
 
@@ -213,44 +239,48 @@ a:hover {
   display: inline-flex;
   align-items: center;
   min-height: 2.375rem;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--sbb-blue);
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--sbb-charcoal);
+  background: var(--sbb-milk);
+  border-radius: 1.5rem;
   text-decoration: none;
-  padding: 0.3rem 0.7rem;
-  border: 1px solid var(--sbb-silver);
+  padding: 0.5rem 1.15rem;
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 
 .overview-pill:hover {
-  border-color: var(--sbb-red);
-  color: var(--sbb-red);
+  background: var(--sbb-cloud);
+  color: var(--sbb-midnight);
 }
 
 .lang-switcher {
   display: inline-flex;
   align-items: center;
   gap: 0.25rem;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
 }
 
 .lang-switcher a {
   display: inline-flex;
   align-items: center;
-  min-height: 2.375rem;
+  min-height: 2.25rem;
   text-decoration: none;
   color: var(--sbb-granite);
-  padding: 0.25rem 0.5rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 1.5rem;
   font-weight: 600;
-  border-bottom: 2px solid transparent;
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 
 .lang-switcher a:hover {
+  background: var(--sbb-milk);
   color: var(--sbb-midnight);
 }
 
 .lang-switcher a.is-active {
-  color: var(--sbb-red);
-  border-bottom-color: var(--sbb-red);
+  background: var(--sbb-charcoal);
+  color: var(--sbb-white);
   font-weight: 700;
 }
 
@@ -3942,8 +3972,331 @@ body {
 }
 
 .pano-ch-nr {
-  font-family: var(--font-mono);
   font-size: 0.75rem;
   font-weight: 700;
-  color: var(--sbb-blue);
+  color: var(--sbb-red);
+}
+
+/* ============================================================================
+   SBB-IMMOBILIEN.CH VISUAL ALIGNMENT (SBB Lyne + cs_sbb-immobilien Compatibility)
+   ============================================================================ */
+.sbb-breadcrumbs {
+  padding-top: 1.15rem;
+  font-size: 0.875rem;
+  color: var(--sbb-metal);
+  line-height: 1.2;
+}
+.sbb-breadcrumbs-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+.sbb-breadcrumbs a {
+  display: inline-flex;
+  align-items: center;
+  color: var(--sbb-metal);
+  text-decoration: none;
+}
+.sbb-breadcrumbs a:hover {
+  color: var(--sbb-red-125);
+}
+
+.sbb-erklaert-root .casual-hero-band {
+  padding: 2.5rem 0 3.25rem;
+}
+
+.sbb-erklaert-root .hero-top-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: 2.25rem;
+  align-items: center;
+  margin-bottom: 1.75rem;
+}
+
+.sbb-erklaert-root .hero-top-split > * {
+  min-width: 0;
+}
+
+.sbb-erklaert-root .hero-media-frame {
+  margin: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--sbb-milk);
+  box-shadow: var(--sbb-shadow-card);
+}
+
+.sbb-erklaert-root .hero-media-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.sbb-erklaert-root .hero-media-caption {
+  padding: 0.65rem 0.9rem;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--sbb-granite);
+  background: var(--sbb-milk);
+}
+
+.sbb-erklaert-root .casual-h1 {
+  font-size: clamp(2.125rem, 4.1vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--sbb-charcoal);
+}
+
+.sbb-erklaert-root .casual-subtitle {
+  font-size: clamp(1.0625rem, 1.7vw, 1.25rem);
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--sbb-granite);
+}
+
+.sbb-erklaert-root .casual-direct-answer {
+  border-left: 3px solid var(--sbb-red);
+  padding: 0.15rem 0 0.15rem 1.15rem;
+  margin-bottom: 0;
+}
+
+.sbb-erklaert-root .casual-direct-answer p,
+.sbb-erklaert-root .step-lead,
+.sbb-erklaert-root .narrative-prose p {
+  line-height: 1.72;
+  color: var(--sbb-charcoal);
+}
+
+.sbb-erklaert-root .intro-eyebrow,
+.sbb-erklaert-root .block-overline,
+.sbb-erklaert-root .module-badge,
+.sbb-erklaert-root .orientation-overline {
+  color: var(--sbb-granite);
+  letter-spacing: 0.05em;
+}
+
+.sbb-erklaert-root .hero-updated-badge {
+  border-radius: 1.5rem;
+  padding: 0.28rem 0.75rem;
+  background: var(--sbb-milk);
+  border: 1px solid var(--sbb-cloud);
+  color: var(--sbb-granite);
+}
+
+.sbb-erklaert-root .hero-key-points-wrap {
+  border-radius: var(--radius-md);
+  border-left: none;
+  border: 1px solid var(--sbb-cloud);
+  background: var(--sbb-milk);
+  padding: 1.15rem 1.35rem;
+}
+
+.sbb-erklaert-root .hero-figure-item {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--sbb-cloud);
+  border-top: 2px solid var(--sbb-charcoal);
+  background: var(--sbb-white);
+  padding: 0.9rem 1rem;
+  box-shadow: var(--sbb-shadow-card);
+}
+
+.sbb-erklaert-root .hero-figure-item dt {
+  color: var(--sbb-charcoal);
+  font-size: 1.35rem;
+}
+
+/* SBB Lyne Pill Buttons & Filter Chips (mirrors .subsite-menu & #top .btn) */
+.sbb-erklaert-root .sbb-pill-btn,
+.sbb-erklaert-root .faq-filter-btn,
+.sbb-erklaert-root .pano-chapter-pill,
+.sbb-erklaert-root .dep-pill,
+.sbb-erklaert-root .sources-pills a {
+  border-radius: 1.5rem;
+  background: var(--sbb-milk);
+  border: 1px solid var(--sbb-cloud);
+  color: var(--sbb-granite);
+  font-weight: 600;
+  padding: 0.55rem 1.05rem;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.sbb-erklaert-root .sbb-pill-btn:hover,
+.sbb-erklaert-root .faq-filter-btn:hover,
+.sbb-erklaert-root .pano-chapter-pill:hover,
+.sbb-erklaert-root .dep-pill:hover,
+.sbb-erklaert-root .sources-pills a:hover {
+  background: var(--sbb-cloud);
+  border-color: var(--sbb-silver);
+  color: var(--sbb-charcoal);
+}
+
+.sbb-erklaert-root .sbb-pill-btn[aria-pressed="true"],
+.sbb-erklaert-root .sbb-pill-btn[aria-selected="true"],
+.sbb-erklaert-root .faq-filter-btn.is-active,
+.sbb-erklaert-root .faq-expand-all-btn.is-active {
+  background: var(--sbb-charcoal);
+  border-color: var(--sbb-charcoal);
+  color: var(--sbb-white);
+}
+
+/* Soft 8px Rounded Cards & Panorama Beats (mirrors .tile-outer) */
+.sbb-erklaert-root .panorama-beat,
+.sbb-erklaert-root .panorama-stage-main,
+.sbb-erklaert-root .casual-scene-frame,
+.sbb-erklaert-root .scene-stage,
+.sbb-erklaert-root .instrument-stage,
+.sbb-erklaert-root .faq-hub-card,
+.sbb-erklaert-root .deep-dive-drawer,
+.sbb-erklaert-root .deep-dive-module,
+.sbb-erklaert-root .chapter-pager-card,
+.sbb-erklaert-root .chapter-pager-overview,
+.sbb-erklaert-root .instrument-card,
+.sbb-erklaert-root .finance-node,
+.sbb-erklaert-root .timeline-item,
+.sbb-erklaert-root .casual-fn-card,
+.sbb-erklaert-root .epistemic-note-card {
+  border-radius: var(--radius-md);
+}
+
+.sbb-erklaert-root .panorama-beat {
+  border: 1px solid var(--sbb-cloud);
+  border-left: 3px solid var(--sbb-silver);
+  box-shadow: none;
+}
+
+.sbb-erklaert-root .panorama-beat.is-stage-active {
+  border-left: 4px solid var(--sbb-red);
+  box-shadow: var(--sbb-shadow-card);
+}
+
+.sbb-erklaert-root .panorama-stage-col {
+  top: var(--sbb-sticky-top, 6rem);
+}
+
+.sbb-erklaert-root .module-open-grid > .module-visual {
+  top: var(--sbb-sticky-top, 6rem);
+}
+
+.sbb-erklaert-root .panorama-era-btn {
+  border-radius: var(--radius-sm);
+  border-color: var(--sbb-cloud);
+}
+
+.sbb-erklaert-root .panorama-era-btn:hover,
+.sbb-erklaert-root .panorama-era-btn:focus-visible {
+  border-top-color: var(--sbb-charcoal);
+}
+
+.sbb-erklaert-root .faq-hub-card {
+  background: var(--sbb-milk);
+  border: 1px solid var(--sbb-cloud);
+  border-top: 2px solid var(--sbb-silver);
+  padding: 1.25rem 1.35rem;
+}
+
+.sbb-erklaert-root .faq-hub-card h3 {
+  color: var(--sbb-charcoal);
+  font-size: 1.0625rem;
+}
+
+.sbb-erklaert-root .faq-deep-details summary {
+  color: var(--sbb-charcoal);
+}
+
+.sbb-erklaert-root .deep-dive-inline-jump,
+.sbb-erklaert-root .chapter-bridge-nr,
+.sbb-erklaert-root .related-faqs-strip strong,
+.sbb-erklaert-root .related-faqs-strip a,
+.sbb-erklaert-root .glossary-backlinks a,
+.sbb-erklaert-root .sources-attributed a,
+.sbb-erklaert-root .standalone-breadcrumb a,
+.sbb-erklaert-root .chapter-pager-overview {
+  color: var(--sbb-charcoal);
+}
+
+.sbb-erklaert-root .chapter-bridge-nr {
+  color: var(--sbb-red);
+}
+
+.sbb-erklaert-root .chapter-bridge-link:hover,
+.sbb-erklaert-root .chapter-bridge-link:focus-visible,
+.sbb-erklaert-root .related-faqs-strip a:hover,
+.sbb-erklaert-root .glossary-backlinks a:hover,
+.sbb-erklaert-root .sources-attributed a:hover,
+.sbb-erklaert-root .standalone-breadcrumb a:hover {
+  color: var(--sbb-red-125);
+}
+
+.sbb-erklaert-root .haeufige-frage-box,
+.sbb-erklaert-root .related-faqs-strip,
+.sbb-erklaert-root .live-inspector,
+.sbb-erklaert-root .step2-detail-panel {
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--sbb-charcoal);
+}
+
+.sbb-erklaert-root .deep-dive-drawer {
+  border: 1px solid var(--sbb-cloud);
+  border-left: 3px solid var(--sbb-charcoal);
+}
+
+.sbb-erklaert-root .deep-dive-drawer[open] {
+  border-left-color: var(--sbb-red);
+}
+
+.sbb-erklaert-root .decision-step-card,
+.sbb-erklaert-root .realization-card,
+.sbb-erklaert-root .diff-item {
+  border-top-color: var(--sbb-charcoal);
+}
+
+.sbb-erklaert-root .chapter-pager-card:hover,
+.sbb-erklaert-root .chapter-pager-overview:hover {
+  border-color: var(--sbb-charcoal);
+  box-shadow: var(--sbb-shadow-card);
+}
+
+.sbb-erklaert-root .band-blueprint {
+  background: var(--sbb-milk);
+}
+
+@media (max-width: 960px) {
+  .sbb-erklaert-root .hero-top-split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .sbb-header-inner {
+    gap: 0.35rem 0.5rem;
+  }
+  .sbb-header .brand-lockup {
+    gap: 0.45rem;
+  }
+  .sbb-header .brand-title {
+    font-size: 0.84375rem;
+  }
+  .sbb-header-inner .header-actions {
+    gap: 0.2rem;
+    margin-left: auto;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .sbb-header .rv-pill-toggle {
+    padding: 0.22rem 0.55rem !important;
+    font-size: 0.75rem !important;
+  }
+  .lang-switcher {
+    gap: 0.1rem;
+    font-size: 0.78125rem;
+  }
+  .lang-switcher a {
+    min-height: 1.9rem;
+    padding: 0.2rem 0.42rem;
+  }
 }

@@ -20,8 +20,16 @@ const BUILD_DATE_MODIFIED = (() => {
   return new Date(maxMs || Date.now()).toISOString().slice(0, 10);
 })();
 
+function getLangBasePath(lang, data) {
+  return lang === 'de' ? `/${data.rootSlug}/` : `/${lang}/${data.rootSlug}/`;
+}
+
 function getLangBaseUrl(lang, data) {
-  return `${SITE_ORIGIN}/${lang}/${data.rootSlug}/`;
+  return `${SITE_ORIGIN}${getLangBasePath(lang, data)}`;
+}
+
+function getWpmlHreflang(lang) {
+  return lang;
 }
 
 const sources = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'sources.json'), 'utf8'));
@@ -61,6 +69,8 @@ function ensureDir(dir) {
 }
 
 const IS_REVIEW_MODE = process.env.REVIEW_MODE === '1';
+const IS_CMS_BUILD = process.env.CMS_BUILD === '1';
+const CMS_DIR = path.resolve('dist-cms');
 const reviewConfigJson = IS_REVIEW_MODE
   ? fs.readFileSync(path.join(DATA_DIR, 'review-config.json'), 'utf8')
   : null;
@@ -71,6 +81,8 @@ ensureDir(path.join(DIST_DIR, 'assets'));
 fs.copyFileSync(path.join(SRC_DIR, 'styles', 'sbb-tokens.css'), path.join(DIST_DIR, 'assets', 'sbb-tokens.css'));
 fs.copyFileSync(path.join(SRC_DIR, 'styles', 'main.css'), path.join(DIST_DIR, 'assets', 'main.css'));
 fs.copyFileSync(path.join(SRC_DIR, 'scripts', 'client.js'), path.join(DIST_DIR, 'assets', 'client.js'));
+const heroImgSrc = path.join(SRC_DIR, 'assets', 'hero-bahnhof-areal.jpg');
+if (fs.existsSync(heroImgSrc)) fs.copyFileSync(heroImgSrc, path.join(DIST_DIR, 'assets', 'hero-bahnhof-areal.jpg'));
 for (const l of ['de', 'fr', 'it']) {
   const ogSrc = path.join(SRC_DIR, 'assets', `og-${l}.png`);
   if (fs.existsSync(ogSrc)) fs.copyFileSync(ogSrc, path.join(DIST_DIR, 'assets', `og-${l}.png`));
@@ -288,10 +300,12 @@ function renderModuleInner(mod, lang) {
 
 const SBB_SIGNET_SVG = `<svg aria-hidden="true" class="sbb-signet" viewBox="0 0 32 20" width="32" height="20" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="20" fill="#EB0000"/><path fill="#FFFFFF" d="M21.05 15h-2.55l3.43-3.95h-4.93V15h-2v-3.95h-4.93L13.5 15h-2.55L6.5 10l4.45-5h2.55l-3.43 3.95H15V5h2v3.95h4.93L18.5 5h2.55L25.5 10l-4.45 5Z"/></svg>`;
 
-  const renderChapterPager = (lang, activeId) => {
+  const renderChapterPager = (lang, activeId, opts = {}) => {
     const d = LANG_DATA[lang];
     const ui = d.ui;
-    const items = d.modules.map(m => ({ id: m.id, slug: m.slug, code: `${m.number} / 08`, title: m.shortTitle }));
+    const modHrefFn = opts.modHref || ((m) => `../${m.slug}/index.html`);
+    const overviewHref = opts.overviewHref || '../index.html#fragen';
+    const items = d.modules.map(m => ({ id: m.id, slug: m.slug, code: `${m.number} / 08`, title: m.shortTitle, mod: m }));
     const idx = items.findIndex(x => x.id === activeId);
     if (idx === -1) return '';
     const prev = idx > 0 ? items[idx - 1] : null;
@@ -299,14 +313,14 @@ const SBB_SIGNET_SVG = `<svg aria-hidden="true" class="sbb-signet" viewBox="0 0 
     return `
       <nav class="chapter-pager" aria-label="${esc(ui.chapterCardKicker || 'Kapitelnavigation')}">
         ${prev ? `
-          <a class="chapter-pager-card is-prev" href="../${esc(prev.slug)}/index.html">
+          <a class="chapter-pager-card is-prev" href="${esc(modHrefFn(prev.mod))}">
             <span class="pager-dir">← ${esc(ui.prevChapterLabel || 'Vorheriges Kapitel')}</span>
             <strong class="pager-title">${esc(prev.code)} · ${esc(prev.title)}</strong>
           </a>
         ` : `<span class="chapter-pager-spacer" aria-hidden="true"></span>`}
-        <a class="chapter-pager-overview" href="../index.html#fragen">${esc(ui.overviewAndFaqsLabel || ui.backToStoryLabel)}</a>
+        <a class="chapter-pager-overview" href="${esc(overviewHref)}">${esc(ui.overviewAndFaqsLabel || ui.backToStoryLabel)}</a>
         ${next ? `
-          <a class="chapter-pager-card is-next" href="../${esc(next.slug)}/index.html">
+          <a class="chapter-pager-card is-next" href="${esc(modHrefFn(next.mod))}">
             <span class="pager-dir">${esc(ui.nextChapterLabel || 'Nächstes Kapitel')} →</span>
             <strong class="pager-title">${esc(next.code)} · ${esc(next.title)}</strong>
           </a>
@@ -315,9 +329,12 @@ const SBB_SIGNET_SVG = `<svg aria-hidden="true" class="sbb-signet" viewBox="0 0 
     `;
   };
 
-function renderModuleBlock(mod, lang, isSinglePage) {
+function renderModuleBlock(mod, lang, isSinglePage, opts = {}) {
   const data = LANG_DATA[lang];
   const ui = data.ui;
+  const modHrefFn = opts.modHref || ((m) => (isSinglePage ? `../${m.slug}/index.html` : `${m.slug}/index.html`));
+  const homeHref = opts.homeHref || '../index.html';
+  const showBreadcrumb = opts.showBreadcrumb !== undefined ? opts.showBreadcrumb : isSinglePage;
   const headingTag = isSinglePage ? 'h1' : 'h2';
   const sourcesHtml = mod.sourceIds.map(sid => renderSourcePill(sid, lang)).join('');
   const bandClass = isSinglePage ? 'band-white is-studio' : getModuleBandClass(mod.id);
@@ -329,7 +346,7 @@ function renderModuleBlock(mod, lang, isSinglePage) {
           <span class="dep-label">${esc(ui.dependsOnLabel)}:</span>
           ${mod.dependsOn.map(d => {
             const target = data.modules.find(x => x.id === d.id);
-            const href = isSinglePage && target ? `../${target.slug}/index.html` : `#${d.id}`;
+            const href = isSinglePage && target ? modHrefFn(target) : `#${d.id}`;
             return `<a class="dep-pill" href="${href}" data-dep-jump="${d.id}" data-dep-from="${mod.id}">${esc(d.label)}</a>`;
           }).join('')}
         </div>
@@ -339,7 +356,7 @@ function renderModuleBlock(mod, lang, isSinglePage) {
           <span class="dep-label">${esc(ui.impactsLabel)}:</span>
           ${mod.impacts.map(d => {
             const target = data.modules.find(x => x.id === d.id);
-            const href = isSinglePage && target ? `../${target.slug}/index.html` : `#${d.id}`;
+            const href = isSinglePage && target ? modHrefFn(target) : `#${d.id}`;
             return `<a class="dep-pill" href="${href}" data-dep-jump="${d.id}" data-dep-from="${mod.id}">${esc(d.label)}</a>`;
           }).join('')}
         </div>
@@ -366,7 +383,7 @@ function renderModuleBlock(mod, lang, isSinglePage) {
         <strong>${esc(ui.glossaryLinksLabel || ui.glossaryTitle)}:</strong>
         ${mod.glossaryKeys.map(k => {
           const termObj = terminology[k]?.[lang];
-          return termObj ? `<a href="../index.html#${esc(k)}">${esc(termObj.term)}</a>` : '';
+          return termObj ? `<a href="${esc(homeHref)}#${esc(k)}">${esc(termObj.term)}</a>` : '';
         }).filter(Boolean).join(' · ')}
       </div>`
     : '';
@@ -389,17 +406,17 @@ function renderModuleBlock(mod, lang, isSinglePage) {
     ? `<div class="related-faqs-strip">
         <strong>${esc(ui.relatedFaqTitle || 'Verwandte Fragen in der Übersicht')}:</strong>
         <ul>
-          ${relatedFaqItems.map(it => `<li><a href="../index.html#${esc(it.anchor)}">${esc(it.question)} →</a></li>`).join('')}
+          ${relatedFaqItems.map(it => `<li><a href="${esc(homeHref)}#${esc(it.anchor)}">${esc(it.question)} →</a></li>`).join('')}
         </ul>
       </div>`
     : '';
 
   return `
     <article class="band module-section ${bandClass}" id="${mod.id}">
-      <div class="container">
-        ${isSinglePage ? `
+      <div class="sbb-erklaert-container">
+        ${showBreadcrumb ? `
           <nav class="standalone-breadcrumb" aria-label="Breadcrumb">
-            <a href="../index.html">${esc(ui.siteTitle)}</a>
+            <a href="${esc(homeHref)}">${esc(ui.siteTitle)}</a>
             <span aria-hidden="true">/</span>
             <span>${esc(mod.shortTitle)}</span>
           </nav>
@@ -411,7 +428,7 @@ function renderModuleBlock(mod, lang, isSinglePage) {
               <span>· ${esc(mod.shortTitle)}</span>
             </div>
             ${isSinglePage ? `<span class="standalone-stand">${esc(ui.standLabel || 'Stand')}: ${esc(BUILD_DATE_MODIFIED)}</span>` : ''}
-            ${!isSinglePage ? `<a class="module-open-link" href="${mod.slug}/index.html">${esc(ui.readModuleLink)}</a>` : ''}
+            ${!isSinglePage ? `<a class="module-open-link" href="${esc(modHrefFn(mod))}">${esc(ui.readModuleLink)}</a>` : ''}
           </div>
           <${headingTag}>${esc(mod.h1)}</${headingTag}>
           ${depsHtml}
@@ -461,7 +478,7 @@ function renderModuleBlock(mod, lang, isSinglePage) {
             ${glossaryLinksHtml}
           </div>
         </div>
-        ${isSinglePage ? renderChapterPager(lang, mod.id) : ''}
+        ${isSinglePage ? renderChapterPager(lang, mod.id, { modHref: modHrefFn, overviewHref: `${homeHref}#fragen` }) : ''}
       </div>
     </article>
   `;
@@ -474,7 +491,7 @@ function renderGlossarySection(lang) {
     .filter(Boolean);
   return `
     <section class="band band-white" id="glossary">
-      <div class="container">
+      <div class="sbb-erklaert-container">
         <div class="block-overline">${esc(ui.glossaryOverline || ui.glossaryTitle)}</div>
         <h2 style="margin:0 0 0.35rem;">${esc(ui.glossaryTitle)}</h2>
         <p style="margin:0 0 1.5rem;max-width:46rem;color:var(--sbb-anthracite);font-size:0.9375rem;">${esc(ui.glossaryLead)}</p>
@@ -497,7 +514,7 @@ function renderSourcesRegistrySection(lang) {
 
   return `
     <section class="band band-paper" id="quellenverzeichnis">
-      <div class="container">
+      <div class="sbb-erklaert-container">
         <h2 style="margin:0 0 0.35rem;">${esc(ui.sourcesRegistryTitle)}</h2>
         <p style="margin:0 0 1rem;max-width:46rem;color:var(--sbb-anthracite);font-size:0.9375rem;">${esc(ui.sourcesRegistryLead)}</p>
         <ul class="source-list">
@@ -531,12 +548,12 @@ function renderShell({ lang, title, description, canonicalPath, relRoot, bodyHtm
         absUrl = `${lBase}${targetMod.slug}/`;
       }
     }
-    altUrls[l] = { locale: lData.locale, url: absUrl };
-    return `<a href="${href}" hreflang="${lData.locale}" ${l === lang ? 'aria-current="page" class="is-active"' : ''}>${l.toUpperCase()}</a>`;
+    altUrls[l] = { locale: lData.locale, hreflang: getWpmlHreflang(l), url: absUrl };
+    return `<a href="${href}" hreflang="${getWpmlHreflang(l)}" ${l === lang ? 'aria-current="page" class="is-active"' : ''}>${l.toUpperCase()}</a>`;
   }).join('');
 
   const hreflangTags = [
-    ...['de', 'fr', 'it'].map(l => `<link rel="alternate" hreflang="${altUrls[l].locale}" href="${altUrls[l].url}">`),
+    ...['de', 'fr', 'it'].map(l => `<link rel="alternate" hreflang="${altUrls[l].hreflang}" href="${altUrls[l].url}">`),
     `<link rel="alternate" hreflang="x-default" href="${altUrls.de.url}">`
   ].join('\n  ');
 
@@ -616,7 +633,20 @@ function renderShell({ lang, title, description, canonicalPath, relRoot, bodyHtm
   </header>
 
   <main id="main-content" class="main-workspace">
-    ${bodyHtml}
+    <div class="sbb-erklaert-root">
+      ${!activeModuleId ? `
+        <nav class="sbb-breadcrumbs" aria-label="Breadcrumb">
+          <div class="sbb-erklaert-container sbb-breadcrumbs-inner">
+            <a href="https://sbb-immobilien.ch${lang === 'de' ? '/' : `/${lang}/`}" target="_blank" rel="noopener" aria-label="SBB Immobilien Home">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M18.5 10.5v9h-4v-5h-5v5h-4v-9" stroke="currentColor" stroke-width="1.3"/><path d="M4 12l8-8 8 8" stroke="currentColor" stroke-width="1.3"/></svg>
+            </a>
+            <span aria-hidden="true">›</span>
+            <span aria-current="page">${esc(ui.siteTitle)}</span>
+          </div>
+        </nav>
+      ` : ''}
+      ${bodyHtml}
+    </div>
   </main>
 
   <footer class="site-footer">
@@ -872,9 +902,9 @@ const launcherHtml = `<!DOCTYPE html>
   <meta property="og:image" content="${SITE_ORIGIN}/assets/og-de.png">
   <meta name="twitter:card" content="summary_large_image">
   ${IS_REVIEW_MODE ? '<meta name="robots" content="noindex, nofollow">' : ''}
-  <link rel="alternate" hreflang="de-CH" href="${getLangBaseUrl('de', LANG_DATA.de)}">
-  <link rel="alternate" hreflang="fr-CH" href="${getLangBaseUrl('fr', LANG_DATA.fr)}">
-  <link rel="alternate" hreflang="it-CH" href="${getLangBaseUrl('it', LANG_DATA.it)}">
+  <link rel="alternate" hreflang="de" href="${getLangBaseUrl('de', LANG_DATA.de)}">
+  <link rel="alternate" hreflang="fr" href="${getLangBaseUrl('fr', LANG_DATA.fr)}">
+  <link rel="alternate" hreflang="it" href="${getLangBaseUrl('it', LANG_DATA.it)}">
   <link rel="alternate" hreflang="x-default" href="${getLangBaseUrl('de', LANG_DATA.de)}">
   <link rel="stylesheet" href="assets/sbb-tokens.css">
   <link rel="stylesheet" href="assets/main.css">
@@ -918,9 +948,9 @@ for (const pk of pageKeys) {
     sitemapUrls.push(`  <url>
     <loc>${byLang[l]}</loc>
     <lastmod>${lastmod}</lastmod>
-    <xhtml:link rel="alternate" hreflang="de-CH" href="${byLang.de}"/>
-    <xhtml:link rel="alternate" hreflang="fr-CH" href="${byLang.fr}"/>
-    <xhtml:link rel="alternate" hreflang="it-CH" href="${byLang.it}"/>
+    <xhtml:link rel="alternate" hreflang="de" href="${byLang.de}"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="${byLang.fr}"/>
+    <xhtml:link rel="alternate" hreflang="it" href="${byLang.it}"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="${byLang.de}"/>
   </url>`);
   }
@@ -1001,6 +1031,213 @@ const llmsFullLines = [
 const llmsFull = llmsFullLines.join('\n');
 fs.writeFileSync(path.join(DIST_DIR, 'llms-full.txt'), llmsFull);
 fs.writeFileSync(path.join(DIST_DIR, 'delivery', 'llms-full.txt'), llmsFull);
+}
+
+if (IS_CMS_BUILD) {
+  const CMS_ASSET_BASE = '/wp-content/plugins/sbb-immobilien-erklaert/assets/';
+  fs.rmSync(CMS_DIR, { recursive: true, force: true });
+  ensureDir(path.join(CMS_DIR, 'assets'));
+  ensureDir(path.join(CMS_DIR, 'fragments'));
+  ensureDir(path.join(CMS_DIR, 'jsonld'));
+
+  const rawTokens = fs.readFileSync(path.join(SRC_DIR, 'styles', 'sbb-tokens.css'), 'utf8')
+    .replace(/@font-face\s*\{[\s\S]*?\}\s*/g, '');
+  const rawMain = fs.readFileSync(path.join(SRC_DIR, 'styles', 'main.css'), 'utf8');
+  fs.writeFileSync(path.join(CMS_DIR, 'assets', 'sbb-erklaert.css'), `${rawTokens}\n${rawMain}`);
+  fs.copyFileSync(path.join(SRC_DIR, 'scripts', 'client.js'), path.join(CMS_DIR, 'assets', 'sbb-erklaert.js'));
+  if (fs.existsSync(heroImgSrc)) fs.copyFileSync(heroImgSrc, path.join(CMS_DIR, 'assets', 'hero-bahnhof-areal.jpg'));
+  for (const l of ['de', 'fr', 'it']) {
+    const ogSrc = path.join(SRC_DIR, 'assets', `og-${l}.png`);
+    if (fs.existsSync(ogSrc)) fs.copyFileSync(ogSrc, path.join(CMS_DIR, 'assets', `og-${l}.png`));
+  }
+
+  const wpManifest = {
+    generatedAt: BUILD_DATE_MODIFIED,
+    wpmlRouting: { de: '/sbb-immobilien-erklaert/', fr: '/fr/cff-immobilier-explique/', it: '/it/ffs-immobili-spiegato/' },
+    pages: []
+  };
+
+  for (const lang of ['de', 'fr', 'it']) {
+    const data = LANG_DATA[lang];
+    const basePath = getLangBasePath(lang, data);
+    const baseUrl = getLangBaseUrl(lang, data);
+    const cmsModHref = (m) => `${basePath}${m.slug}/`;
+    const fragBaseDir = path.join(CMS_DIR, 'fragments', basePath.replace(/^\/|\/$/g, ''));
+    const jsonLdBaseDir = path.join(CMS_DIR, 'jsonld', basePath.replace(/^\/|\/$/g, ''));
+    ensureDir(fragBaseDir);
+    ensureDir(jsonLdBaseDir);
+
+    const cmsStoryHtml = renderCasualStory(data, lang, getIcon, renderModuleInner, sources, {
+      assetBase: CMS_ASSET_BASE,
+      modHref: cmsModHref
+    });
+    const cmsOverviewFragment = `<div class="sbb-erklaert-root">\n${cmsStoryHtml}${renderGlossarySection(lang)}${renderSourcesRegistrySection(lang)}\n</div>\n`;
+    fs.writeFileSync(path.join(fragBaseDir, 'index.html'), cmsOverviewFragment);
+
+    const hubItems = data.faqHub?.items || [];
+    const cmsFaqEntity = hubItems.map(item => ({
+      '@type': 'Question',
+      '@id': `${baseUrl}#${item.anchor}`,
+      url: `${baseUrl}#${item.anchor}`,
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: `${item.directAnswer} ${item.deepening}`.trim() }
+    }));
+    const cmsDefinedTerms = Object.entries(terminology)
+      .map(([key, tobj]) => (tobj[lang] ? {
+        '@type': 'DefinedTerm',
+        '@id': `${baseUrl}#${key}`,
+        name: tobj[lang].term,
+        description: tobj[lang].definition,
+        inDefinedTermSet: `${baseUrl}#glossary`
+      } : null))
+      .filter(Boolean);
+    const cmsOverviewJsonLd = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'FAQPage',
+          '@id': `${baseUrl}#faq`,
+          isPartOf: { '@id': `${SITE_ORIGIN}/#website` },
+          mainEntity: cmsFaqEntity
+        },
+        {
+          '@type': 'DefinedTermSet',
+          '@id': `${baseUrl}#glossary`,
+          name: data.ui.glossaryTitle,
+          hasDefinedTerm: cmsDefinedTerms
+        }
+      ]
+    };
+    fs.writeFileSync(path.join(jsonLdBaseDir, 'index.json'), JSON.stringify(cmsOverviewJsonLd, null, 2));
+
+    wpManifest.pages.push({
+      key: `${lang}:index`,
+      translationGroup: 'erklaert-overview',
+      lang,
+      wpmlSlug: data.rootSlug,
+      wpPath: basePath,
+      wpUrl: baseUrl,
+      title: data.casualStory.entry.h1,
+      yoastTitle: data.ui.seoTitle || data.casualStory.entry.h1,
+      yoastDescription: data.ui.seoDescription || '',
+      fragment: path.relative(CMS_DIR, path.join(fragBaseDir, 'index.html')),
+      jsonLd: path.relative(CMS_DIR, path.join(jsonLdBaseDir, 'index.json'))
+    });
+
+    for (const mod of data.modules) {
+      const modFragDir = path.join(fragBaseDir, mod.slug);
+      const modJsonDir = path.join(jsonLdBaseDir, mod.slug);
+      ensureDir(modFragDir);
+      ensureDir(modJsonDir);
+      const modUrl = `${baseUrl}${mod.slug}/`;
+      const modHtmlBody = renderModuleBlock(mod, lang, true, {
+        modHref: cmsModHref,
+        homeHref: basePath,
+        showBreadcrumb: false
+      });
+      fs.writeFileSync(path.join(modFragDir, 'index.html'), `<div class="sbb-erklaert-root">\n${modHtmlBody}\n</div>\n`);
+
+      const modJsonLd = {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'Article',
+            '@id': `${modUrl}#article`,
+            headline: mod.h1,
+            description: mod.kurzantwort,
+            inLanguage: data.locale,
+            isPartOf: { '@id': `${modUrl}#webpage` },
+            speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.kurzantwort-lead', '.haeufige-frage-box'] }
+          },
+          {
+            '@type': 'FAQPage',
+            '@id': `${modUrl}#faq`,
+            mainEntity: [
+              { '@type': 'Question', url: `${modUrl}#kurzantwort`, name: mod.h1, acceptedAnswer: { '@type': 'Answer', text: mod.kurzantwort } },
+              ...(mod.haeufigeFrage?.question?.trim().endsWith('?')
+                ? [{
+                    '@type': 'Question',
+                    url: `${modUrl}#orientierungsfrage`,
+                    name: mod.haeufigeFrage.question,
+                    acceptedAnswer: { '@type': 'Answer', text: [mod.haeufigeFrage.einordnung, mod.haeufigeFrage.entscheidenderPunkt].filter(Boolean).join(' ').trim() }
+                  }]
+                : [])
+            ]
+          }
+        ]
+      };
+      fs.writeFileSync(path.join(modJsonDir, 'index.json'), JSON.stringify(modJsonLd, null, 2));
+
+      wpManifest.pages.push({
+        key: `${lang}:${mod.id}`,
+        translationGroup: `erklaert-${mod.id.toLowerCase()}`,
+        lang,
+        parentSlug: data.rootSlug,
+        wpmlSlug: mod.slug,
+        wpPath: `${basePath}${mod.slug}/`,
+        wpUrl: modUrl,
+        title: mod.h1,
+        yoastTitle: `${mod.h1} | ${data.ui.siteTitle}`,
+        yoastDescription: mod.kurzantwort,
+        fragment: path.relative(CMS_DIR, path.join(modFragDir, 'index.html')),
+        jsonLd: path.relative(CMS_DIR, path.join(modJsonDir, 'index.json'))
+      });
+    }
+  }
+
+  fs.writeFileSync(path.join(CMS_DIR, 'wp-import-manifest.json'), JSON.stringify(wpManifest, null, 2) + '\n');
+
+  const wpPluginPhp = `<?php
+/**
+ * Plugin Name: SBB Immobilien Erklärt Integration
+ * Description: Bindet die gescopte CSS/JS-Oberfläche, HTML-Fragmente und Yoast-kompatiblen JSON-LD-Daten für sbb-immobilien-erklaert ein.
+ * Version: 1.0.0
+ */
+if (!defined('ABSPATH')) exit;
+
+function sbb_erklaert_detect_page_rel() {
+  if (!is_singular('page')) return null;
+  $path = trim(parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH), '/');
+  if (strpos($path, 'sbb-immobilien-erklaert') === 0 || strpos($path, 'fr/cff-immobilier-explique') === 0 || strpos($path, 'it/ffs-immobili-spiegato') === 0) {
+    return $path;
+  }
+  return null;
+}
+
+add_action('wp_enqueue_scripts', function () {
+  $rel = sbb_erklaert_detect_page_rel();
+  if (!$rel) return;
+  $base = plugin_dir_url(__FILE__) . 'assets/';
+  wp_enqueue_style('sbb-erklaert-css', $base . 'sbb-erklaert.css', ['theme-main'], '1.0.0');
+  wp_enqueue_script('sbb-erklaert-js', $base . 'sbb-erklaert.js', [], '1.0.0', true);
+});
+
+add_filter('script_loader_tag', function ($tag, $handle) {
+  if ($handle === 'sbb-erklaert-js' && strpos($tag, 'data-ot-ignore') === false) {
+    return str_replace(' src=', ' data-ot-ignore defer src=', $tag);
+  }
+  return $tag;
+}, 10, 2);
+
+add_shortcode('sbb_erklaert', function ($atts) {
+  $atts = shortcode_atts(['page' => ''], $atts);
+  $rel = trim($atts['page'], '/');
+  if (!$rel) $rel = sbb_erklaert_detect_page_rel() ?: 'sbb-immobilien-erklaert';
+  $file = plugin_dir_path(__FILE__) . 'fragments/' . $rel . '/index.html';
+  return file_exists($file) ? file_get_contents($file) : '';
+});
+
+add_action('wp_head', function () {
+  $rel = sbb_erklaert_detect_page_rel();
+  if (!$rel) return;
+  $file = plugin_dir_path(__FILE__) . 'jsonld/' . $rel . '/index.json';
+  if (file_exists($file)) {
+    echo '<script type="application/ld+json">' . file_get_contents($file) . "</script>\\n";
+  }
+}, 25);
+`;
+  fs.writeFileSync(path.join(CMS_DIR, 'sbb-immobilien-erklaert.php'), wpPluginPhp);
+  console.log(`✅ CMS Package complete: dist-cms/ (${wpManifest.pages.length} WordPress/WPML pages)`);
 }
 
 console.log('✅ Build complete: dist/ (v71 sbb-immobilien.ch GEO, FAQ Hub & Canonical Entities)');

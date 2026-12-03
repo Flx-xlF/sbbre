@@ -1,7 +1,29 @@
 /**
  * SBB Design Tokens – Offizielle Farb-, Kontrast- und Typografie-Tokens
- * Ausschliesslich die 22 definierten SBB-Farbwerte.
+ * Abgeglichen mit sbb-immobilien.ch (SBB Lyne / cs_sbb-immobilien)
  */
+@font-face {
+  font-display: swap;
+  font-family: "SBBWeb";
+  font-style: normal;
+  font-weight: 300;
+  src: url("https://cdn.app.sbb.ch/fonts/v1_9_subset/SBBWeb-Light.woff2") format("woff2");
+}
+@font-face {
+  font-display: fallback;
+  font-family: "SBBWeb";
+  font-style: normal;
+  font-weight: 400;
+  src: url("https://cdn.app.sbb.ch/fonts/v1_9_subset/SBBWeb-Roman.woff2") format("woff2");
+}
+@font-face {
+  font-display: swap;
+  font-family: "SBBWeb";
+  font-style: normal;
+  font-weight: 700;
+  src: url("https://cdn.app.sbb.ch/fonts/v1_9_subset/SBBWeb-Bold.woff2") format("woff2");
+}
+
 :root {
   /* 1. Primäre Signal- & Interaktionsfarben (Rot) */
   --sbb-red: #EB0000;
@@ -54,10 +76,10 @@
   --accent-active: var(--sbb-red-150);
 
   /* Typografie (SBB Web / Helvetica Neue / System-UI Fallback) */
-  --font-sans: "SBBWeb", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-sans: "SBBWeb", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: var(--font-sans);
 
-  /* Abstände & Layout */
+  /* Abstände, Container & SBB-Lyne Radien */
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 0.75rem;
@@ -67,8 +89,12 @@
   --space-12: 3rem;
   --space-16: 4rem;
 
-  --max-width: 96rem;
-  --reading-width: 46rem;
-  --radius-sm: 0px;
-  --radius-md: 0px;
+  --max-width: 78rem;
+  --reading-width: 50rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-pill: 2rem;
+  --sbb-shadow-card: 0 1px 8px hsla(0, 0%, 55%, 0.26);
+  --sbb-shadow-soft: 0 4px 24px rgba(0, 0, 0, 0.05);
+  --sbb-sticky-top: 6rem;
 }

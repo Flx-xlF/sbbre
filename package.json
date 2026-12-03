@@ -7,6 +7,7 @@
     "lint": "node scripts/lint-governance.mjs",
     "release-check": "node scripts/lint-governance.mjs --strict --post-build",
     "build": "node scripts/lint-governance.mjs && node scripts/build.mjs && node scripts/lint-governance.mjs --post-build",
+    "build:cms": "node scripts/lint-governance.mjs && CMS_BUILD=1 node scripts/build.mjs && node scripts/lint-governance.mjs --post-build",
     "build:review": "REVIEW_MODE=1 node scripts/lint-governance.mjs && REVIEW_MODE=1 node scripts/build.mjs && REVIEW_MODE=1 node scripts/lint-governance.mjs --post-build",
     "preview": "node scripts/serve.mjs",
     "package-zip": "npm run build && cd dist && zip -r ../sbb-immobilien-erklaert-preview.zip ."
