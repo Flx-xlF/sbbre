@@ -115,16 +115,16 @@
       "kurzantwort": "Il ruolo attuale di FFS Immobili si è formato gradualmente. Con il nuovo quadro aziendale di FFS SA, le competenze immobiliari sono state riunite dal 2001 e scorporate da Infrastruttura nel 2003. Dal 2009 FFS Immobili è una divisione del Gruppo. Successivi programmi strategici hanno rafforzato gli investimenti propri, lo sviluppo a lungo termine e i ricavi sostenibili dell’intero portafoglio.",
       "soFunktioniertEs": {
         "paragraphs": [
-          "Con la legge sulle FFS (1998/1999) e l’avvio di FFS SA l’azienda ha ricevuto un quadro economico-aziendale. Dal 2001 sono state riunite le competenze immobiliari; nel 2003 è seguito lo scorporo organizzativo da Infrastruttura e dal 2003 al 2006 la rettifica della contabilità degli investimenti.",
+          "Con la legge sulle FFS (1998/1999) e l’avvio di FFS SA l’azienda ha ricevuto un quadro economico-aziendale. Dopo lo scorporo organizzativo da Infrastruttura (2003) è seguita fino al 2006 la rettifica della contabilità degli investimenti.",
           "Nel 2006 fu deciso il piano di risanamento della Cassa pensioni; dal 2007 seguirono la partecipazione al risanamento CP e il pagamento compensativo annuale a FFS Infrastruttura. Nel 2009 FFS Immobili ottenne lo statuto di divisione del Gruppo.",
-          "Con i programmi strategici e d’investimento «WIWA I» (2011) e «WIWA II» (2017) hanno assunto maggior peso gli investimenti propri, lo sviluppo a lungo termine del portafoglio e la diversificazione dei ricavi. Nel 2019 è stato confermato il mantenimento a lungo termine (pur restando possibili vendite di rettifica). Il ruolo attuale riunisce stazioni, immobili d’esercizio, sviluppo di aree, gestione del portafoglio e ricavi sostenibili."
+          "Con i programmi «WIWA I» (2011) e «WIWA II» (2017) gli investimenti propri e la diversificazione dei ricavi hanno assunto maggior peso. Nel 2019 è stato confermato il mantenimento a lungo termine, pur restando possibili vendite di rettifica."
         ]
       },
       "instrumentId": "timeline-history",
       "haeufigeFrage": {
         "question": "Quale ruolo ha avuto la Cassa pensioni nella nascita di FFS Immobili?",
-        "einordnung": "Sul piano organizzativo l’assetto seguì la riforma ferroviaria del 1998/1999, con il raggruppamento delle competenze nel 2001 e lo scorporo da Infrastruttura nel 2003.",
-        "entscheidenderPunkt": "Il piano di risanamento CP (2006) e i relativi contributi dal 2007 si aggiunsero diversi anni dopo il raggruppamento organizzativo del 2001/2003 quale funzione finanziaria definita."
+        "einordnung": "Il raggruppamento organizzativo iniziò subito dopo la riforma ferroviaria del 1998/1999.",
+        "entscheidenderPunkt": "Il piano di risanamento CP (2006) e i relativi contributi dal 2007 si aggiunsero solo anni dopo quale funzione finanziaria definita."
       },
       "sourceIds": [
         "src_sbbg",
@@ -192,7 +192,7 @@
       "instrumentId": "inst4-governance",
       "haeufigeFrage": {
         "question": "Come si articolano vigilanza, revisione e controllo giuridico presso FFS Immobili?",
-        "einordnung": "Indirizzo del proprietario, direzione aziendale, pianificazione e autorizzazione, revisione finanziaria, verifiche mirate, alta vigilanza parlamentare e controllo giudiziario sono livelli distinti.",
+        "einordnung": "Obiettivi strategici della Confederazione, decisioni aziendali delle FFS, autorizzazioni amministrative e organi indipendenti di revisione o ricorso sono volutamente separati.",
         "entscheidenderPunkt": "L’organo competente dipende dalla questione concreta e dalla procedura applicabile."
       },
       "sourceIds": [
@@ -317,8 +317,8 @@
       "instrumentId": "inst1-portfolio",
       "haeufigeFrage": {
         "question": "Come si compone il portafoglio immobiliare delle FFS?",
-        "einordnung": "Il nucleo del portafoglio è formato da stazioni e oggetti d’esercizio come officine, edifici tecnici e uffici, inclusi molti stabili storici e tutelati.",
-        "entscheidenderPunkt": "Immobili d’investimento locati e aree di sviluppo completano questo patrimonio, animano siti centrali sul trasporto pubblico e forniscono un contributo economico all’azienda."
+        "einordnung": "La suddivisione interna in oggetti d’esercizio, d’investimento e di sviluppo si orienta alla funzione di ciascuna superficie per il sistema ferroviario.",
+        "entscheidenderPunkt": "Una singola stazione può rientrare contemporaneamente in più categorie; proprietaria giuridica resta in tutti i casi FFS SA."
       },
       "sourceIds": [
         "src_sbbg",
@@ -408,8 +408,8 @@
       "instrumentId": "inst1-station",
       "haeufigeFrage": {
         "question": "Quale funzione svolgono negozi, ristorazione e servizi nelle stazioni?",
-        "einordnung": "Le offerte commerciali in stazione riforniscono viaggiatori e dintorni nella vita quotidiana e migliorano la qualità di permanenza. Grazie alla loro funzione animatrice possono inoltre rafforzare la percezione di sicurezza, ad esempio nei sottopassaggi o in generale nelle ore marginali.",
-        "entscheidenderPunkt": "Al contempo generano ricavi correnti che confluiscono nel risultato di divisione. Sicurezza e accesso fluido ai treni hanno sempre la precedenza."
+        "einordnung": "Migliorano la qualità di permanenza e, grazie alla loro funzione animatrice, possono rafforzare la percezione di sicurezza, ad esempio nei sottopassaggi o nelle ore marginali.",
+        "entscheidenderPunkt": "Al contempo generano ricavi correnti per il risultato di divisione, fermo restando il primato della sicurezza e dell’accesso fluido ai treni."
       },
       "sourceIds": [
         "src_ebg",
@@ -436,7 +436,7 @@
         },
         {
           "heading": "Le offerte completano il sito",
-          "text": "Le offerte commerciali possono fornire approvvigionamento, ristorazione e servizi a viaggiatori e quartiere. FFS Immobili definisce le superfici locative attribuite, il mix d’uso e le condizioni di locazione; i locatari rispondono di assortimento, servizi e prezzi di vendita."
+          "text": "FFS Immobili definisce le superfici locative attribuite, il mix d’uso e le condizioni di locazione; i locatari rispondono di assortimento, servizi e prezzi di vendita."
         },
         {
           "heading": "Le superfici locative sono gestite per singolo sito",
@@ -444,7 +444,7 @@
         },
         {
           "heading": "Come vengono assegnate le superfici commerciali in stazione",
-          "text": "Le stazioni sono nodi del trasporto pubblico molto frequentati, inseriti in un contesto di offerte commerciali e gastronomiche urbane e regionali. Alla scadenza dei contratti o per nuove superfici, FFS Immobili mette di norma a concorso gli spazi commerciali. I criteri di valutazione concreti sono comunicati ai partecipanti nella procedura; su questa base gli interessati presentano offerte che ritengono economicamente sostenibili."
+          "text": "Alla scadenza dei contratti o per nuove superfici, FFS Immobili mette di norma a concorso gli spazi commerciali. I criteri di valutazione concreti sono comunicati ai partecipanti nella procedura; su questa base gli interessati presentano offerte che ritengono economicamente sostenibili."
         }
       ],
       "sourceAttributions": [
@@ -490,8 +490,8 @@
       "instrumentId": "inst2-process",
       "haeufigeFrage": {
         "question": "Quando una superficie ferroviaria viene svincolata dal diritto ferroviario e cosa cambia?",
-        "einordnung": "Finché una superficie serve all’esercizio ferroviario vige il diritto ferroviario federale sotto vigilanza dell’UFT. Solo quando non sussiste più fabbisogno ferroviario a lungo termine può essere svincolata dal vincolo ferroviario.",
-        "entscheidenderPunkt": "Da quel momento si applica il diritto ordinario della pianificazione territoriale ed edilizia: comune e cantone stabiliscono zone, densità e usi, con partecipazione legale, opposizioni e verifica giudiziaria."
+        "einordnung": "Il presupposto è accertare che non sussistano più né fabbisogno ferroviario né riserve a lungo termine; solo allora avviene lo svincolo formale dal diritto ferroviario.",
+        "entscheidenderPunkt": "Da quel momento la competenza passa dalla Confederazione (UFT) al comune e al cantone nella procedura ordinaria di pianificazione e licenza edilizia."
       },
       "sourceIds": [
         "src_sbbg",
@@ -608,8 +608,8 @@
       "instrumentId": "inst2-housing",
       "haeufigeFrage": {
         "question": "Come attua FFS Immobili la quota perseguita di alloggi accessibili?",
-        "einordnung": "Sull’intero portafoglio abitativo le FFS perseguono l’obiettivo di offrire quasi la metà degli alloggi a condizioni accessibili, sia tramite proprie abitazioni a pigione moderata sia mediante diritti di superficie a cooperative e altri enti di utilità pubblica.",
-        "entscheidenderPunkt": "Poiché ubicazione, domanda e prescrizioni comunali variano da un comune all’altro, la composizione cambia a seconda dell’area; determinante è il contributo sull’insieme del portafoglio."
+        "einordnung": "L’attuazione poggia su due pilastri: proprie abitazioni a pigione moderata nel parco FFS e concessioni di diritti di superficie a cooperative e altri enti di utilità pubblica.",
+        "entscheidenderPunkt": "Poiché ubicazione, domanda e prescrizioni comunali variano da un luogo all’altro, la composizione cambia a seconda dell’area; determinante resta il risultato sull’insieme del portafoglio."
       },
       "sourceIds": [
         "src_rpg",
@@ -642,7 +642,7 @@
           "heading": "Quali modelli abitativi e di pigione nascono sulle aree FFS",
           "text": "Secondo il sito e l’intesa con città o comune ricorrono tre modelli, soli o combinati (supportati per i diritti di superficie dal contratto quadro con UFAB e Cooperative d’abitazione Svizzera):",
           "items": [
-            "Abitazioni a libero mercato delle FFS o di partner: seguono posizione, dotazione e mercato locativo locale e contribuiscono alla sostenibilità economica dell’area.",
+            "Altre abitazioni FFS: anche queste abitazioni sono posizionate nell’ottica di un livello di pigione moderato; almeno un terzo delle abitazioni comparabili offerte nelle immediate vicinanze è più caro.",
             "Abitazioni a pigione moderata di FFS Immobili: appartamenti nel patrimonio proprio FFS la cui pigione rientra nella metà più conveniente delle pigioni comparabili offerte localmente.",
             "Edilizia di utilità pubblica in diritto di superficie: FFS Immobili mette a disposizione il suolo a lungo termine; cooperative o altri enti di utilità pubblica costruiscono e affittano secondo i propri statuti, spesso a pigione ai costi."
           ]

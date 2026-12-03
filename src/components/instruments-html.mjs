@@ -343,9 +343,9 @@ function renderInstrument2Housing(lang, iconFn, openDeepDive) {
 
   const defaultReadout = t(
     lang,
-    'Über das gesamte Wohnportfolio strebt die SBB an, knapp die Hälfte preisgünstig bereitzustellen: mit eigenen Wohnungen sowie durch Baurechtsvergaben. (Wohnmodell wählen für Details)',
-    'Sur l’ensemble du portefeuille résidentiel, les CFF visent près de la moitié de logements à loyer modéré, en propre et en droit de superficie. (Choisir un modèle)',
-    'Sull’intero portafoglio abitativo le FFS mirano a offrire quasi la metà degli alloggi a pigione moderata, in proprio e in diritto di superficie. (Scegliere un modello)'
+    'Klicken Sie auf ein Wohnmodell oben oder in der Grafik, um seine Funktionsweise und Abgrenzung anzuzeigen.',
+    'Cliquez sur un modèle ci-dessus ou dans le graphique pour afficher son fonctionnement et ses distinctions.',
+    'Cliccare su un modello sopra o nel grafico per visualizzarne il funzionamento e le distinzioni.'
   );
 
   return `
@@ -375,7 +375,12 @@ function renderInstrument2Housing(lang, iconFn, openDeepDive) {
             <article class="instrument-card">
               <strong style="display:block;margin-bottom:0.35rem;color:var(--sbb-blue);">${t(lang, '2. Drei Wohnmodelle', '2. Trois modèles', '2. Tre modelli')}</strong>
               <ul style="margin:0;padding-left:1rem;font-size:0.8125rem;">
-                ${models.map(m => `<li><strong>${m.label}:</strong> ${m.desc}</li>`).join('')}
+                ${models.map(m => {
+                  const idx = m.desc.indexOf(':');
+                  return idx > 0
+                    ? `<li><strong>${m.desc.slice(0, idx + 1)}</strong>${m.desc.slice(idx + 1)}</li>`
+                    : `<li><strong>${m.label}:</strong> ${m.desc}</li>`;
+                }).join('')}
               </ul>
             </article>
             <article class="instrument-card">

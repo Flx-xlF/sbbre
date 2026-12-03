@@ -115,16 +115,16 @@
       "kurzantwort": "Le rôle actuel de CFF Immobilier s’est construit par étapes. Avec le nouveau cadre d’entreprise de CFF SA, les compétences immobilières ont été regroupées dès 2001 et détachées d’Infrastructure en 2003. Depuis 2009, CFF Immobilier est une division du groupe. Des programmes stratégiques ultérieurs ont renforcé les investissements propres, le développement à long terme et les revenus durables à l’échelle du portefeuille.",
       "soFunktioniertEs": {
         "paragraphs": [
-          "Avec la loi sur les CFF (1998/1999) et la création de CFF SA, l’entreprise a reçu un cadre de gestion économique. Dès 2001, les compétences immobilières ont été regroupées ; en 2003 a suivi le détachement organisationnel d’Infrastructure et, de 2003 à 2006, l’apurement de la comptabilité des immobilisations.",
+          "Avec la loi sur les CFF (1998/1999) et la création de CFF SA, l’entreprise a reçu un cadre de gestion économique. Après le détachement organisationnel d’Infrastructure (2003), la comptabilité des immobilisations a été apurée jusqu’en 2006.",
           "En 2006, le concept d’assainissement de la caisse de pensions a été adopté ; dès 2007 ont suivi la participation à l’assainissement CP et le paiement compensatoire annuel à CFF Infrastructure. En 2009, CFF Immobilier a obtenu le statut de division du groupe.",
-          "Avec les programmes stratégiques et d’investissement « WIWA I » (2011) et « WIWA II » (2017), les investissements propres, le développement à long terme du portefeuille et la diversification des revenus ont gagné en poids. En 2019, l’orientation vers la détention à long terme a été confirmée (tout en maintenant la possibilité de ventes d’apurement). Le rôle actuel réunit gares, immeubles d’exploitation, développement d’aires, gestion du portefeuille et revenus durables."
+          "Avec les programmes « WIWA I » (2011) et « WIWA II » (2017), les investissements propres et la diversification des revenus ont gagné en poids. En 2019, l’orientation vers la détention à long terme a été confirmée, tout en maintenant la possibilité de ventes d’apurement."
         ]
       },
       "instrumentId": "timeline-history",
       "haeufigeFrage": {
         "question": "Quel rôle la caisse de pensions a-t-elle joué dans la création de CFF Immobilier ?",
-        "einordnung": "Sur le plan organisationnel, la mise en place a suivi la réforme ferroviaire de 1998/1999, avec le regroupement des compétences en 2001 et la séparation d’Infrastructure en 2003.",
-        "entscheidenderPunkt": "Le concept d’assainissement CP (2006) et les contributions liées à la CP dès 2007 se sont ajoutés plusieurs années après le regroupement organisationnel de 2001/2003 comme fonction financière définie."
+        "einordnung": "Le regroupement organisationnel a débuté dès la réforme ferroviaire de 1998/1999.",
+        "entscheidenderPunkt": "Le concept d’assainissement CP (2006) et les contributions correspondantes dès 2007 ne se sont ajoutés que plusieurs années plus tard comme fonction financière définie."
       },
       "sourceIds": [
         "src_sbbg",
@@ -192,7 +192,7 @@
       "instrumentId": "inst4-governance",
       "haeufigeFrage": {
         "question": "Comment s’articulent surveillance, révision et contrôle juridique chez CFF Immobilier ?",
-        "einordnung": "Pilotage du propriétaire, conduite d’entreprise, planification et autorisation, révision financière, audits ciblés, haute surveillance parlementaire et contrôle judiciaire sont des niveaux distincts.",
+        "einordnung": "Objectifs stratégiques de la Confédération, décisions entrepreneuriales des CFF, autorisations administratives et organes indépendants d’audit ou de recours sont délibérément séparés.",
         "entscheidenderPunkt": "L’instance compétente dépend de la question concrète et de la procédure applicable."
       },
       "sourceIds": [
@@ -317,8 +317,8 @@
       "instrumentId": "inst1-portfolio",
       "haeufigeFrage": {
         "question": "Comment se compose le portefeuille immobilier des CFF ?",
-        "einordnung": "Le cœur du portefeuille est constitué par les gares et les objets d’exploitation tels qu’ateliers, bâtiments techniques et bureaux, y compris de nombreux édifices historiques et protégés.",
-        "entscheidenderPunkt": "Les objets de placement loués et les aires de développement complètent ce parc, animent des sites centraux et apportent une contribution économique à l’entreprise."
+        "einordnung": "La répartition interne en objets d’exploitation, de placement et de développement dépend de la fonction de chaque surface pour le système ferroviaire.",
+        "entscheidenderPunkt": "Une même gare peut relever simultanément de plusieurs catégories ; dans tous les cas, CFF SA demeure l’unique propriétaire juridique."
       },
       "sourceIds": [
         "src_sbbg",
@@ -408,8 +408,8 @@
       "instrumentId": "inst1-station",
       "haeufigeFrage": {
         "question": "Quelle fonction remplissent les commerces, la restauration et les services dans les gares ?",
-        "einordnung": "Les offres commerciales en gare approvisionnent les voyageurs et le voisinage au quotidien tout en améliorant la qualité de séjour. Par l’animation qu’elles créent, elles peuvent aussi renforcer le sentiment de sécurité, par exemple dans les passages inférieurs ou aux heures creuses.",
-        "entscheidenderPunkt": "Elles génèrent en parallèle des produits courants qui alimentent le résultat de division. La sécurité et la fluidité d’accès aux trains priment toujours."
+        "einordnung": "Elles améliorent la qualité de séjour et, par l’animation qu’elles créent, peuvent renforcer le sentiment de sécurité, notamment dans les passages inférieurs ou aux heures creuses.",
+        "entscheidenderPunkt": "Elles génèrent en parallèle des produits courants pour le résultat de division, tandis que la sécurité et la fluidité d’accès aux trains priment toujours."
       },
       "sourceIds": [
         "src_ebg",
@@ -436,7 +436,7 @@
         },
         {
           "heading": "Les offres complètent le site",
-          "text": "Les offres commerciales peuvent fournir approvisionnement, restauration et services aux voyageurs et au quartier. CFF Immobilier façonne les surfaces locatives qui lui sont attribuées, le mix d’affectations et les conditions de bail ; les locataires assument l’assortiment, les prestations et les prix de vente."
+          "text": "CFF Immobilier façonne les surfaces locatives qui lui sont attribuées, le mix d’affectations et les conditions de bail ; les locataires assument l’assortiment, les prestations et les prix de vente."
         },
         {
           "heading": "Les surfaces commerciales sont gérées selon le site",
@@ -444,7 +444,7 @@
         },
         {
           "heading": "Comment les surfaces commerciales en gare sont attribuées",
-          "text": "Les gares sont des nœuds de transports publics très fréquentés qui s’inscrivent dans un environnement d’offres commerciales et gastronomiques urbaines et régionales. À l’échéance des baux ou pour de nouvelles surfaces, CFF Immobilier recourt en règle générale à des appels d’offres. Les critères concrets d’évaluation sont communiqués aux intéressés participant à la procédure ; sur cette base, les candidats soumettent des offres qu’ils jugent économiquement viables."
+          "text": "À l’échéance des baux ou pour de nouvelles surfaces, CFF Immobilier recourt en règle générale à des appels d’offres. Les critères concrets d’évaluation sont communiqués aux intéressés participant à la procédure ; sur cette base, les candidats soumettent des offres qu’ils jugent économiquement viables."
         }
       ],
       "sourceAttributions": [
@@ -490,8 +490,8 @@
       "instrumentId": "inst2-process",
       "haeufigeFrage": {
         "question": "Quand une surface ferroviaire sort-elle du droit ferroviaire et qu’est-ce que cela change ?",
-        "einordnung": "Tant qu’une surface est nécessaire à l’exploitation ferroviaire, elle relève du droit fédéral des chemins de fer sous surveillance de l’OFT. Ce n’est qu’en l’absence de besoin ferroviaire à long terme qu’elle peut être désaffectée du droit ferroviaire.",
-        "entscheidenderPunkt": "Dès ce moment s’applique le droit ordinaire de l’aménagement du territoire et de la construction : commune et canton fixent zones, densité et affectations, avec participation légale, oppositions et contrôle judiciaire."
+        "einordnung": "La condition préalable est la preuve qu’aucun besoin ferroviaire ni aucune réserve à long terme ne subsiste ; la désaffectation formelle du droit ferroviaire n’intervient qu’ensuite.",
+        "entscheidenderPunkt": "La compétence passe alors de la Confédération (OFT) à la commune et au canton dans le cadre de la procédure ordinaire d’aménagement et d’autorisation de construire."
       },
       "sourceIds": [
         "src_sbbg",
@@ -608,8 +608,8 @@
       "instrumentId": "inst2-housing",
       "haeufigeFrage": {
         "question": "Comment CFF Immobilier met-il en œuvre la part visée de logements abordables ?",
-        "einordnung": "Sur l’ensemble du parc résidentiel, les CFF visent près de la moitié de logements abordables, tant par leurs propres logements à loyer modéré que par des droits de superficie octroyés à des coopératives et autres maîtres d’ouvrage d’utilité publique.",
-        "entscheidenderPunkt": "Comme la situation, la demande et les règles communales d’aménagement diffèrent d’une localité à l’autre, la composition varie selon chaque site ; la référence est l’équilibre sur l’ensemble du portefeuille."
+        "einordnung": "La mise en œuvre repose sur deux piliers : les propres logements à loyer modéré du parc CFF et l’octroi de droits de superficie à des coopératives et autres maîtres d’ouvrage d’utilité publique.",
+        "entscheidenderPunkt": "Comme la situation, la demande et les règles communales varient d’un lieu à l’autre, la répartition diffère selon les sites ; la référence reste l’équilibre sur l’ensemble du portefeuille."
       },
       "sourceIds": [
         "src_rpg",
@@ -642,7 +642,7 @@
           "heading": "Quels modèles de logement et de loyer naissent sur les aires CFF",
           "text": "Selon le site et la convention avec la ville ou la commune, trois modèles s’appliquent seuls ou combinés (appuyés pour les droits de superficie par le contrat-cadre avec l’OFL et Coopératives d’habitation Suisse) :",
           "items": [
-            "Logements à loyer libre des CFF ou de partenaires : suivent la situation, l’équipement et le marché local et contribuent à la viabilité économique du site.",
+            "Autres logements CFF : ces logements sont également positionnés dans l’optique d’un niveau de loyer modéré ; au moins un tiers des logements comparables proposés dans les environs immédiats est plus cher.",
             "Logements à loyer modéré de CFF Immobilier : logements du propre parc CFF dont le loyer se situe dans la moitié inférieure des loyers comparables offerts localement.",
             "Logements d’utilité publique en droit de superficie : CFF Immobilier met le sol à disposition à long terme ; coopératives ou autres maîtres d’ouvrage d’utilité publique construisent et louent selon leurs statuts, souvent au loyer coûtant."
           ]
