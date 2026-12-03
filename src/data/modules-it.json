@@ -692,8 +692,8 @@
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Come viene scelto lo strumento di attuazione?",
-        "einordnung": "Sono determinanti fabbisogno ferroviario, importanza del sito, influenza, capitale, rischi, forma di ricavo ed effetto sul portafoglio.",
-        "entscheidenderPunkt": "Nessuno strumento vale per tutti i siti; la scelta è legata al sito e al progetto."
+        "einordnung": "Dal 2017 (confermato nel 2019) vale l’orientamento al mantenimento: tramite sviluppo proprio, partenariato o diritto di superficie secondo il CC, il suolo rimane di norma proprietà di FFS SA.",
+        "entscheidenderPunkt": "Le vendite si limitano a rare eccezioni di rettifica del portafoglio quando non sussistono né fabbisogno ferroviario né importanza strategica del sito."
       },
       "sourceIds": [
         "src_sbbg",
@@ -905,7 +905,7 @@
       "sections": [
         {
           "heading": "Distinzione tra oneri, investimenti e risultato",
-          "text": "Oneri d’esercizio, manutenzione, ammortamenti e costi di finanziamento vanno distinti dagli investimenti nella determinazione del risultato. Gli investimenti sono pianificati e finanziati separatamente e incidono diversamente su bilancio, flussi di cassa e risultato. Il risultato di divisione confluisce per intero nel risultato di FFS SA."
+          "text": "Oneri d’esercizio, manutenzione, ammortamenti e costi di finanziamento vanno distinti dagli investimenti nella determinazione del risultato. Gli investimenti sono pianificati e finanziati separatamente e incidono diversamente su bilancio, flussi di cassa e risultato."
         },
         {
           "heading": "Proprietà federale, fondi pubblici e attività autofinanziata",
@@ -1056,8 +1056,8 @@
           "nr": "4",
           "id": "fn-development",
           "title": "Sviluppo e riserva",
-          "sub": "Garantire la riserva; abitazioni e spazi commerciali senza nuovo suolo (LPT)",
-          "text": "Sulle superfici prive di fabbisogno ferroviario durevole, FFS Immobili crea abitazioni, spazi commerciali e aree verdi su suolo già edificato, tutelando i terreni agricoli secondo la LPT.",
+          "sub": "Sviluppo centripeto su aree già edificate (LPT)",
+          "text": "Dove non sussiste più fabbisogno ferroviario durevole, FFS Immobili crea abitazioni, spazi commerciali e aree verdi su suolo già edificato, tutelando gli spazi verdi esterni agli insediamenti.",
           "boundary": "Priorità: impianti attivi e riserve a lungo termine vengono garantiti per primi.",
           "deepDiveId": "M04",
           "deepDiveLabel": "Approfondimento: Mix d’uso, abitazione e pigioni",
@@ -1081,7 +1081,7 @@
       "overviewTitle": "Quali benefici crea questa interazione",
       "overviewText": "Interscambi brevi ed edifici d’esercizio affidabili mantengono stabile il traffico ferroviario. Piani terra animati riforniscono i viaggiatori, rafforzano la percezione di sicurezza, ad esempio nei sottopassaggi o nelle ore marginali, e danno un contributo economico alla ferrovia, mentre le superfici liberate creano spazio verso l’interno.",
       "faqRefs": [
-        "F06"
+        "F05"
       ]
     },
     "step3": {
@@ -1090,7 +1090,7 @@
       "overline": "5 · OGGI PIANIFICATORIO · DECISIONI SULLE AREE LIBERATE",
       "title": "Sulle superfici liberate: prima il fabbisogno ferroviario, poi la pianificazione pubblica",
       "paragraphs": [
-        "Dove l’esercizio si ritira da una parte di area, le FFS garantiscono anzitutto fabbisogno futuro e riserve. Solo le superfici eccedenti vengono sviluppate insieme ad autorità e popolazione:"
+        "Quando una parte di area non serve più all’esercizio ferroviario, ogni sviluppo di area segue cinque passi vincolanti in collaborazione con autorità e popolazione:"
       ],
       "decisionPathTitle": "Come si svolge un progetto d’area",
       "decisionPath": [
@@ -1150,7 +1150,7 @@
       "overline": "6 · OGGI FINANZIARIO · ECONOMICITÀ & MECCANISMI",
       "title": "Tutti i ricavi immobiliari rimangono nel sistema ferroviario",
       "paragraphs": [
-        "All’interno di FFS SA, FFS Immobili opera in autofinanziamento e senza fondi fiscali: i ricavi correnti coprono esercizio, manutenzione e finanziamento del portafoglio e la totalità dei risultati resta nel sistema ferroviario. Conto economico e meccanismi di pagamento sono chiaramente distinti:"
+        "All’interno di FFS SA, FFS Immobili opera in autofinanziamento e senza fondi fiscali. Conto economico, investimenti e contributi a infrastruttura o Cassa pensioni seguono meccanismi chiaramente distinti:"
       ],
       "levelsTitle": "Come si collegano finanze e contributi",
       "levels": [
@@ -1229,12 +1229,12 @@
       ],
       "highlights": [
         {
-          "title": "Prezzo pattuito, permuta o pieno valore venale",
-          "text": "Gli acquisti a trattativa privata avvenivano ai prezzi pattuiti e le permute contro terreni equivalenti. Laddove occorse un’espropriazione, la legge imponeva piena indennità al prezzo di mercato di allora, come attestano gli atti di Neugasse (2017)."
+          "title": "Modalità d’acquisto documentate",
+          "text": "Gli acquisti a trattativa privata avvenivano ai prezzi pattuiti e le permute contro terreni equivalenti; in caso di espropriazione vigeva l’obbligo legale d’indennizzo, come attestano gli atti di Neugasse (2017)."
         },
         {
-          "title": "Prezzo di mercato d’allora, valore urbano successivo",
-          "text": "All’epoca fu pagato il reale prezzo di mercato durante la costruzione nel XIX e XX secolo. Gli elevati valori odierni derivano da oltre un secolo di accessibilità ferroviaria, crescita urbana e pianificazione comunale."
+          "title": "Valore all’epoca di costruzione, valore urbano successivo",
+          "text": "Fu corrisposto il valore dell’epoca di costruzione nel XIX e XX secolo. Gli elevati valori fondiari odierni derivano da oltre un secolo di accessibilità ferroviaria, crescita urbana e pianificazione comunale."
         }
       ],
       "sourceRefs": [
@@ -1265,18 +1265,19 @@
         },
         {
           "title": "Superfici non più necessarie",
-          "text": "Solo dove non sussiste più fabbisogno ferroviario a lungo termine diventano possibili nuovi utilizzi su superfici finora operative."
+          "text": "Solo dove non sussiste più fabbisogno ferroviario a lungo termine diventano possibili altri utilizzi."
         }
       ],
       "faqRefs": [
-        "F06"
+        "F06",
+        "F07"
       ]
     },
     "entwicklung": {
       "overline": "3 · 1998–OGGI · MANDATO POLITICO",
       "title": "Parlamento e Consiglio federale definiscono mandato e obiettivi",
       "paragraphs": [
-        "Poiché molte ex superfici d’esercizio nel cuore di città in crescita erano divenute luoghi chiave sul piano urbanistico ed economico, a fine anni Novanta la politica ridefinì il quadro: con la riforma ferroviaria del 1998/1999 (LFFS) Parlamento e Consiglio federale trasformarono le FFS da gestione puramente amministrativa in SA di diritto speciale di proprietà federale, incaricata di riunire professionalmente gli immobili, metterli al servizio della ferrovia e mantenerli a lungo termine."
+        "Poiché molte ex superfici d’esercizio nel cuore di città in crescita erano divenute luoghi chiave sul piano urbanistico ed economico, a fine anni Novanta la politica ridefinì il quadro: Parlamento e Consiglio federale definirono un chiaro mandato legale per gestire professionalmente il portafoglio immobiliare al servizio della ferrovia e mantenerlo a lungo termine."
       ],
       "milestones": [
         {

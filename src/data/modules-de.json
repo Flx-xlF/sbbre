@@ -692,8 +692,8 @@
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Wie wird das passende Umsetzungsinstrument gewählt?",
-        "einordnung": "Massgebend sind Bahnbedarf, langfristige Standortbedeutung, Einflussmöglichkeiten, Kapitalbedarf, Risiken, Ertragsform und Portfoliowirkung.",
-        "entscheidenderPunkt": "Kein Instrument ist grundsätzlich für alle Standorte richtig; die Wahl erfolgt standort- und projektspezifisch."
+        "einordnung": "Seit 2017 (2019 bestätigt) gilt die Halteorientierung als Leitlinie: Über Eigenentwicklung, Partnerschaft oder Baurecht nach ZGB bleibt der Boden grundsätzlich im Eigentum der SBB AG.",
+        "entscheidenderPunkt": "Verkäufe beschränken sich auf seltene Ausnahmen zur Portfoliobereinigung, wenn weder Bahnbedarf noch strategische Standortbedeutung bestehen."
       },
       "sourceIds": [
         "src_sbbg",
@@ -905,7 +905,7 @@
       "sections": [
         {
           "heading": "Abgrenzung von Aufwendungen, Investitionen und Ergebnis",
-          "text": "Laufende Kosten für Betrieb, Unterhalt, Abschreibungen und Finanzierung sind bei der Ergebnisermittlung von Investitionen zu trennen. Investitionen werden separat geplant und finanziert und wirken anders auf Bilanz, Cashflow und Ergebnis als laufender Aufwand. Das Divisionsergebnis fliesst als Ganzes in das Konzernergebnis der SBB AG ein."
+          "text": "Laufende Kosten für Betrieb, Unterhalt, Abschreibungen und Finanzierung sind bei der Ergebnisermittlung von Investitionen zu trennen. Investitionen werden separat geplant und finanziert und wirken anders auf Bilanz, Cashflow und Ergebnis als laufender Aufwand."
         },
         {
           "heading": "Bundeseigentum, öffentliche Mittel und eigenwirtschaftliche Tätigkeit",
@@ -1056,8 +1056,8 @@
           "nr": "4",
           "id": "fn-development",
           "title": "Entwicklung und Reserve",
-          "sub": "Bahnreserve sichern; Wohn- und Geschäftsraum ohne neues Land (RPG)",
-          "text": "Auf Flächen ohne langfristigen Bahnbedarf schafft SBB Immobilien Wohn- und Geschäftsraum sowie begrünte Freiräume auf bereits bebautem Land. Das schützt Grünflächen im Sinne der Innenentwicklung.",
+          "sub": "Innenentwicklung auf bereits bebauten Arealen (RPG)",
+          "text": "Wo langfristig kein Bahnbedarf mehr besteht, schafft SBB Immobilien Wohn- und Geschäftsraum sowie begrünte Freiräume auf bereits bebautem Land und schont so Grünflächen ausserhalb der Siedlung.",
           "boundary": "Vorrangprinzip: Aktive Bahnanlagen und Reserven werden zuerst gesichert.",
           "deepDiveId": "M04",
           "deepDiveLabel": "Vertiefung: Nutzungsmix, Wohnen und Mietzinse",
@@ -1081,7 +1081,7 @@
       "overviewTitle": "Welchen Nutzen dieses Zusammenspiel schafft",
       "overviewText": "Kurze Umsteigewege und verlässliche Betriebsbauten halten den Zugverkehr stabil. Belebte Erdgeschosse versorgen Reisende, stärken etwa in Unterführungen oder zu Randzeiten das Sicherheitsempfinden und leisten einen wirtschaftlichen Beitrag ans Bahnsystem, während frei werdende Bahnflächen Raum nach innen schaffen.",
       "faqRefs": [
-        "F06"
+        "F05"
       ]
     },
     "step3": {
@@ -1090,7 +1090,7 @@
       "overline": "5 · HEUTE PLANERISCH · ENTSCHEIDE AUF FREI WERDENDEN AREALEN",
       "title": "Auf frei werdenden Flächen gilt: zuerst Bahnbedarf, dann öffentliche Planung",
       "paragraphs": [
-        "Zieht sich der Bahnbetrieb von einer Teilfläche zurück, klärt die SBB zuerst den künftigen Bahnbedarf und sichert Reserven. Erst darüber hinausgehende Flächen entwickelt sie gemeinsam mit Behörden und Bevölkerung:"
+        "Wird eine Teilfläche nicht mehr für den Bahnbetrieb genutzt, durchläuft jede Arealentwicklung fünf verbindliche Schritte im Zusammenspiel mit Behörden und Bevölkerung:"
       ],
       "decisionPathTitle": "Wie ein Arealprojekt abläuft",
       "decisionPath": [
@@ -1150,7 +1150,7 @@
       "overline": "6 · HEUTE FINANZIELL · WIRTSCHAFTLICHKEIT & MECHANISMEN",
       "title": "Alle Immobilienerträge bleiben im Bahnsystem",
       "paragraphs": [
-        "Innerhalb der SBB AG arbeitet SBB Immobilien eigenwirtschaftlich und ohne Steuergelder: Laufende Erträge decken Betrieb, Unterhalt und Finanzierung des Portfolios, und sämtliche Überschüsse verbleiben zu 100 Prozent im Bahnsystem. Ergebnisrechnung und weitere Zahlungsmechanismen sind dabei klar getrennt:"
+        "SBB Immobilien arbeitet innerhalb der SBB AG eigenwirtschaftlich und ohne Steuergelder. Ergebnisrechnung, Investitionen und Beiträge an Infrastruktur oder Pensionskasse folgen dabei klar getrennten Mechanismen:"
       ],
       "levelsTitle": "Wie Finanzen und Beiträge zusammenspielen",
       "levels": [
@@ -1229,12 +1229,12 @@
       ],
       "highlights": [
         {
-          "title": "Kaufpreis, Abtausch oder voller Verkehrswert",
-          "text": "Freihändige Käufe erfolgten zu vereinbarten Preisen, Landabtausch gegen gleichwertigen Ersatz. Bei Enteignungen schrieb das Gesetz die volle Entschädigung zum damaligen Marktpreis vor, wie Aktenstudien etwa zum Areal Neugasse (2017) belegen."
+          "title": "Historisch belegte Erwerbsformen",
+          "text": "Freihändige Käufe erfolgten zu vereinbarten Preisen, Landabtausch gegen gleichwertigen Ersatz; bei Enteignungen galt die gesetzliche Entschädigungspflicht, wie Aktenstudien etwa zum Areal Neugasse (2017) belegen."
         },
         {
-          "title": "Damaliger Marktpreis, späterer Lagewert",
-          "text": "Bezahlt wurde der reale Marktpreis zur jeweiligen Bauzeit im 19. und 20. Jahrhundert. Hohe heutige Bodenwerte entstanden durch über hundert Jahre Bahnerschliessung, Stadtwachstum und kommunale Planung."
+          "title": "Bauzeitlicher Wert, späterer Lagewert",
+          "text": "Gezahlt wurde der Wert zur jeweiligen Bauzeit im 19. und 20. Jahrhundert. Hohe heutige Bodenwerte entstanden erst durch über hundert Jahre Bahnerschliessung, Stadtwachstum und kommunale Planung."
         }
       ],
       "sourceRefs": [
@@ -1265,18 +1265,19 @@
         },
         {
           "title": "Nicht mehr benötigte Flächen",
-          "text": "Nur wo langfristig kein Bahnbedarf mehr besteht, werden auf bisher betrieblich genutzten Flächen andere Nutzungen möglich."
+          "text": "Nur wo langfristig kein Bahnbedarf mehr besteht, werden andere Nutzungen möglich."
         }
       ],
       "faqRefs": [
-        "F06"
+        "F06",
+        "F07"
       ]
     },
     "entwicklung": {
       "overline": "3 · 1998–HEUTE · POLITISCHER AUFTRAG",
       "title": "Parlament und Bundesrat geben Auftrag, Ziele und Grenzen vor",
       "paragraphs": [
-        "Weil ehemalige Betriebsflächen inmitten wachsender Städte zu städtebaulich und wirtschaftlich bedeutenden Schlüsselorten geworden waren, stellte die Politik die Weichen Ende der 1990er-Jahre neu: Mit der Bahnreform von 1998/1999 (SBBG) überführten Parlament und Bundesrat die SBB aus der reinen Verwaltungslogik in eine spezialgesetzliche Aktiengesellschaft im Eigentum des Bundes. Die SBB erhielt den Auftrag, ihre Immobilien professionell zu bündeln, für das Bahnsystem nutzbar zu machen und langfristig im Bestand zu halten."
+        "Weil ehemalige Betriebsflächen inmitten wachsender Städte zu städtebaulich und wirtschaftlich bedeutenden Schlüsselorten geworden waren, stellte die Politik die Weichen Ende der 1990er-Jahre neu: Parlament und Bundesrat schufen einen klaren gesetzlichen Auftrag, um das Immobilienportfolio professionell für das Bahnsystem zu entwickeln und langfristig im Bestand zu halten."
       ],
       "milestones": [
         {

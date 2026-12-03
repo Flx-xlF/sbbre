@@ -692,8 +692,8 @@
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Comment l’instrument de mise en œuvre est-il choisi ?",
-        "einordnung": "Sont déterminants les besoins du rail, l’importance du site, l’influence, le capital, les risques, les revenus et l’effet sur le portefeuille.",
-        "entscheidenderPunkt": "Aucun instrument n’est valable pour tous les sites ; le choix dépend du site et du projet."
+        "einordnung": "Depuis 2017 (confirmé en 2019), la détention à long terme sert de ligne directrice : par développement propre, partenariat ou droit de superficie selon le CC, le sol reste en principe propriété de CFF SA.",
+        "entscheidenderPunkt": "Les ventes se limitent à de rares exceptions d’apurement du portefeuille lorsqu’il n’existe ni besoin ferroviaire ni importance stratégique du site."
       },
       "sourceIds": [
         "src_sbbg",
@@ -905,7 +905,7 @@
       "sections": [
         {
           "heading": "Distinction entre charges, investissements et résultat",
-          "text": "Les charges d’exploitation, l’entretien, les amortissements et les coûts de financement doivent être distingués des investissements lors de la détermination du résultat. Les investissements sont planifiés et financés séparément et agissent différemment sur le bilan, les flux de trésorerie et le résultat. Le résultat de division intègre dans son ensemble le résultat du groupe CFF SA."
+          "text": "Les charges d’exploitation, l’entretien, les amortissements et les coûts de financement doivent être distingués des investissements lors de la détermination du résultat. Les investissements sont planifiés et financés séparément et agissent différemment sur le bilan, les flux de trésorerie et le résultat."
         },
         {
           "heading": "Propriété fédérale, fonds publics et activité autofinancée",
@@ -1056,8 +1056,8 @@
           "nr": "4",
           "id": "fn-development",
           "title": "Développement et réserve",
-          "sub": "Préserver la réserve ; logements et activités sans nouveau terrain (LAT)",
-          "text": "Sur les surfaces sans besoin ferroviaire durable, CFF Immobilier crée logements, activités et espaces verts sur des terrains déjà bâtis, préservant ainsi les sols agricoles selon la LAT.",
+          "sub": "Développement vers l’intérieur sur terrains déjà bâtis (LAT)",
+          "text": "Là où aucun besoin ferroviaire durable ne subsiste, CFF Immobilier crée logements, activités et espaces verts sur des terrains déjà bâtis, préservant ainsi les surfaces naturelles hors zone à bâtir.",
           "boundary": "Priorité : installations actives et réserves à long terme sont assurées en premier.",
           "deepDiveId": "M04",
           "deepDiveLabel": "Approfondissement : Mixité, logement et loyers",
@@ -1081,7 +1081,7 @@
       "overviewTitle": "Ce que produit cette coordination",
       "overviewText": "Des correspondances courtes et des bâtiments d’exploitation fiables stabilisent le trafic ferroviaire. Des rez-de-chaussée animés approvisionnent les voyageurs, renforcent le sentiment de sécurité, notamment dans les passages inférieurs ou aux heures creuses, et contribuent financièrement au rail, tandis que les surfaces libérées densifient vers l’intérieur.",
       "faqRefs": [
-        "F06"
+        "F05"
       ]
     },
     "step3": {
@@ -1090,7 +1090,7 @@
       "overline": "5 · AUJOURD’HUI PLANIFICATEUR · DÉCISIONS SUR LES AIRES LIBÉRÉES",
       "title": "Sur les surfaces libérées : priorité au rail, puis planification publique",
       "paragraphs": [
-        "Lorsque l’exploitation se retire d’une surface partielle, les CFF garantissent d’abord les besoins futurs et les réserves du rail. Seules les surfaces excédentaires font l’objet de nouveaux projets avec autorités et population :"
+        "Lorsqu’une surface partielle n’est plus utilisée pour l’exploitation ferroviaire, chaque développement d’aire suit cinq étapes contraignantes en interaction avec les autorités et la population :"
       ],
       "decisionPathTitle": "Comment se déroule un projet d’aire",
       "decisionPath": [
@@ -1150,7 +1150,7 @@
       "overline": "6 · AUJOURD’HUI FINANCIER · RENTABILITÉ & MÉCANISMES",
       "title": "Tous les produits immobiliers restent dans le système ferroviaire",
       "paragraphs": [
-        "Au sein de CFF SA, CFF Immobilier agit de manière autofinancée et sans subventions fiscales : ses produits courants couvrent l’exploitation, l’entretien et le financement du portefeuille, et l’intégralité des résultats demeure dans le système ferroviaire. Compte de résultat et mécanismes de paiement sont clairement distincts :"
+        "Au sein de CFF SA, CFF Immobilier agit de manière autofinancée et sans subventions fiscales. Compte de résultat, investissements et contributions à l’infrastructure ou à la caisse de pensions suivent des mécanismes clairement distincts :"
       ],
       "levelsTitle": "Comment s’articulent finances et contributions",
       "levels": [
@@ -1229,12 +1229,12 @@
       ],
       "highlights": [
         {
-          "title": "Prix convenu, échange ou pleine valeur vénale",
-          "text": "Les achats de gré à gré se faisaient aux prix convenus et les échanges contre des terrains équivalents. Lorsqu’une expropriation s’avérait ponctuellement nécessaire, la loi imposait une pleine indemnité au prix du marché d’époque, comme le documentent les archives de Neugasse (2017)."
+          "title": "Modes d’acquisition documentés",
+          "text": "Les achats de gré à gré se faisaient aux prix convenus et les échanges contre des terrains équivalents ; en cas d’expropriation, l’indemnisation légale s’appliquait, comme le documentent les archives de Neugasse (2017)."
         },
         {
-          "title": "Prix du marché d’époque, valeur urbaine ultérieure",
-          "text": "Le prix payé correspondait à la valeur réelle lors de la construction aux XIXe et XXe siècles. La valeur élevée actuelle découle de plus d’un siècle de desserte ferroviaire, de croissance urbaine et d’urbanisme communal."
+          "title": "Valeur à la construction, valeur urbaine ultérieure",
+          "text": "La valeur payée correspondait à l’époque de construction aux XIXe et XXe siècles. Les valeurs foncières élevées d’aujourd’hui découlent de plus d’un siècle de desserte ferroviaire, de croissance urbaine et d’urbanisme communal."
         }
       ],
       "sourceRefs": [
@@ -1265,18 +1265,19 @@
         },
         {
           "title": "Surfaces plus nécessaires au rail",
-          "text": "Ce n’est qu’en l’absence de besoin ferroviaire à long terme que d’autres usages deviennent possibles sur d’anciennes surfaces d’exploitation."
+          "text": "Ce n’est qu’en l’absence de besoin ferroviaire à long terme que d’autres usages deviennent possibles."
         }
       ],
       "faqRefs": [
-        "F06"
+        "F06",
+        "F07"
       ]
     },
     "entwicklung": {
       "overline": "3 · 1998–AUJOURD’HUI · MANDAT POLITIQUE",
       "title": "Parlement et Conseil fédéral fixent le mandat et les objectifs",
       "paragraphs": [
-        "Alors que d’anciennes surfaces d’exploitation au cœur de villes en croissance étaient devenues des sites clés sur les plans urbain et économique, le monde politique a posé un nouveau cadre à la fin des années 1990 : avec la réforme des chemins de fer de 1998/1999 (LCFF), le Parlement et le Conseil fédéral ont fait passer les CFF d’une logique purement administrative à une SA de droit spécial détenue par la Confédération, chargée de regrouper son immobilier, d’en faire bénéficier le rail et de le conserver à long terme."
+        "Alors que d’anciennes surfaces d’exploitation au cœur de villes en croissance étaient devenues des sites clés sur les plans urbain et économique, le monde politique a posé un nouveau cadre à la fin des années 1990 : le Parlement et le Conseil fédéral ont défini un mandat légal clair pour gérer professionnellement le portefeuille immobilier au service du rail et le conserver à long terme."
       ],
       "milestones": [
         {
