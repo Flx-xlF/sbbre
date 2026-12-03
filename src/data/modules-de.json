@@ -115,9 +115,9 @@
       "kurzantwort": "Die heutige Rolle von SBB Immobilien entstand schrittweise. Mit dem neuen Unternehmensrahmen der SBB AG wurden die Immobilienkompetenzen ab 2001 gebündelt und 2003 organisatorisch aus Infrastruktur herausgelöst. Seit 2009 ist SBB Immobilien eine Konzerndivision. Spätere Strategieprogramme stärkten Eigeninvestitionen, die langfristige Portfolioentwicklung und nachhaltige Erträge über das Immobilienportfolio hinweg.",
       "soFunktioniertEs": {
         "paragraphs": [
-          "Mit dem Bundesgesetz über die Schweizerischen Bundesbahnen (SBBG) von 1998/1999 und dem Start der SBB AG erhielt das Unternehmen einen betriebswirtschaftlichen Rahmen. Nach der Herauslösung der Immobilienaktivitäten aus Infrastruktur (2003) folgte bis 2006 die Bereinigung der Anlagenrechnung.",
-          "2006 wurde das PK-Sanierungskonzept beschlossen; ab 2007 folgten die Beteiligung an der PK-Sanierung sowie die jährliche Ausgleichszahlung an SBB Infrastruktur. 2009 erhielt SBB Immobilien den Status einer Konzerndivision.",
-          "Mit den Strategie- und Investitionsprogrammen «WIWA I» (2011) und «WIWA II» (2017) gewannen Eigeninvestitionen und die Diversifikation der Erträge zusätzlich an Gewicht. 2019 wurde die klare Halteorientierung bestätigt, bei weiterhin möglichen Verkäufen zur Portfoliobereinigung."
+          "Mit dem Bundesgesetz über die Schweizerischen Bundesbahnen (SBBG) von 1998/1999 und dem Start der SBB AG erhielt das Unternehmen einen betriebswirtschaftlichen Rahmen. Nach der Herauslösung der Immobilienaktivitäten aus Infrastruktur (2003) wurde bis 2006 die Anlagenrechnung bereinigt, um Bahninfrastruktur und Immobilienbestand klar voneinander abzugrenzen.",
+          "2006 wurde das Sanierungskonzept für die Pensionskasse SBB beschlossen; ab 2007 folgten die entsprechenden Sanierungsbeiträge sowie die jährliche Ausgleichszahlung an SBB Infrastruktur. 2009 erhielt SBB Immobilien den Status einer Konzerndivision.",
+          "Mit den Strategie- und Investitionsprogrammen von 2011 und 2017 («WIWA I» und «WIWA II») gewannen Eigeninvestitionen und die Diversifikation der Erträge zusätzlich an Gewicht. 2019 wurde die klare Halteorientierung bestätigt, bei weiterhin möglichen Verkäufen zur Portfoliobereinigung."
         ]
       },
       "instrumentId": "timeline-history",
@@ -440,11 +440,11 @@
         },
         {
           "heading": "Mietflächen werden standortbezogen bewirtschaftet",
-          "text": "Wie hoch die Miete für eine Laden- oder Gastronomiefläche ausfällt, hängt von den konkreten Gegebenheiten vor Ort ab: Ein stark frequentierter Grossbahnhof bietet ein anderes Kundenpotenzial als eine kleinere Regionalstation. Entscheidend sind Lage im Bahnhof, Passantenfrequenz, Flächengrösse, Nutzungsart sowie allfällige bauliche Anforderungen oder lange Öffnungszeiten. SBB Immobilien schliesst markt- und standortbezogene Verträge ab und achtet auf einen ausgewogenen Mix für den Alltag am Bahnhof."
+          "text": "Wie hoch die Miete für eine Laden- oder Gastronomiefläche ausfällt, hängt von den konkreten Gegebenheiten vor Ort ab: Ein stark frequentierter Grossbahnhof bietet ein anderes Kundenpotenzial als eine kleinere Regionalstation. Entscheidend sind Lage im Bahnhof, Passantenfrequenz, Flächengrösse, Nutzungsart sowie allfällige bauliche Anforderungen. SBB Immobilien schliesst markt- und standortbezogene Verträge ab und achtet auf ein vielfältiges Angebot für unterschiedliche Bedürfnisse und jedes Budget, an grossen Knotenpunkten ebenso wie an Regionalbahnhöfen."
         },
         {
           "heading": "Wie Mietflächen im Bahnhof vergeben werden",
-          "text": "Bei auslaufenden Mietverträgen oder neuen Flächen schreibt SBB Immobilien Gewerbeflächen in der Regel aus. Die konkreten Bewertungskriterien werden den teilnehmenden Interessenten im Verfahren offengelegt; auf dieser Grundlage reichen interessierte Mietparteien Angebote ein, von deren wirtschaftlicher Tragfähigkeit sie überzeugt sind."
+          "text": "Bei auslaufenden Mietverträgen oder neuen Flächen schreibt SBB Immobilien Gewerbeflächen in der Regel öffentlich aus. Die konkreten Bewertungskriterien werden den Ausschreibungsteilnehmenden offengelegt; auf dieser Grundlage reichen interessierte Mietparteien Angebote ein, von deren wirtschaftlicher Tragfähigkeit sie überzeugt sind."
         }
       ],
       "sourceAttributions": [
@@ -729,7 +729,7 @@
         },
         {
           "heading": "Standort- und projektbezogene Wahl",
-          "text": "Seit 2017 verfolgt SBB Immobilien eine klare Halteorientierung (2019 bestätigt). Veräusserungen beschränken sich auf seltene Einzelfälle zur gezielten Portfoliobereinigung."
+          "text": "Welches Instrument im Einzelfall passt, richtet sich nach Ort und Aufgabe: An zentralen Bahnknoten mit engen betrieblichen Schnittstellen entwickelt und hält die SBB in der Regel selbst, um Zugang und Betrieb langfristig direkt zu steuern. Partnerschaften bieten sich an, wenn ergänzendes Know-how oder geteilte Investitionen gefragt sind, während Baurechte nach ZGB insbesondere für gemeinnützige Wohnbauträger oder Dritte genutzt werden, ohne das Bodeneigentum aufzugeben."
         },
         {
           "heading": "Prüfkaskade bei veränderter Nutzung und Abwägung der Kriterien",
@@ -822,11 +822,11 @@
       "icon": "finance-lanes-small",
       "h1": "Wie funktionieren Finanzierung, Ergebnis und Zahlungsmechanismen bei SBB Immobilien?",
       "shortTitle": "Finanzierung, Ergebnis und Zahlungsmechanismen",
-      "kurzantwort": "SBB Immobilien wird innerhalb der SBB finanziert. Zu den Erträgen gehören insbesondere Mieterträge Dritter, konzerninterne Erträge, Baurechtszinsen und weitere Immobilienerträge; je nach Periode können auch Veräusserungsergebnisse hinzukommen. Betriebliche Aufwendungen, Abschreibungen und Finanzierungskosten bestimmen gemeinsam mit den Erträgen das Divisionsergebnis, das Bestandteil des Konzernergebnisses der SBB ist. Investitionen in das Portfolio, die Ausgleichszahlung an SBB Infrastruktur und PK‑bezogene Beiträge sind davon getrennt einzuordnen.",
+      "kurzantwort": "SBB Immobilien wird innerhalb der SBB finanziert. Zu den Erträgen gehören insbesondere Mieterträge Dritter, konzerninterne Erträge, Baurechtszinsen und weitere Immobilienerträge; je nach Periode können auch Veräusserungsergebnisse hinzukommen. Betriebliche Aufwendungen, Abschreibungen und Finanzierungskosten bestimmen gemeinsam mit den Erträgen das Divisionsergebnis, das Bestandteil des Konzernergebnisses der SBB ist. Investitionen in das Portfolio, die Ausgleichszahlung an SBB Infrastruktur und Beiträge im Zusammenhang mit der Pensionskasse sind davon getrennt einzuordnen.",
       "instrumentId": "inst3-finance",
       "haeufigeFrage": {
         "question": "Wie hängen Mieterträge, Divisionsergebnis und weitere Beiträge zusammen?",
-        "einordnung": "Einzelne Laden- oder Wohnungsmieten werden keinem bestimmten Ausgabenzweck direkt zugeordnet: Sämtliche Erträge und laufenden Aufwendungen bilden zunächst gemeinsam das Divisionsergebnis im Konzernergebnis der SBB AG, während die Ausgleichszahlung an SBB Infrastruktur und PK-bezogene Beiträge eigenen Regeln, Berechnungsgrundlagen und Zeiträumen folgen."
+        "einordnung": "Einzelne Laden- oder Wohnungsmieten werden keinem bestimmten Ausgabenzweck direkt zugeordnet: Sämtliche Erträge und laufenden Aufwendungen bilden zunächst gemeinsam das Divisionsergebnis im Konzernergebnis der SBB AG, während die Ausgleichszahlung an SBB Infrastruktur und Beiträge an die Pensionskasse eigenen Regeln, Berechnungsgrundlagen und Zeiträumen folgen."
       },
       "sourceIds": [
         "src_sbb_gb",
@@ -909,7 +909,7 @@
         },
         {
           "heading": "Bundeseigentum, öffentliche Mittel und eigenwirtschaftliche Tätigkeit",
-          "text": "Obwohl die Aktien der SBB AG vollständig dem Bund gehören, wird SBB Immobilien nicht über Steuergelder finanziert, sondern arbeitet eigenwirtschaftlich über eigene Erträge, die Konzernfinanzierung oder mit Partnern. Zweckgebundene öffentliche Mittel wie Bestellerabgeltungen und Einlagen in den Bahninfrastrukturfonds (BIF) fliessen ausschliesslich in definierte Verkehrs- und Infrastrukturaufgaben. Umgekehrt verbleiben die von SBB Immobilien erwirtschafteten Erträge zu 100 Prozent im Bahnsystem, fliessen in das Divisionsergebnis ein und stärken das Gesamtunternehmen."
+          "text": "Obwohl die Aktien der SBB AG vollständig dem Bund gehören, wird SBB Immobilien nicht über Steuergelder finanziert, sondern arbeitet eigenwirtschaftlich über eigene Erträge, die Konzernfinanzierung oder mit Partnern. Zweckgebundene öffentliche Mittel wie Bestellerabgeltungen und Einlagen in den Bahninfrastrukturfonds (BIF) fliessen ausschliesslich in definierte Verkehrs- und Infrastrukturaufgaben. Umgekehrt gibt es keine Gewinnausschüttung an Dritte: Nach Deckung von Betrieb, Unterhalt und Finanzierung bleiben sämtliche Überschüsse und Systembeiträge von SBB Immobilien im Bahnsystem und stärken das Gesamtunternehmen."
         }
       ],
       "sourceAttributions": [

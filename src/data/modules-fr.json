@@ -115,9 +115,9 @@
       "kurzantwort": "Le rôle actuel de CFF Immobilier s’est construit par étapes. Avec le nouveau cadre d’entreprise de CFF SA, les compétences immobilières ont été regroupées dès 2001 et détachées d’Infrastructure en 2003. Depuis 2009, CFF Immobilier est une division du groupe. Des programmes stratégiques ultérieurs ont renforcé les investissements propres, le développement à long terme et les revenus durables à l’échelle du portefeuille.",
       "soFunktioniertEs": {
         "paragraphs": [
-          "Avec la loi sur les CFF (1998/1999) et la création de CFF SA, l’entreprise a reçu un cadre de gestion économique. Après le détachement organisationnel d’Infrastructure (2003), la comptabilité des immobilisations a été apurée jusqu’en 2006.",
-          "En 2006, le concept d’assainissement de la caisse de pensions a été adopté ; dès 2007 ont suivi la participation à l’assainissement CP et le paiement compensatoire annuel à CFF Infrastructure. En 2009, CFF Immobilier a obtenu le statut de division du groupe.",
-          "Avec les programmes « WIWA I » (2011) et « WIWA II » (2017), les investissements propres et la diversification des revenus ont gagné en poids. En 2019, l’orientation vers la détention à long terme a été confirmée, tout en maintenant la possibilité de ventes d’apurement."
+          "Avec la loi sur les CFF (1998/1999) et la création de CFF SA, l’entreprise a reçu un cadre de gestion économique. Après le détachement organisationnel d’Infrastructure (2003), la comptabilité des immobilisations a été apurée jusqu’en 2006 afin de séparer clairement infrastructure ferroviaire et parc immobilier.",
+          "En 2006, le concept d’assainissement de la caisse de pensions CFF a été adopté ; dès 2007 ont suivi les contributions d’assainissement correspondantes et le paiement compensatoire annuel à CFF Infrastructure. En 2009, CFF Immobilier a obtenu le statut de division du groupe.",
+          "Avec les programmes stratégiques et d’investissement de 2011 et 2017 (« WIWA I » et « WIWA II »), les investissements propres et la diversification des revenus ont gagné en poids. En 2019, l’orientation vers la détention à long terme a été confirmée, tout en maintenant la possibilité de ventes d’apurement."
         ]
       },
       "instrumentId": "timeline-history",
@@ -440,11 +440,11 @@
         },
         {
           "heading": "Les surfaces commerciales sont gérées selon le site",
-          "text": "Le niveau de loyer d’une surface commerciale ou de restauration dépend des réalités locales : une grande gare très fréquentée offre un autre potentiel de clientèle qu’une halte régionale. Emplacement en gare, flux de passants, surface, type d’usage, exigences constructives et horaires étendus sont déterminants. CFF Immobilier conclut des contrats adaptés au marché et au site."
+          "text": "Le niveau de loyer d’une surface commerciale ou de restauration dépend des réalités locales : une grande gare très fréquentée offre un autre potentiel de clientèle qu’une halte régionale. Emplacement en gare, flux de passants, surface, type d’usage et exigences constructives sont déterminants. CFF Immobilier conclut des contrats adaptés au marché et au site et veille à une offre variée pour tous les besoins et tous les budgets, dans les grands nœuds comme dans les gares régionales."
         },
         {
           "heading": "Comment les surfaces commerciales en gare sont attribuées",
-          "text": "À l’échéance des baux ou pour de nouvelles surfaces, CFF Immobilier recourt en règle générale à des appels d’offres. Les critères concrets d’évaluation sont communiqués aux intéressés participant à la procédure ; sur cette base, les candidats soumettent des offres qu’ils jugent économiquement viables."
+          "text": "À l’échéance des baux ou pour de nouvelles surfaces, CFF Immobilier recourt en règle générale à des appels d’offres publics. Les critères concrets d’évaluation sont communiqués aux participantes et participants à l’appel d’offres ; sur cette base, les candidats soumettent des offres qu’ils jugent économiquement viables."
         }
       ],
       "sourceAttributions": [
@@ -729,7 +729,7 @@
         },
         {
           "heading": "Choix lié au site et au projet",
-          "text": "Depuis 2017 prévaut une orientation claire vers la détention à long terme (confirmée en 2019). Les aliénations restent limitées à de rares cas d’apurement ciblé du portefeuille."
+          "text": "L’instrument retenu dépend du lieu et de la tâche : aux grands nœuds ferroviaires présentant d’étroites interfaces d’exploitation, les CFF développent et conservent en règle générale eux-mêmes afin de piloter durablement accès et exploitation. Les partenariats conviennent lorsque des compétences complémentaires ou un co-investissement sont recherchés, tandis que le droit de superficie selon le CC permet notamment à des coopératives ou à des tiers de construire sans céder la propriété du sol."
         },
         {
           "heading": "Séquence d’examen lors d’un changement d’usage et pesée des critères",
@@ -822,11 +822,11 @@
       "icon": "finance-lanes-small",
       "h1": "Comment fonctionnent le financement, le résultat et les mécanismes de paiement chez CFF Immobilier ?",
       "shortTitle": "Financement, résultat et mécanismes de paiement",
-      "kurzantwort": "CFF Immobilier est financé au sein du groupe CFF. Les produits comprennent notamment les loyers de tiers, les produits internes, les rentes de superficie et d’autres produits immobiliers ; selon la période, des résultats de cession peuvent s’y ajouter. Les charges d’exploitation, amortissements et coûts de financement déterminent avec les produits le résultat de division, qui fait partie du résultat du groupe CFF. Investissements, paiement compensatoire à CFF Infrastructure et contributions liées à la CP sont à classer séparément.",
+      "kurzantwort": "CFF Immobilier est financé au sein des CFF. Les produits comprennent notamment les loyers de tiers, les produits internes au groupe, les rentes de superficie et d’autres produits immobiliers ; selon les périodes, des résultats de cession peuvent s’y ajouter. Charges d’exploitation, amortissements et coûts de financement déterminent avec les produits le résultat de division, intégré au résultat du groupe. Investissements dans le portefeuille, paiement compensatoire à CFF Infrastructure et contributions liées à la caisse de pensions doivent en être distingués.",
       "instrumentId": "inst3-finance",
       "haeufigeFrage": {
         "question": "Comment loyers, résultat de division et autres contributions sont-ils liés ?",
-        "einordnung": "Aucun loyer isolé n’est affecté directement à une dépense précise : produits et charges courantes forment d’abord ensemble le résultat de division au sein du résultat du groupe CFF SA, tandis que le paiement compensatoire à CFF Infrastructure et les contributions liées à la CP suivent leurs propres règles, bases de calcul et périodes."
+        "einordnung": "Aucun loyer de commerce ou de logement n’est affecté directement à une dépense précise : tous les produits et charges courants forment d’abord ensemble le résultat de division dans le résultat du groupe CFF SA, tandis que le paiement compensatoire à CFF Infrastructure et les contributions à la caisse de pensions suivent des règles, bases de calcul et périodes propres."
       },
       "sourceIds": [
         "src_sbb_gb",
@@ -909,7 +909,7 @@
         },
         {
           "heading": "Propriété fédérale, fonds publics et activité autofinancée",
-          "text": "Bien que la Confédération détienne l’intégralité des actions de CFF SA, CFF Immobilier n’est pas financé par l’impôt : la division agit de manière autofinancée via ses propres produits, le financement du groupe ou des partenaires. Les fonds publics affectés, tels que les indemnités de commande et le fonds d’infrastructure ferroviaire (FIF), financent exclusivement des tâches définies de transport et d’infrastructure. À l’inverse, les produits générés par CFF Immobilier restent à 100 pour cent dans le système ferroviaire, alimentent le résultat de division et renforcent l’entreprise."
+          "text": "Bien que la Confédération détienne l’intégralité des actions de CFF SA, CFF Immobilier n’est pas financé par l’impôt, mais agit de manière autofinancée via ses produits, le financement du groupe ou avec des partenaires. Les fonds publics affectés, tels que les indemnités ou les apports au fonds d’infrastructure ferroviaire (FIF), financent exclusivement des tâches définies de transport et d’infrastructure. Inversement, aucun bénéfice n’est versé à des tiers : après couverture de l’exploitation, de l’entretien et du financement, tous les excédents et apports au système restent dans le rail et renforcent l’ensemble de l’entreprise."
         }
       ],
       "sourceAttributions": [

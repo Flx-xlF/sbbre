@@ -202,7 +202,7 @@ function renderInstrument1Station(lang, iconFn, openDeepDive) {
             ${layers.map((l, i) => `
               <article class="instrument-card" style="border-top:3px solid ${i === 0 ? 'var(--sbb-blue)' : i === 1 ? 'var(--sbb-charcoal)' : 'var(--sbb-red)'};">
                 <strong>${l.label}</strong>
-                <p style="font-size:0.8125rem;margin:0.35rem 0 0;">${l.text}</p>
+                <p style="font-size:0.8125rem;margin:0.35rem 0 0;">${l.text.replace(/^[^:]+:\s*/, '')}</p>
               </article>
             `).join('')}
           </div>
@@ -217,7 +217,8 @@ function renderInstrument2Process(lang, iconFn, openDeepDive) {
     t(lang, '1. Bahnbedarf & betriebliche Funktion', '1. Besoin rail & fonction d’exploitation', '1. Fabbisogno rail & funzione operativa'),
     t(lang, '2. Anwendbares Recht & Behörden', '2. Droit applicable & autorités', '2. Diritto applicabile & autorità'),
     t(lang, '3. Nutzungs- & Planungsvarianten', '3. Variantes d’usage & planification', '3. Varianti d’uso & pianificazione'),
-    t(lang, '4. Mitwirkung, Bewilligung & Rechtsmittel', '4. Participation, permis & recours', '4. Partecipazione, permessi & ricorsi')
+    t(lang, '4. Mitwirkung, Bewilligung & Rechtsmittel', '4. Participation, permis & recours', '4. Partecipazione, permessi & ricorsi'),
+    t(lang, '5. Umsetzungsform (Halten, Partnerschaft, Baurecht)', '5. Instrument (détention, partenariat, superficie)', '5. Strumento (mantenimento, partenariato, superficie)')
   ];
 
   const archetypes = [
@@ -290,7 +291,7 @@ function renderInstrument2Process(lang, iconFn, openDeepDive) {
       `).join('')}
 
       <details class="deep-dive-drawer" data-deep-dive ${openAttr(openDeepDive)}>
-        <summary>${t(lang, 'Detailübersicht: Vier Prüfschritte, Rechtsrahmen & Prüffragen', 'Détail : quatre étapes d’examen, cadres légaux & points clés', 'Dettaglio: quattro passi di verifica, quadri legali & temi chiave')}</summary>
+        <summary>${t(lang, 'Detailübersicht: Fünf Prüfschritte, Rechtsrahmen & Prüffragen', 'Détail : cinq étapes d’examen, cadres légaux & points clés', 'Dettaglio: cinque passi di verifica, quadri legali & temi chiave')}</summary>
         <div class="deep-dive-body">
           <div class="instrument-grid" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:0.45rem;">
             ${processSteps.map((s, idx) => `
@@ -583,7 +584,7 @@ function renderInstrument4Governance(lang, iconFn, openDeepDive) {
     {
       id: 'authorities',
       label: t(lang, '3. BAV, Kantone, Gemeinden', '3. OFT, cantons, communes', '3. UFT, Cantoni, Comuni'),
-      text: t(lang, '3. Behörden: BAV, Kantone und Gemeinden verantworten Planung, Genehmigung und Baubewilligung je nach Verfahren (Eisenbahnrecht PGV bzw. Raumplanungsrecht RPG).', '3. Autorités : l’OFT, les cantons et les communes assurent planification, approbation des plans et permis de construire selon la procédure (PAP ou LAT).', '3. Autorità: UFT, Cantoni e Comuni curano pianificazione, approvazione dei piani e licenze edilizie secondo la procedura (PAP o LPT).')
+      text: t(lang, '3. Behörden: BAV, Kantone und Gemeinden verantworten Planung, Genehmigung und Baubewilligung je nach Verfahren (eisenbahnrechtliche Plangenehmigung bzw. kantonale und kommunale Raumplanung).', '3. Autorités : l’OFT, les cantons et les communes assurent planification, approbation des plans et permis de construire selon la procédure (approbation ferroviaire ou aménagement cantonal et communal).', '3. Autorità: UFT, Cantoni e Comuni curano pianificazione, approvazione dei piani e licenze edilizie secondo la procedura (approvazione ferroviaria o pianificazione cantonale e comunale).')
     },
     {
       id: 'control',
@@ -622,7 +623,7 @@ function renderInstrument4Governance(lang, iconFn, openDeepDive) {
             ${actors.map(a => `
               <div class="finance-node">
                 <div class="finance-node-head"><span>${a.label}</span></div>
-                <p style="margin:0;font-size:0.8125rem;">${a.text}</p>
+                <p style="margin:0;font-size:0.8125rem;">${a.text.replace(/^[^:]+:\s*/, '')}</p>
               </div>
             `).join('')}
           </div>
@@ -637,13 +638,13 @@ function renderTimelineHistory(lang, iconFn, openDeepDive) {
     { nr: 1, trackKey: 'org', track: t(lang, 'Organisation', 'Organisation', 'Organizzazione'), cls: '', title: t(lang, '1998/1999: SBBG und Start der SBB AG', '1998/1999 : LCFF et création de CFF SA', '1998/1999: LFFS e avvio di FFS SA'), text: t(lang, 'Umwandlung in eine spezialgesetzliche Aktiengesellschaft.', 'Transformation en SA de droit spécial.', 'Trasformazione in SA di diritto speciale.') },
     { nr: 2, trackKey: 'strategy', track: t(lang, 'Strategie', 'Stratégie', 'Strategia'), cls: 'is-strategy', title: t(lang, '2001: Neue Immobilienstrategie', '2001 : Nouvelle stratégie immobilière', '2001: Nuova strategia immobiliare'), text: t(lang, 'Aufbau von Kompetenzzentrum und Eigentümerfunktion.', 'Création du centre de compétences.', 'Centro di competenze e funzione di proprietario.') },
     { nr: 3, trackKey: 'org', track: t(lang, 'Organisation', 'Organisation', 'Organizzazione'), cls: '', title: t(lang, '2003: Auslagerung aus Infrastruktur', '2003 : Détachement d’Infrastructure', '2003: Scorporo da Infrastruttura'), text: t(lang, 'Eigene Ziel- und Ergebnisverantwortung.', 'Responsabilité propre d’objectifs et résultats.', 'Responsabilità propria di obiettivi e risultati.') },
-    { nr: 4, trackKey: 'finance', track: t(lang, 'Finanzen', 'Finances', 'Finanze'), cls: 'is-finance', title: t(lang, '2003–2006: Bereinigung der Anlagenrechnung', '2003–2006 : Apurement des immobilisations', '2003–2006: Rettifica contabilità impianti'), text: t(lang, 'Systematische Bereinigung und Bewertung des Bestands.', 'Apurement et évaluation systématiques du parc.', 'Rettifica sistematica e valutazione del parco.') },
+    { nr: 4, trackKey: 'finance', track: t(lang, 'Finanzen', 'Finances', 'Finanze'), cls: 'is-finance', title: t(lang, '2003–2006: Bereinigung der Anlagenrechnung', '2003–2006 : Apurement des immobilisations', '2003–2006: Rettifica contabilità impianti'), text: t(lang, 'Klare Abgrenzung und Bewertung des Immobilienbestands.', 'Délimitation claire et évaluation du parc immobilier.', 'Chiara delimitazione e valutazione del parco immobiliare.') },
     { nr: 5, trackKey: 'finance', track: t(lang, 'Finanzen', 'Finances', 'Finanze'), cls: 'is-finance', title: t(lang, '2006/2007: PK-Sanierungskonzept & Beteiligung', '2006/2007 : Concept CP & participation', '2006/2007: Piano CP & partecipazione'), text: t(lang, 'Beginn der Beteiligung an der Pensionskassensanierung.', 'Début des contributions à la caisse de pensions.', 'Avvio della partecipazione al risanamento CP.') },
     { nr: 6, trackKey: 'finance', track: t(lang, 'Finanzen', 'Finances', 'Finanze'), cls: 'is-finance', title: t(lang, 'Ab 2007: Ausgleichszahlungen an Infrastruktur', 'Dès 2007 : Paiements à l’infrastructure', 'Dal 2007: Pagamenti all’infrastruttura'), text: t(lang, 'Konstante jährliche Ausgleichszahlungen.', 'Paiements compensatoires annuels réguliers.', 'Pagamenti compensativi annui costanti.') },
     { nr: 7, trackKey: 'org', track: t(lang, 'Organisation', 'Organisation', 'Organizzazione'), cls: '', title: t(lang, '2009: Divisionsstatus', '2009 : Statut de division', '2009: Status di divisione'), text: t(lang, 'Eigenständige Konzerndivision SBB Immobilien.', 'Division propre CFF Immobilier au sein de CFF SA.', 'Divisione autonoma FFS Immobili in FFS SA.') },
     { nr: 8, trackKey: 'strategy', track: t(lang, 'Strategie', 'Stratégie', 'Strategia'), cls: 'is-strategy', title: t(lang, '2011: Strategie- und Investitionsprogramm WIWA I', '2011 : Programme stratégique et d’investissement WIWA I', '2011: Programma strategico e d’investimento WIWA I'), text: t(lang, 'Eigeninvestitionen und Partizipation an Wertsteigerungen.', 'Investissements propres et participation aux plus-values.', 'Investimenti propri e partecipazione ai valori.') },
     { nr: 9, trackKey: 'strategy', track: t(lang, 'Strategie', 'Stratégie', 'Strategia'), cls: 'is-strategy', title: t(lang, '2017: Strategie- und Investitionsprogramm WIWA II', '2017 : Programme stratégique et d’investissement WIWA II', '2017: Programma strategico e d’investimento WIWA II'), text: t(lang, 'Diversifikation und stärkere Gewichtung des Haltens.', 'Diversification et priorité accrue à la détention.', 'Diversificazione e maggiore peso al mantenimento.') },
-    { nr: 10, trackKey: 'strategy', track: t(lang, 'Strategie', 'Stratégie', 'Strategia'), cls: 'is-strategy', title: t(lang, '2019: Stärkere Halteorientierung bestätigt', '2019 : Détention à long terme confirmée', '2019: Conferma del mantenimento'), text: t(lang, 'Halteorientierung bestätigt bei fortbestehenden Verkäufen.', 'Maintien confirmé malgré ventes d’apurement.', 'Mantenimento confermato pur con vendite mirate.') },
+    { nr: 10, trackKey: 'strategy', track: t(lang, 'Strategie', 'Stratégie', 'Strategia'), cls: 'is-strategy', title: t(lang, '2019: Stärkere Halteorientierung bestätigt', '2019 : Détention à long terme confirmée', '2019: Conferma del mantenimento'), text: t(lang, 'Langfristiges Halten als Grundsatz; Verkäufe nur ausnahmsweise zur Portfoliobereinigung.', 'Détention à long terme comme principe ; ventes limitées à de rares exceptions d’apurement.', 'Mantenimento a lungo termine come principio; vendite solo in rari casi di rettifica.') },
     { nr: 11, trackKey: 'strategy', track: t(lang, 'Aktuell', 'Actuel', 'Attuale'), cls: 'is-strategy', title: t(lang, 'Heute: Mehrfachauftrag', 'Aujourd’hui : Mandat multiple', 'Oggi: Mandato multiplo'), text: t(lang, 'Bahnhöfe, Betriebsobjekte, Areale, Portfolio & Erträge.', 'Gares, exploitation, aires, portefeuille & revenus.', 'Stazioni, esercizio, aree, portafoglio & ricavi.') }
   ];
 
@@ -656,7 +657,7 @@ function renderTimelineHistory(lang, iconFn, openDeepDive) {
       <div class="pre1998-anchor">
         <strong>${t(lang, 'Vor 1998/1999 (Ausgangspunkt):', 'Avant 1998/1999 (point de départ) :', 'Prima del 1998/1999 (punto di partenza):')}</strong>
         <span>${t(lang, 'Historisch gewachsener Bodenbestand aus den Anforderungen des Eisenbahnsystems', 'Patrimoine foncier historique issu des exigences du système ferroviaire', 'Patrimonio fondiario storico nato dalle esigenze del sistema ferroviario')}</span>
-        <a href="../index.html#herkunft">${t(lang, '→ Vorgeschichte: Herkunft des Bodens', '→ Voir : origine du foncier', '→ Vedi: origine del patrimonio fondiario')}</a>
+        <a href="../#herkunft">${t(lang, '→ Vorgeschichte: Herkunft des Bodens', '→ Voir : origine du foncier', '→ Vedi: origine del patrimonio fondiario')}</a>
       </div>
 
       <div class="scene-stage">

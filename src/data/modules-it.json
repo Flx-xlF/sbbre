@@ -115,9 +115,9 @@
       "kurzantwort": "Il ruolo attuale di FFS Immobili si è formato gradualmente. Con il nuovo quadro aziendale di FFS SA, le competenze immobiliari sono state riunite dal 2001 e scorporate da Infrastruttura nel 2003. Dal 2009 FFS Immobili è una divisione del Gruppo. Successivi programmi strategici hanno rafforzato gli investimenti propri, lo sviluppo a lungo termine e i ricavi sostenibili dell’intero portafoglio.",
       "soFunktioniertEs": {
         "paragraphs": [
-          "Con la legge sulle FFS (1998/1999) e l’avvio di FFS SA l’azienda ha ricevuto un quadro economico-aziendale. Dopo lo scorporo organizzativo da Infrastruttura (2003) è seguita fino al 2006 la rettifica della contabilità degli investimenti.",
-          "Nel 2006 fu deciso il piano di risanamento della Cassa pensioni; dal 2007 seguirono la partecipazione al risanamento CP e il pagamento compensativo annuale a FFS Infrastruttura. Nel 2009 FFS Immobili ottenne lo statuto di divisione del Gruppo.",
-          "Con i programmi «WIWA I» (2011) e «WIWA II» (2017) gli investimenti propri e la diversificazione dei ricavi hanno assunto maggior peso. Nel 2019 è stato confermato il mantenimento a lungo termine, pur restando possibili vendite di rettifica."
+          "Con la legge sulle FFS (1998/1999) e l’avvio di FFS SA l’azienda ha ricevuto un quadro economico-aziendale. Dopo lo scorporo organizzativo da Infrastruttura (2003), fino al 2006 è stata rettificata la contabilità degli investimenti per separare chiaramente infrastruttura ferroviaria e patrimonio immobiliare.",
+          "Nel 2006 fu deciso il piano di risanamento della Cassa pensioni FFS; dal 2007 seguirono i relativi contributi di risanamento e il pagamento compensativo annuale a FFS Infrastruttura. Nel 2009 FFS Immobili ottenne lo statuto di divisione del Gruppo.",
+          "Con i programmi strategici e d’investimento del 2011 e del 2017 («WIWA I» e «WIWA II») gli investimenti propri e la diversificazione dei ricavi hanno assunto maggior peso. Nel 2019 è stato confermato il mantenimento a lungo termine, pur restando possibili vendite di rettifica."
         ]
       },
       "instrumentId": "timeline-history",
@@ -440,11 +440,11 @@
         },
         {
           "heading": "Le superfici locative sono gestite per singolo sito",
-          "text": "L’ammontare dell’affitto per una superficie commerciale o di ristorazione dipende dalle condizioni concrete del sito: una grande stazione molto frequentata offre un potenziale diverso da una stazione regionale. Contano ubicazione in stazione, frequenza di passanti, metratura, tipo d’uso, requisiti edilizi e orari estesi. FFS Immobili conclude contratti adeguati al mercato e al sito."
+          "text": "L’importo del canone per una superficie commerciale o di ristorazione dipende dalla situazione locale: una grande stazione molto frequentata offre un potenziale di clientela diverso rispetto a una fermata regionale. Posizione in stazione, flussi di passanti, superficie, tipo di utilizzo ed esigenze costruttive sono determinanti. FFS Immobili stipula contratti adeguati al mercato e al sito e cura un’offerta variegata per ogni esigenza e ogni budget, nei grandi nodi come nelle stazioni regionali."
         },
         {
           "heading": "Come vengono assegnate le superfici commerciali in stazione",
-          "text": "Alla scadenza dei contratti o per nuove superfici, FFS Immobili mette di norma a concorso gli spazi commerciali. I criteri di valutazione concreti sono comunicati ai partecipanti nella procedura; su questa base gli interessati presentano offerte che ritengono economicamente sostenibili."
+          "text": "Alla scadenza dei contratti o per nuove superfici, FFS Immobili mette di norma a concorso pubblico gli spazi commerciali. I criteri di valutazione concreti sono comunicati ai partecipanti al concorso; su questa base gli interessati presentano offerte che ritengono economicamente sostenibili."
         }
       ],
       "sourceAttributions": [
@@ -729,7 +729,7 @@
         },
         {
           "heading": "Scelta legata al sito e al progetto",
-          "text": "Dal 2017 vige un chiaro orientamento al mantenimento a lungo termine (confermato nel 2019). Le vendite restano limitate a rari casi mirati di ottimizzazione del portafoglio."
+          "text": "Lo strumento adatto dipende dal luogo e dal compito: nei nodi ferroviari centrali con strette interfacce operative le FFS sviluppano e mantengono di norma in proprio per gestire direttamente accessi ed esercizio nel lungo periodo. I partenariati si prestano quando occorrono competenze complementari o investimenti condivisi, mentre il diritto di superficie secondo il CC consente in particolare a cooperative o terzi di costruire senza cedere la proprietà del suolo."
         },
         {
           "heading": "Sequenza di verifica in caso di mutato utilizzo e ponderazione dei criteri",
@@ -822,11 +822,11 @@
       "icon": "finance-lanes-small",
       "h1": "Come funzionano finanziamento, risultato e meccanismi di pagamento presso FFS Immobili?",
       "shortTitle": "Finanziamento, risultato e meccanismi di pagamento",
-      "kurzantwort": "FFS Immobili è finanziata all’interno del Gruppo FFS. I ricavi comprendono in particolare affitti di terzi, ricavi interni, canoni di superficie e altri ricavi immobiliari; a seconda del periodo possono aggiungersi risultati da alienazione. Oneri d’esercizio, ammortamenti e costi di finanziamento determinano con i ricavi il risultato di divisione, parte del risultato del Gruppo FFS. Investimenti, pagamento compensativo e contributi legati alla CP vanno considerati separatamente.",
+      "kurzantwort": "FFS Immobili è finanziato all’interno delle FFS. Tra i ricavi figurano in particolare affitti da terzi, ricavi interni al Gruppo, canoni di superficie e altri proventi immobiliari; a seconda del periodo possono aggiungersi utili da alienazione. Oneri d’esercizio, ammortamenti e costi di finanziamento determinano con i ricavi il risultato di divisione, parte del risultato di Gruppo. Investimenti nel portafoglio, pagamento compensativo a FFS Infrastruttura e contributi legati alla Cassa pensioni vanno tenuti distinti.",
       "instrumentId": "inst3-finance",
       "haeufigeFrage": {
         "question": "Come sono collegati affitti, risultato di divisione e altri contributi?",
-        "einordnung": "Nessun singolo affitto viene attribuito direttamente a una spesa specifica: ricavi e oneri correnti determinano anzitutto insieme il risultato di divisione nel conto di FFS SA, mentre il pagamento compensativo a FFS Infrastruttura e i contributi legati alla CP seguono regole, basi di calcolo e orizzonti temporali propri."
+        "einordnung": "Singoli affitti di negozi o abitazioni non vengono destinati direttamente a una spesa specifica: tutti i ricavi e gli oneri correnti formano dapprima il risultato di divisione nel risultato di Gruppo di FFS SA, mentre il pagamento compensativo a FFS Infrastruttura e i contributi alla Cassa pensioni seguono regole, basi di calcolo e periodi propri."
       },
       "sourceIds": [
         "src_sbb_gb",
@@ -909,7 +909,7 @@
         },
         {
           "heading": "Proprietà federale, fondi pubblici e attività autofinanziata",
-          "text": "Sebbene la Confederazione detenga la totalità delle azioni di FFS SA, FFS Immobili non è finanziata con imposte, bensì opera in autofinanziamento tramite ricavi propri, finanziamento di Gruppo o partner. I fondi pubblici vincolati, come le indennità dei committenti e il Fondo per l’infrastruttura ferroviaria (FIF), finanziano esclusivamente compiti definiti di traffico e infrastruttura. Viceversa, i ricavi generati da FFS Immobili rimangono al 100 per cento nel sistema ferroviario, confluiscono nel risultato di divisione e rafforzano l’azienda."
+          "text": "Sebbene le azioni di FFS SA appartengano interamente alla Confederazione, FFS Immobili non è finanziato dalle imposte, bensì opera in autofinanziamento tramite i propri ricavi, il finanziamento di Gruppo o con partner. I mezzi pubblici vincolati, come le indennità o i conferimenti al Fondo per l’infrastruttura ferroviaria (FIF), finanziano esclusivamente compiti definiti di traffico e infrastruttura. All’inverso non vi è alcuna distribuzione di utili a terzi: dopo la copertura di esercizio, manutenzione e finanziamento, tutte le eccedenze e gli apporti al sistema restano nella ferrovia e rafforzano l’azienda."
         }
       ],
       "sourceAttributions": [
