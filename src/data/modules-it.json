@@ -972,7 +972,7 @@
       "keyPoints": [
         {
           "lead": "Patrimonio cresciuto con la ferrovia:",
-          "text": "Le particelle provengono da acquisti, permute, rilevamenti onerosi o espropriazioni pienamente indennizzate e appartengono oggi a FFS SA."
+          "text": "Le particelle provengono da acquisti, permute, rilevamenti onerosi o espropriazioni indennizzate e appartengono oggi a FFS SA."
         },
         {
           "lead": "Priorità a esercizio e riserve:",
@@ -1005,9 +1005,9 @@
           "label": "quota mirata di abitazioni a pigione moderata sull’intero portafoglio abitativo"
         }
       ],
-      "keyFiguresNote": "Ordini di grandezza strutturali; i valori annuali figurano nel rapporto di gestione di FFS SA (segmento Immobili).",
+      "keyFiguresNote": "Ordini di grandezza strutturali; i valori annuali dettagliati figurano nel rapporto di gestione di FFS SA (segmento Immobili) e nel portale statistico ufficiale delle FFS (reporting.sbb.ch).",
       "heroImageAlt": "Vista aerea di un nodo ferroviario svizzero con stazione, fascio binari, piazze pubbliche e quartieri urbani adiacenti",
-      "heroImageCaption": "Esercizio ferroviario, coincidenze e quartieri urbani s’intrecciano direttamente attorno al sito della stazione."
+      "heroImageCaption": "Attorno alla stazione fascio binari, coincidenze, spazio pubblico e quartieri urbani s’incontrano in uno spazio ristretto."
     },
     "step2": {
       "nr": "2",
@@ -1058,7 +1058,7 @@
           "nr": "4",
           "id": "fn-development",
           "title": "Sviluppo e riserva",
-          "sub": "Sviluppo centripeto su aree già edificate (LPT)",
+          "sub": "Sviluppo centripeto su aree già edificate",
           "text": "Dove non sussiste più fabbisogno ferroviario durevole, FFS Immobili crea abitazioni, spazi commerciali e aree verdi su suolo già edificato, tutelando gli spazi verdi esterni agli insediamenti.",
           "boundary": "Priorità: impianti attivi e riserve a lungo termine vengono garantiti per primi.",
           "deepDiveId": "M04",
@@ -1080,8 +1080,8 @@
       ],
       "overviewLabel": "PANORAMICA · QUATTRO COMPITI IN UN SITO FERROVIARIO",
       "overviewResetLabel": "↺ Tutti e 4 i compiti (panoramica)",
-      "overviewTitle": "Quali benefici crea questa interazione",
-      "overviewText": "Interscambi brevi ed edifici d’esercizio affidabili mantengono stabile il traffico ferroviario. Piani terra animati riforniscono i viaggiatori, rafforzano la percezione di sicurezza, ad esempio nei sottopassaggi o nelle ore marginali, e danno un contributo economico alla ferrovia, mentre le superfici liberate creano spazio verso l’interno.",
+      "overviewTitle": "Perché questi compiti vanno di pari passo in stazione",
+      "overviewText": "Accessi ben strutturati ed edifici d’esercizio affidabili garantiscono un esercizio ferroviario regolare. Al contempo negozi e servizi rendono la stazione un luogo vivo e sicuro nella quotidianità, mentre sulle superfici d’esercizio non più necessarie sorgono nuove abitazioni, posti di lavoro e spazi aperti direttamente collegati ai trasporti pubblici.",
       "faqRefs": [
         "F05"
       ]
@@ -1092,7 +1092,7 @@
       "overline": "5 · OGGI PIANIFICATORIO · DECISIONI SULLE AREE LIBERATE",
       "title": "Sulle superfici liberate: prima il fabbisogno ferroviario, poi la pianificazione pubblica",
       "paragraphs": [
-        "Quando una parte di area non serve più all’esercizio ferroviario, ogni sviluppo di area segue cinque passi vincolanti in collaborazione con autorità e popolazione:"
+        "Quando una parte di area non è più necessaria all’esercizio ferroviario, si verifica anzitutto se e per quale utilizzo il sito sia idoneo. Se uno sviluppo entra in linea di conto, segue cinque passi vincolanti insieme ad autorità e popolazione:"
       ],
       "decisionPathTitle": "Come si svolge un progetto d’area",
       "decisionPath": [
@@ -1122,7 +1122,7 @@
           "text": "Sviluppare e mantenere, partenariato o diritto di superficie"
         }
       ],
-      "criteriaNote": "Confederazione e UFT verificano il diritto ferroviario; densità, mix d’uso, quote abitative e spazi pubblici secondo la LPT sono decisi da Comune, Cantone e, secondo la procedura, Parlamento o elettorato.",
+      "criteriaNote": "Per gli impianti ferroviari è competente l’Ufficio federale dei trasporti. Ciò che sorge invece sulle aree liberate, ossia destinazioni d’uso, volumi edilizi, quote abitative e spazi aperti, viene stabilito da Comune, Cantone e, a seconda del progetto, dal Parlamento o dagli aventi diritto di voto nelle ordinarie procedure pianificatorie.",
       "deepDives": [
         {
           "type": "module",
@@ -1225,9 +1225,9 @@
     ],
     "herkunft": {
       "overline": "1 · ANNI 1850–1950 · ORIGINE DEL SUOLO",
-      "title": "I terreni sono stati acquistati, permutati o pienamente indennizzati",
+      "title": "I terreni sono stati acquistati, permutati o indennizzati",
       "paragraphs": [
-        "Per binari, stazioni, officine e trasbordo merci la ferrovia necessitò di superfici continue. Precedenti ferrovie private o statali e poi le FFS acquisirono questi fondi tramite acquisti ordinari, rilevamenti onerosi e permute oppure, in singoli casi, espropriazioni contro piena indennità al valore venale di allora. Oggi appartengono giuridicamente a FFS SA."
+        "Per binari, stazioni, officine e trasbordo merci la ferrovia necessitò di superfici continue. Precedenti ferrovie private o statali e poi le FFS acquisirono questi fondi tramite acquisti ordinari, rilevamenti onerosi e permute oppure, in singoli casi, tramite espropriazione contro indennità legale. Oggi appartengono giuridicamente a FFS SA."
       ],
       "highlights": [
         {
@@ -1236,7 +1236,7 @@
         },
         {
           "title": "Valore all’epoca di costruzione, valore urbano successivo",
-          "text": "Fu corrisposto il valore dell’epoca di costruzione nel XIX e XX secolo. Gli elevati valori fondiari odierni derivano da oltre un secolo di accessibilità ferroviaria, crescita urbana e pianificazione comunale."
+          "text": "Fu corrisposto il valore dell’epoca di costruzione nel XIX e XX secolo. I valori fondiari odierni derivano da oltre un secolo di accessibilità ferroviaria, crescita urbana e pianificazione comunale."
         }
       ],
       "sourceRefs": [
@@ -1342,7 +1342,7 @@
         "stageLabel": "1 · Origine",
         "moduleId": "M08",
         "question": "Da dove provengono i terreni delle FFS?",
-        "directAnswer": "Il patrimonio crebbe nel tempo mediante regolari contratti d’acquisto, rilevamenti onerosi di precedenti società ferroviarie, permute di terreni e parziali espropriazioni. Furono pagati i prezzi pattuiti o la piena indennità legale al valore venale di allora; oggi i fondi appartengono a FFS SA.",
+        "directAnswer": "Il patrimonio crebbe nel tempo mediante regolari contratti d’acquisto, rilevamenti onerosi di precedenti società ferroviarie, permute di terreni e parziali espropriazioni. Furono pagati i prezzi pattuiti o un’indennità regolata dalla legge secondo il valore venale di allora; oggi i fondi appartengono a FFS SA.",
         "deepening": "Dal 1902 la Confederazione riunì nelle FFS gli attivi di precedenti ferrovie private e statali. Vie d’acquisizione e pagamenti sono documentati per particella, come attestano gli studi storici sull’area Neugasse (2017).",
         "sourceIds": [
           "src_sbbg",
@@ -1356,7 +1356,7 @@
         "stageLabel": "1 · Origine",
         "moduleId": "M03",
         "question": "Cosa implica l’origine di un terreno per il suo utilizzo attuale?",
-        "directAnswer": "Acquisite tramite compravendita, permuta o piena indennità, le particelle appartengono regolarmente a FFS SA. Ogni nuovo utilizzo dipende dal fabbisogno ferroviario a lungo termine, dalle iscrizioni a registro fondiario e dalle ordinarie procedure pianificatorie ed edilizie.",
+        "directAnswer": "Acquisite tramite compravendita, permuta o contro indennità, le particelle appartengono regolarmente a FFS SA. Ogni nuovo utilizzo dipende dal fabbisogno ferroviario a lungo termine, dalle iscrizioni a registro fondiario e dalle ordinarie procedure pianificatorie ed edilizie.",
         "deepening": "Finché l’esercizio o futuri potenziamenti richiedono il fondo, vige il diritto ferroviario federale. Se tale fabbisogno cessa durevolmente e il terreno viene svincolato, per FFS SA valgono le stesse norme comunali di zona ed edilizie applicabili agli altri proprietari, inclusi contratti e servitù esistenti.",
         "sourceIds": [
           "src_entg",
@@ -1395,8 +1395,8 @@
         "stageLabel": "4 · Compiti",
         "moduleId": "M02",
         "question": "Come vengono assegnati negozi e ristorazione in stazione, e chi fissa i prezzi?",
-        "directAnswer": "Alla scadenza dei contratti o per nuove superfici, FFS Immobili procede per quanto possibile tramite concorso rendendo noti ai partecipanti i criteri di valutazione. Le imprese interessate presentano offerte che ritengono economicamente sostenibili e stabiliscono in autonomia assortimento e prezzi di vendita.",
-        "deepening": "Nell’assegnazione contano, oltre alle condizioni locative, la qualità del concetto, gli orari di apertura e un mix equilibrato per la singola stazione. Sulla base della domanda locale e di sondaggi, FFS Immobili cura anche offerte per piccoli budget e stazioni regionali.",
+        "directAnswer": "Alla scadenza dei contratti o per nuove superfici, FFS Immobili procede di norma tramite concorso rendendo noti ai partecipanti al concorso i criteri di valutazione. Le imprese interessate presentano offerte che ritengono economicamente sostenibili e stabiliscono in autonomia assortimento e prezzi di vendita.",
+        "deepening": "Nell’assegnazione contano, oltre alle condizioni locative, la qualità del concetto e un mix adatto alla singola località. L’obiettivo è offrire una gamma variegata per ogni esigenza e ogni budget, dal caffè veloce agli acquisti quotidiani, nei grandi nodi come nelle stazioni regionali.",
         "sourceIds": [
           "src_story_einkauf",
           "src_story_aufenthalt",

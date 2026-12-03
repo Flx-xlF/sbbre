@@ -972,7 +972,7 @@
       "keyPoints": [
         {
           "lead": "Historisch gewachsener Bestand:",
-          "text": "Die Parzellen kamen über Kaufverträge, Landabtausch, entgeltliche Übernahmen oder voll entschädigte Enteignungen zur Bahn und gehören heute der SBB AG."
+          "text": "Die Parzellen kamen über Kaufverträge, Landabtausch, entgeltliche Übernahmen oder entschädigte Enteignungen zur Bahn und gehören heute der SBB AG."
         },
         {
           "lead": "Bahnbetrieb und Reserven zuerst:",
@@ -1005,9 +1005,9 @@
           "label": "Zielanteil preisgünstige Wohnungen über das gesamte Wohnportfolio"
         }
       ],
-      "keyFiguresNote": "Strukturelle Grössenordnungen; aktuelle Jahreswerte weist der Geschäftsbericht der SBB AG (Segment Immobilien) aus.",
+      "keyFiguresNote": "Strukturelle Grössenordnungen; detaillierte Jahreswerte sind im Geschäftsbericht der SBB AG (Segment Immobilien) sowie im offiziellen Statistikportal der SBB (reporting.sbb.ch) abrufbar.",
       "heroImageAlt": "Luftaufnahme eines Schweizer Bahnknotens mit Bahnhof, Gleisfeld, öffentlichen Plätzen und angrenzenden Stadtquartieren",
-      "heroImageCaption": "Bahnbetrieb, Umsteigewege und angrenzende Stadtquartiere greifen am Bahnhofstandort unmittelbar ineinander."
+      "heroImageCaption": "Rund um den Bahnhof treffen Gleisfeld, Umsteigewege, öffentlicher Raum und Stadtquartiere auf engstem Raum zusammen."
     },
     "step2": {
       "nr": "2",
@@ -1058,7 +1058,7 @@
           "nr": "4",
           "id": "fn-development",
           "title": "Entwicklung und Reserve",
-          "sub": "Innenentwicklung auf bereits bebauten Arealen (RPG)",
+          "sub": "Innenentwicklung auf bereits bebauten Arealen",
           "text": "Wo langfristig kein Bahnbedarf mehr besteht, schafft SBB Immobilien Wohn- und Geschäftsraum sowie begrünte Freiräume auf bereits bebautem Land und schont so Grünflächen ausserhalb der Siedlung.",
           "boundary": "Vorrangprinzip: Aktive Bahnanlagen und Reserven werden zuerst gesichert.",
           "deepDiveId": "M04",
@@ -1080,8 +1080,8 @@
       ],
       "overviewLabel": "ÜBERBLICK · VIER AUFGABEN AN EINEM BAHNSTANDORT",
       "overviewResetLabel": "↺ Alle 4 Aufgaben (Übersicht)",
-      "overviewTitle": "Welchen Nutzen dieses Zusammenspiel schafft",
-      "overviewText": "Kurze Umsteigewege und verlässliche Betriebsbauten halten den Zugverkehr stabil. Belebte Erdgeschosse versorgen Reisende, stärken etwa in Unterführungen oder zu Randzeiten das Sicherheitsempfinden und leisten einen wirtschaftlichen Beitrag ans Bahnsystem, während frei werdende Bahnflächen Raum nach innen schaffen.",
+      "overviewTitle": "Warum diese Aufgaben am Bahnhof zusammengehören",
+      "overviewText": "Gute Zugänge und verlässliche Betriebsbauten sorgen dafür, dass der Bahnbetrieb reibungslos funktioniert. Gleichzeitig machen Läden und Dienstleistungen den Bahnhof zu einem belebten, sicheren Ort im Alltag, während auf nicht mehr benötigten Betriebsflächen neue Wohnungen, Arbeitsplätze und Freiräume direkt am öffentlichen Verkehr entstehen.",
       "faqRefs": [
         "F05"
       ]
@@ -1092,7 +1092,7 @@
       "overline": "5 · HEUTE PLANERISCH · ENTSCHEIDE AUF FREI WERDENDEN AREALEN",
       "title": "Auf frei werdenden Flächen gilt: zuerst Bahnbedarf, dann öffentliche Planung",
       "paragraphs": [
-        "Wird eine Teilfläche nicht mehr für den Bahnbetrieb genutzt, durchläuft jede Arealentwicklung fünf verbindliche Schritte im Zusammenspiel mit Behörden und Bevölkerung:"
+        "Wird eine Teilfläche nicht mehr für den Bahnbetrieb benötigt, wird zunächst geprüft, ob und für welche Nutzung sich das Areal eignet. Kommt eine Entwicklung infrage, durchläuft sie fünf verbindliche Schritte gemeinsam mit Behörden und Bevölkerung:"
       ],
       "decisionPathTitle": "Wie ein Arealprojekt abläuft",
       "decisionPath": [
@@ -1122,7 +1122,7 @@
           "text": "Selbst entwickeln und halten, Partnerschaft oder Baurecht"
         }
       ],
-      "criteriaNote": "Eisenbahnrechtliche Fragen prüfen Bund und BAV; Dichte, Nutzungsmischung, Wohnanteile und Freiräume nach RPG bestimmen Gemeinde, Kanton und je nach Verfahren Parlament oder Stimmbevölkerung.",
+      "criteriaNote": "Für Bahnanlagen ist das Bundesamt für Verkehr zuständig. Was dagegen auf frei werdenden Arealen entsteht, also Nutzung, Gebäudehöhen, Wohnanteile und Freiräume, legen Gemeinde, Kanton und je nach Vorhaben Parlament oder Stimmbevölkerung in den regulären Planungsverfahren fest.",
       "deepDives": [
         {
           "type": "module",
@@ -1225,9 +1225,9 @@
     ],
     "herkunft": {
       "overline": "1 · 1850ER–1950ER · HERKUNFT DES BODENS",
-      "title": "Der Boden wurde gekauft, getauscht oder voll entschädigt",
+      "title": "Der Boden wurde gekauft, getauscht oder entschädigt",
       "paragraphs": [
-        "Für Gleise, Bahnhöfe, Werkstätten und Güterumschlag brauchte die Eisenbahn zusammenhängende Flächen. Frühere Privat- und Staatsbahnen sowie die SBB erwarben diese Parzellen durch Kaufverträge, entgeltliche Übernahmen und Landabtausch oder vereinzelt über Enteignungen gegen volle Entschädigung zum damaligen Marktpreis. Heute gehören sie rechtlich der SBB AG."
+        "Für Gleise, Bahnhöfe, Werkstätten und Güterumschlag brauchte die Eisenbahn zusammenhängende Flächen. Frühere Privat- und Staatsbahnen sowie die SBB erwarben diese Parzellen durch Kaufverträge, entgeltliche Übernahmen und Landabtausch oder vereinzelt über Enteignungen gegen gesetzliche Entschädigung. Heute gehören sie rechtlich der SBB AG."
       ],
       "highlights": [
         {
@@ -1236,7 +1236,7 @@
         },
         {
           "title": "Bauzeitlicher Wert, späterer Lagewert",
-          "text": "Gezahlt wurde der Wert zur jeweiligen Bauzeit im 19. und 20. Jahrhundert. Hohe heutige Bodenwerte entstanden erst durch über hundert Jahre Bahnerschliessung, Stadtwachstum und kommunale Planung."
+          "text": "Gezahlt wurde der Wert zur jeweiligen Bauzeit im 19. und 20. Jahrhundert. Heutige Bodenwerte entstanden erst durch über hundert Jahre Bahnerschliessung, Stadtwachstum und kommunale Planung."
         }
       ],
       "sourceRefs": [
@@ -1342,7 +1342,7 @@
         "stageLabel": "1 · Herkunft",
         "moduleId": "M08",
         "question": "Woher stammen die Grundstücke der SBB?",
-        "directAnswer": "Der Bestand wuchs über einen langen Zeitraum durch reguläre Kaufverträge, entgeltliche Übernahmen früherer Bahngesellschaften, Landabtausch und vereinzelt eisenbahnrechtliche Enteignungen. Bezahlt wurden die vereinbarten Preise oder gesetzlich volle Entschädigung zum damaligen Verkehrswert; heute gehören die Flächen der SBB AG.",
+        "directAnswer": "Der Bestand wuchs über einen langen Zeitraum durch reguläre Kaufverträge, entgeltliche Übernahmen früherer Bahngesellschaften, Landabtausch und vereinzelt eisenbahnrechtliche Enteignungen. Bezahlt wurden die vereinbarten Preise oder eine gesetzlich geregelte Entschädigung nach damaligem Verkehrswert; heute gehören die Flächen der SBB AG.",
         "deepening": "Ab 1902 führte der Bund die Vermögen früherer Privat- und Staatsbahnen in den SBB zusammen. Erwerbswege und Zahlungen sind je Parzelle unterschiedlich dokumentiert; Untersuchungen wie zum Areal Neugasse (2017) belegen Kaufpreise und Entschädigungen im Detail.",
         "sourceIds": [
           "src_sbbg",
@@ -1356,7 +1356,7 @@
         "stageLabel": "1 · Herkunft",
         "moduleId": "M03",
         "question": "Was bedeutet die Herkunft eines Grundstücks für seine heutige Nutzung?",
-        "directAnswer": "Die über Kauf, Landabtausch oder volle Entschädigung erworbenen Parzellen stehen regulär im Eigentum der SBB AG. Jede neue Nutzung richtet sich nach dem langfristigen Bahnbedarf, den Einträgen im Grundbuch und den ordentlichen Planungs- und Bewilligungsverfahren.",
+        "directAnswer": "Die über Kauf, Landabtausch oder gegen Entschädigung erworbenen Parzellen stehen regulär im Eigentum der SBB AG. Jede neue Nutzung richtet sich nach dem langfristigen Bahnbedarf, den Einträgen im Grundbuch und den ordentlichen Planungs- und Bewilligungsverfahren.",
         "deepening": "Solange Betrieb oder künftige Ausbauten die Fläche benötigen, gilt das Eisenbahnrecht des Bundes. Entfällt der Bahnbedarf dauerhaft und wird das Grundstück daraus entlassen, gelten für die SBB AG dieselben kommunalen Zonen- und Bauvorschriften wie für andere Grundeigentümerinnen, einschliesslich bestehender Verträge und Dienstbarkeiten.",
         "sourceIds": [
           "src_entg",
@@ -1395,8 +1395,8 @@
         "stageLabel": "4 · Aufgaben",
         "moduleId": "M02",
         "question": "Wie werden Läden und Gastronomie in Bahnhöfen vergeben, und wer bestimmt die Preise?",
-        "directAnswer": "Bei auslaufenden Mietverträgen oder neuen Flächen schreibt SBB Immobilien nach Möglichkeit öffentlich aus und legt den Teilnehmenden die Bewertungskriterien offen. Interessierte Unternehmen reichen daraufhin Angebote ein, die sie als wirtschaftlich tragfähig erachten; Sortiment und Verkaufspreise bestimmen die Mietparteien eigenständig.",
-        "deepening": "Bei der Vergabe zählen neben den Mietkonditionen insbesondere Konzeptqualität, Öffnungszeiten und ein stimmiger Branchenmix für den jeweiligen Bahnhof. Anhand lokaler Nachfrage und Kundenbefragungen achtet SBB Immobilien auch auf Angebote für kleinere Budgets sowie an Regionalbahnhöfen.",
+        "directAnswer": "Bei auslaufenden Mietverträgen oder neuen Flächen schreibt SBB Immobilien in der Regel öffentlich aus und legt den Ausschreibungsteilnehmenden die Bewertungskriterien offen. Interessierte Unternehmen reichen daraufhin Angebote ein, die sie als wirtschaftlich tragfähig erachten; Sortiment und Verkaufspreise bestimmen die Mietparteien eigenständig.",
+        "deepening": "Bei der Vergabe zählen neben den Mietkonditionen insbesondere Konzeptqualität und ein stimmiger Mix für den jeweiligen Standort. Ziel ist ein vielfältiges Angebot für unterschiedliche Bedürfnisse und jedes Budget, vom schnellen Kaffee unterwegs bis zum Einkauf für den Alltag, an grossen Knotenpunkten ebenso wie an Regionalbahnhöfen.",
         "sourceIds": [
           "src_story_einkauf",
           "src_story_aufenthalt",

@@ -94,7 +94,7 @@ export function renderCasualStory(data, lang, getIcon, renderModuleInnerFn, sour
               </div>
             `).join('')}
           </dl>
-          ${e.keyFiguresNote ? `<p class="hero-figures-note">${esc(e.keyFiguresNote)}</p>` : ''}
+          ${e.keyFiguresNote ? `<p class="hero-figures-note">${esc(e.keyFiguresNote).replace('reporting.sbb.ch', `<a href="https://reporting.sbb.ch${lang === 'de' ? '/' : `/${lang}`}" target="_blank" rel="noopener">reporting.sbb.ch ↗</a>`)}</p>` : ''}
         ` : ''}
       </div>
     </section>

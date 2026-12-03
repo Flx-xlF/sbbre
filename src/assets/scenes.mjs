@@ -1219,7 +1219,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
               <line x1="430" y1="187" x2="430" y2="198" stroke="#334155" stroke-width="1.4" stroke-dasharray="3 2"/>
               <circle cx="430" cy="198" r="3.2" fill="#334155"/>
               ${mapBadge(350, 164, 'building', t('Bewirtschaftung und Erträge', 'Gestion et produits', 'Gestione e ricavi'), t('Läden am Bahnhof, Büros und Wohnungen', 'Commerces en gare, bureaux et logements', 'Negozi in stazione, uffici e abitazioni'), { accent: '#334155', align: 'left', zone: 'fn-portfolio' })}
-              ${mapBadge(340, 506, 'switch', t('Entwicklung und Reserve', 'Développement et réserve', 'Sviluppo e riserva'), t('Bahnreserve sichern, Areale nach RPG planen', 'Réserve assurée, aires planifiées selon la LAT', 'Riserva garantita, aree pianificate secondo LPT'), { accent: '#475569', align: 'left', zone: 'fn-development' })}
+              ${mapBadge(340, 506, 'switch', t('Entwicklung und Reserve', 'Développement et réserve', 'Sviluppo e riserva'), t('Bahnreserve sichern, Areale mit Gemeinden planen', 'Réserve assurée, aires planifiées avec les communes', 'Riserva garantita, aree pianificate con i Comuni'), { accent: '#475569', align: 'left', zone: 'fn-development' })}
             </g>
 
             <!-- STAGE 5 CALLOUTS (Clean EBG/RPG Split Line + Side-by-side Badges + 5-Step Rail) -->

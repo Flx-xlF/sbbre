@@ -972,7 +972,7 @@
       "keyPoints": [
         {
           "lead": "Patrimoine constitué avec le rail :",
-          "text": "Les parcelles proviennent d’achats, d’échanges, de reprises onéreuses ou d’expropriations pleinement indemnisées et appartiennent aujourd’hui à CFF SA."
+          "text": "Les parcelles proviennent d’achats, d’échanges, de reprises onéreuses ou d’expropriations indemnisées et appartiennent aujourd’hui à CFF SA."
         },
         {
           "lead": "Priorité au rail et aux réserves :",
@@ -1005,9 +1005,9 @@
           "label": "part visée de logements à loyer modéré sur l’ensemble du portefeuille résidentiel"
         }
       ],
-      "keyFiguresNote": "Ordres de grandeur structurels ; les chiffres annuels figurent dans le rapport de gestion de CFF SA (segment Immobilier).",
+      "keyFiguresNote": "Ordres de grandeur structurels ; les chiffres annuels détaillés figurent dans le rapport de gestion de CFF SA (segment Immobilier) ainsi que sur le portail statistique officiel des CFF (reporting.sbb.ch).",
       "heroImageAlt": "Vue aérienne d’un nœud ferroviaire suisse avec gare, faisceau de voies, places publiques et quartiers urbains adjacents",
-      "heroImageCaption": "Exploitation ferroviaire, correspondances et quartiers urbains s’imbriquent directement autour du site de la gare."
+      "heroImageCaption": "Autour de la gare, faisceau de voies, correspondances, espace public et quartiers urbains se rejoignent dans un périmètre restreint."
     },
     "step2": {
       "nr": "2",
@@ -1058,7 +1058,7 @@
           "nr": "4",
           "id": "fn-development",
           "title": "Développement et réserve",
-          "sub": "Développement vers l’intérieur sur terrains déjà bâtis (LAT)",
+          "sub": "Développement vers l’intérieur sur terrains déjà bâtis",
           "text": "Là où aucun besoin ferroviaire durable ne subsiste, CFF Immobilier crée logements, activités et espaces verts sur des terrains déjà bâtis, préservant ainsi les surfaces naturelles hors zone à bâtir.",
           "boundary": "Priorité : installations actives et réserves à long terme sont assurées en premier.",
           "deepDiveId": "M04",
@@ -1080,8 +1080,8 @@
       ],
       "overviewLabel": "VUE D’ENSEMBLE · QUATRE MISSIONS SUR UN SITE FERROVIAIRE",
       "overviewResetLabel": "↺ Les 4 missions (vue d’ensemble)",
-      "overviewTitle": "Ce que produit cette coordination",
-      "overviewText": "Des correspondances courtes et des bâtiments d’exploitation fiables stabilisent le trafic ferroviaire. Des rez-de-chaussée animés approvisionnent les voyageurs, renforcent le sentiment de sécurité, notamment dans les passages inférieurs ou aux heures creuses, et contribuent financièrement au rail, tandis que les surfaces libérées densifient vers l’intérieur.",
+      "overviewTitle": "Pourquoi ces missions vont de pair autour de la gare",
+      "overviewText": "Des accès fluides et des bâtiments d’exploitation fiables assurent le bon fonctionnement du trafic ferroviaire. Parallèlement, commerces et services font de la gare un lieu vivant et sûr au quotidien, tandis que les surfaces d’exploitation devenues inutiles accueillent de nouveaux logements, emplois et espaces ouverts directement reliés aux transports publics.",
       "faqRefs": [
         "F05"
       ]
@@ -1092,7 +1092,7 @@
       "overline": "5 · AUJOURD’HUI PLANIFICATEUR · DÉCISIONS SUR LES AIRES LIBÉRÉES",
       "title": "Sur les surfaces libérées : priorité au rail, puis planification publique",
       "paragraphs": [
-        "Lorsqu’une surface partielle n’est plus utilisée pour l’exploitation ferroviaire, chaque développement d’aire suit cinq étapes contraignantes en interaction avec les autorités et la population :"
+        "Lorsqu’une surface partielle n’est plus nécessaire à l’exploitation ferroviaire, on examine d’abord si le site se prête à un nouvel usage et lequel. Si un développement entre en ligne de compte, il suit cinq étapes contraignantes avec les autorités et la population :"
       ],
       "decisionPathTitle": "Comment se déroule un projet d’aire",
       "decisionPath": [
@@ -1122,7 +1122,7 @@
           "text": "Développer et conserver, partenariat ou droit de superficie"
         }
       ],
-      "criteriaNote": "La Confédération et l’OFT examinent le droit ferroviaire ; densité, mixité, parts de logements et espaces publics selon la LAT sont décidés par la commune, le canton et, selon la procédure, le parlement ou les électeurs.",
+      "criteriaNote": "L’Office fédéral des transports est compétent pour les installations ferroviaires. Ce qui voit le jour sur les aires libérées, soit l’affectation, les gabarits, la part de logements et les espaces ouverts, est fixé par la commune, le canton et, selon le projet, le parlement ou la population votante dans le cadre des procédures ordinaires d’aménagement.",
       "deepDives": [
         {
           "type": "module",
@@ -1225,9 +1225,9 @@
     ],
     "herkunft": {
       "overline": "1 · ANNÉES 1850–1950 · ORIGINE DU SOL",
-      "title": "Les terrains ont été achetés, échangés ou pleinement indemnisés",
+      "title": "Les terrains ont été achetés, échangés ou indemnisés",
       "paragraphs": [
-        "Pour les voies, les gares, les ateliers et le transbordement des marchandises, le chemin de fer a eu besoin de surfaces continues. Les anciennes compagnies privées ou étatiques puis les CFF ont acquis ces parcelles par achats ordinaires, reprises onéreuses et échanges ou, ponctuellement, par expropriation contre pleine indemnité au prix du marché d’époque. Ces biens appartiennent aujourd’hui à CFF SA."
+        "Pour les voies, les gares, les ateliers et le transbordement des marchandises, le chemin de fer a eu besoin de surfaces continues. Les anciennes compagnies privées ou étatiques puis les CFF ont acquis ces parcelles par achats ordinaires, reprises onéreuses et échanges ou, ponctuellement, par expropriation contre indemnité légale. Ces biens appartiennent aujourd’hui à CFF SA."
       ],
       "highlights": [
         {
@@ -1236,7 +1236,7 @@
         },
         {
           "title": "Valeur à la construction, valeur urbaine ultérieure",
-          "text": "La valeur payée correspondait à l’époque de construction aux XIXe et XXe siècles. Les valeurs foncières élevées d’aujourd’hui découlent de plus d’un siècle de desserte ferroviaire, de croissance urbaine et d’urbanisme communal."
+          "text": "La valeur payée correspondait à l’époque de construction aux XIXe et XXe siècles. Les valeurs foncières d’aujourd’hui découlent de plus d’un siècle de desserte ferroviaire, de croissance urbaine et d’urbanisme communal."
         }
       ],
       "sourceRefs": [
@@ -1342,7 +1342,7 @@
         "stageLabel": "1 · Origine",
         "moduleId": "M08",
         "question": "D’où proviennent les terrains des CFF ?",
-        "directAnswer": "Le parc s’est constitué sur une longue période par contrats d’achat ordinaires, reprises onéreuses d’anciennes compagnies, échanges de terrains et expropriations ferroviaires ponctuelles. Ont été payés les prix convenus ou la pleine indemnité légale à la valeur vénale d’époque ; aujourd’hui, les biens appartiennent à CFF SA.",
+        "directAnswer": "Le parc s’est constitué sur une longue période par contrats d’achat ordinaires, reprises onéreuses d’anciennes compagnies, échanges de terrains et expropriations ferroviaires ponctuelles. Ont été payés les prix convenus ou une indemnité réglée par la loi selon la valeur vénale d’époque ; aujourd’hui, les biens appartiennent à CFF SA.",
         "deepening": "Dès 1902, la Confédération a réuni les actifs d’anciennes compagnies privées et étatiques au sein des CFF. Voies d’acquisition et paiements sont documentés par parcelle, comme le montrent les études d’archives sur le site Neugasse (2017).",
         "sourceIds": [
           "src_sbbg",
@@ -1356,7 +1356,7 @@
         "stageLabel": "1 · Origine",
         "moduleId": "M03",
         "question": "Qu’implique l’origine d’un terrain pour son usage actuel ?",
-        "directAnswer": "Acquises par achat, échange ou pleine indemnité, les parcelles appartiennent régulièrement à CFF SA. Tout nouvel usage dépend du besoin ferroviaire à long terme, des inscriptions au registre foncier et des procédures ordinaires d’aménagement et d’autorisation de construire.",
+        "directAnswer": "Acquises par achat, échange ou contre indemnité, les parcelles appartiennent régulièrement à CFF SA. Tout nouvel usage dépend du besoin ferroviaire à long terme, des inscriptions au registre foncier et des procédures ordinaires d’aménagement et d’autorisation de construire.",
         "deepening": "Tant que l’exploitation ou de futures extensions exigent la surface, le droit ferroviaire fédéral s’applique. Si ce besoin cesse durablement et que le terrain sort du droit ferroviaire, CFF SA est soumise aux mêmes règles communales de zone et de construction que tout autre propriétaire, contrats et servitudes compris.",
         "sourceIds": [
           "src_entg",
@@ -1395,8 +1395,8 @@
         "stageLabel": "4 · Missions",
         "moduleId": "M02",
         "question": "Comment les commerces et restaurants en gare sont-ils attribués, et qui fixe les prix ?",
-        "directAnswer": "À l’échéance des baux ou pour de nouvelles surfaces, CFF Immobilier procède autant que possible par appel d’offres et communique les critères d’évaluation aux candidats. Les entreprises intéressées soumettent alors des offres qu’elles jugent économiquement viables ; elles fixent librement leur assortiment et leurs prix de vente.",
-        "deepening": "Lors de l’attribution, la qualité du concept, les horaires d’ouverture et l’équilibre du mix commercial comptent autant que les conditions locatives. Sur la base de la demande locale et d’enquêtes, CFF Immobilier veille aussi aux petits budgets et aux gares régionales.",
+        "directAnswer": "À l’échéance des baux ou pour de nouvelles surfaces, CFF Immobilier procède en règle générale par appel d’offres et communique les critères d’évaluation aux participantes et participants à l’appel d’offres. Les entreprises intéressées soumettent alors des offres qu’elles jugent économiquement viables ; elles fixent librement leur assortiment et leurs prix de vente.",
+        "deepening": "Lors de l’attribution, la qualité du concept et un mix adapté au lieu comptent autant que les conditions locatives. L’objectif est de proposer une offre variée pour tous les besoins et tous les budgets, du café sur le pouce aux achats du quotidien, dans les grands nœuds comme dans les gares régionales.",
         "sourceIds": [
           "src_story_einkauf",
           "src_story_aufenthalt",
