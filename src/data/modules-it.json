@@ -111,7 +111,7 @@
     "fullReadExpandLabel": "Espandi tutti i dettagli",
     "fullReadCollapseLabel": "Comprimi i dettagli",
     "allChaptersOverline": "Otto capitoli di approfondimento",
-    "allChaptersLead": "Le sei tappe precedenti mostrano la visione d’insieme lungo un sito ferroviario. Per approfondire singoli aspetti, otto capitoli autonomi trattano nel dettaglio ogni tema, dalla nascita storica ai meccanismi finanziari.",
+    "allChaptersLead": "Le sei tappe precedenti mostrano la visione d’insieme lungo un sito ferroviario. Otto capitoli autonomi approfondiscono i singoli temi, dalla nascita storica ai meccanismi finanziari.",
     "chaptersReadStatusLabel": "{n} su 8 capitoli letti",
     "chaptersResetLabel": "Ripristina stato di lettura",
     "chapterReadBadge": "Letto",
@@ -1388,7 +1388,7 @@
   "faqHub": {
     "overline": "Dodici domande frequenti",
     "title": "Domande frequenti su FFS Immobili",
-    "intro": "Le tappe e i capitoli precedenti spiegano i meccanismi nel dettaglio. Chi cerca una risposta diretta e sintetica alle domande più ricorrenti trova qui dodici punti chiave, dalla proprietà all’esercizio ferroviario fino ai ricavi.",
+    "intro": "Le tappe e i capitoli precedenti spiegano i meccanismi nel dettaglio. Dodici punti chiave forniscono risposte sintetiche alle domande più ricorrenti, dalla proprietà all’esercizio ferroviario fino ai ricavi.",
     "items": [
       {
         "id": "F01",

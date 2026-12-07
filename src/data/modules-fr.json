@@ -111,7 +111,7 @@
     "fullReadExpandLabel": "Tout déployer",
     "fullReadCollapseLabel": "Replier les détails",
     "allChaptersOverline": "Huit chapitres d’approfondissement",
-    "allChaptersLead": "Les six étapes ci-dessus montrent la vue d’ensemble autour d’un site ferroviaire. Pour approfondir une question précise, huit chapitres autonomes détaillent chaque thème, de la genèse historique aux mécanismes financiers.",
+    "allChaptersLead": "Les six étapes ci-dessus montrent la vue d’ensemble autour d’un site ferroviaire. Huit chapitres autonomes approfondissent chaque thème, de la genèse historique aux mécanismes financiers.",
     "chaptersReadStatusLabel": "{n} sur 8 chapitres lus",
     "chaptersResetLabel": "Réinitialiser la lecture",
     "chapterReadBadge": "Lu",
@@ -1388,7 +1388,7 @@
   "faqHub": {
     "overline": "Douze questions fréquentes",
     "title": "Questions fréquentes sur CFF Immobilier",
-    "intro": "Les étapes et les chapitres ci-dessus détaillent les mécanismes en jeu. Pour obtenir rapidement une réponse directe aux questions récurrentes, ces douze points clés couvrent la propriété, l’exploitation ferroviaire et l’affectation des produits.",
+    "intro": "Les étapes et les chapitres ci-dessus détaillent les mécanismes en jeu. Douze points clés apportent des réponses concises aux questions récurrentes, de la propriété à l’exploitation ferroviaire et à l’affectation des produits.",
     "items": [
       {
         "id": "F01",

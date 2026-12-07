@@ -111,7 +111,7 @@
     "fullReadExpandLabel": "Alle Details ausklappen",
     "fullReadCollapseLabel": "Details einklappen",
     "allChaptersOverline": "Acht Vertiefungskapitel",
-    "allChaptersLead": "Die sechs Etappen oben zeigen das Zusammenspiel am Bahnstandort im Überblick. Wer einzelne Fragen genauer nachlesen möchte, findet hier acht eigenständige Kapitel von der historischen Entstehung bis zu den Finanzmechanismen.",
+    "allChaptersLead": "Die sechs Etappen oben zeigen das Zusammenspiel am Bahnstandort im Überblick. Acht eigenständige Kapitel vertiefen einzelne Fragen im Detail, von der historischen Entstehung bis zu den Finanzmechanismen.",
     "chaptersReadStatusLabel": "{n} von 8 Kapiteln gelesen",
     "chaptersResetLabel": "Lesestatus zurücksetzen",
     "chapterReadBadge": "Gelesen",
@@ -1388,7 +1388,7 @@
   "faqHub": {
     "overline": "Zwölf häufige Fragen",
     "title": "Häufige Fragen zu SBB Immobilien",
-    "intro": "Die Etappen und Kapitel oben erklären die Zusammenhänge ausführlich. Wer auf wiederkehrende Fragen direkt eine knappe Antwort sucht, findet hier zwölf zentrale Punkte vom Eigentum über den Bahnbetrieb bis zu den Erträgen.",
+    "intro": "Die Etappen und Kapitel oben erklären die Zusammenhänge ausführlich. Zwölf zentrale Punkte geben knappe Antworten auf wiederkehrende Fragen, vom Eigentum über den Bahnbetrieb bis zu den Erträgen.",
     "items": [
       {
         "id": "F01",
