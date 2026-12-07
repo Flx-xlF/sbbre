@@ -1053,7 +1053,7 @@ body {
   grid-area: visual;
   min-width: 0;
   position: sticky;
-  top: 4.5rem;
+  top: 6rem;
 }
 
 .dd-sub-heading {
@@ -5023,4 +5023,91 @@ body {
   .chapter-context-bar .standalone-stand {
     margin-left: 0;
   }
+}
+
+/* ============================================================================
+   Chapter Pages: Simplified Navigation & Editorial White Space
+   ============================================================================ */
+.sbb-erklaert-root .chapter-context-bar {
+  gap: 0.75rem 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.sbb-erklaert-root .chapter-context-bar .back-link,
+.sbb-erklaert-root .chapter-context-bar .chapter-switcher-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 0.3rem 0.5rem;
+  border-radius: 0;
+}
+
+.sbb-erklaert-root .chapter-context-bar .chapter-switcher-btn {
+  border-color: var(--sbb-cloud);
+  border-radius: var(--radius-pill, 999px);
+  padding: 0.3rem 0.85rem;
+}
+
+.sbb-erklaert-root .chapter-pager {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  margin-top: 3rem;
+  padding-top: 1.75rem;
+  gap: 1.25rem 2rem;
+}
+
+.sbb-erklaert-root .chapter-pager-overview {
+  display: none;
+}
+
+.sbb-erklaert-root .band-white.is-studio .dependency-strip {
+  display: none;
+}
+
+.sbb-erklaert-root .chapter-pager-card {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0.35rem 0;
+  min-height: auto;
+}
+
+.sbb-erklaert-root .chapter-pager-card:hover,
+.sbb-erklaert-root .chapter-pager-card:focus-visible {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  text-decoration: underline;
+}
+
+.sbb-erklaert-root .haeufige-frage-box {
+  background: transparent;
+  border: none;
+  border-top: 1px solid var(--sbb-cloud);
+  border-radius: 0;
+  padding: 1.5rem 0 0.5rem;
+  margin: 2.25rem 0;
+}
+
+.sbb-erklaert-root .related-faqs-strip {
+  background: transparent;
+  border: none;
+  border-top: 1px solid var(--sbb-cloud);
+  border-radius: 0;
+  padding: 1.35rem 0 0.5rem;
+  margin: 2rem 0 2.25rem;
+}
+
+.sbb-erklaert-root .sources-compact,
+.sbb-erklaert-root .sources-attributed {
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--sbb-cloud);
+}
+
+.sbb-erklaert-root .deep-dive-drawer {
+  background: transparent;
+  border: none;
+  border-top: 1px solid var(--sbb-cloud);
+  border-radius: 0;
+  padding: 1rem 0;
 }
