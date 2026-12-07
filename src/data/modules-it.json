@@ -195,10 +195,7 @@
         "term_sbb_ag",
         "term_sbb_immo"
       ],
-      "relatedFaqIds": [
-        "F01",
-        "F03"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Cronologia dalla riforma ferroviaria del 1998/1999 al raggruppamento e al mantenimento."
     },
     {
@@ -329,9 +326,7 @@
         "term_pgv_rpg"
       ],
       "hideClosingBoxInAccordion": true,
-      "relatedFaqIds": [
-        "F08"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Guida tramite obiettivi federali, alta vigilanza parlamentare, revisione e CDF."
     },
     {
@@ -420,9 +415,7 @@
         "term_anlageobjekt",
         "term_entwicklungsareal"
       ],
-      "relatedFaqIds": [
-        "F06"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Interazione tra stazioni, edifici d’esercizio, immobili d’investimento e aree entro FFS SA."
     },
     {
@@ -502,9 +495,7 @@
         "term_betriebsobjekt",
         "term_ausschreibung_bahnhof"
       ],
-      "relatedFaqIds": [
-        "F05"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Coordinamento tra flussi di viaggiatori, sicurezza, mix commerciale e gare in stazione."
     },
     {
@@ -619,10 +610,7 @@
         "term_bahnbedarf_reserve",
         "term_sbb_ag"
       ],
-      "relatedFaqIds": [
-        "F02",
-        "F08"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Ripartizione dei ruoli tra proprietaria, Comune, Cantone, Confederazione e popolazione."
     },
     {
@@ -703,10 +691,7 @@
         "term_baurecht_zgb",
         "term_entwicklungsareal"
       ],
-      "relatedFaqIds": [
-        "F09",
-        "F10"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Equilibrio tra lavoro, commerci e abitazioni lungo i binari e modelli abitativi e di pigione."
     },
     {
@@ -837,10 +822,7 @@
         "term_sbb_ag",
         "term_entwicklungsareal"
       ],
-      "relatedFaqIds": [
-        "F04",
-        "F07"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Sequenza di verifica e confronto tra sviluppo proprio, partenariato, diritto di superficie e vendita."
     },
     {
@@ -981,10 +963,7 @@
         "term_betriebsobjekt"
       ],
       "hideClosingBoxInAccordion": true,
-      "relatedFaqIds": [
-        "F11",
-        "F12"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Distinzione tra conto economico, investimenti, pagamento compensativo e fondi pubblici."
     }
   ],

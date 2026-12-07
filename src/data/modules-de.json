@@ -195,10 +195,7 @@
         "term_sbb_ag",
         "term_sbb_immo"
       ],
-      "relatedFaqIds": [
-        "F01",
-        "F03"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Chronologie von der Bahnreform 1998/1999 über die Bündelung bis zur Halteorientierung."
     },
     {
@@ -329,9 +326,7 @@
         "term_pgv_rpg"
       ],
       "hideClosingBoxInAccordion": true,
-      "relatedFaqIds": [
-        "F08"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Steuerung über Bundesratsziele, parlamentarische Oberaufsicht, Revision und EFK."
     },
     {
@@ -420,9 +415,7 @@
         "term_anlageobjekt",
         "term_entwicklungsareal"
       ],
-      "relatedFaqIds": [
-        "F06"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Zusammenspiel von Bahnhöfen, Betriebsgebäuden, Anlageobjekten und Arealen innerhalb der SBB AG."
     },
     {
@@ -502,9 +495,7 @@
         "term_betriebsobjekt",
         "term_ausschreibung_bahnhof"
       ],
-      "relatedFaqIds": [
-        "F05"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Wie Personenflüsse, Sicherheit, Mietermix und Ausschreibungen am Bahnhof abgestimmt werden."
     },
     {
@@ -619,10 +610,7 @@
         "term_bahnbedarf_reserve",
         "term_sbb_ag"
       ],
-      "relatedFaqIds": [
-        "F02",
-        "F08"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Rollenverteilung zwischen Eigentümerin, Gemeinde, Kanton, Bund und Bevölkerung im Verfahren."
     },
     {
@@ -703,10 +691,7 @@
         "term_baurecht_zgb",
         "term_entwicklungsareal"
       ],
-      "relatedFaqIds": [
-        "F09",
-        "F10"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Zusammenspiel von Arbeitsplätzen, Gewerbe und Wohnen am Gleis sowie Übersicht der Wohn- und Mietmodelle."
     },
     {
@@ -837,10 +822,7 @@
         "term_sbb_ag",
         "term_entwicklungsareal"
       ],
-      "relatedFaqIds": [
-        "F04",
-        "F07"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Prüfkaskade und Vergleich von Eigenentwicklung, Partnerschaft, Baurecht und Ausnahmeverkauf."
     },
     {
@@ -981,10 +963,7 @@
         "term_betriebsobjekt"
       ],
       "hideClosingBoxInAccordion": true,
-      "relatedFaqIds": [
-        "F11",
-        "F12"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Trennung von Ergebnisrechnung, Investitionen, Infrastrukturbeitrag und öffentlichen Geldern."
     }
   ],

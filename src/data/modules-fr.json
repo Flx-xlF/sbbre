@@ -195,10 +195,7 @@
         "term_sbb_ag",
         "term_sbb_immo"
       ],
-      "relatedFaqIds": [
-        "F01",
-        "F03"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Chronologie de la réforme ferroviaire de 1998/1999 au regroupement et à la détention durable."
     },
     {
@@ -329,9 +326,7 @@
         "term_pgv_rpg"
       ],
       "hideClosingBoxInAccordion": true,
-      "relatedFaqIds": [
-        "F08"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Pilotage par les objectifs fédéraux, haute surveillance parlementaire, révision et CDF."
     },
     {
@@ -420,9 +415,7 @@
         "term_anlageobjekt",
         "term_entwicklungsareal"
       ],
-      "relatedFaqIds": [
-        "F06"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Articulation entre gares, bâtiments d’exploitation, immeubles de placement et aires au sein de CFF SA."
     },
     {
@@ -502,9 +495,7 @@
         "term_betriebsobjekt",
         "term_ausschreibung_bahnhof"
       ],
-      "relatedFaqIds": [
-        "F05"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Coordination des flux de voyageurs, de la sécurité, du mix commercial et des appels d’offres en gare."
     },
     {
@@ -619,10 +610,7 @@
         "term_bahnbedarf_reserve",
         "term_sbb_ag"
       ],
-      "relatedFaqIds": [
-        "F02",
-        "F08"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Répartition des rôles entre propriétaire, commune, canton, Confédération et population."
     },
     {
@@ -703,10 +691,7 @@
         "term_baurecht_zgb",
         "term_entwicklungsareal"
       ],
-      "relatedFaqIds": [
-        "F09",
-        "F10"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Articulation entre emplois, commerces et habitat près des voies ainsi que modèles de logement."
     },
     {
@@ -837,10 +822,7 @@
         "term_sbb_ag",
         "term_entwicklungsareal"
       ],
-      "relatedFaqIds": [
-        "F04",
-        "F07"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Cascade d’examen et comparaison entre détention, partenariat, droit de superficie et vente."
     },
     {
@@ -981,10 +963,7 @@
         "term_betriebsobjekt"
       ],
       "hideClosingBoxInAccordion": true,
-      "relatedFaqIds": [
-        "F11",
-        "F12"
-      ],
+      "relatedFaqIds": [],
       "bridgeSummary": "Séparation entre compte de résultat, investissements, paiement compensatoire et fonds publics."
     }
   ],
