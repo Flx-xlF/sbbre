@@ -1030,7 +1030,7 @@
           "id": "fn-mobility",
           "title": "Accès au train",
           "sub": "Gare, accès et liaisons de quartier",
-          "text": "Gares et passages mènent les voyageurs aux quais et relient les quartiers. Là où le trafic croît, les CFF bâtissent des accès performants exigeant haute culture du bâti, îlots de fraîcheur et places accueillantes.",
+          "text": "Gares et passages mènent les voyageurs aux quais et relient les quartiers. Là où le trafic croît, les CFF étendent les accès en alliant performance, haute culture du bâti, îlots de fraîcheur et espaces accueillants.",
           "boundary": "Compétence : CFF Infrastructure assure voies et quais ; CFF Immobilier gère bâtiments de gare et accès selon l’installation.",
           "deepDiveId": "M02",
           "deepDiveLabel": "Approfondissement : Gares et offres commerciales",
@@ -1056,7 +1056,7 @@
           "id": "fn-portfolio",
           "title": "Gestion et revenus",
           "sub": "Commerces, bureaux et logements",
-          "text": "Commerces et restauration animent la gare et renforcent le sentiment de sécurité tout en donnant la priorité aux flux de voyageurs. Bureaux et logements voisins génèrent des revenus courants.",
+          "text": "Commerces, restauration et services animent la gare et renforcent le sentiment de sécurité tout en donnant la priorité aux flux de voyageurs. Avec les bureaux et logements voisins, ils génèrent des revenus courants.",
           "deepDiveId": "M02",
           "deepDiveLabel": "Approfondissement : Gares et offres commerciales",
           "icon": "city-small"

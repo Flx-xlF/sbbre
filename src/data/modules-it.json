@@ -1030,7 +1030,7 @@
           "id": "fn-mobility",
           "title": "Accesso al treno",
           "sub": "Stazione, accessi e collegamenti di quartiere",
-          "text": "Stazioni e sottopassi conducono ai binari e collegano i quartieri. Dove cresce il traffico, le FFS realizzano accessi performanti con alta cultura edilizia, mitigazione del calore e spazi pubblici curati.",
+          "text": "Stazioni e sottopassi conducono ai binari e collegano i quartieri. Dove cresce il traffico, le FFS potenziano gli accessi coniugando capacità, alta cultura edilizia, mitigazione del calore e spazi accoglienti.",
           "boundary": "Competenza: FFS Infrastruttura cura binari e marciapiedi; FFS Immobili gestisce edifici di stazione e accessi secondo l’impianto.",
           "deepDiveId": "M02",
           "deepDiveLabel": "Approfondimento: Stazioni e offerte commerciali",
@@ -1056,7 +1056,7 @@
           "id": "fn-portfolio",
           "title": "Gestione e ricavi",
           "sub": "Negozi, uffici e abitazioni",
-          "text": "Negozi e ristorazione animano la stazione rafforzando sicurezza e comfort con priorità ai flussi ferroviari. Uffici e abitazioni nei dintorni generano affitti correnti.",
+          "text": "Negozi, ristorazione e servizi animano la stazione rafforzando sicurezza e comfort con priorità ai flussi ferroviari. Insieme a uffici e abitazioni nei dintorni, generano ricavi correnti.",
           "deepDiveId": "M02",
           "deepDiveLabel": "Approfondimento: Stazioni e offerte commerciali",
           "icon": "city-small"
