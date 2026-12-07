@@ -271,8 +271,7 @@ function applyTextHighlight(range, nr, commentId, onSelect) {
 function getSvgState(svg) {
   if (svg.hasAttribute('data-panorama-scene')) {
     const stage = svg.getAttribute('data-story-stage') || '1';
-    const zoom = svg.getAttribute('data-step2-zoom') || '';
-    return { kind: 'panorama', val: zoom ? `stage-${stage}:${zoom}` : `stage-${stage}` };
+    return { kind: 'panorama', val: `stage-${stage}` };
   }
   if (svg.classList.contains('iso-step1-svg')) {
     const btn = document.querySelector('[data-casual-step1-btn][aria-selected="true"]');
@@ -288,16 +287,10 @@ function getSvgState(svg) {
 function restoreSvgState(sceneState) {
   if (!sceneState) return;
   if (sceneState.kind === 'panorama' && sceneState.val) {
-    const [stagePart, zoomPart] = String(sceneState.val).split(':');
+    const [stagePart] = String(sceneState.val).split(':');
     const stageNr = stagePart.replace('stage-', '');
     const stageBtn = document.querySelector(`[data-pano-stage-btn="${stageNr}"]`);
     if (stageBtn) stageBtn.click();
-    if (zoomPart) {
-      const zBtn = document.querySelector(`[data-casual-zone-btn="${zoomPart}"]`);
-      if (zBtn && zBtn.getAttribute('aria-pressed') !== 'true') zBtn.click();
-    } else if (typeof window.__resetStep2Zoom === 'function') {
-      window.__resetStep2Zoom();
-    }
   } else if (sceneState.kind === 'step1') {
     const btn = document.querySelector(`[data-casual-step1-btn="${sceneState.val}"]`);
     if (btn) btn.click();

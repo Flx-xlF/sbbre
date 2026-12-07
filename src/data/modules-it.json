@@ -101,8 +101,36 @@
     "faqChipLabel": "Domanda frequente",
     "faqDetailsLabel": "Inquadramento & fonti",
     "relatedFaqTitle": "Domande correlate nella panoramica",
-    "allChaptersTitle": "Tutti gli otto capitoli di approfondimento",
-    "chapterListLabel": "Capitoli di approfondimento"
+    "allChaptersTitle": "Approfondire i singoli temi nel dettaglio",
+    "chapterListLabel": "Capitoli di approfondimento",
+    "dossierStructureLabel": "Struttura del dossier",
+    "dossierStagesLabel": "6 tappe in sintesi",
+    "dossierChaptersLabel": "8 capitoli tematici",
+    "dossierFaqsLabel": "12 domande frequenti",
+    "dossierGlossaryLabel": "Glossario & fonti",
+    "fullReadExpandLabel": "Espandi tutti i dettagli",
+    "fullReadCollapseLabel": "Comprimi i dettagli",
+    "allChaptersOverline": "Otto capitoli di approfondimento",
+    "allChaptersLead": "Le sei tappe precedenti mostrano la visione d’insieme lungo un sito ferroviario. Per approfondire singoli aspetti, otto capitoli autonomi trattano nel dettaglio ogni tema, dalla nascita storica ai meccanismi finanziari.",
+    "chaptersReadStatusLabel": "{n} su 8 capitoli letti",
+    "chaptersResetLabel": "Ripristina stato di lettura",
+    "chapterReadBadge": "Letto",
+    "chapterLabel": "Capitolo",
+    "allChaptersAndOverviewLabel": "Tutti gli 8 capitoli & panoramica",
+    "allChaptersMenuLabel": "Tutti gli 8 capitoli",
+    "focusInPlanLabel": "Evidenzia nella mappa ↗",
+    "faqChipsHeading": "Domande frequenti sul tema:",
+    "returnTopOverviewLabel": "Torna alla panoramica",
+    "returnTopChaptersLabel": "Vai agli 8 capitoli",
+    "returnTopFaqsLabel": "Vai alle 12 domande",
+    "arc1Kicker": "1 · Racconto principale in 6 tappe",
+    "arc1Title": "La panoramica lungo un sito ferroviario",
+    "arc1Lead": "Mostra passo dopo passo in questa pagina come si collegano origine, mandato, esercizio, sviluppo delle aree e finanze.",
+    "arc1Cta": "Iniziare dalla tappa 1 ↓",
+    "arc2Kicker": "2 · 8 capitoli tematici",
+    "arc2Title": "Approfondire i singoli temi nel dettaglio",
+    "arc2Lead": "Otto capitoli autonomi approfondiscono storia, portafoglio, stazioni, procedure di pianificazione, abitazioni, finanze e governance.",
+    "arc2Cta": "Vai agli 8 capitoli ↓"
   },
   "modules": [
     {
@@ -1005,14 +1033,14 @@
           "label": "quota mirata di abitazioni a pigione moderata sull’intero portafoglio abitativo"
         }
       ],
-      "keyFiguresNote": "Ordini di grandezza strutturali; i valori annuali dettagliati figurano nel rapporto di gestione di FFS SA (segmento Immobili) e nel portale statistico ufficiale delle FFS (reporting.sbb.ch).",
+      "keyFiguresNote": "Ordini di grandezza strutturali; i valori annuali dettagliati figurano nei rapporti di gestione di FFS SA (segmento Immobili) e nel portale statistico ufficiale delle FFS (reporting.sbb.ch).",
       "heroImageAlt": "Vista aerea di un nodo ferroviario svizzero con stazione, fascio binari, piazze pubbliche e quartieri urbani adiacenti",
       "heroImageCaption": "Attorno alla stazione fascio binari, coincidenze, spazio pubblico e quartieri urbani s’incontrano in uno spazio ristretto."
     },
     "step2": {
       "nr": "2",
       "id": "step-2",
-      "overline": "4 · OGGI OPERATIVO · QUATTRO COMPITI NEL SITO FERROVIARIO",
+      "overline": "Quattro compiti nel sito ferroviario",
       "title": "Stazione, esercizio, locazione e riserva interagiscono sullo stesso sito",
       "paragraphs": [
         "Attorno alla stazione divenuta nodo multimodale tra treno, tram, bus e bici, FFS Immobili assolve quattro compiti coordinati:"
@@ -1076,6 +1104,11 @@
           "type": "module",
           "id": "M02",
           "label": "Approfondimento: Stazioni e offerte commerciali"
+        },
+        {
+          "type": "module",
+          "id": "M04",
+          "label": "Approfondimento: mix, abitazione e pigioni"
         }
       ],
       "overviewLabel": "PANORAMICA · INTERAZIONE IN STAZIONE",
@@ -1084,12 +1117,15 @@
       "overviewText": "Accessi ben strutturati ed edifici d’esercizio affidabili garantiscono un esercizio ferroviario regolare. Al contempo negozi e servizi rendono la stazione un luogo vivo e sicuro nella quotidianità, mentre sulle superfici d’esercizio non più necessarie sorgono nuove abitazioni, posti di lavoro e spazi aperti direttamente collegati ai trasporti pubblici.",
       "faqRefs": [
         "F05"
+      ],
+      "sourceRefs": [
+        "src_story_drehscheibe"
       ]
     },
     "step3": {
       "nr": "3",
       "id": "step-3",
-      "overline": "5 · OGGI PIANIFICATORIO · DECISIONI SULLE AREE LIBERATE",
+      "overline": "Decisioni sulle aree liberate",
       "title": "Sulle superfici liberate: prima il fabbisogno ferroviario, poi la pianificazione pubblica",
       "paragraphs": [
         "Quando una parte di area non è più necessaria all’esercizio ferroviario, si verifica anzitutto se e per quale utilizzo il sito sia idoneo. Se uno sviluppo entra in linea di conto, segue cinque passi vincolanti insieme ad autorità e popolazione:"
@@ -1149,7 +1185,7 @@
     "step4": {
       "nr": "4",
       "id": "step-4",
-      "overline": "6 · OGGI FINANZIARIO · ECONOMICITÀ & MECCANISMI",
+      "overline": "Economicità e meccanismi",
       "title": "Tutti i ricavi immobiliari rimangono nel sistema ferroviario",
       "paragraphs": [
         "All’interno di FFS SA, FFS Immobili opera in autofinanziamento e senza fondi fiscali. Conto economico, investimenti e contributi a infrastruttura o Cassa pensioni seguono meccanismi chiaramente distinti:"
@@ -1224,7 +1260,7 @@
       }
     ],
     "herkunft": {
-      "overline": "1 · ANNI 1850–1950 · ORIGINE DEL SUOLO",
+      "overline": "Anni 1850–1950: origine del suolo",
       "title": "I terreni sono stati acquistati, permutati o indennizzati",
       "paragraphs": [
         "Per binari, stazioni, officine e trasbordo merci la ferrovia necessitò di superfici continue. Precedenti ferrovie private o statali e poi le FFS acquisirono questi fondi tramite acquisti ordinari, rilevamenti onerosi e permute oppure, in singoli casi, tramite espropriazione contro indennità legale. Oggi appartengono giuridicamente a FFS SA."
@@ -1244,14 +1280,25 @@
         "src_entg",
         "src_neugasse_gutachten"
       ],
-      "deepDives": [],
+      "deepDives": [
+        {
+          "type": "module",
+          "id": "M08",
+          "label": "Approfondimento: nascita di FFS Immobili"
+        },
+        {
+          "type": "module",
+          "id": "M03",
+          "label": "Approfondimento: procedure e partecipazione"
+        }
+      ],
       "faqRefs": [
         "F01",
         "F02"
       ]
     },
     "wertwandel": {
-      "overline": "2 · ANNI 1960–1990 · MUTAMENTO DI POSIZIONE E VALORE",
+      "overline": "Anni 1960–1990: mutamento di valore",
       "title": "La crescita urbana attorno alle stazioni ha accresciuto il valore dei siti",
       "paragraphs": [
         "Nella seconda metà del Novecento città e comuni in crescita hanno racchiuso sempre più da vicino le aree ferroviarie. Al contempo orari più fitti e treni più lunghi hanno richiesto corridoi a più binari e impianti moderni ben posizionati nella rete. Sulle aree ferroviarie si sono così delineate tre diverse funzioni di superficie:"
@@ -1270,13 +1317,20 @@
           "text": "Solo dove non sussiste più fabbisogno ferroviario a lungo termine diventano possibili altri utilizzi."
         }
       ],
+      "deepDives": [
+        {
+          "type": "module",
+          "id": "M01",
+          "label": "Approfondimento: panoramica del portafoglio"
+        }
+      ],
       "faqRefs": [
         "F06",
         "F07"
       ]
     },
     "entwicklung": {
-      "overline": "3 · 1998–OGGI · MANDATO POLITICO",
+      "overline": "1998–oggi: mandato politico",
       "title": "Parlamento e Consiglio federale definiscono mandato e obiettivi",
       "paragraphs": [
         "Poiché molte ex superfici d’esercizio nel cuore di città in crescita erano divenute luoghi chiave sul piano urbanistico ed economico, a fine anni Novanta la politica ridefinì il quadro: con FFS SA Parlamento e Consiglio federale crearono una chiara base legale e imprenditoriale, da cui si è sviluppata passo dopo passo l’odierna strategia di sviluppo e mantenimento a lungo termine a favore della ferrovia."
@@ -1332,7 +1386,7 @@
     }
   },
   "faqHub": {
-    "overline": "INQUADRAMENTO · DODICI DOMANDE FREQUENTI",
+    "overline": "Dodici domande frequenti",
     "title": "Domande frequenti su FFS Immobili",
     "intro": "Proprietà pubblica, priorità al fabbisogno ferroviario, procedure pubbliche e permanenza dei ricavi nella ferrovia: dodici domande chiave in sintesi.",
     "items": [

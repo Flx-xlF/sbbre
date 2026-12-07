@@ -178,13 +178,16 @@ function walkStrings(node, nodePath, fn) {
   }
 }
 
-// Check terminology.json & sources.json for prohibited patterns and spaced dashes
+// Check terminology.json & sources.json for prohibited patterns, scharfes S, and spaced dashes
 for (const [label, obj] of [['terminology.json', terminology], ['sources.json', sources]]) {
   const txt = JSON.stringify(obj);
   for (const rx of prohibitedPatterns) {
     if (rx.test(txt)) {
       fail(`[${label}] Prohibited pattern found: ${rx}`);
     }
+  }
+  if (/\u00df/.test(txt)) {
+    fail(`[${label}] Disallowed scharfes S found (use 'ss' in de-CH)`);
   }
   walkStrings(obj, label, (str, p) => {
     if (/\s[–—]\s/.test(str)) {
@@ -218,6 +221,9 @@ for (const lang of LANGUAGES) {
     const sbbHyphenMatch = fullFileText.match(/\bSBB-[A-Za-zÄÖÜäöü]+/g);
     if (sbbHyphenMatch) {
       fail(`[de] Disallowed SBB- hyphenated compound found: ${[...new Set(sbbHyphenMatch)].join(', ')}`);
+    }
+    if (/\u00df/.test(fullFileText)) {
+      fail(`[de] Disallowed scharfes S found in external JSON (use 'ss' in de-CH)`);
     }
   }
 
@@ -421,12 +427,17 @@ for (const lang of LANGUAGES) {
 const de = langDataMap.de;
 if (de) {
   const deFaqIds = (de.faqHub?.items || []).map(x => x.id).join(',');
+  const deUiKeys = Object.keys(de.ui || {}).sort().join(',');
   for (const lang of ['fr', 'it']) {
     const other = langDataMap[lang];
     if (!other) continue;
     const otherFaqIds = (other.faqHub?.items || []).map(x => x.id).join(',');
     if (deFaqIds !== otherFaqIds) {
       warnOrFail(`[parity/${lang}] faqHub.items IDs mismatch vs de`);
+    }
+    const otherUiKeys = Object.keys(other.ui || {}).sort().join(',');
+    if (deUiKeys !== otherUiKeys) {
+      warnOrFail(`[parity/${lang}] ui keys mismatch vs de`);
     }
     for (const modDe of de.modules) {
       const modO = other.modules.find(m => m.id === modDe.id);
@@ -512,6 +523,9 @@ if (IS_POST_BUILD) {
         if (rx.test(scanText)) {
           fail(`[post-build:${rel}] Prohibited pattern found in built output: ${rx}`);
         }
+      }
+      if (/\u00df/.test(scanText)) {
+        fail(`[post-build:${rel}] Disallowed scharfes S found in built output (use 'ss' in de-CH)`);
       }
       const dashLines = scanText.split('\n').filter(l => /\s[–—]\s/.test(l));
       for (const dl of dashLines) {
@@ -601,7 +615,7 @@ if (IS_POST_BUILD) {
         if (ovMatch) {
           const ovLang = ovMatch[1];
           const bytes = Buffer.byteLength(raw, 'utf8');
-          if (bytes > 300 * 1024) fail(`[post-build:${rel}] Overview HTML exceeds 300 KB (${(bytes/1024).toFixed(0)} KB)`);
+          if (bytes > 300 * 1024) fail(`[post-build:${rel}] Overview HTML exceeds 300 KB (${(bytes / 1024).toFixed(0)} KB)`);
           const faqIdx = raw.indexOf('id="fragen"');
           if (faqIdx === -1 || Buffer.byteLength(raw.slice(0, faqIdx), 'utf8') > 240 * 1024) {
             fail(`[post-build:${rel}] #fragen missing or beyond 240 KB`);

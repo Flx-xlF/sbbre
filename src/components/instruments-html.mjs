@@ -1,6 +1,6 @@
 import { renderScene } from '../assets/scenes.mjs';
 
-export function renderInstrument(instrumentId, lang, iconFn, openDeepDive = false) {
+export function renderInstrument(instrumentId, lang, iconFn, openDeepDive = true) {
   switch (instrumentId) {
     case 'inst1-portfolio':
       return renderInstrument1Portfolio(lang, iconFn, openDeepDive);
@@ -25,6 +25,10 @@ export function renderInstrument(instrumentId, lang, iconFn, openDeepDive = fals
 
 function t(lang, de, fr, it) {
   return lang === 'fr' ? fr : lang === 'it' ? it : de;
+}
+
+function focusLabel(lang) {
+  return `<span class="pills-focus-label">${t(lang, 'Grafik-Fokus:', 'Focus graphique :', 'Focus grafico:')}</span>`;
 }
 
 function openAttr(openDeepDive) {
@@ -112,6 +116,7 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
       <div class="instrument-header-row">
         <h2 class="instrument-title">${iconFn('train-station-small')} ${t(lang, 'Aufgabe vor Ort und Beitrag zum Bahnsystem', 'Mission sur site et contribution au rail', 'Compito sul posto e contributo al sistema')}</h2>
         <div class="interactive-pills" role="group" aria-label="${t(lang, 'Zonen im Querschnitt', 'Zones dans la coupe', 'Zone nella sezione')}">
+          ${focusLabel(lang)}
           ${zones.map((z) => `
             <button type="button" class="sbb-pill-btn" data-zone-btn="${z.id}" data-zone-summary="${z.outsideIn}" aria-pressed="false">${z.label}</button>
           `).join('')}
@@ -147,6 +152,7 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
             </table>
           </div>
           <p class="table-footnote">${t(lang, 'Aufgabe und Objektkategorie beschreiben unterschiedliche Ebenen und sind nicht vollständig deckungsgleich.', 'La mission et la catégorie d’objet décrivent des niveaux distincts qui ne se recouvrent pas entièrement.', 'Compito e categoria d’oggetto descrivono livelli diversi e non coincidono completamente.')}</p>
+          <p class="table-footnote"><strong>${zonesById.infra.label}:</strong> ${zonesById.infra.outsideIn.replace(/^[^:]+:\s*/, '')}</p>
         </div>
       </details>
     </div>
@@ -184,6 +190,7 @@ function renderInstrument1Station(lang, iconFn, openDeepDive) {
       <div class="instrument-header-row">
         <h2 class="instrument-title">${iconFn('station-small')} ${t(lang, 'Bahnhof: Rahmen, Angebot und Verantwortung', 'Gare : cadre, offre et responsabilités', 'Stazione: quadro, offerta e responsabilità')}</h2>
         <div class="interactive-pills" role="group">
+          ${focusLabel(lang)}
           ${layers.map((l) => `
             <button type="button" class="sbb-pill-btn" data-layer-btn="${l.id}" data-layer-summary="${l.text}" aria-pressed="false">${l.label}</button>
           `).join('')}
@@ -277,6 +284,7 @@ function renderInstrument2Process(lang, iconFn, openDeepDive) {
 
       <!-- Standort-Auswahl schaltet Rechtsspur -->
       <div class="tab-bar" role="tablist" aria-label="${t(lang, 'Vier Standorttypen', 'Quatre types de sites', 'Quattro tipi di siti')}">
+        ${focusLabel(lang)}
         ${archetypes.map((a, idx) => `<button type="button" class="sbb-pill-btn" role="tab" data-arch-tab="${a.id}" data-arch-track="${a.track}" aria-selected="${idx === 0 ? 'true' : 'false'}">${a.title}</button>`).join('')}
       </div>
 
@@ -315,7 +323,7 @@ function renderInstrument2Process(lang, iconFn, openDeepDive) {
             </div>
           </div>
           <div style="margin-top:0.75rem;font-size:0.8125rem;color:var(--sbb-charcoal);">
-            ${archetypes.map(a => `<p style="margin:0.25rem 0;"><strong>${a.title}:</strong> ${a.details}</p>`).join('')}
+            ${archetypes.map(a => `<p style="margin:0.45rem 0;"><strong>${a.title}</strong> (${a.trackLabel}): ${a.summary} ${a.details}</p>`).join('')}
           </div>
         </div>
       </details>
@@ -354,6 +362,7 @@ function renderInstrument2Housing(lang, iconFn, openDeepDive) {
       <div class="instrument-header-row">
         <h2 class="instrument-title">${iconFn('building-tree-small')} ${t(lang, 'Nutzungsmix am Gleis und drei Wohnmodelle', 'Mixité près des voies et trois modèles de logement', 'Mix lungo i binari e tre modelli abitativi')}</h2>
         <div class="interactive-pills" role="group">
+          ${focusLabel(lang)}
           ${models.map((m) => `
             <button type="button" class="sbb-pill-btn" data-housing-btn="${m.id}" data-housing-summary="${m.desc}" aria-pressed="false">${m.label}</button>
           `).join('')}
@@ -447,6 +456,7 @@ function renderInstrument2Comp(lang, iconFn, openDeepDive) {
       <div class="instrument-header-row">
         <h2 class="instrument-title">${iconFn('leasehold-layers-small')} ${t(lang, 'Eigentumsschnitt «Boden vs. Gebäude» & Vergleich', 'Coupe « Sol vs bâtiment » & comparaison', 'Sezione « Suolo vs edificio » & confronto')}</h2>
         <div class="interactive-pills" role="group">
+          ${focusLabel(lang)}
           ${rows.map((r) => `
             <button type="button" class="sbb-pill-btn" data-inst-btn="${r.id}" data-inst-summary="${r.name}: ${t(lang, 'Einfluss', 'Influence', 'Influenza')} = ${r.influence} · ${t(lang, 'Kapital', 'Capital', 'Capitale')} = ${r.capital} · ${t(lang, 'Ertrag', 'Revenu', 'Ricavo')} = ${r.revenue}" aria-pressed="false">${r.name}</button>
           `).join('')}
@@ -527,6 +537,7 @@ function renderInstrument3Finance(lang, iconFn, openDeepDive) {
       <div class="instrument-header-row">
         <h2 class="instrument-title">${iconFn('finance-lanes-small')} ${t(lang, 'Ergebnisrechnung und getrennte Finanzmechanismen', 'Compte de résultat et mécanismes financiers distincts', 'Conto economico e meccanismi finanziari distinti')}</h2>
         <div class="interactive-pills" role="group">
+          ${focusLabel(lang)}
           ${paths.map((p) => `
             <button type="button" class="sbb-pill-btn" data-fin-btn="${p.id}" data-fin-summary="${p.text}" aria-pressed="false">${p.label}</button>
           `).join('')}
@@ -605,6 +616,7 @@ function renderInstrument4Governance(lang, iconFn, openDeepDive) {
       <div class="instrument-header-row">
         <h2 class="instrument-title">${iconFn('governance-layers-small')} ${t(lang, 'Zusammenspiel der vier Steuerungsebenen', 'Interaction des quatre niveaux de pilotage', 'Interazione dei quattro livelli di guida')}</h2>
         <div class="interactive-pills" role="group">
+          ${focusLabel(lang)}
           ${actors.map((a) => `
             <button type="button" class="sbb-pill-btn" data-gov-btn="${a.id}" data-gov-summary="${a.text}" aria-pressed="false">${a.label}</button>
           `).join('')}

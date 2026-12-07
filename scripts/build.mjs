@@ -313,16 +313,16 @@ const SBB_SIGNET_SVG = `<svg aria-hidden="true" class="sbb-signet" viewBox="0 0 
     return `
       <nav class="chapter-pager" aria-label="${esc(ui.chapterCardKicker || 'Kapitelnavigation')}">
         ${prev ? `
-          <a class="chapter-pager-card is-prev" href="${esc(modHrefFn(prev.mod))}">
+          <a class="chapter-pager-card is-prev" href="${esc(modHrefFn(prev.mod))}" data-chapter-link="${esc(prev.id)}">
             <span class="pager-dir">← ${esc(ui.prevChapterLabel || 'Vorheriges Kapitel')}</span>
-            <strong class="pager-title">${esc(prev.code)} · ${esc(prev.title)}</strong>
+            <strong class="pager-title">${esc(prev.code)} · ${esc(prev.title)} <span class="chapter-read-mark" data-read-mark="${esc(prev.id)}" hidden>✓</span></strong>
           </a>
         ` : `<span class="chapter-pager-spacer" aria-hidden="true"></span>`}
-        <a class="chapter-pager-overview" href="${esc(overviewHref)}">${esc(ui.overviewAndFaqsLabel || ui.backToStoryLabel)}</a>
+        <a class="chapter-pager-overview" href="${esc(overviewHref)}">${esc(ui.allChaptersAndOverviewLabel || ui.overviewAndFaqsLabel || ui.backToStoryLabel)}</a>
         ${next ? `
-          <a class="chapter-pager-card is-next" href="${esc(modHrefFn(next.mod))}">
+          <a class="chapter-pager-card is-next" href="${esc(modHrefFn(next.mod))}" data-chapter-link="${esc(next.id)}">
             <span class="pager-dir">${esc(ui.nextChapterLabel || 'Nächstes Kapitel')} →</span>
-            <strong class="pager-title">${esc(next.code)} · ${esc(next.title)}</strong>
+            <strong class="pager-title">${esc(next.code)} · ${esc(next.title)} <span class="chapter-read-mark" data-read-mark="${esc(next.id)}" hidden>✓</span></strong>
           </a>
         ` : `<span class="chapter-pager-spacer" aria-hidden="true"></span>`}
       </nav>
@@ -414,20 +414,38 @@ function renderModuleBlock(mod, lang, isSinglePage, opts = {}) {
   return `
     <article class="band module-section ${bandClass}" id="${mod.id}">
       <div class="sbb-erklaert-container">
-        ${showBreadcrumb ? `
-          <nav class="standalone-breadcrumb" aria-label="Breadcrumb">
-            <a href="${esc(homeHref)}">${esc(ui.siteTitle)}</a>
-            <span aria-hidden="true">/</span>
-            <span>${esc(mod.shortTitle)}</span>
-          </nav>
-        ` : ''}
+        <div class="chapter-context-bar" aria-label="${esc(ui.chapterCardKicker || 'Kapitelnavigation')}">
+          <a class="chapter-back-link" href="${esc(homeHref)}" data-chapter-back-link>${esc(ui.backToStoryLabel)}</a>
+          <details class="chapter-switcher" data-chapter-switcher>
+            <summary class="chapter-switcher-trigger">
+              <span class="chapter-switcher-pos">${esc(ui.chapterLabel || 'Kapitel')} ${esc(mod.number)} / 08</span>
+              <span aria-hidden="true">·</span>
+              <span>${esc(ui.allChaptersMenuLabel || 'Alle 8 Kapitel')}</span>
+              <span class="chapter-switcher-count" data-read-counter-inline></span>
+              <span class="chapter-switcher-caret" aria-hidden="true">▾</span>
+            </summary>
+            <div class="chapter-switcher-popover" role="navigation" aria-label="${esc(ui.allChaptersTitle || 'Alle acht Vertiefungskapitel im Überblick')}">
+              <ul class="chapter-switcher-list">
+                ${data.modules.map(m => `
+                  <li>
+                    <a class="chapter-switcher-item ${m.id === mod.id ? 'is-current' : ''}" href="${esc(modHrefFn(m))}" data-chapter-link="${esc(m.id)}" ${m.id === mod.id ? 'aria-current="page"' : ''}>
+                      <span class="chapter-switcher-nr">${esc(m.number)}</span>
+                      <span class="chapter-switcher-title">${esc(m.shortTitle)}</span>
+                      <span class="chapter-read-mark" data-read-mark="${esc(m.id)}" hidden>✓</span>
+                    </a>
+                  </li>
+                `).join('')}
+              </ul>
+            </div>
+          </details>
+          ${isSinglePage ? `<span class="standalone-stand">${esc(ui.standLabel || 'Stand')}: ${esc(BUILD_DATE_MODIFIED)}</span>` : ''}
+        </div>
         <div class="module-head-row">
           <div class="module-badge-row">
             <div class="module-badge">
               <span>${esc(mod.number)} / 08</span>
               <span>· ${esc(mod.shortTitle)}</span>
             </div>
-            ${isSinglePage ? `<span class="standalone-stand">${esc(ui.standLabel || 'Stand')}: ${esc(BUILD_DATE_MODIFIED)}</span>` : ''}
             ${!isSinglePage ? `<a class="module-open-link" href="${esc(modHrefFn(mod))}">${esc(ui.readModuleLink)}</a>` : ''}
           </div>
           <${headingTag}>${esc(mod.h1)}</${headingTag}>
@@ -440,7 +458,7 @@ function renderModuleBlock(mod, lang, isSinglePage, opts = {}) {
           </section>
 
           <div class="module-visual">
-            ${renderInstrument(mod.instrumentId, lang, getIcon, false)}
+            ${renderInstrument(mod.instrumentId, lang, getIcon, true)}
           </div>
 
           <div class="module-editorial-body">
@@ -478,7 +496,7 @@ function renderModuleBlock(mod, lang, isSinglePage, opts = {}) {
             ${glossaryLinksHtml}
           </div>
         </div>
-        ${isSinglePage ? renderChapterPager(lang, mod.id, { modHref: modHrefFn, overviewHref: `${homeHref}#fragen` }) : ''}
+        ${isSinglePage ? renderChapterPager(lang, mod.id, { modHref: modHrefFn, overviewHref: `${homeHref}#vertiefungen` }) : ''}
       </div>
     </article>
   `;
@@ -526,6 +544,11 @@ function renderSourcesRegistrySection(lang) {
             </li>
           `).join('')}
         </ul>
+        <nav class="bottom-return-strip" aria-label="${esc(ui.dossierStructureLabel || 'Navigation')}">
+          <a href="#einstieg">↑ ${esc(ui.returnTopOverviewLabel || 'Zum Überblick')}</a>
+          <a href="#vertiefungen">↑ ${esc(ui.returnTopChaptersLabel || 'Zu den 8 Vertiefungskapiteln')}</a>
+          <a href="#fragen">↑ ${esc(ui.returnTopFaqsLabel || 'Zu den 12 Fragen')}</a>
+        </nav>
       </div>
     </section>
   `;
@@ -616,14 +639,7 @@ function renderShell({ lang, title, description, canonicalPath, relRoot, bodyHtm
         <span class="brand-title">${esc(ui.siteTitle)}</span>
       </a>
 
-      <nav class="header-nav" aria-label="Themen">
-        <ul class="module-rail-list">
-          ${!activeModuleId ? storyRailLinks : deepDiveRailLinks}
-        </ul>
-      </nav>
-
       <div class="header-actions">
-        ${activeModuleId ? `<a class="overview-pill" href="${relRoot}${lang}/index.html">${esc(ui.backToStoryLabel)}</a>` : ''}
         <nav class="lang-switcher" aria-label="Sprachauswahl">
           ${langLinks}
         </nav>

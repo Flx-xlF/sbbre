@@ -101,8 +101,36 @@
     "faqChipLabel": "Häufige Frage",
     "faqDetailsLabel": "Einordnung & Quellen",
     "relatedFaqTitle": "Verwandte Fragen in der Übersicht",
-    "allChaptersTitle": "Alle acht Vertiefungskapitel im Überblick",
-    "chapterListLabel": "Vertiefungskapitel"
+    "allChaptersTitle": "Einzelne Themen gezielt vertiefen",
+    "chapterListLabel": "Vertiefungskapitel",
+    "dossierStructureLabel": "Aufbau dieser Übersicht",
+    "dossierStagesLabel": "6 Etappen im Überblick",
+    "dossierChaptersLabel": "8 Vertiefungskapitel",
+    "dossierFaqsLabel": "12 Häufige Fragen",
+    "dossierGlossaryLabel": "Glossar & Quellen",
+    "fullReadExpandLabel": "Alle Details ausklappen",
+    "fullReadCollapseLabel": "Details einklappen",
+    "allChaptersOverline": "Acht Vertiefungskapitel",
+    "allChaptersLead": "Die sechs Etappen oben zeigen das Zusammenspiel am Bahnstandort im Überblick. Wer einzelne Fragen genauer nachlesen möchte, findet hier acht eigenständige Kapitel von der historischen Entstehung bis zu den Finanzmechanismen.",
+    "chaptersReadStatusLabel": "{n} von 8 Kapiteln gelesen",
+    "chaptersResetLabel": "Lesestatus zurücksetzen",
+    "chapterReadBadge": "Gelesen",
+    "chapterLabel": "Kapitel",
+    "allChaptersAndOverviewLabel": "Alle 8 Kapitel & Übersicht",
+    "allChaptersMenuLabel": "Alle 8 Kapitel",
+    "focusInPlanLabel": "Im Plan fokussieren ↗",
+    "faqChipsHeading": "Häufige Fragen zum Thema:",
+    "returnTopOverviewLabel": "Zum Überblick",
+    "returnTopChaptersLabel": "Zu den 8 Vertiefungskapiteln",
+    "returnTopFaqsLabel": "Zu den 12 Fragen",
+    "arc1Kicker": "1 · Haupterzählung in 6 Etappen",
+    "arc1Title": "Der Gesamtüberblick entlang eines Bahnstandorts",
+    "arc1Lead": "Zeigt Schritt für Schritt auf dieser Seite, wie Herkunft, Auftrag, Betrieb, Arealentwicklung und Finanzen zusammenhängen.",
+    "arc1Cta": "Mit Etappe 1 starten ↓",
+    "arc2Kicker": "2 · 8 Vertiefungskapitel",
+    "arc2Title": "Einzelne Themen im Detail nachschlagen",
+    "arc2Lead": "Acht eigenständige Kapitel vertiefen Geschichte, Portfolio, Bahnhöfe, Planungsverfahren, Wohnen, Finanzen und Steuerung.",
+    "arc2Cta": "Zu den 8 Kapiteln ↓"
   },
   "modules": [
     {
@@ -1005,14 +1033,14 @@
           "label": "Zielanteil preisgünstige Wohnungen über das gesamte Wohnportfolio"
         }
       ],
-      "keyFiguresNote": "Strukturelle Grössenordnungen; detaillierte Jahreswerte sind im Geschäftsbericht der SBB AG (Segment Immobilien) sowie im offiziellen Statistikportal der SBB (reporting.sbb.ch) abrufbar.",
+      "keyFiguresNote": "Strukturelle Grössenordnungen; detaillierte Jahreswerte sind in den Geschäftsberichten der SBB AG (Segment Immobilien) sowie im offiziellen Statistikportal der SBB (reporting.sbb.ch) abrufbar.",
       "heroImageAlt": "Luftaufnahme eines Schweizer Bahnknotens mit Bahnhof, Gleisfeld, öffentlichen Plätzen und angrenzenden Stadtquartieren",
       "heroImageCaption": "Rund um den Bahnhof treffen Gleisfeld, Umsteigewege, öffentlicher Raum und Stadtquartiere auf engstem Raum zusammen."
     },
     "step2": {
       "nr": "2",
       "id": "step-2",
-      "overline": "4 · HEUTE OPERATIV · VIER AUFGABEN AM BAHNSTANDORT",
+      "overline": "Vier Aufgaben am Bahnstandort",
       "title": "Bahnhof, Betrieb, Vermietung und Reserve greifen am Standort ineinander",
       "paragraphs": [
         "Rund um den Bahnhof als multimodale Verkehrsdrehscheibe mit Tram, Bus und Velo erfüllt SBB Immobilien vier abgestimmte Aufgaben:"
@@ -1076,6 +1104,11 @@
           "type": "module",
           "id": "M02",
           "label": "Vertiefung: Bahnhöfe und kommerzielle Angebote"
+        },
+        {
+          "type": "module",
+          "id": "M04",
+          "label": "Vertiefung: Nutzungsmix, Wohnen und Mietzinse"
         }
       ],
       "overviewLabel": "ÜBERBLICK · ZUSAMMENSPIEL AM BAHNHOF",
@@ -1084,12 +1117,15 @@
       "overviewText": "Gute Zugänge und verlässliche Betriebsbauten sorgen dafür, dass der Bahnbetrieb reibungslos funktioniert. Gleichzeitig machen Läden und Dienstleistungen den Bahnhof zu einem belebten, sicheren Ort im Alltag, während auf nicht mehr benötigten Betriebsflächen neue Wohnungen, Arbeitsplätze und Freiräume direkt am öffentlichen Verkehr entstehen.",
       "faqRefs": [
         "F05"
+      ],
+      "sourceRefs": [
+        "src_story_drehscheibe"
       ]
     },
     "step3": {
       "nr": "3",
       "id": "step-3",
-      "overline": "5 · HEUTE PLANERISCH · ENTSCHEIDE AUF FREI WERDENDEN AREALEN",
+      "overline": "Entscheide auf frei werdenden Arealen",
       "title": "Auf frei werdenden Flächen gilt: zuerst Bahnbedarf, dann öffentliche Planung",
       "paragraphs": [
         "Wird eine Teilfläche nicht mehr für den Bahnbetrieb benötigt, wird zunächst geprüft, ob und für welche Nutzung sich das Areal eignet. Kommt eine Entwicklung infrage, durchläuft sie fünf verbindliche Schritte gemeinsam mit Behörden und Bevölkerung:"
@@ -1149,7 +1185,7 @@
     "step4": {
       "nr": "4",
       "id": "step-4",
-      "overline": "6 · HEUTE FINANZIELL · WIRTSCHAFTLICHKEIT & MECHANISMEN",
+      "overline": "Wirtschaftlichkeit und Mechanismen",
       "title": "Alle Immobilienerträge bleiben im Bahnsystem",
       "paragraphs": [
         "SBB Immobilien arbeitet innerhalb der SBB AG eigenwirtschaftlich und ohne Steuergelder. Ergebnisrechnung, Investitionen und Beiträge an Infrastruktur oder Pensionskasse folgen dabei klar getrennten Mechanismen:"
@@ -1224,7 +1260,7 @@
       }
     ],
     "herkunft": {
-      "overline": "1 · 1850ER–1950ER · HERKUNFT DES BODENS",
+      "overline": "1850er–1950er: Herkunft des Bodens",
       "title": "Der Boden wurde gekauft, getauscht oder entschädigt",
       "paragraphs": [
         "Für Gleise, Bahnhöfe, Werkstätten und Güterumschlag brauchte die Eisenbahn zusammenhängende Flächen. Frühere Privat- und Staatsbahnen sowie die SBB erwarben diese Parzellen durch Kaufverträge, entgeltliche Übernahmen und Landabtausch oder vereinzelt über Enteignungen gegen gesetzliche Entschädigung. Heute gehören sie rechtlich der SBB AG."
@@ -1244,14 +1280,25 @@
         "src_entg",
         "src_neugasse_gutachten"
       ],
-      "deepDives": [],
+      "deepDives": [
+        {
+          "type": "module",
+          "id": "M08",
+          "label": "Vertiefung: Entstehung von SBB Immobilien"
+        },
+        {
+          "type": "module",
+          "id": "M03",
+          "label": "Vertiefung: Verfahren und Mitwirkung"
+        }
+      ],
       "faqRefs": [
         "F01",
         "F02"
       ]
     },
     "wertwandel": {
-      "overline": "2 · 1960ER–1990ER · WANDEL VON LAGE UND WERT",
+      "overline": "1960er–1990er: Wandel von Lage und Wert",
       "title": "Städte wuchsen an die Bahn heran und veränderten den Lagewert",
       "paragraphs": [
         "In der zweiten Hälfte des 20. Jahrhunderts schlossen wachsende Städte und Gemeinden die Bahnareale immer dichter ein. Zugleich erforderten dichtere Fahrpläne und längere Züge mehrspurige Strecken sowie moderne Betriebsanlagen an geeigneten Stellen im Netz. Auf den Bahnarealen bildeten sich dadurch drei unterschiedliche Flächenrollen heraus:"
@@ -1270,13 +1317,20 @@
           "text": "Nur wo langfristig kein Bahnbedarf mehr besteht, werden andere Nutzungen möglich."
         }
       ],
+      "deepDives": [
+        {
+          "type": "module",
+          "id": "M01",
+          "label": "Vertiefung: Das Immobilienportfolio im Überblick"
+        }
+      ],
       "faqRefs": [
         "F06",
         "F07"
       ]
     },
     "entwicklung": {
-      "overline": "3 · 1998–HEUTE · POLITISCHER AUFTRAG",
+      "overline": "1998–heute: Politischer Auftrag",
       "title": "Parlament und Bundesrat geben Auftrag, Ziele und Grenzen vor",
       "paragraphs": [
         "Weil ehemalige Betriebsflächen inmitten wachsender Städte zu städtebaulich und wirtschaftlich bedeutenden Schlüsselorten geworden waren, stellte die Politik die Weichen Ende der 1990er-Jahre neu: Parlament und Bundesrat schufen mit der SBB AG einen klaren gesetzlichen und unternehmerischen Rahmen, aus dem sich schrittweise die heutige langfristige Entwicklungs- und Haltestrategie zugunsten des Bahnsystems entwickelte."
@@ -1332,7 +1386,7 @@
     }
   },
   "faqHub": {
-    "overline": "EINORDNUNG · ZWÖLF HÄUFIGE FRAGEN",
+    "overline": "Zwölf häufige Fragen",
     "title": "Häufige Fragen zu SBB Immobilien",
     "intro": "Öffentliches Eigentum, Vorrang für den Bahnbetrieb, öffentliche Verfahren und Verbleib der Erträge im Bahnsystem: Zwölf zentrale Fragen im direkten Überblick.",
     "items": [

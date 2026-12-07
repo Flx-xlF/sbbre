@@ -101,8 +101,36 @@
     "faqChipLabel": "Question fréquente",
     "faqDetailsLabel": "Cadrage & sources",
     "relatedFaqTitle": "Questions liées dans la vue d’ensemble",
-    "allChaptersTitle": "Les huit chapitres d’approfondissement",
-    "chapterListLabel": "Chapitres d’approfondissement"
+    "allChaptersTitle": "Approfondir chaque thème en détail",
+    "chapterListLabel": "Chapitres d’approfondissement",
+    "dossierStructureLabel": "Structure de ce dossier",
+    "dossierStagesLabel": "6 étapes en un coup d’œil",
+    "dossierChaptersLabel": "8 chapitres thématiques",
+    "dossierFaqsLabel": "12 questions fréquentes",
+    "dossierGlossaryLabel": "Glossaire & sources",
+    "fullReadExpandLabel": "Tout déployer",
+    "fullReadCollapseLabel": "Replier les détails",
+    "allChaptersOverline": "Huit chapitres d’approfondissement",
+    "allChaptersLead": "Les six étapes ci-dessus montrent la vue d’ensemble autour d’un site ferroviaire. Pour approfondir une question précise, huit chapitres autonomes détaillent chaque thème, de la genèse historique aux mécanismes financiers.",
+    "chaptersReadStatusLabel": "{n} sur 8 chapitres lus",
+    "chaptersResetLabel": "Réinitialiser la lecture",
+    "chapterReadBadge": "Lu",
+    "chapterLabel": "Chapitre",
+    "allChaptersAndOverviewLabel": "Les 8 chapitres & vue d’ensemble",
+    "allChaptersMenuLabel": "Les 8 chapitres",
+    "focusInPlanLabel": "Cibler dans le plan ↗",
+    "faqChipsHeading": "Questions fréquentes sur ce thème :",
+    "returnTopOverviewLabel": "Haut de la vue d’ensemble",
+    "returnTopChaptersLabel": "Vers les 8 chapitres",
+    "returnTopFaqsLabel": "Vers les 12 questions",
+    "arc1Kicker": "1 · Récit principal en 6 étapes",
+    "arc1Title": "La vue d’ensemble le long d’un site ferroviaire",
+    "arc1Lead": "Montre étape par étape sur cette page comment origine, mandat, exploitation, développement de sites et finances s’articulent.",
+    "arc1Cta": "Commencer par l’étape 1 ↓",
+    "arc2Kicker": "2 · 8 chapitres thématiques",
+    "arc2Title": "Approfondir chaque sujet en détail",
+    "arc2Lead": "Huit chapitres autonomes approfondissent histoire, portefeuille, gares, procédures de planification, logement, finances et pilotage.",
+    "arc2Cta": "Voir les 8 chapitres ↓"
   },
   "modules": [
     {
@@ -1005,14 +1033,14 @@
           "label": "part visée de logements à loyer modéré sur l’ensemble du portefeuille résidentiel"
         }
       ],
-      "keyFiguresNote": "Ordres de grandeur structurels ; les chiffres annuels détaillés figurent dans le rapport de gestion de CFF SA (segment Immobilier) ainsi que sur le portail statistique officiel des CFF (reporting.sbb.ch).",
+      "keyFiguresNote": "Ordres de grandeur structurels ; les chiffres annuels détaillés figurent dans les rapports de gestion de CFF SA (segment Immobilier) ainsi que sur le portail statistique officiel des CFF (reporting.sbb.ch).",
       "heroImageAlt": "Vue aérienne d’un nœud ferroviaire suisse avec gare, faisceau de voies, places publiques et quartiers urbains adjacents",
       "heroImageCaption": "Autour de la gare, faisceau de voies, correspondances, espace public et quartiers urbains se rejoignent dans un périmètre restreint."
     },
     "step2": {
       "nr": "2",
       "id": "step-2",
-      "overline": "4 · AUJOURD’HUI OPÉRATIONNEL · QUATRE MISSIONS SUR LE SITE",
+      "overline": "Quatre missions sur le site",
       "title": "Gare, exploitation, location et réserve s’articulent sur un même site",
       "paragraphs": [
         "Autour de la gare devenue plaque tournante multimodale reliant train, tram, bus et vélo, CFF Immobilier assume quatre missions coordonnées :"
@@ -1076,6 +1104,11 @@
           "type": "module",
           "id": "M02",
           "label": "Approfondissement : Gares et offres commerciales"
+        },
+        {
+          "type": "module",
+          "id": "M04",
+          "label": "Approfondissement : mixité, logement et loyers"
         }
       ],
       "overviewLabel": "APERÇU · INTERACTION AUTOUR DE LA GARE",
@@ -1084,12 +1117,15 @@
       "overviewText": "Des accès fluides et des bâtiments d’exploitation fiables assurent le bon fonctionnement du trafic ferroviaire. Parallèlement, commerces et services font de la gare un lieu vivant et sûr au quotidien, tandis que les surfaces d’exploitation devenues inutiles accueillent de nouveaux logements, emplois et espaces ouverts directement reliés aux transports publics.",
       "faqRefs": [
         "F05"
+      ],
+      "sourceRefs": [
+        "src_story_drehscheibe"
       ]
     },
     "step3": {
       "nr": "3",
       "id": "step-3",
-      "overline": "5 · AUJOURD’HUI PLANIFICATEUR · DÉCISIONS SUR LES AIRES LIBÉRÉES",
+      "overline": "Décisions sur les aires libérées",
       "title": "Sur les surfaces libérées : priorité au rail, puis planification publique",
       "paragraphs": [
         "Lorsqu’une surface partielle n’est plus nécessaire à l’exploitation ferroviaire, on examine d’abord si le site se prête à un nouvel usage et lequel. Si un développement entre en ligne de compte, il suit cinq étapes contraignantes avec les autorités et la population :"
@@ -1149,7 +1185,7 @@
     "step4": {
       "nr": "4",
       "id": "step-4",
-      "overline": "6 · AUJOURD’HUI FINANCIER · RENTABILITÉ & MÉCANISMES",
+      "overline": "Rentabilité et mécanismes",
       "title": "Tous les produits immobiliers restent dans le système ferroviaire",
       "paragraphs": [
         "Au sein de CFF SA, CFF Immobilier agit de manière autofinancée et sans subventions fiscales. Compte de résultat, investissements et contributions à l’infrastructure ou à la caisse de pensions suivent des mécanismes clairement distincts :"
@@ -1224,7 +1260,7 @@
       }
     ],
     "herkunft": {
-      "overline": "1 · ANNÉES 1850–1950 · ORIGINE DU SOL",
+      "overline": "Années 1850–1950 : origine du sol",
       "title": "Les terrains ont été achetés, échangés ou indemnisés",
       "paragraphs": [
         "Pour les voies, les gares, les ateliers et le transbordement des marchandises, le chemin de fer a eu besoin de surfaces continues. Les anciennes compagnies privées ou étatiques puis les CFF ont acquis ces parcelles par achats ordinaires, reprises onéreuses et échanges ou, ponctuellement, par expropriation contre indemnité légale. Ces biens appartiennent aujourd’hui à CFF SA."
@@ -1244,14 +1280,25 @@
         "src_entg",
         "src_neugasse_gutachten"
       ],
-      "deepDives": [],
+      "deepDives": [
+        {
+          "type": "module",
+          "id": "M08",
+          "label": "Approfondissement : genèse de CFF Immobilier"
+        },
+        {
+          "type": "module",
+          "id": "M03",
+          "label": "Approfondissement : procédures et participation"
+        }
+      ],
       "faqRefs": [
         "F01",
         "F02"
       ]
     },
     "wertwandel": {
-      "overline": "2 · ANNÉES 1960–1990 · ÉVOLUTION DE LA SITUATION ET DE LA VALEUR",
+      "overline": "Années 1960–1990 : évolution de la valeur",
       "title": "L’essor urbain autour des gares a accru la valeur des sites",
       "paragraphs": [
         "Dans la seconde moitié du XXe siècle, les villes et communes en expansion ont entouré de toujours plus près les emprises ferroviaires. Parallèlement, l’intensification de l’horaire et des trains plus longs ont exigé des corridors à plusieurs voies et des installations modernes bien placées dans le réseau. Sur les aires ferroviaires se sont ainsi dessinés trois rôles distincts :"
@@ -1270,13 +1317,20 @@
           "text": "Ce n’est qu’en l’absence de besoin ferroviaire à long terme que d’autres usages deviennent possibles."
         }
       ],
+      "deepDives": [
+        {
+          "type": "module",
+          "id": "M01",
+          "label": "Approfondissement : vue d’ensemble du portefeuille"
+        }
+      ],
       "faqRefs": [
         "F06",
         "F07"
       ]
     },
     "entwicklung": {
-      "overline": "3 · 1998–AUJOURD’HUI · MANDAT POLITIQUE",
+      "overline": "1998–aujourd’hui : mandat politique",
       "title": "Parlement et Conseil fédéral fixent le mandat et les objectifs",
       "paragraphs": [
         "Alors que d’anciennes surfaces d’exploitation au cœur de villes en croissance étaient devenues des sites clés sur les plans urbain et économique, le monde politique a posé un nouveau cadre à la fin des années 1990 : avec CFF SA, le Parlement et le Conseil fédéral ont créé une base légale et entrepreneuriale claire, d’où a émergé étape par étape la stratégie actuelle de développement et de détention à long terme au profit du rail."
@@ -1332,7 +1386,7 @@
     }
   },
   "faqHub": {
-    "overline": "CADRAGE · DOUZE QUESTIONS FRÉQUENTES",
+    "overline": "Douze questions fréquentes",
     "title": "Questions fréquentes sur CFF Immobilier",
     "intro": "Propriété publique, priorité au besoin ferroviaire, procédures publiques et maintien des produits dans le rail : douze questions clés en un coup d’œil.",
     "items": [

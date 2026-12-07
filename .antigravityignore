@@ -1,0 +1,15 @@
+dist/
+dist-cms/
+docs/
+node_modules/
+.firebase/
+.cache/
+*.zip
+*.map
+*.log
+.DS_Store
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+src/assets/
+src/data/internal-*.json

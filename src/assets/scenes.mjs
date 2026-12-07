@@ -836,14 +836,11 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             building: `<rect x="-4.4" y="-5.4" width="8.8" height="10.8" rx="1" fill="none" stroke="#FFFFFF" stroke-width="1.45"/><rect x="-2.6" y="-3.4" width="1.9" height="1.9" fill="#FFFFFF"/><rect x="0.8" y="-3.4" width="1.9" height="1.9" fill="#FFFFFF"/><rect x="-2.6" y="-0.2" width="1.9" height="1.9" fill="#FFFFFF"/><rect x="0.8" y="-0.2" width="1.9" height="1.9" fill="#FFFFFF"/><path d="M-1 5.4 V3.2 H1 V5.4" fill="none" stroke="#FFFFFF" stroke-width="1.1"/>`,
             pin: `<circle cx="0" cy="0" r="3.2" fill="#FFFFFF"/>`
           };
-          const interactiveAttrs = zone
-            ? ` data-step2-overview-zone="${zone}" tabindex="0" role="button" aria-label="${escapeAttr(plainTitle)}"`
-            : '';
-          const cls = zone ? 'map-poi-badge is-clickable-badge pano-zone' : 'map-poi-badge';
+          const cls = 'map-poi-badge';
           const cx = iconX + iconBox / 2;
           const cy = iconY + iconBox / 2;
           return `
-            <g class="${cls}"${interactiveAttrs} transform="translate(${bx.toFixed(1)}, ${by.toFixed(1)})">
+            <g class="${cls}" transform="translate(${bx.toFixed(1)}, ${by.toFixed(1)})">
               <rect x="1.5" y="2.2" width="${finalW}" height="${h}" rx="8" fill="#151515" opacity="0.09"/>
               <rect class="map-poi-pill-bg" width="${finalW}" height="${h}" rx="8" fill="#FFFFFF" stroke="${accent}" stroke-width="1.4"/>
               <rect x="${iconX}" y="${iconY.toFixed(1)}" width="${iconBox}" height="${iconBox}" rx="5.5" fill="${accent}"/>
@@ -877,101 +874,10 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
           </g>
         `;
 
-        // Zoomed 1:250 helper for Stage-4 optional detail close-ups (centered in 680x640)
-        const zOX = 340, zOY = 192, zSC = 1.66;
-        const zIso = (x, y, z = 0) => [+(zOX + (x - y) * 0.866 * zSC).toFixed(1), +(zOY + (x + y) * 0.5 * zSC - z * zSC).toFixed(1)];
-        const zPts = (arr) => arr.map(([x, y, z = 0]) => zIso(x, y, z).join(',')).join(' ');
-        const zPoly = (arr, fill, stroke = '#212121', sw = 1.2, dash = '') =>
-          `<polygon points="${zPts(arr)}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" stroke-linejoin="round"${dash ? ` stroke-dasharray="${dash}"` : ''}/>`;
-        const zGround = (w = 150, d = 150, h = 18) => `
-          ${zPoly([[0, 0, 0], [w, 0, 0], [w, d, 0], [0, d, 0]], '#F6F6F6', '#5A5A5A', 1.2)}
-          ${zPoly([[0, d, 0], [w, d, 0], [w, d, -h], [0, d, -h]], '#DCDCDC', '#5A5A5A', 1.1)}
-          ${zPoly([[w, 0, 0], [w, d, 0], [w, d, -h], [w, 0, -h]], '#CDCDCD', '#5A5A5A', 1.1)}
-        `;
-        const zBox = (x, y, w, d, h, { top = '#FFFFFF', left = '#F6F6F6', right = '#E5E5E5', stroke = '#212121', sw = 1.2, dash = '' } = {}, z0 = 0) => `
-          ${zPoly([[x, y + d, z0], [x + w, y + d, z0], [x + w, y + d, z0 + h], [x, y + d, z0 + h]], left, stroke, sw, dash)}
-          ${zPoly([[x + w, y, z0], [x + w, y + d, z0], [x + w, y + d, z0 + h], [x + w, y, z0 + h]], right, stroke, sw, dash)}
-          ${zPoly([[x, y, z0 + h], [x + w, y, z0 + h], [x + w, y + d, z0 + h], [x, y + d, z0 + h]], top, stroke, sw, dash)}
-        `;
-        const zRailSpine = () => `
-          ${zPoly([[0, 8, 0.2], [150, 8, 0.2], [150, 32, 0.2], [0, 32, 0.2]], '#E5E5E5', '#BDBDBD', 0.8)}
-          <line x1="${zIso(0, 14, 0.5)[0]}" y1="${zIso(0, 14, 0.5)[1]}" x2="${zIso(150, 14, 0.5)[0]}" y2="${zIso(150, 14, 0.5)[1]}" stroke="#5A5A5A" stroke-width="1.3"/>
-          <line x1="${zIso(0, 24, 0.5)[0]}" y1="${zIso(0, 24, 0.5)[1]}" x2="${zIso(150, 24, 0.5)[0]}" y2="${zIso(150, 24, 0.5)[1]}" stroke="#5A5A5A" stroke-width="1.3"/>
-        `;
-        const zTrain = (x, y, len = 56) => {
-          const d = 9, h = 10, cab = 7.5;
-          const [p1x, p1y] = zIso(x + 14, y + d / 2, h);
-          const [p2x, p2y] = zIso(x + 19, y + d / 2, h + 5.5);
-          return `
-            ${zBox(x, y, len, d, h, { top: '#FFFFFF', left: '#FFFFFF', right: '#DCDCDC', stroke: '#2D327D', sw: 1.3 })}
-            ${zPoly([[x + len - cab, y + d + 0.15, 0.5], [x + len, y + d + 0.15, 0.5], [x + len, y + d + 0.15, h], [x + len - cab, y + d + 0.15, h]], '#EB0000', '#2D327D', 0.7)}
-            ${zPoly([[x + len + 0.15, y, 0.5], [x + len + 0.15, y + d, 0.5], [x + len + 0.15, y + d, h], [x + len + 0.15, y, h]], '#EB0000', '#2D327D', 0.7)}
-            ${zPoly([[x + len - cab, y, h + 0.1], [x + len, y, h + 0.1], [x + len, y + d, h + 0.1], [x + len - cab, y + d, h + 0.1]], '#EB0000', '#2D327D', 0.7)}
-            ${zPoly([[x + 3.5, y + d + 0.25, 5.2], [x + len - 2, y + d + 0.25, 5.2], [x + len - 2, y + d + 0.25, 8.2], [x + 3.5, y + d + 0.25, 8.2]], '#212121', '#212121', 0.4)}
-            ${zPoly([[x + len + 0.25, y + 1.5, 5.2], [x + len + 0.25, y + d - 1.5, 5.2], [x + len + 0.25, y + d - 1.5, 8.2], [x + len + 0.25, y + 1.5, 8.2]], '#212121', '#212121', 0.4)}
-            ${zPoly([[x + 12, y + d + 0.28, 0.8], [x + 17, y + d + 0.28, 0.8], [x + 17, y + d + 0.28, 8.4], [x + 12, y + d + 0.28, 8.4]], '#EB0000', '#EB0000', 0.3)}
-            ${zPoly([[x + len - 20, y + d + 0.28, 0.8], [x + len - 15, y + d + 0.28, 0.8], [x + len - 15, y + d + 0.28, 8.4], [x + len - 20, y + d + 0.28, 8.4]], '#EB0000', '#EB0000', 0.3)}
-            <path d="M${p1x} ${p1y} L${p2x} ${p2y} M${p2x - 3.5} ${p2y} H${p2x + 3.5}" stroke="#2D327D" stroke-width="1"/>
-          `;
-        };
-        const zTree = (x, y) => {
-          const [bx, by] = zIso(x, y, 0.4);
-          const [tx, ty] = zIso(x, y, 7.5);
-          return `<line x1="${bx}" y1="${by}" x2="${tx}" y2="${ty}" stroke="#5A5A5A" stroke-width="1.2"/><circle cx="${tx}" cy="${ty}" r="5" fill="#B8D4BA" stroke="#6E9472" stroke-width="1"/>`;
-        };
-        const zGable = (x, y, w, d, h, ridgeH, { wallL = '#F6F6F6', wallR = '#E5E5E5', roofL = '#FFFFFF', roofR = '#DCDCDC', stroke = '#2D327D' } = {}) => {
-          const my = y + d / 2;
-          return `
-            ${zPoly([[x, y + d, 0], [x + w, y + d, 0], [x + w, y + d, h], [x, y + d, h]], wallL, stroke, 1.3)}
-            ${zPoly([[x + w, y, 0], [x + w, y + d, 0], [x + w, y + d, h], [x + w, my, h + ridgeH], [x + w, y, h]], wallR, stroke, 1.3)}
-            ${zPoly([[x, my, h + ridgeH], [x + w, my, h + ridgeH], [x + w, y + d, h], [x, y + d, h]], roofL, stroke, 1.3)}
-            ${zPoly([[x, y, h], [x + w, y, h], [x + w, my, h + ridgeH], [x, my, h + ridgeH]], roofR, stroke, 1.3)}
-          `;
-        };
-        const zWin = (x, y, w, d, zStart, rows, colsL, colsR) => {
-          let out = '';
-          const stepL = (w - 8) / colsL;
-          for (let r = 0; r < rows; r++) {
-            const z = zStart + r * 8;
-            for (let c = 0; c < colsL; c++) {
-              const wx = x + 5 + c * stepL;
-              out += zPoly([[wx, y + d + 0.2, z], [wx + stepL * 0.58, y + d + 0.2, z], [wx + stepL * 0.58, y + d + 0.2, z + 4.5], [wx, y + d + 0.2, z + 4.5]], '#DCDCDC', '#5A5A5A', 0.7);
-            }
-          }
-          const stepR = (d - 8) / colsR;
-          for (let r = 0; r < rows; r++) {
-            const z = zStart + r * 8;
-            for (let c = 0; c < colsR; c++) {
-              const wy = y + 5 + c * stepR;
-              out += zPoly([[x + w + 0.2, wy, z], [x + w + 0.2, wy + stepR * 0.58, z], [x + w + 0.2, wy + stepR * 0.58, z + 4.5], [x + w + 0.2, wy, z + 4.5]], '#DCDCDC', '#5A5A5A', 0.7);
-            }
-          }
-          return out;
-        };
-        const zCallout = (ax, ay, az, tx, ty, title, sub, lineColor = '#2D327D', align = 'start') => {
-          const [px, py] = zIso(ax, ay, az);
-          const textX = align === 'end' ? tx - 12 : tx + 12;
-          return `
-            <polyline points="${px},${py} ${tx},${ty}" fill="none" stroke="${lineColor}" stroke-width="1.45"/>
-            <circle cx="${px}" cy="${py}" r="2.8" fill="${lineColor}"/>
-            <circle cx="${tx}" cy="${ty}" r="5.5" fill="#444444"/>
-            <text x="${textX}" y="${ty - 1}" text-anchor="${align}" fill="#151515" font-family="${sans}" font-size="15.5" font-weight="700">${title}</text>
-            <text x="${textX}" y="${ty + 17}" text-anchor="${align}" fill="#334155" font-family="${sans}" font-size="13">${sub}</text>
-          `;
-        };
-        const [clk1x, clk1y] = zIso(46, 92, 18);
-        const zChevron = (cy) => {
-          const [p1x, p1y] = zIso(88, cy + 5, 0.5);
-          const [p2x, p2y] = zIso(96, cy - 3, 0.5);
-          const [p3x, p3y] = zIso(104, cy + 5, 0.5);
-          return `<polyline points="${p1x},${p1y} ${p2x},${p2y} ${p3x},${p3y}" fill="none" stroke="#EB0000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>`;
-        };
-
         const uid = opts.uid || 'pano';
         const initialStage = String(opts.initialStage || '1');
         const isMain = opts.main !== false;
-        const includeZooms = opts.includeZooms !== false;
-        return `<svg class="sbb-scene iso-panorama-svg" width="680" height="640" viewBox="0 0 680 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${escapeAttr(ariaLabel)}" ${isMain ? 'data-panorama-scene ' : ''}data-pano-zoom-host data-step3-host data-story-stage="${escapeAttr(initialStage)}" data-step2-zoom="">
+        return `<svg class="sbb-scene iso-panorama-svg" width="680" height="640" viewBox="0 0 680 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${escapeAttr(ariaLabel)}" ${isMain ? 'data-panorama-scene ' : ''}data-step3-host data-story-stage="${escapeAttr(initialStage)}">
           ${defs(uid)}
 
           <!-- =================================================================
@@ -1047,7 +953,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             </g>
 
             <!-- STAGES 2–6: CITY CENTER EAST (Zone 3: Bewirtschaftung & Erträge) -->
-            <g class="pano-layer pano-layer-s2-city-east pano-zone" data-step2-overview-zone="fn-portfolio" tabindex="0" role="button" aria-label="${t('Bewirtschaftung und Erträge', 'Gestion et revenus', 'Gestione e ricavi')}">
+            <g class="pano-layer pano-layer-s2-city-east">
               ${mapExtrude([[382, 34], [468, 34], [468, 162], [382, 162]], 26, {
                 roof: '#FFFFFF', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#4A5568',
                 courtyard: [[406, 62], [444, 62], [444, 134], [406, 134]]
@@ -1098,7 +1004,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             </g>
 
             <!-- WORKSHOP TRACK BRANCH & OPERATIONAL FACILITIES (Zone 2: Räume für betriebliche Aufgaben) -->
-            <g class="pano-layer pano-layer-workshop pano-zone" data-step2-overview-zone="fn-rail" tabindex="0" role="button" aria-label="${t('Räume für betriebliche Aufgaben', 'Espaces pour les tâches d’exploitation', 'Spazi per compiti d’esercizio')}">
+            <g class="pano-layer pano-layer-workshop">
               ${mapTrackPath(sidingD, { ballastW: 11, sleeperW: 7 })}
               ${mapBox(68, 456, 36, 52, 16, { roof: '#EDF2FB', wallS: '#B6C5E2', wallW: '#D4DEF0', stroke: '#2D327D', sw: 1.2, ridge: [[72, 482], [100, 482], 5] })}
               ${mapBox(104, 456, 36, 52, 16, { roof: '#EDF2FB', wallS: '#B6C5E2', wallW: '#D4DEF0', stroke: '#2D327D', sw: 1.2, ridge: [[108, 482], [136, 482], 5] })}
@@ -1107,7 +1013,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             </g>
 
             <!-- MULTIMODAL STATION HUB & VERKEHRSDREHSCHEIBE (Zone 1: Zugang zur Bahn) -->
-            <g class="pano-layer pano-zone" data-step2-overview-zone="fn-mobility" tabindex="0" role="button" aria-label="${t('Zugang zur Bahn', 'Accès au train', 'Accesso al treno')}">
+            <g class="pano-layer">
               <g class="pano-layer pano-layer-s2-station-wings">
                 <rect x="208" y="194" width="90" height="206" rx="4" fill="#F1F4F8" stroke="#B6C2D4" stroke-width="0.9"/>
                 <rect x="242" y="280" width="138" height="26" fill="#2D327D" opacity="0.16" stroke="#2D327D" stroke-width="1.3" stroke-dasharray="4 2"/>
@@ -1151,7 +1057,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             </g>
 
             <!-- ZONE 4: BAHNRESERVE (EBG) & FREED DEVELOPMENT PARCEL (RPG) -->
-            <g class="pano-layer pano-layer-s2-reserve pano-zone" data-step2-overview-zone="fn-development" tabindex="0" role="button" aria-label="${t('Entwicklung und Reserve', 'Développement et réserve', 'Sviluppo e riserva')}">
+            <g class="pano-layer pano-layer-s2-reserve">
               <rect x="372" y="332" width="44" height="136" fill="url(#soil-hatch-${uid})" stroke="#2D327D" stroke-width="1.35"/>
               <text x="394" y="400" text-anchor="middle" transform="rotate(-90 394 400)" fill="#2D327D" font-family="${sans}" font-size="12.8" font-weight="700" letter-spacing="0.06em">${t('BAHNRESERVE', 'RÉSERVE RAIL', 'RISERVA RAIL')}</text>
 
@@ -1388,96 +1294,6 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <text x="340" y="581" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="11.4">${t('BIF finanziert die Bundesinfrastruktur; Immobilien laufen über Konzernfinanzierung &amp; Partner.', 'Le FIF finance l’infrastructure fédérale ; l’immobilier passe par le groupe &amp; partenaires.', 'Il FIF finanzia l’infrastruttura federale; gli immobili passano per Gruppo &amp; partner.')}</text>
           </g>
 
-          <!-- =================================================================
-               STAGE 4 OPTIONAL 1:250 ZOOM SUB-VIEWS (Zero-Clipping Inward Callouts!)
-               ================================================================= -->
-          ${includeZooms ? `<g class="pano-zoom-view" data-pano-zoom-view="fn-mobility">
-            ${zGround(150, 150, 18)}
-            ${zPoly([[76, 38, 0.3], [118, 38, 0.3], [118, 150, 0.3], [76, 150, 0.3]], '#E5E5E5', '#BDBDBD', 0.9)}
-            ${zChevron(134)}${zChevron(118)}${zChevron(102)}
-            ${zRailSpine()}${zTrain(42, 13, 58)}
-            ${zGable(18, 46, 56, 46, 24, 12, { stroke: '#2D327D' })}
-            ${zPoly([[22, 92.2, 12], [32, 92.2, 12], [32, 92.2, 16.5], [22, 92.2, 16.5]], '#DCDCDC', '#5A5A5A', 0.7)}
-            ${zPoly([[60, 92.2, 12], [70, 92.2, 12], [70, 92.2, 16.5], [60, 92.2, 16.5]], '#DCDCDC', '#5A5A5A', 0.7)}
-            ${zPoly([[74.2, 52, 12], [74.2, 62, 12], [74.2, 62, 16.5], [74.2, 52, 16.5]], '#DCDCDC', '#5A5A5A', 0.7)}
-            ${zPoly([[74.2, 72, 12], [74.2, 82, 12], [74.2, 82, 16.5], [74.2, 72, 16.5]], '#DCDCDC', '#5A5A5A', 0.7)}
-            ${zPoly([[36, 92.2, 0], [56, 92.2, 0], [56, 92.2, 10], [36, 92.2, 10]], '#DCDCDC', '#2D327D', 1)}
-            <circle cx="${clk1x}" cy="${clk1y}" r="5" fill="#FFFFFF" stroke="#151515" stroke-width="1.1"/>
-            <path d="M${clk1x} ${clk1y - 3} V${clk1y} L${clk1x + 2} ${clk1y + 1}" stroke="#151515" stroke-width="1.1" stroke-linecap="round"/>
-            <line x1="${zIso(116, 42, 0)[0]}" y1="${zIso(116, 42, 0)[1]}" x2="${zIso(116, 42, 12)[0]}" y2="${zIso(116, 42, 12)[1]}" stroke="#2D327D" stroke-width="1.1"/>
-            <line x1="${zIso(116, 92, 0)[0]}" y1="${zIso(116, 92, 0)[1]}" x2="${zIso(116, 92, 12)[0]}" y2="${zIso(116, 92, 12)[1]}" stroke="#2D327D" stroke-width="1.1"/>
-            <line x1="${zIso(78, 92, 0)[0]}" y1="${zIso(78, 92, 0)[1]}" x2="${zIso(78, 92, 12)[0]}" y2="${zIso(78, 92, 12)[1]}" stroke="#2D327D" stroke-width="1.1"/>
-            ${zPoly([[78, 92, 12], [116, 92, 12], [116, 92, 14], [78, 92, 14]], '#E5E5E5', '#2D327D', 1.1)}
-            ${zPoly([[116, 42, 12], [116, 92, 12], [116, 92, 14], [116, 42, 14]], '#DCDCDC', '#2D327D', 1.1)}
-            ${zPoly([[78, 42, 14], [116, 42, 14], [116, 92, 14], [78, 92, 14]], '#FFFFFF', '#2D327D', 1.2)}
-            ${zTree(34, 114)}${zTree(46, 128)}${zTree(128, 114)}
-            ${zCallout(46, 68, 28, 24, 54, t('Gelebte Baukultur', 'Culture du bâti vécue', 'Cultura edilizia vissuta'), t('Denkmal, Neubau, Freiraum und Stadtklima', 'Patrimoine, neuf, espaces verts et climat', 'Tutela, nuovo, spazi verdi e clima'), '#2D327D', 'start')}
-            ${zCallout(96, 68, 14, 656, 54, t('Zugänge und Quartierverbindung', 'Accès et lien entre quartiers', 'Accessi e legame tra quartieri'), t('Kurze Wege zu Bahn, Tram, Bus und Velo', 'Trajets courts entre train, tram, bus et vélo', 'Percorsi brevi tra treno, tram, bus e bici'), '#2D327D', 'end')}
-          </g>
-
-          <g class="pano-zoom-view" data-pano-zoom-view="fn-rail">
-            ${zGround(150, 150, 18)}
-            ${zRailSpine()}${zTrain(88, 13, 52)}
-            ${zPoly([[80, 92, 0.2], [114, 92, 0.2], [126, 86, 0.2], [136, 70, 0.2], [142, 46, 0.2], [144, 24, 0.2], [132, 24, 0.2], [130, 44, 0.2], [124, 66, 0.2], [114, 80, 0.2], [104, 86, 0.2], [80, 86, 0.2]], '#E5E5E5', '#BDBDBD', 0.7)}
-            <polyline points="${[zIso(80, 96, 0.5), zIso(106, 96, 0.5), zIso(118, 90, 0.5), zIso(128, 74, 0.5), zIso(134, 50, 0.5), zIso(136, 24, 0.5)].map((p) => p.join(',')).join(' ')}" fill="none" stroke="#2D327D" stroke-width="1.4"/>
-            <polyline points="${[zIso(80, 104, 0.5), zIso(108, 104, 0.5), zIso(122, 96, 0.5), zIso(134, 78, 0.5), zIso(140, 52, 0.5), zIso(142, 24, 0.5)].map((p) => p.join(',')).join(' ')}" fill="none" stroke="#2D327D" stroke-width="1.4"/>
-            ${zGable(16, 38, 44, 34, 15, 7, { wallL: '#F6F6F6', wallR: '#E5E5E5', roofL: '#FFFFFF', roofR: '#DCDCDC', stroke: '#5A5A5A' })}
-            ${zBox(22, 48, 32, 14, 4.5, { top: '#FFFFFF', left: '#DCDCDC', right: '#CDCDCD', stroke: '#5A5A5A', sw: 1 }, 19)}
-            ${zPoly([[22, 72.2, 0], [30, 72.2, 0], [30, 72.2, 10], [22, 72.2, 10]], '#DCDCDC', '#5A5A5A', 0.9)}
-            ${zPoly([[34, 72.2, 0], [42, 72.2, 0], [42, 72.2, 10], [34, 72.2, 10]], '#DCDCDC', '#5A5A5A', 0.9)}
-            ${zPoly([[46, 72.2, 0], [54, 72.2, 0], [54, 72.2, 10], [46, 72.2, 10]], '#DCDCDC', '#5A5A5A', 0.9)}
-            <circle cx="${zIso(60.2, 55, 17)[0]}" cy="${zIso(60.2, 55, 17)[1]}" r="3.2" fill="#DCDCDC" stroke="#5A5A5A" stroke-width="0.9"/>
-            ${zBox(74, 38, 38, 34, 22, { top: '#FFFFFF', left: '#F6F6F6', right: '#E5E5E5', stroke: '#2D327D' })}
-            ${zWin(74, 38, 38, 34, 7, 2, 3, 3)}
-            ${(() => {
-              const wx = 16, wy = 84, ww = 64, wd = 44, wh = 19, bays = 3, rh = 9, bw = ww / bays;
-              let out = '';
-              for (let i = 0; i < bays; i++) {
-                const bx = wx + i * bw;
-                out += zPoly([[bx, wy + wd, 0], [bx + bw, wy + wd, 0], [bx + bw, wy + wd, wh + rh], [bx, wy + wd, wh]], '#F6F6F6', '#2D327D', 1.2);
-                out += zPoly([[bx + 3.5, wy + wd + 0.2, 0], [bx + bw - 4, wy + wd + 0.2, 0], [bx + bw - 4, wy + wd + 0.2, 10], [bx + 3.5, wy + wd + 0.2, 10]], '#DCDCDC', '#2D327D', 0.9);
-                out += zPoly([[bx, wy, wh], [bx + bw, wy, wh + rh], [bx + bw, wy + wd, wh + rh], [bx, wy + wd, wh]], '#FFFFFF', '#2D327D', 1.2);
-                out += zPoly([[bx + bw, wy, wh], [bx + bw, wy + wd, wh], [bx + bw, wy + wd, wh + rh], [bx + bw, wy, wh + rh]], i === bays - 1 ? '#E5E5E5' : '#DCDCDC', '#2D327D', 1.2);
-              }
-              out += zPoly([[wx + ww, wy, 0], [wx + ww, wy + wd, 0], [wx + ww, wy + wd, wh + rh], [wx + ww, wy, wh + rh]], '#E5E5E5', '#2D327D', 1.3);
-              out += zPoly([[wx + ww + 0.2, 93, 0], [wx + ww + 0.2, 107, 0], [wx + ww + 0.2, 107, 14], [wx + ww + 0.2, 93, 14]], '#444444', '#2D327D', 1.1);
-              return out;
-            })()}
-            ${zCallout(38, 54, 24, 24, 54, t('Historischer Bahnbau', 'Bâtiment ferroviaire hist.', 'Edificio ferroviario storico'), t('Denkmalpflege im Bahnbetrieb', 'Patrimoine en exploitation', 'Tutela in esercizio'), '#5A5A5A', 'start')}
-            ${zCallout(94, 54, 22, 656, 54, t('Technik- & Betriebsgebäude', 'Bâtiments techniques', 'Edifici tecnici'), t('Räume für den laufenden Betrieb', 'Espaces d’exploitation courante', 'Spazi per esercizio corrente'), '#2D327D', 'end')}
-            ${zCallout(48, 120, 12, 24, 552, t('Werkstätte & Gleisanschluss', 'Atelier & raccordement', 'Officina & raccordo'), t('Räume für Fahrzeugunterhalt', 'Espaces pour l’entretien', 'Spazi per manutenzione'), '#2D327D', 'start')}
-          </g>
-
-          <g class="pano-zoom-view" data-pano-zoom-view="fn-portfolio">
-            ${zGround(150, 150, 18)}
-            ${zRailSpine()}${zTrain(84, 13, 52)}
-            ${zBox(34, 44, 76, 58, 36, { top: '#FFFFFF', left: '#F6F6F6', right: '#E5E5E5', stroke: '#2D327D' })}
-            ${zWin(34, 44, 76, 58, 17, 2, 4, 3)}
-            ${zBox(42, 50, 60, 46, 11, { top: '#FFFFFF', left: '#F6F6F6', right: '#E5E5E5', stroke: '#444444', sw: 1.1 }, 36)}
-            ${zWin(42, 50, 60, 46, 39, 1, 3, 2)}
-            ${zPoly([[40, 102.2, 0.5], [58, 102.2, 0.5], [58, 102.2, 11], [40, 102.2, 11]], '#FFFFFF', '#2D327D', 1.1)}
-            ${zPoly([[64, 102.2, 0.5], [82, 102.2, 0.5], [82, 102.2, 11], [64, 102.2, 11]], '#FFFFFF', '#2D327D', 1.1)}
-            ${zPoly([[88, 102.2, 0.5], [104, 102.2, 0.5], [104, 102.2, 11], [88, 102.2, 11]], '#FFFFFF', '#2D327D', 1.1)}
-            ${zPoly([[34, 102, 12.5], [110, 102, 12.5], [110, 108, 12.5], [34, 108, 12.5]], '#FFFFFF', '#2D327D', 1)}
-            ${zCallout(72, 102, 6, 24, 552, t('Belebtes Erdgeschoss', 'Rez-de-chaussée animé', 'Piano terra animato'), t('Sichtbarkeit, Sicherheit & Aufenthalt', 'Visibilité, sécurité & séjour', 'Visibilità, sicurezza & sosta'), '#2D327D', 'start')}
-            ${zCallout(72, 72, 47, 656, 54, t('Büros & Wohnungen', 'Bureaux & logements', 'Uffici & abitazioni'), t('Langfristig bewirtschaftet', 'Gérés à long terme', 'Gestiti a lungo termine'), '#444444', 'end')}
-          </g>
-
-          <g class="pano-zoom-view" data-pano-zoom-view="fn-development">
-            ${zGround(150, 150, 18)}
-            ${zRailSpine()}${zTrain(88, 13, 50)}
-            ${zPoly([[14, 38, 0.4], [58, 38, 0.4], [58, 128, 0.4], [14, 128, 0.4]], `url(#soil-hatch-${uid})`, '#2D327D', 1.2)}
-            ${zGable(68, 40, 32, 26, 14, 7, { stroke: '#5A5A5A' })}
-            ${zWin(68, 40, 32, 26, 7, 1, 2, 2)}
-            ${zPoly([[74, 66.2, 0], [82, 66.2, 0], [82, 66.2, 5.5], [74, 66.2, 5.5]], '#DCDCDC', '#5A5A5A', 0.8)}
-            ${zTree(112, 44)}${zTree(124, 52)}${zTree(118, 62)}
-            ${zPoly([[68, 76, 0.5], [136, 76, 0.5], [136, 134, 0.5], [68, 134, 0.5]], '#FFFFFF', '#5A5A5A', 1.5, '5 3')}
-            ${zPoly([[74, 84, 0.7], [102, 84, 0.7], [102, 110, 0.7], [74, 110, 0.7]], '#F6F6F6', '#5A5A5A', 1)}
-            ${zPoly([[108, 84, 0.7], [130, 84, 0.7], [130, 126, 0.7], [108, 126, 0.7]], '#F6F6F6', '#5A5A5A', 1, '3 2')}
-            ${zCallout(36, 82, 1, 24, 54, t('Gesicherte Bahnreserve', 'Réserve ferroviaire', 'Riserva ferroviaria'), t('Vorrang für künftigen Bahnbedarf', 'Priorité aux besoins futurs', 'Priorità ai fabbisogni futuri'), '#2D327D', 'start')}
-            ${zCallout(84, 52, 14, 656, 54, t('Baukultur & Freiräume', 'Bâti & espaces verts', 'Edifici & spazi verdi'), t('Entsiegelung, Bäume & Hitzeschutz', 'Désimperméabilisation, arbres & fraîcheur', 'Deimpermeabilizzazione, alberi & clima'), '#5A5A5A', 'end')}
-            ${zCallout(104, 106, 1, 656, 552, t('Neuer Wohn- & Geschäftsraum', 'Nouveaux logements & activités', 'Nuove abitazioni & attività'), t('Auf bereits bebauten Bahnflächen', 'Sur des terrains ferroviaires déjà bâtis', 'Su superfici ferroviarie già edificate'), '#444444', 'end')}
-          </g>` : ''}
         </svg>`;
     }
     default:

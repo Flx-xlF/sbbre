@@ -3,7 +3,6 @@
  */
 document.addEventListener('DOMContentLoaded', () => {
   initMobilePanoramaClones();
-  initCasualStep2Zones();
   initCasualStep3Decision();
   initEvolvingPanorama();
   initDeepDiveHashAutoOpen();
@@ -20,6 +19,10 @@ document.addEventListener('DOMContentLoaded', () => {
   initScrollSpy();
   initReadingProgress();
   initTablistKeyboardNav();
+  initChapterReadTracking();
+  initChapterBackMemory();
+  initChapterSwitcher();
+  initFullReadMode();
 });
 
 function initMobilePanoramaClones() {
@@ -32,12 +35,10 @@ function initMobilePanoramaClones() {
     hydrated = true;
     slots.forEach(slot => {
       const stage = slot.getAttribute('data-pano-mobile-slot') || '1';
-      const keepZooms = slot.getAttribute('data-pano-mobile-zooms') === '1';
       const label = slot.getAttribute('data-pano-mobile-label') || '';
       const clone = master.cloneNode(true);
       clone.removeAttribute('data-panorama-scene');
       clone.setAttribute('data-story-stage', stage);
-      clone.setAttribute('data-step2-zoom', '');
       clone.removeAttribute('data-step3-active');
       if (label) clone.setAttribute('aria-label', label);
       const uid = `mob-s${stage}`;
@@ -48,9 +49,6 @@ function initMobilePanoramaClones() {
         const f = el.getAttribute('fill');
         if (f) el.setAttribute('fill', f.replace(/-pano\)/g, `-${uid})`));
       });
-      if (!keepZooms) {
-        clone.querySelectorAll('.pano-zoom-view').forEach(z => z.remove());
-      }
       slot.appendChild(clone);
     });
   };
@@ -61,7 +59,6 @@ function initMobilePanoramaClones() {
     const onTrigger = () => {
       if (mq.matches) {
         hydrate();
-        initCasualStep2Zones();
         initCasualStep3Decision();
       }
     };
@@ -229,118 +226,6 @@ function initTablistKeyboardNav() {
   });
 }
 
-function initCasualStep2Zones() {
-  const btns = document.querySelectorAll('[data-casual-zone-btn]');
-  const overviewZones = document.querySelectorAll('[data-step2-overview-zone]');
-  const views = document.querySelectorAll('[data-step2-view]');
-  const panels = document.querySelectorAll('[data-step2-detail]');
-  const stageLabels = document.querySelectorAll('[data-step2-stage-label], [data-pano-stage-caption]');
-  const resetBtns = document.querySelectorAll('[data-step2-overview-btn]');
-  const panoSvgs = document.querySelectorAll('[data-pano-zoom-host], [data-panorama-scene]');
-  if (!btns.length) return;
-
-  let activeId = 'overview';
-
-  const setHoverZone = (id) => {
-    if (!panoSvgs.length || activeId !== 'overview') {
-      panoSvgs.forEach(s => s.classList.remove('has-hover-zone'));
-      overviewZones.forEach(z => z.classList.remove('is-hovered'));
-      btns.forEach(b => b.classList.remove('is-zone-hovered'));
-      return;
-    }
-    panoSvgs.forEach(s => s.classList.toggle('has-hover-zone', Boolean(id)));
-    overviewZones.forEach(z => z.classList.toggle('is-hovered', z.getAttribute('data-step2-overview-zone') === id));
-    btns.forEach(b => b.classList.toggle('is-zone-hovered', b.getAttribute('data-casual-zone-btn') === id));
-  };
-
-  const selectZone = (id) => {
-    const nextId = id || 'overview';
-    activeId = nextId;
-    setHoverZone(null);
-    panoSvgs.forEach(s => {
-      if (nextId !== 'overview' && s.hasAttribute('data-panorama-scene')) {
-        s.setAttribute('data-story-stage', '4');
-      }
-      s.setAttribute('data-step2-zoom', nextId === 'overview' ? '' : nextId);
-    });
-    views.forEach(v => v.classList.toggle('is-active', v.getAttribute('data-step2-view') === nextId));
-    btns.forEach(b => {
-      const match = b.getAttribute('data-casual-zone-btn') === nextId;
-      b.classList.toggle('is-selected', match);
-      b.setAttribute('aria-pressed', String(match));
-      b.setAttribute('aria-selected', String(match));
-    });
-    panels.forEach(p => {
-      const match = p.getAttribute('data-step2-detail') === nextId;
-      p.classList.toggle('is-active', match);
-      if (match) p.removeAttribute('hidden');
-      else p.setAttribute('hidden', '');
-    });
-    const beat4 = document.querySelector('[data-pano-beat="4"]');
-    const activeBtn = nextId === 'overview'
-      ? null
-      : Array.from(btns).find(b => b.getAttribute('data-casual-zone-btn') === nextId);
-    const activeTitle = activeBtn?.querySelector('h3')?.textContent?.trim() || '';
-    stageLabels.forEach(el => {
-      if (nextId === 'overview') {
-        el.textContent = beat4?.getAttribute('data-stage-caption') || el.getAttribute('data-overview-label') || el.getAttribute('data-default-caption') || '';
-      } else {
-        el.textContent = activeTitle;
-      }
-    });
-    resetBtns.forEach(btn => {
-      if (nextId === 'overview') btn.setAttribute('hidden', '');
-      else btn.removeAttribute('hidden');
-    });
-  };
-
-  window.__resetStep2Zoom = () => {
-    if (activeId !== 'overview') selectZone('overview');
-  };
-
-  btns.forEach(b => {
-    if (b.dataset.bound === '1') return;
-    b.dataset.bound = '1';
-    const id = b.getAttribute('data-casual-zone-btn');
-    b.addEventListener('click', () => selectZone(activeId === id ? 'overview' : id));
-    b.addEventListener('mouseenter', () => setHoverZone(id));
-    b.addEventListener('mouseleave', () => setHoverZone(null));
-    b.addEventListener('focus', () => setHoverZone(id));
-    b.addEventListener('blur', () => setHoverZone(null));
-  });
-
-  overviewZones.forEach(z => {
-    if (z.dataset.bound === '1') return;
-    z.dataset.bound = '1';
-    const id = z.getAttribute('data-step2-overview-zone');
-    z.addEventListener('click', () => {
-      const hostSvg = z.closest('svg');
-      if (hostSvg && hostSvg.getAttribute('data-story-stage') !== '4') return;
-      selectZone(id);
-    });
-    z.addEventListener('mouseenter', () => {
-      const hostSvg = z.closest('svg');
-      if (hostSvg && hostSvg.getAttribute('data-story-stage') !== '4') return;
-      setHoverZone(id);
-    });
-    z.addEventListener('mouseleave', () => setHoverZone(null));
-    z.addEventListener('focus', () => setHoverZone(id));
-    z.addEventListener('blur', () => setHoverZone(null));
-    z.addEventListener('keydown', (ev) => {
-      if (ev.key === 'Enter' || ev.key === ' ') {
-        ev.preventDefault();
-        selectZone(id);
-      }
-    });
-  });
-
-  resetBtns.forEach(btn => {
-    if (btn.dataset.bound === '1') return;
-    btn.dataset.bound = '1';
-    btn.addEventListener('click', () => selectZone('overview'));
-  });
-}
-
 function initEvolvingPanorama() {
   const panoSvg = document.querySelector('[data-panorama-scene]');
   const beats = Array.from(document.querySelectorAll('[data-pano-beat]'));
@@ -357,15 +242,12 @@ function initEvolvingPanorama() {
     const s = String(stageStr || '1');
     if (currentStage === s) return;
     currentStage = s;
-    if (s !== '4' && typeof window.__resetStep2Zoom === 'function') {
-      window.__resetStep2Zoom();
-    }
     panoSvg.setAttribute('data-story-stage', s);
     if (scrubber) scrubber.style.setProperty('--pano-progress', s);
     beats.forEach(b => {
       const match = b.getAttribute('data-pano-beat') === s;
       b.classList.toggle('is-stage-active', match);
-      if (match && captionEl && !panoSvg.getAttribute('data-step2-zoom')) {
+      if (match && captionEl) {
         captionEl.textContent = b.getAttribute('data-stage-caption') || '';
       }
     });
@@ -672,4 +554,167 @@ function initInlineFaqChipDisclosure() {
       });
     });
   });
+}
+
+
+function initChapterReadTracking() {
+  const STORAGE_KEY = 'sbb_erklaert_read_modules';
+  const loadRead = () => {
+    try {
+      const raw = window.localStorage.getItem(STORAGE_KEY);
+      const arr = raw ? JSON.parse(raw) : [];
+      return Array.isArray(arr) ? arr : [];
+    } catch {
+      return [];
+    }
+  };
+  const saveRead = (list) => {
+    try {
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+    } catch {
+      // ignore storage errors
+    }
+  };
+
+  let readList = loadRead();
+  const currentArticle = document.querySelector('article.module-section[id^="M0"]');
+  if (currentArticle) {
+    const id = currentArticle.id;
+    if (id && !readList.includes(id)) {
+      readList = [...readList, id];
+      saveRead(readList);
+    }
+  }
+
+  const renderState = () => {
+    const count = readList.length;
+    document.querySelectorAll('[data-read-counter]').forEach(el => {
+      el.textContent = `${count}/8`;
+      if (count > 0) el.removeAttribute('hidden');
+      else el.setAttribute('hidden', '');
+    });
+    document.querySelectorAll('[data-read-counter-inline]').forEach(el => {
+      el.textContent = `(${count}/8)`;
+    });
+    document.querySelectorAll('[data-chapters-progress-label]').forEach(el => {
+      const tpl = el.getAttribute('data-template') || '{n} / 8';
+      el.textContent = tpl.replace('{n}', String(count));
+    });
+    document.querySelectorAll('[data-read-mark]').forEach(el => {
+      const mid = el.getAttribute('data-read-mark');
+      if (readList.includes(mid)) el.removeAttribute('hidden');
+      else el.setAttribute('hidden', '');
+    });
+    document.querySelectorAll('[data-chapters-progress-wrap]').forEach(wrap => {
+      if (count > 0) wrap.removeAttribute('hidden');
+      else wrap.setAttribute('hidden', '');
+    });
+    document.querySelectorAll('[data-chapters-reset]').forEach(btn => {
+      if (count > 0) btn.removeAttribute('hidden');
+      else btn.setAttribute('hidden', '');
+    });
+  };
+
+  document.querySelectorAll('[data-chapters-reset]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      readList = [];
+      saveRead(readList);
+      renderState();
+    });
+  });
+
+  renderState();
+}
+
+function initChapterBackMemory() {
+  const RETURN_KEY = 'sbb_erklaert_return_anchor';
+  document.querySelectorAll('[data-chapter-link]').forEach(link => {
+    link.addEventListener('click', () => {
+      const section = link.closest('[id]');
+      if (section && section.id) {
+        try {
+          window.sessionStorage.setItem(RETURN_KEY, `#${section.id}`);
+        } catch {
+          // ignore
+        }
+      }
+    });
+  });
+
+  const backLink = document.querySelector('[data-chapter-back-link]');
+  if (backLink) {
+    try {
+      const saved = window.sessionStorage.getItem(RETURN_KEY);
+      if (saved && saved.startsWith('#')) {
+        const base = backLink.getAttribute('href').split('#')[0];
+        backLink.setAttribute('href', `${base}${saved}`);
+      }
+    } catch {
+      // ignore
+    }
+  }
+}
+
+function initChapterSwitcher() {
+  const switcher = document.querySelector('[data-chapter-switcher]');
+  if (!switcher) return;
+  document.addEventListener('click', (ev) => {
+    if (switcher.hasAttribute('open') && !switcher.contains(ev.target)) {
+      switcher.removeAttribute('open');
+    }
+  });
+  document.addEventListener('keydown', (ev) => {
+    if (ev.key === 'Escape' && switcher.hasAttribute('open')) {
+      switcher.removeAttribute('open');
+      const sum = switcher.querySelector('summary');
+      if (sum) sum.focus();
+    }
+  });
+}
+
+function initFullReadMode() {
+  const EXPAND_KEY = 'sbb_erklaert_expand_all';
+  const toggleBtn = document.querySelector('[data-full-read-toggle]');
+  const faqExpandBtn = document.querySelector('[data-faq-expand-all]');
+
+  const applyExpandState = (expanded) => {
+    if (toggleBtn) {
+      toggleBtn.setAttribute('aria-pressed', String(expanded));
+      toggleBtn.classList.toggle('is-active', expanded);
+      toggleBtn.textContent = expanded
+        ? (toggleBtn.getAttribute('data-collapse-label') || 'Details einklappen')
+        : (toggleBtn.getAttribute('data-expand-label') || 'Alle Details ausklappen');
+    }
+    document.querySelectorAll('details.faq-deep-details, details[data-deep-dive]').forEach(det => {
+      if (expanded) det.setAttribute('open', '');
+      else if (det.classList.contains('faq-deep-details')) det.removeAttribute('open');
+    });
+    if (faqExpandBtn) {
+      faqExpandBtn.setAttribute('aria-expanded', String(expanded));
+      faqExpandBtn.classList.toggle('is-active', expanded);
+      faqExpandBtn.textContent = expanded
+        ? (faqExpandBtn.getAttribute('data-collapse-label') || 'Alle schliessen')
+        : (faqExpandBtn.getAttribute('data-expand-label') || 'Alle öffnen');
+    }
+  };
+
+  let isExpanded = false;
+  try {
+    isExpanded = window.localStorage.getItem(EXPAND_KEY) === '1';
+  } catch {
+    isExpanded = false;
+  }
+  if (isExpanded) applyExpandState(true);
+
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', () => {
+      isExpanded = !isExpanded;
+      try {
+        window.localStorage.setItem(EXPAND_KEY, isExpanded ? '1' : '0');
+      } catch {
+        // ignore
+      }
+      applyExpandState(isExpanded);
+    });
+  }
 }
