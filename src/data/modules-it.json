@@ -1371,7 +1371,7 @@
         "stageLabel": "1 · Origine",
         "moduleId": "M08",
         "question": "Da dove provengono i terreni delle FFS?",
-        "directAnswer": "Il patrimonio crebbe nel tempo mediante regolari contratti d’acquisto, rilevamenti onerosi di precedenti società ferroviarie e permute di terreni. Anche nelle parziali espropriazioni ferroviarie avvenne una corrispondente compensazione finanziaria (acquisizione) al valore di mercato di allora; oggi i fondi appartengono a FFS SA.",
+        "directAnswer": "I terreni sono stati riuniti nel corso di molti decenni tramite regolari acquisti, rilevamenti retribuiti di precedenti società ferroviarie e permute fondiarie. Anche nei singoli casi di espropriazione per la costruzione ferroviaria, i proprietari di allora hanno ricevuto un’indennità finanziaria al valore di mercato dell’epoca. Oggi i fondi appartengono a FFS SA.",
         "deepening": "Dal 1902 la Confederazione riunì nelle FFS gli attivi di precedenti ferrovie private e statali. Vie d’acquisizione e pagamenti sono documentati per particella, come attestano gli studi storici sull’area Neugasse (2017).",
         "sourceIds": [
           "src_sbbg",
@@ -1385,7 +1385,7 @@
         "stageLabel": "1 · Origine",
         "moduleId": "M03",
         "question": "Cosa implica l’origine di un terreno per il suo utilizzo attuale?",
-        "directAnswer": "Le particelle acquisite o permutate (incluse quelle espropriate contro compensazione al valore di mercato) appartengono regolarmente a FFS SA. Ogni nuovo utilizzo dipende dal fabbisogno ferroviario a lungo termine, dalle iscrizioni a registro fondiario e dalle ordinarie procedure pianificatorie ed edilizie.",
+        "directAnswer": "Le particelle acquistate, permutate o rilevate contro indennizzo appartengono regolarmente a FFS SA. Ogni nuovo utilizzo dipende dal fabbisogno ferroviario a lungo termine, dalle iscrizioni a registro fondiario e dalle ordinarie procedure pianificatorie ed edilizie.",
         "deepening": "Finché l’esercizio o futuri potenziamenti richiedono il fondo, vige il diritto ferroviario federale. Se tale fabbisogno cessa durevolmente e il terreno viene svincolato, per FFS SA valgono le stesse norme comunali di zona ed edilizie applicabili agli altri proprietari, inclusi contratti e servitù esistenti.",
         "sourceIds": [
           "src_entg",
@@ -1398,8 +1398,8 @@
         "stageLabel": "3 · Mandato",
         "moduleId": "M08",
         "question": "Perché FFS Immobili è stata creata come unità propria?",
-        "directAnswer": "La riforma ferroviaria del 1998/1999 istituì la società anonima speciale FFS SA; nel 2001 l’azienda riunì le competenze immobiliari e nel 2003 le separò da Infrastruttura. I contributi alla Cassa pensioni si aggiunsero dal 2007 quale onere finanziario distinto.",
-        "deepening": "Il risanamento della Cassa pensioni non fu il motivo fondativo del 2001/2003. Prima venne la gestione professionale del portafoglio e il riordino contabile (2003–2006); nel 2009 seguì lo status di divisione priva di personalità giuridica.",
+        "directAnswer": "La riforma ferroviaria del 1998/1999 ha istituito l’azienda autonoma FFS SA. Nel 2001 le FFS hanno riunito le proprie competenze immobiliari e nel 2003 le hanno separate da Infrastruttura. I contributi alla Cassa pensioni si sono aggiunti solo dal 2007 come onere finanziario distinto.",
+        "deepening": "Al centro della creazione vi erano una gestione professionale del portafoglio e una chiara suddivisione dei terreni tra esercizio ferroviario e immobiliare (2003–2006). Nel 2009 il settore è diventato una propria divisione all’interno di FFS SA.",
         "sourceIds": [
           "src_sbbg",
           "src_sbb_geschichte"
@@ -1411,8 +1411,8 @@
         "stageLabel": "3 · Mandato",
         "moduleId": "M05",
         "question": "Perché le FFS mantengono i loro terreni a lungo termine?",
-        "directAnswer": "Dal 2019 vige per le aree di sviluppo un chiaro orientamento al mantenimento a lungo termine. Ciò tutela le riserve per futuri potenziamenti ferroviari, preserva il controllo sui nodi di traffico e garantisce ricavi ricorrenti per la ferrovia.",
-        "deepening": "Le FFS sviluppano nel proprio portafoglio o concedono diritti di superficie secondo il CC mantenendo la proprietà del suolo. Le vendite si limitano a rare eccezioni di ottimizzazione mirata del portafoglio.",
+        "directAnswer": "Dal 2019 per le aree di sviluppo vige un principio chiaro: le FFS mantengono i loro terreni a lungo termine. Così restano garantite le riserve per futuri potenziamenti ferroviari, il controllo dei nodi di traffico e ricavi ricorrenti per il sistema ferroviario.",
+        "deepening": "Le FFS sviluppano in proprio o concedono diritti di superficie secondo il CC, mantenendo il suolo in proprietà di FFS SA. Le vendite sono rare eccezioni per ottimizzare in modo mirato il portafoglio.",
         "sourceIds": [
           "src_eignerziele",
           "src_sbb_gb"
@@ -1424,7 +1424,7 @@
         "stageLabel": "4 · Compiti",
         "moduleId": "M02",
         "question": "Come vengono assegnati negozi e ristorazione in stazione, e chi fissa i prezzi?",
-        "directAnswer": "Alla scadenza dei contratti o per nuove superfici, FFS Immobili procede di norma tramite concorso rendendo noti ai partecipanti al concorso i criteri di valutazione. Le imprese interessate presentano offerte che ritengono economicamente sostenibili e stabiliscono in autonomia assortimento e prezzi di vendita.",
+        "directAnswer": "Alla scadenza dei contratti o per nuove superfici, FFS Immobili procede di norma tramite concorso pubblico e rende noti fin dall’inizio i criteri di valutazione. Le imprese interessate presentano offerte adeguate e stabiliscono poi in autonomia assortimento e prezzi di vendita.",
         "deepening": "Nell’assegnazione contano, oltre alle condizioni locative, la qualità del concetto e un mix adatto alla singola località. L’obiettivo è offrire una gamma variegata per ogni esigenza e ogni budget, dal caffè veloce agli acquisti quotidiani, nelle stazioni grandi, medie e piccole.",
         "sourceIds": [
           "src_story_einkauf",
@@ -1438,8 +1438,8 @@
         "stageLabel": "2 · Mutamento",
         "moduleId": "M01",
         "question": "Perché le FFS sviluppano abitazioni e uffici su certe aree mentre altrove cercano terreni per impianti d’esercizio?",
-        "directAnswer": "Non tutte le superfici ferroviarie sono intercambiabili: i moderni impianti di manutenzione per treni lunghi fino a 400 metri richiedono lunghi corridoi pianeggianti, geometrie di binario adeguate e allacciamento diretto alla rete. Vecchie particelle troppo corte o frammentate vicino alle stazioni non soddisfano tali requisiti, ma si prestano allo sviluppo centripeto.",
-        "deepening": "L’ubicazione di un nuovo impianto operativo dipende da posizione nella rete, stabilità dell’orario, riduzione delle corse a vuoto e processi tecnici. Viceversa, abitazioni e uffici sorgono solo su fondi non idonei né all’esercizio attuale né alle riserve future, che mantengono sempre la precedenza.",
+        "directAnswer": "Non tutte le superfici ferroviarie hanno le stesse caratteristiche: i moderni impianti di manutenzione per treni fino a 400 metri richiedono lunghi corridoi pianeggianti, geometrie di binario adeguate e allacciamento diretto alla rete. Vecchie particelle corte o frammentate vicino alle stazioni si prestano invece a nuove abitazioni, uffici e quartieri.",
+        "deepening": "L’ubicazione di un nuovo impianto operativo dipende da posizione nella rete, stabilità dell’orario, brevi accessi senza corse a vuoto e processi tecnici. Impianti attivi e riserve ferroviarie idonee hanno sempre la precedenza: per abitazioni e lavoro, le FFS sviluppano solo superfici che l’esercizio ferroviario attuale e futuro non richiede.",
         "sourceIds": [
           "src_sbb_gb",
           "src_story_innenentwicklung"
@@ -1465,7 +1465,7 @@
         "stageLabel": "5 · Aree",
         "moduleId": "M03",
         "question": "Chi decide cosa viene costruito sulle aree FFS, e secondo quali criteri?",
-        "directAnswer": "FFS SA adotta quali proprietaria le scelte d’investimento, ma non può decidere da sola cosa edificare. Le decisioni vincolanti maturano in procedure pubbliche di Comune, Cantone o Confederazione, ponderando fabbisogno ferroviario, urbanistica, cultura edilizia, clima, spazi aperti, domanda ed economicità.",
+        "directAnswer": "In qualità di proprietaria, FFS SA decide sui propri progetti e investimenti, pianificando e costruendo nel quadro delle procedure pubbliche: le decisioni vincolanti su utilizzo ed edificazione spettano a Comune, Cantone o Confederazione, ponderando fabbisogno ferroviario, urbanistica, cultura edilizia, clima, spazi aperti, domanda ed economicità.",
         "deepening": "I grandi siti attraversano studi, concorsi, partecipazione, pianificazione e licenza edilizia. Su zone e piani decidono autorità, parlamenti o elettori, con diritti di opposizione e ricorso. La sostenibilità economica finanzia cura e rinnovo nei decenni ma resta uno tra più criteri.",
         "sourceIds": [
           "src_rpg",
@@ -1493,7 +1493,7 @@
         "stageLabel": "5 · Aree",
         "moduleId": "M04",
         "question": "Quali abitazioni sorgono sulle aree FFS, e cosa significa «a pigione moderata»?",
-        "directAnswer": "Sull’intero portafoglio abitativo le FFS perseguono di offrire quasi metà degli alloggi a pigione moderata: sia tramite proprie abitazioni sia tramite abitazioni rese possibili mediante diritti di superficie. «A pigione moderata» significa da FFS Immobili che le proprie abitazioni, nel parco esistente come nei nuovi sviluppi, sono offerte a un prezzo inferiore rispetto alla metà delle abitazioni circostanti.",
+        "directAnswer": "Sull’intero portafoglio abitativo le FFS perseguono di offrire quasi metà degli alloggi a pigione moderata: sia tramite proprie abitazioni sia tramite abitazioni rese possibili mediante diritti di superficie. «A pigione moderata» significa da FFS Immobili che le proprie abitazioni, esistenti e nuove, sono offerte a un prezzo inferiore rispetto alla metà delle abitazioni comparabili nella zona.",
         "deepening": "Anche le altre abitazioni proprie delle FFS sono posizionate a un livello moderato (almeno un terzo delle offerte locali comparabili è più caro). Un contratto quadro con l’Ufficio federale delle abitazioni e le cooperative agevola i diritti di superficie per enti di utilità pubblica, rispettivamente cooperative d’abitazione; il modello FFS si distingue da pigione ai costi e sussidi.",
         "sourceIds": [
           "src_story_innenentwicklung",
@@ -1506,8 +1506,8 @@
         "stageLabel": "6 · Finanze",
         "moduleId": "M06",
         "question": "Dove confluiscono i ricavi locativi di FFS Immobili?",
-        "directAnswer": "I ricavi conseguiti da FFS Immobili restano al 100 per cento nel sistema ferroviario. I singoli affitti non finanziano voci specifiche: coprono anzitutto esercizio, manutenzione, ammortamenti e costi finanziari; il risultato di divisione rafforza FFS SA e contribuisce alla stabilità finanziaria nonché alla riduzione del debito delle FFS.",
-        "deepening": "Secondo gli obiettivi strategici del Consiglio federale FFS Immobili versa inoltre il contributo annuo a FFS Infrastruttura nonché contributi legati alla CP, senza ripartizione diretta dei singoli canoni.",
+        "directAnswer": "I ricavi conseguiti da FFS Immobili restano al 100 per cento nel sistema ferroviario. Tutti gli affitti confluiscono nel risultato complessivo della divisione: coprono anzitutto esercizio, manutenzione, ammortamenti e costi finanziari; l’eccedenza rafforza il risultato di FFS SA e aiuta a ridurre il debito.",
+        "deepening": "Secondo gli obiettivi strategici del Consiglio federale, FFS Immobili versa inoltre il contributo annuo a FFS Infrastruttura nonché contributi legati alla Cassa pensioni. La divisione effettua entrambi i versamenti dal proprio risultato complessivo.",
         "sourceIds": [
           "src_sbb_gb",
           "src_eignerziele",
@@ -1520,8 +1520,8 @@
         "stageLabel": "6 · Finanze",
         "moduleId": "M06",
         "question": "Come si finanzia FFS Immobili, e che ruolo hanno i fondi pubblici?",
-        "directAnswer": "FFS Immobili si autofinanzia senza fondi del FIF: gli investimenti sono coperti da ricavi propri e indebitamento interno remunerato verso il Gruppo, che ricorre tra l’altro a prestiti remunerati della Tesoreria federale. Indennità e conferimenti al FIF finanziano esclusivamente traffico e infrastruttura.",
-        "deepening": "La proprietà federale di tutte le azioni FFS SA va distinta dai fondi pubblici vincolati. Nei progetti misti in stazione compiti, costi e finanziamenti vengono rigorosamente separati tra infrastruttura ferroviaria e quote immobiliari.",
+        "directAnswer": "FFS Immobili si autofinanzia: copre i propri investimenti con ricavi propri e tramite prestiti remunerati all’interno del Gruppo FFS, che si rifinanzia tra l’altro con prestiti remunerati della Confederazione. Indennità pubbliche e il Fondo per l’infrastruttura ferroviaria (FIF) finanziano in modo mirato il traffico ferroviario e l’infrastruttura.",
+        "deepening": "La Confederazione è azionista unica di FFS SA; questo ruolo di proprietaria è chiaramente distinto dai fondi pubblici vincolati. Nei progetti misti in stazione e sulle aree, compiti, costi e finanziamenti vengono suddivisi in modo trasparente tra infrastruttura ferroviaria e immobili.",
         "sourceIds": [
           "src_sbb_gb",
           "src_ebg",
