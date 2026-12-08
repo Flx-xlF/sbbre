@@ -342,7 +342,7 @@
       "icon": "train-station-small",
       "h1": "Welche Aufgaben erfüllen Immobilien für die SBB?",
       "shortTitle": "Das Immobilienportfolio im Überblick",
-      "kurzantwort": "Für eine zuverlässige Bahn braucht es weit mehr als Gleise: Bahnhöfe für Reisende, Werkstätten und Technikbauten für den Betrieb sowie Büros, Wohnungen und Areale. Als Konzerndivision der SBB AG pflegt, bewirtschaftet und entwickelt SBB Immobilien diesen gesamten Bestand. Er umfasst drei Bereiche: Bahnhöfe, Betriebsobjekte und Anlageobjekte. In jedem dieser drei Bereiche gibt es sowohl bestehende Liegenschaften als auch neue Entwicklungsprojekte.",
+      "kurzantwort": "Für eine zuverlässige Bahn braucht es weit mehr als Gleise: Bahnhöfe für Reisende, Werkstätten und Technikbauten für den Betrieb sowie Büros, Wohnungen und Areale. Als Konzerndivision der SBB AG pflegt, bewirtschaftet und entwickelt SBB Immobilien diesen gesamten Bestand. Er umfasst drei Bereiche: Bahnhöfe, Betriebsobjekte und Anlageobjekte.",
       "instrumentId": "inst1-portfolio",
       "haeufigeFrage": {
         "question": "Wie setzt sich das Immobilienportfolio der SBB zusammen?",
@@ -382,7 +382,7 @@
         },
         {
           "heading": "Anlageobjekte sowie Bestandes- und Entwicklungsobjekte",
-          "text": "Ergänzt wird dieser Kern durch die Anlageobjekte: Büros, Wohnungen und Gewerbeflächen ausserhalb des Bahnhofs, die langfristig an Dritte vermietet werden. Sie beleben zentrale Quartiere am öffentlichen Verkehr und erwirtschaften laufende Erträge, die vollständig im Bahnsystem bleiben. Entwicklungsprojekte bilden dabei keinen separaten Bereich, sondern finden in allen drei Portfolios statt, etwa wenn ehemalige Bahnareale gemeinsam mit Gemeinde und Kanton neu geplant werden."
+          "text": "Ergänzt wird dieser Kern durch die Anlageobjekte: Büros, Wohnungen und Gewerbeflächen ausserhalb des Bahnhofs, die langfristig an Dritte vermietet werden. Sie beleben zentrale Quartiere am öffentlichen Verkehr und erwirtschaften laufende Erträge, die vollständig im Bahnsystem bleiben. Entwicklungsprojekte bilden dabei keinen separaten Bereich, sondern finden in allen drei Portfolios statt."
         },
         {
           "heading": "Wenn ein Gebäude mehrere Aufgaben gleichzeitig erfüllt",
@@ -390,7 +390,7 @@
         },
         {
           "heading": "Unterschiedliche Flächenanforderungen von Bahnbetrieb und Arealentwicklung",
-          "text": "Jede Bahnfläche hat eigene Stärken. Moderne Unterhalts- und Abstellanlagen für lange Züge brauchen grosse, ebene Flächen mit passender Gleisgeometrie, guter Anbindung ans Netz und kurzen Zufahrtswegen, damit der Fahrplan stabil bleibt. Ältere, schmale oder verwinkelte Parzellen mitten im Stadtgebiet eignen sich dagegen oft besser für Wohnungen, Büros und Quartiernutzungen als für neue Zugsanlagen. Deshalb sucht die SBB am einen Ort gezielt geeignete Betriebsflächen und entwickelt anderswo frei gewordene Areale für Stadt und Gemeinde. Vor jeder Entwicklung prüft sie zuerst den heutigen und langfristigen Bahnbedarf."
+          "text": "Je nach Lage und Zuschnitt eignet sich ein Grundstück für unterschiedliche Aufgaben. Moderne Unterhalts- und Abstellanlagen für lange Züge brauchen grosse, ebene Flächen mit passender Gleisgeometrie, guter Anbindung ans Netz und kurzen Zufahrtswegen, damit der Fahrplan stabil bleibt. Ältere, schmale oder verwinkelte Parzellen mitten im Stadtgebiet eignen sich dagegen oft besser für Wohnungen, Büros und Quartiernutzungen als für neue Zugsanlagen. Deshalb sucht die SBB am einen Ort gezielt geeignete Betriebsflächen und entwickelt anderswo frei gewordene Areale für Stadt und Gemeinde. Vor jeder Entwicklung prüft sie zuerst den heutigen und langfristigen Bahnbedarf."
         }
       ],
       "sourceAttributions": [

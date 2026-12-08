@@ -104,13 +104,6 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
     zonesById.reserve
   ];
 
-  const defaultReadout = t(
-    lang,
-    'Jede Zone am Bahnknoten erfüllt eine eigene Aufgabe für den Bahnbetrieb, die Reisenden oder das Gesamtportfolio (alle fünf Aufgaben sind unten in der Tabelle vollständig beschrieben).',
-    'Chaque zone du nœud ferroviaire remplit une mission distincte pour l’exploitation, les voyageurs ou le portefeuille (les cinq missions sont détaillées dans le tableau ci-dessous).',
-    'Ogni zona del nodo ferroviario svolge un compito distinto per l’esercizio, i viaggiatori o il portafoglio (tutti e cinque i compiti sono descritti nella tabella sottostante).'
-  );
-
   return `
     <div class="instrument-stage" data-instrument="inst1-portfolio">
       <div class="instrument-header-row">
@@ -125,7 +118,7 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
 
       <div class="scene-stage">
         ${renderScene('scene-1-hub-cross-section', t(lang, 'Querschnitt eines Bahnknotens mit Bahnhof, betrieblichen Gebäuden, vermieteten Flächen und Arealen im Wandel', 'Coupe d’un nœud ferroviaire CFF', 'Sezione di un nodo ferroviario FFS'), lang)}
-        <div class="live-inspector" data-zone-readout data-default-summary="${defaultReadout}">${defaultReadout}</div>
+        <div class="live-inspector" data-zone-readout data-default-summary=""></div>
       </div>
 
       <details class="deep-dive-drawer" data-deep-dive ${openAttr(openDeepDive)}>

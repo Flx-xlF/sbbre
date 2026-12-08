@@ -342,7 +342,7 @@
       "icon": "train-station-small",
       "h1": "Quelles tâches les biens immobiliers remplissent-ils pour les CFF ?",
       "shortTitle": "Aperçu du portefeuille immobilier",
-      "kurzantwort": "Un chemin de fer fiable nécessite bien plus que des voies : des gares pour les voyageurs, des ateliers et bâtiments techniques pour l’exploitation, ainsi que des bureaux, logements et aires. Division de CFF SA, CFF Immobilier entretient, gère et développe tout ce parc. Il s’organise en trois volets : Gares, Objets d’exploitation et Immeubles de placement. Chacun réunit des biens existants et des projets de développement.",
+      "kurzantwort": "Un chemin de fer fiable nécessite bien plus que des voies : des gares pour les voyageurs, des ateliers et bâtiments techniques pour l’exploitation, ainsi que des bureaux, logements et aires. Division de CFF SA, CFF Immobilier entretient, gère et développe tout ce parc. Il s’organise en trois volets : Gares, Objets d’exploitation et Immeubles de placement.",
       "instrumentId": "inst1-portfolio",
       "haeufigeFrage": {
         "question": "Comment se compose le portefeuille immobilier des CFF ?",
@@ -382,7 +382,7 @@
         },
         {
           "heading": "Immeubles de placement, objets existants et développements",
-          "text": "Ce noyau est complété par les immeubles de placement : bureaux, logements et surfaces commerciales hors gare, loués à long terme à des tiers. Ils animent les quartiers bien desservis et génèrent des revenus courants qui restent intégralement dans le système ferroviaire. Les projets de développement font partie de chacun des trois portefeuilles, par exemple lorsque d’anciennes aires ferroviaires sont réaménagées avec la commune et le canton."
+          "text": "Ce noyau est complété par les immeubles de placement : bureaux, logements et surfaces commerciales hors gare, loués à long terme à des tiers. Ils animent les quartiers bien desservis et génèrent des revenus courants qui restent intégralement dans le système ferroviaire. Les projets de développement font partie de chacun des trois portefeuilles."
         },
         {
           "heading": "Lorsqu’un même bâtiment remplit plusieurs fonctions",
@@ -390,7 +390,7 @@
         },
         {
           "heading": "Exigences spatiales distinctes entre exploitation ferroviaire et développement d’aires",
-          "text": "Chaque terrain ferroviaire a ses propres atouts. Les installations modernes de maintenance et de garage pour longs trains exigent de grandes surfaces planes, une géométrie de voies adaptée, un bon raccordement au réseau et des accès courts pour stabiliser l’horaire. Des parcelles urbaines plus anciennes, étroites ou morcelées se prêtent souvent mieux aux logements, bureaux et services de quartier. Les CFF peuvent ainsi rechercher ailleurs des terrains d’exploitation adaptés tout en développant des aires libérées pour la ville et la commune, après vérification des besoins ferroviaires actuels et futurs."
+          "text": "Selon sa situation et sa configuration, un terrain se prête à différentes missions. Les installations modernes de maintenance et de garage pour longs trains exigent de grandes surfaces planes, une géométrie de voies adaptée, un bon raccordement au réseau et des accès courts pour stabiliser l’horaire. Des parcelles urbaines plus anciennes, étroites ou morcelées se prêtent souvent mieux aux logements, bureaux et services de quartier. Les CFF peuvent ainsi rechercher ailleurs des terrains d’exploitation adaptés tout en développant des aires libérées pour la ville et la commune, après vérification des besoins ferroviaires actuels et futurs."
         }
       ],
       "sourceAttributions": [

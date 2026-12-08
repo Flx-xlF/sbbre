@@ -342,7 +342,7 @@
       "icon": "train-station-small",
       "h1": "Quali compiti svolgono gli immobili per le FFS?",
       "shortTitle": "Panoramica del portafoglio immobiliare",
-      "kurzantwort": "Una ferrovia affidabile richiede molto più dei binari: stazioni per i viaggiatori, officine ed edifici tecnici per l’esercizio nonché uffici, abitazioni e aree. Quale divisione di FFS SA, FFS Immobili cura, gestisce e sviluppa l’intero patrimonio. Esso comprende tre ambiti: Stazioni, Oggetti d’esercizio e Immobili d’investimento. In ciascuno convivono immobili esistenti e nuovi progetti di sviluppo.",
+      "kurzantwort": "Una ferrovia affidabile richiede molto più dei binari: stazioni per i viaggiatori, officine ed edifici tecnici per l’esercizio nonché uffici, abitazioni e aree. Quale divisione di FFS SA, FFS Immobili cura, gestisce e sviluppa l’intero patrimonio. Esso comprende tre ambiti: Stazioni, Oggetti d’esercizio e Immobili d’investimento.",
       "instrumentId": "inst1-portfolio",
       "haeufigeFrage": {
         "question": "Come si compone il portafoglio immobiliare delle FFS?",
@@ -382,7 +382,7 @@
         },
         {
           "heading": "Immobili d’investimento, oggetti esistenti e sviluppi",
-          "text": "Completano questo nucleo gli immobili d’investimento: uffici, abitazioni e superfici commerciali fuori stazione, locati a lungo termine a terzi. Animano quartieri centrali ben serviti dal trasporto pubblico e generano ricavi correnti che restano integralmente nel sistema ferroviario. I progetti di sviluppo si inseriscono in tutti e tre i portafogli, ad esempio quando ex aree ferroviarie vengono ripianificate con Comune e Cantone."
+          "text": "Completano questo nucleo gli immobili d’investimento: uffici, abitazioni e superfici commerciali fuori stazione, locati a lungo termine a terzi. Animano quartieri centrali ben serviti dal trasporto pubblico e generano ricavi correnti che restano integralmente nel sistema ferroviario. I progetti di sviluppo si inseriscono in tutti e tre i portafogli."
         },
         {
           "heading": "Quando un edificio svolge più compiti insieme",
@@ -390,7 +390,7 @@
         },
         {
           "heading": "Requisiti spaziali diversi tra esercizio ferroviario e sviluppo d’area",
-          "text": "Ogni area ferroviaria ha punti di forza propri. I moderni impianti di manutenzione e ricovero per treni lunghi richiedono ampie superfici piane, geometria dei binari adeguata, buon collegamento alla rete e accessi brevi per mantenere stabile l’orario. Parcelle urbane più vecchie, strette o articolate si prestano spesso meglio ad abitazioni, uffici e usi di quartiere. Perciò le FFS cercano altrove aree operative idonee e sviluppano comparti liberati per città e comuni, verificando sempre prima il fabbisogno ferroviario presente e futuro."
+          "text": "A seconda della posizione e della conformazione, un terreno si presta a compiti diversi. I moderni impianti di manutenzione e ricovero per treni lunghi richiedono ampie superfici piane, geometria dei binari adeguata, buon collegamento alla rete e accessi brevi per mantenere stabile l’orario. Parcelle urbane più vecchie, strette o articolate si prestano spesso meglio ad abitazioni, uffici e usi di quartiere. Perciò le FFS cercano altrove aree operative idonee e sviluppano comparti liberati per città e comuni, verificando sempre prima il fabbisogno ferroviario presente e futuro."
         }
       ],
       "sourceAttributions": [
