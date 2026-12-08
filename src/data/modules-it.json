@@ -130,13 +130,20 @@
       "h1": "Come è nata l’attuale divisione FFS Immobili?",
       "shortTitle": "Nascita di FFS Immobili",
       "kurzantwort": "Il ruolo attuale di FFS Immobili si è formato gradualmente. Con il nuovo quadro aziendale di FFS SA, le competenze immobiliari sono state riunite dal 2001 e scorporate da Infrastruttura nel 2003. Dal 2009 FFS Immobili è una divisione del Gruppo. In seguito, gli investimenti propri, lo sviluppo a lungo termine e i ricavi sostenibili hanno preso il posto delle vendite.",
-      "soFunktioniertEs": {
-        "paragraphs": [
-          "Con la legge sulle FFS (1998/1999) e l’avvio di FFS SA l’azienda ha ricevuto un quadro economico-aziendale. Dopo lo scorporo organizzativo da Infrastruttura (2003), fino al 2006 è stata rettificata la contabilità degli investimenti per attribuire internamente i fondi a FFS Infrastruttura (se necessari all’esercizio ferroviario) oppure a FFS Immobili (se non più necessari all’esercizio ferroviario).",
-          "Già dal 2003 FFS Immobili ha versato pagamenti compensativi variabili a FFS Infrastruttura. Dal 2007 l’importo è fissato a 150 mio CHF l’anno. Nel 2006 fu deciso il piano di risanamento della Cassa pensioni FFS; dal 2007 seguirono i relativi contributi. Nel 2009 FFS Immobili ottenne lo statuto di divisione del Gruppo.",
-          "Se nei primi anni dopo la fondazione accanto allo sviluppo avevano un ruolo anche le vendite, i crescenti ricavi correnti e gli investimenti propri le hanno rese via via superflue. Dal 2019 vige un chiaro orientamento al mantenimento, pur restando possibili vendite di rettifica."
-        ]
-      },
+      "sections": [
+        {
+          "heading": "Dalla riforma ferroviaria alla rettifica contabile (1998–2006)",
+          "text": "Con la legge sulle FFS (1998/1999) e l’avvio di FFS SA l’azienda ha ricevuto un quadro economico-aziendale. Dopo lo scorporo organizzativo da Infrastruttura (2003), fino al 2006 è stata rettificata la contabilità degli investimenti per attribuire internamente i fondi a FFS Infrastruttura (se necessari all’esercizio ferroviario) oppure a FFS Immobili (se non più necessari all’esercizio ferroviario)."
+        },
+        {
+          "heading": "Pagamenti compensativi, Cassa pensioni e statuto di divisione (2003–2009)",
+          "text": "Già dal 2003 FFS Immobili ha versato pagamenti compensativi variabili a FFS Infrastruttura. Dal 2007 l’importo è fissato a 150 mio CHF l’anno. Nel 2006 fu deciso il piano di risanamento della Cassa pensioni FFS; dal 2007 seguirono i relativi contributi. Nel 2009 FFS Immobili ottenne lo statuto di divisione del Gruppo."
+        },
+        {
+          "heading": "Dalle vendite iniziali al mantenimento a lungo termine",
+          "text": "Se nei primi anni dopo la fondazione accanto allo sviluppo avevano un ruolo anche le vendite, i crescenti ricavi correnti e gli investimenti propri le hanno rese via via superflue. Dal 2019 vige un chiaro orientamento al mantenimento, pur restando possibili vendite di rettifica."
+        }
+      ],
       "instrumentId": "timeline-history",
       "haeufigeFrage": {
         "question": "Quale ruolo ha avuto la Cassa pensioni nella nascita di FFS Immobili?",
@@ -195,14 +202,24 @@
       "h1": "Come sono distribuiti mandato, responsabilità e controllo?",
       "shortTitle": "Guida e controllo",
       "kurzantwort": "Quale proprietario, il Consiglio federale definisce il quadro strategico delle FFS e ne verifica il raggiungimento. Consiglio di amministrazione e direzione del gruppo assumono la responsabilità aziendale. Per i progetti concreti Confederazione, Cantoni e Comuni svolgono i compiti di pianificazione, approvazione e autorizzazione. Ufficio di revisione, CDF, alta vigilanza parlamentare e tribunali seguono ciascuno il proprio mandato legale.",
-      "soFunktioniertEs": {
-        "paragraphs": [
-          "Gli obiettivi strategici del Consiglio federale coniugano aspettative di trasporto, territoriali ed economiche: stazioni attrattive, accesso alla ferrovia, coordinamento con le autorità, cultura della costruzione, sviluppo mirato del portafoglio, ricavi sostenibili e contributi definiti a infrastruttura e risanamento della Cassa pensioni. La Confederazione svolge quattro ruoli distinti (proprietario, committente, regolatore e vigilanza); il Consiglio federale riferisce regolarmente sul raggiungimento degli obiettivi nel rapporto del proprietario, mentre l’attuazione operativa spetta agli organi direttivi e ai servizi competenti delle FFS.",
-          "Consiglio di amministrazione, direzione del gruppo e FFS Immobili svolgono i rispettivi compiti secondo legge, statuti e ordine interno delle competenze, in base a natura, entità e rischio dell’operazione.",
-          "Per i progetti concreti Confederazione, Cantoni e Comuni esercitano i compiti di pianificazione, approvazione, autorizzazione o vigilanza assegnati dalla legge. L’Ufficio federale dei trasporti svolge compiti settoriali in ambito ferroviario, senza essere un’autorità generale di vigilanza immobiliare.",
-          "L’ufficio di revisione esterno verifica i conti nel quadro del proprio mandato. Il Controllo federale delle finanze svolge verifiche secondo il proprio mandato legale. Le Camere federali esercitano l’alta vigilanza parlamentare e i tribunali decidono sui ricorsi."
-        ]
-      },
+      "sections": [
+        {
+          "heading": "Indirizzo del proprietario e quattro ruoli della Confederazione",
+          "text": "Gli obiettivi strategici del Consiglio federale coniugano aspettative di trasporto, territoriali ed economiche: stazioni attrattive, accesso alla ferrovia, coordinamento con le autorità, cultura della costruzione, sviluppo mirato del portafoglio, ricavi sostenibili e contributi definiti a infrastruttura e risanamento della Cassa pensioni. La Confederazione svolge quattro ruoli distinti (proprietario, committente, regolatore e vigilanza); il Consiglio federale riferisce regolarmente sul raggiungimento degli obiettivi nel rapporto del proprietario, mentre l’attuazione operativa spetta agli organi direttivi e ai servizi competenti delle FFS."
+        },
+        {
+          "heading": "Conduzione aziendale e competenze interne delle FFS",
+          "text": "Consiglio di amministrazione, direzione del gruppo e FFS Immobili svolgono i rispettivi compiti secondo legge, statuti e ordine interno delle competenze, in base a natura, entità e rischio dell’operazione."
+        },
+        {
+          "heading": "Procedure pubbliche di pianificazione e autorizzazione",
+          "text": "Per i progetti concreti Confederazione, Cantoni e Comuni esercitano i compiti di pianificazione, approvazione, autorizzazione o vigilanza assegnati dalla legge. L’Ufficio federale dei trasporti svolge compiti settoriali in ambito ferroviario, senza essere un’autorità generale di vigilanza immobiliare."
+        },
+        {
+          "heading": "Revisione indipendente, alta vigilanza e tutela giuridica",
+          "text": "L’ufficio di revisione esterno verifica i conti nel quadro del proprio mandato. Il Controllo federale delle finanze svolge verifiche secondo il proprio mandato legale. Le Camere federali esercitano l’alta vigilanza parlamentare e i tribunali decidono sui ricorsi."
+        }
+      ],
       "instrumentId": "inst4-governance",
       "haeufigeFrage": {
         "question": "Come si articolano vigilanza, revisione e controllo giuridico presso FFS Immobili?",

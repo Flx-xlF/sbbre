@@ -130,13 +130,20 @@
       "h1": "Wie ist die heutige Division SBB Immobilien entstanden?",
       "shortTitle": "Entstehung von SBB Immobilien",
       "kurzantwort": "Die heutige Rolle von SBB Immobilien entstand schrittweise. Mit dem neuen Unternehmensrahmen der SBB AG wurden die Immobilienkompetenzen ab 2001 gebündelt und 2003 organisatorisch aus Infrastruktur herausgelöst. Seit 2009 ist SBB Immobilien eine Konzerndivision. In der Folge rückten Eigeninvestitionen, die langfristige Portfolioentwicklung und nachhaltige Erträge anstelle von Verkäufen ins Zentrum.",
-      "soFunktioniertEs": {
-        "paragraphs": [
-          "Mit dem Bundesgesetz über die Schweizerischen Bundesbahnen (SBBG) von 1998/1999 und dem Start der SBB AG erhielt das Unternehmen einen betriebswirtschaftlichen Rahmen. Nach der Herauslösung der Immobilienaktivitäten aus Infrastruktur (2003) wurde bis 2006 die Anlagenrechnung bereinigt, um die Grundstücke intern entweder SBB Infrastruktur (falls bahnbetrieblich benötigt) oder SBB Immobilien (falls nicht mehr bahnbetrieblich benötigt) zuzuweisen.",
-          "Bereits ab 2003 leistete SBB Immobilien variierende Ausgleichszahlungen an SBB Infrastruktur. Seit 2007 ist die Summe auf 150 Mio. CHF pro Jahr fixiert. 2006 wurde das Sanierungskonzept für die Pensionskasse SBB beschlossen; ab 2007 folgten die entsprechenden Sanierungsbeiträge. 2009 erhielt SBB Immobilien den Status einer Konzerndivision.",
-          "Standen in den ersten Jahren nach der Gründung neben der Entwicklung auch Verkäufe im Vordergrund, wurden diese dank zunehmender laufender Erträge und Eigeninvestitionen schrittweise entbehrlich. Seit 2019 gilt eine klare Halteorientierung, bei weiterhin möglichen Verkäufen zur Portfoliobereinigung."
-        ]
-      },
+      "sections": [
+        {
+          "heading": "Von der Bahnreform zur Anlagenbereinigung (1998–2006)",
+          "text": "Mit dem Bundesgesetz über die Schweizerischen Bundesbahnen (SBBG) von 1998/1999 und dem Start der SBB AG erhielt das Unternehmen einen betriebswirtschaftlichen Rahmen. Nach der Herauslösung der Immobilienaktivitäten aus Infrastruktur (2003) wurde bis 2006 die Anlagenrechnung bereinigt, um die Grundstücke intern entweder SBB Infrastruktur (falls bahnbetrieblich benötigt) oder SBB Immobilien (falls nicht mehr bahnbetrieblich benötigt) zuzuweisen."
+        },
+        {
+          "heading": "Ausgleichszahlungen, Pensionskasse und Divisionsstatus (2003–2009)",
+          "text": "Bereits ab 2003 leistete SBB Immobilien variierende Ausgleichszahlungen an SBB Infrastruktur. Seit 2007 ist die Summe auf 150 Mio. CHF pro Jahr fixiert. 2006 wurde das Sanierungskonzept für die Pensionskasse SBB beschlossen; ab 2007 folgten die entsprechenden Sanierungsbeiträge. 2009 erhielt SBB Immobilien den Status einer Konzerndivision."
+        },
+        {
+          "heading": "Von anfänglichen Verkäufen zur Halteorientierung",
+          "text": "Standen in den ersten Jahren nach der Gründung neben der Entwicklung auch Verkäufe im Vordergrund, wurden diese dank zunehmender laufender Erträge und Eigeninvestitionen schrittweise entbehrlich. Seit 2019 gilt eine klare Halteorientierung, bei weiterhin möglichen Verkäufen zur Portfoliobereinigung."
+        }
+      ],
       "instrumentId": "timeline-history",
       "haeufigeFrage": {
         "question": "Welche Rolle spielte die Pensionskasse bei der Entstehung von SBB Immobilien?",
@@ -195,14 +202,24 @@
       "h1": "Wie werden Auftrag, Verantwortung und Kontrolle verteilt?",
       "shortTitle": "Steuerung und Kontrolle",
       "kurzantwort": "Der Bundesrat setzt für den Bund als Eigner den strategischen Rahmen und prüft dessen Erreichung. Verwaltungsrat und Konzernleitung tragen die unternehmerische Verantwortung. Bei konkreten Vorhaben nehmen der Bund, Kantone und Gemeinden Planungs-, Genehmigungs- und Bewilligungsaufgaben wahr. Revisionsstelle, EFK, parlamentarische Oberaufsicht und Gerichte folgen eigenen gesetzlichen Aufträgen.",
-      "soFunktioniertEs": {
-        "paragraphs": [
-          "Die strategischen Ziele des Bundesrates verbinden verkehrliche, räumliche und wirtschaftliche Erwartungen. Dazu gehören attraktive Bahnhöfe und gute Zugänge zur Bahn, die Abstimmung mit den zuständigen Behörden, Baukultur, eine gezielte Portfolioentwicklung und nachhaltige Erträge. Hinzu kommen die definierten Beiträge an SBB Infrastruktur und im Zusammenhang mit der Pensionskassensanierung. Der Bund wirkt dabei in vier getrennten Rollen (Eigner, Besteller, Regulator und Aufsicht); über die Zielerreichung gibt der Bundesrat regelmässig im Eignerbericht Rechenschaft ab, während die operative Umsetzung bei den zuständigen Führungsorganen und Fachbereichen der SBB liegt.",
-          "Verwaltungsrat, Konzernleitung und SBB Immobilien nehmen ihre jeweiligen Aufgaben nach Gesetz, Statuten und interner Kompetenzordnung wahr. Wer einen konkreten Strategie-, Investitions- oder Projektentscheid trifft, hängt unter anderem von Art, Umfang und Risiko des Geschäfts ab.",
-          "Für konkrete Vorhaben nehmen Bund, Kantone und Gemeinden die ihnen gesetzlich zugewiesenen Planungs-, Genehmigungs-, Bewilligungs- oder Aufsichtsaufgaben wahr. Das Bundesamt für Verkehr erfüllt sektorspezifische Aufgaben im Eisenbahnbereich, ist jedoch keine allgemeine Aufsichtsstelle für sämtliche Immobiliengeschäfte.",
-          "Die externe Revisionsstelle prüft die Finanzberichterstattung im Rahmen ihres Mandats. Die Eidgenössische Finanzkontrolle führt Prüfungen innerhalb ihres gesetzlichen Auftrags durch. Die eidgenössischen Räte üben parlamentarische Oberaufsicht aus, während Gerichte angefochtene Entscheide im Rahmen der jeweiligen Rechtsmittelverfahren beurteilen."
-        ]
-      },
+      "sections": [
+        {
+          "heading": "Eignersteuerung durch den Bundesrat und vier Rollen des Bundes",
+          "text": "Die strategischen Ziele des Bundesrates verbinden verkehrliche, räumliche und wirtschaftliche Erwartungen. Dazu gehören attraktive Bahnhöfe und gute Zugänge zur Bahn, die Abstimmung mit den zuständigen Behörden, Baukultur, eine gezielte Portfolioentwicklung und nachhaltige Erträge. Hinzu kommen die definierten Beiträge an SBB Infrastruktur und im Zusammenhang mit der Pensionskassensanierung. Der Bund wirkt dabei in vier getrennten Rollen (Eigner, Besteller, Regulator und Aufsicht); über die Zielerreichung gibt der Bundesrat regelmässig im Eignerbericht Rechenschaft ab, während die operative Umsetzung bei den zuständigen Führungsorganen und Fachbereichen der SBB liegt."
+        },
+        {
+          "heading": "Unternehmensführung und interne Kompetenzordnung der SBB",
+          "text": "Verwaltungsrat, Konzernleitung und SBB Immobilien nehmen ihre jeweiligen Aufgaben nach Gesetz, Statuten und interner Kompetenzordnung wahr. Wer einen konkreten Strategie-, Investitions- oder Projektentscheid trifft, hängt unter anderem von Art, Umfang und Risiko des Geschäfts ab."
+        },
+        {
+          "heading": "Planungs-, Genehmigungs- und Bewilligungsverfahren der Behörden",
+          "text": "Für konkrete Vorhaben nehmen Bund, Kantone und Gemeinden die ihnen gesetzlich zugewiesenen Planungs-, Genehmigungs-, Bewilligungs- oder Aufsichtsaufgaben wahr. Das Bundesamt für Verkehr erfüllt sektorspezifische Aufgaben im Eisenbahnbereich, ist jedoch keine allgemeine Aufsichtsstelle für sämtliche Immobiliengeschäfte."
+        },
+        {
+          "heading": "Unabhängige Prüfung, Oberaufsicht und Rechtsschutz",
+          "text": "Die externe Revisionsstelle prüft die Finanzberichterstattung im Rahmen ihres Mandats. Die Eidgenössische Finanzkontrolle führt Prüfungen innerhalb ihres gesetzlichen Auftrags durch. Die eidgenössischen Räte üben parlamentarische Oberaufsicht aus, während Gerichte angefochtene Entscheide im Rahmen der jeweiligen Rechtsmittelverfahren beurteilen."
+        }
+      ],
       "instrumentId": "inst4-governance",
       "haeufigeFrage": {
         "question": "Wie greifen Aufsicht, Prüfung und Rechtskontrolle bei SBB Immobilien ineinander?",
