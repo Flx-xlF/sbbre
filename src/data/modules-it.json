@@ -707,7 +707,7 @@
       "icon": "leasehold-layers-small",
       "h1": "Come scelgono le FFS tra mantenimento, diritto di superficie e vendita?",
       "shortTitle": "Mantenimento, diritto di superficie e vendita",
-      "kurzantwort": "In linea di principio le FFS mantengono la proprietà dei propri fondi: sviluppano e affittano comparti in proprio oppure concedono il suolo a lungo termine in diritto di superficie. La scelta tra sviluppo proprio e diritto di superficie dipende dalla vicinanza all’esercizio ferroviario, dalle regole comunali e cantonali nonché dalla sostenibilità economica. In casi eccezionali avviano anche partenariati, ad esempio quando un progetto include parcelle vicine, o vendono singoli fondi per rettificare il portafoglio.",
+      "kurzantwort": "In linea di principio le FFS mantengono la proprietà dei propri fondi: sviluppano e affittano comparti in proprio oppure concedono il suolo a lungo termine in diritto di superficie. La scelta tra sviluppo proprio e diritto di superficie dipende dalla vicinanza all’esercizio ferroviario, da eventuali prescrizioni di Comune e Cantone nonché dalla sostenibilità economica. In casi eccezionali avviano anche partenariati, ad esempio quando un progetto include parcelle vicine, o vendono singoli fondi per rettificare il portafoglio.",
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Come viene scelto lo strumento di attuazione?",
@@ -744,11 +744,11 @@
       "sections": [
         {
           "heading": "Mantenimento e diritto di superficie come regola, eccezioni mirate",
-          "text": "Quando sviluppano e mantengono un’area in proprio, le FFS investono capitale proprio assumendosi i rischi edilizi e di mercato; perciò realizzano progetti dove sono sostenibili affitti duraturi nel tempo. Nel diritto di superficie il terreno rimane di regola alle FFS, mentre chi costruisce edifica per conto proprio versando un canone pattuito. Se un progetto coinvolge anche parcelle vicine, le FFS possono eccezionalmente collaborare in partenariato con gli altri proprietari regolando insieme le competenze. Se le FFS vendono eccezionalmente una parcella, proprietà e responsabilità passano all’acquirente contro un ricavo unico."
+          "text": "Quando sviluppano e mantengono un’area in proprio, le FFS investono capitale proprio assumendosi i rischi edilizi e di mercato; perciò realizzano progetti dove offrono un contributo duraturo al sito e alla ferrovia risultando sostenibili nel tempo. Nel diritto di superficie il terreno rimane di regola alle FFS, mentre chi costruisce edifica per conto proprio versando un canone pattuito. Se un progetto coinvolge anche parcelle vicine, le FFS possono eccezionalmente collaborare in partenariato con gli altri proprietari regolando insieme le competenze. Se le FFS vendono eccezionalmente una parcella, proprietà e responsabilità passano all’acquirente contro un ricavo unico."
         },
         {
           "heading": "Cosa risulta determinante nei singoli casi",
-          "text": "Nei nodi ferroviari centrali vicini all’esercizio, le FFS sviluppano e mantengono di norma in proprio per gestire accessi, servizio e sviluppo da un’unica regia. Concedono i diritti di superficie secondo il CC soprattutto a enti di utilità pubblica. Le FFS ricorrono eccezionalmente ai partenariati per sviluppi congiunti su più parcelle, mentre singole vendite servono a rettificare in modo mirato il portafoglio su aree marginali."
+          "text": "Nei nodi ferroviari centrali vicini all’esercizio, le FFS sviluppano e mantengono di norma in proprio per gestire accessi, servizio e sviluppo da un’unica regia. Concedono i diritti di superficie secondo il CC soprattutto a enti di utilità pubblica, contribuendo così nel tempo ad abitazioni accessibili e quartieri vari. Le FFS ricorrono eccezionalmente ai partenariati per sviluppi congiunti su più parcelle, mentre singole vendite servono a rettificare in modo mirato il portafoglio su aree marginali."
         }
       ],
       "matrix": {

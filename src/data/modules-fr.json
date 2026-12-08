@@ -707,7 +707,7 @@
       "icon": "leasehold-layers-small",
       "h1": "Comment les CFF choisissent-ils entre détention, droit de superficie et vente ?",
       "shortTitle": "Détenir, droit de superficie et vente",
-      "kurzantwort": "En principe, les CFF conservent la propriété de leurs terrains : ils développent et louent eux-mêmes des secteurs ou cèdent le sol à long terme en droit de superficie. Le choix entre développement propre et droit de superficie dépend de la proximité de l’exploitation ferroviaire, des règles communales et cantonales et de la viabilité économique. À titre exceptionnel, ils concluent aussi des partenariats, par exemple lorsqu’un projet inclut des parcelles voisines, ou vendent quelques terrains pour apurer le portefeuille.",
+      "kurzantwort": "En principe, les CFF conservent la propriété de leurs terrains : ils développent et louent eux-mêmes des secteurs ou cèdent le sol à long terme en droit de superficie. Le choix entre développement propre et droit de superficie dépend de la proximité de l’exploitation ferroviaire, d’éventuelles prescriptions de la commune et du canton et de la viabilité économique. À titre exceptionnel, ils concluent aussi des partenariats, par exemple lorsqu’un projet inclut des parcelles voisines, ou vendent quelques terrains pour apurer le portefeuille.",
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Comment l’instrument de mise en œuvre est-il choisi ?",
@@ -744,11 +744,11 @@
       "sections": [
         {
           "heading": "Détention et droit de superficie comme règle, exceptions ciblées",
-          "text": "Lorsque les CFF développent et conservent un site eux-mêmes, ils investissent leurs propres fonds et assument les risques de construction et de marché ; ils mènent donc leurs projets là où des revenus locatifs durables sont réalistes. En droit de superficie, le terrain reste en principe aux CFF, tandis que le maître d’ouvrage construit pour son compte contre une rente de superficie contractuelle. Lorsqu’un projet inclut aussi des parcelles voisines, les CFF peuvent exceptionnellement collaborer avec les autres propriétaires et régler les compétences en commun. Si les CFF vendent exceptionnellement une parcelle, propriété et responsabilité passent à l’acquéreur contre un produit unique."
+          "text": "Lorsque les CFF développent et conservent un site eux-mêmes, ils investissent leurs propres fonds et assument les risques de construction et de marché ; ils mènent donc leurs projets là où ils apportent une contribution durable au site et au rail tout en restant viables à long terme. En droit de superficie, le terrain reste en principe aux CFF, tandis que le maître d’ouvrage construit pour son compte contre une rente de superficie contractuelle. Lorsqu’un projet inclut aussi des parcelles voisines, les CFF peuvent exceptionnellement collaborer avec les autres propriétaires et régler les compétences en commun. Si les CFF vendent exceptionnellement une parcelle, propriété et responsabilité passent à l’acquéreur contre un produit unique."
         },
         {
           "heading": "Ce qui fait pencher la balance au cas par cas",
-          "text": "Aux grands nœuds ferroviaires proches de l’exploitation, les CFF développent et conservent en règle générale eux-mêmes pour piloter accès, exploitation et aménagement d’un seul tenant. Ils accordent les droits de superficie selon le CC avant tout à des maîtres d’ouvrage d’utilité publique. Les CFF recourent exceptionnellement aux partenariats pour des développements conjoints sur plusieurs parcelles, et des ventes ponctuelles servent à apurer le portefeuille de surfaces marginales."
+          "text": "Aux grands nœuds ferroviaires proches de l’exploitation, les CFF développent et conservent en règle générale eux-mêmes pour piloter accès, exploitation et aménagement d’un seul tenant. Ils accordent les droits de superficie selon le CC avant tout à des maîtres d’ouvrage d’utilité publique, contribuant ainsi durablement à des logements abordables et à des quartiers mixtes. Les CFF recourent exceptionnellement aux partenariats pour des développements conjoints sur plusieurs parcelles, et des ventes ponctuelles servent à apurer le portefeuille de surfaces marginales."
         }
       ],
       "matrix": {
