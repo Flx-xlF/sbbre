@@ -325,12 +325,12 @@
       "icon": "train-station-small",
       "h1": "Quelles tâches les biens immobiliers remplissent-ils pour les CFF ?",
       "shortTitle": "Aperçu du portefeuille immobilier",
-      "kurzantwort": "Un système ferroviaire performant nécessite bien plus que des voies : gares pour les voyageurs, ateliers et bâtiments techniques pour l’exploitation ainsi que surfaces louées et aires pour de futurs développements. CFF Immobilier entretient, gère et développe ce parc en tant que division sans personnalité juridique propre au sein de CFF SA (partie intégrante du chemin de fer intégré), incluant notamment objets d’exploitation, objets de placement et objets de développement.",
+      "kurzantwort": "Un système ferroviaire performant nécessite bien plus que des voies : gares pour les voyageurs, ateliers et bâtiments techniques pour l’exploitation ainsi que surfaces louées et aires pour de futurs développements. CFF Immobilier entretient, gère et développe ce parc en tant que division sans personnalité juridique propre au sein de CFF SA (partie intégrante du chemin de fer intégré), structuré en trois portefeuilles : Gares (commerces et services en gare inclus), Objets d’exploitation et Immeubles de placement (bureaux et logements loués), avec dans chaque portefeuille des objets existants et en développement.",
       "instrumentId": "inst1-portfolio",
       "haeufigeFrage": {
         "question": "Comment se compose le portefeuille immobilier des CFF ?",
-        "einordnung": "La répartition interne en objets d’exploitation, de placement et de développement dépend de la fonction de chaque surface pour le système ferroviaire.",
-        "entscheidenderPunkt": "Une même gare peut relever simultanément de plusieurs catégories ; dans tous les cas, CFF SA demeure l’unique propriétaire juridique."
+        "einordnung": "CFF Immobilier structure son parc en trois portefeuilles : Gares, Objets d’exploitation et Immeubles de placement. Il n’existe pas de catégorie distincte « objets de développement » à côté des immeubles de placement ; chaque portefeuille comprend des objets existants et des objets ou projets en développement.",
+        "entscheidenderPunkt": "Chaque bâtiment appartient toujours à un seul portefeuille : une gare reste toujours dans le portefeuille Gares, même si elle réunit accès aux trains, commerces et locaux techniques. CFF SA demeure l’unique propriétaire juridique."
       },
       "sourceIds": [
         "src_sbbg",
@@ -360,16 +360,16 @@
       ],
       "sections": [
         {
-          "heading": "Gares, bâtiments d’exploitation et patrimoine historique",
-          "text": "Le noyau du parc comprend les objets d’exploitation : gares permettant l’accès aux trains et bâtiments spécialisés pour l’exploitation ferroviaire courante, tels qu’ateliers, postes d’enclenchement ou bâtiments techniques. Il inclut aussi de nombreux édifices historiques et classés que les CFF entretiennent avec soin."
+          "heading": "Gares et objets d’exploitation comme noyau de mobilité et d’exploitation",
+          "text": "Le noyau du parc comprend les portefeuilles Gares et Objets d’exploitation : le portefeuille Gares regroupe les bâtiments voyageurs assurant l’accès au train ainsi que les commerces, la restauration et les services en gare. Le portefeuille Objets d’exploitation comprend les bâtiments spécialisés pour l’exploitation ferroviaire courante, tels qu’ateliers, postes d’enclenchement ou bâtiments techniques. Il inclut aussi de nombreux édifices historiques et classés que les CFF entretiennent avec soin."
         },
         {
-          "heading": "Surfaces louées et aires en mutation",
-          "text": "Ce noyau est complété par des objets de placement : commerces, restauration et services directement dans les gares ainsi que bureaux et logements aux abords, loués à long terme. Ils animent des lieux centraux desservis par les transports publics et génèrent des produits courants qui restent à 100 pour cent dans le système ferroviaire. Les objets de développement sont des surfaces qui ne sont plus nécessaires à l’exploitation ferroviaire et dont la nouvelle affectation est examinée avec la commune et le canton."
+          "heading": "Immeubles de placement, objets existants et développements",
+          "text": "Ce noyau est complété par le portefeuille Immeubles de placement : bureaux, logements et immeubles commerciaux hors gare, loués à long terme à des tiers. Ils animent des lieux centraux desservis par les transports publics et génèrent des produits courants qui restent à 100 pour cent dans le système ferroviaire. Il n’existe pas de portefeuille distinct « objets de développement » ; chacun des trois portefeuilles comprend des objets existants et des projets de développement, par exemple lorsque des aires devenues inutiles au rail sont planifiées avec la commune et le canton."
         },
         {
           "heading": "Lorsqu’un même bâtiment remplit plusieurs fonctions",
-          "text": "Au quotidien, ces rôles se croisent souvent dans un même bâtiment : une grande gare assure l’accès aux trains, abrite des locaux techniques et accueille des commerces au rez-de-chaussée. Pour le public, l’essentiel est que mobilité, exploitation et qualité de séjour s’articulent avec fiabilité."
+          "text": "Au quotidien, différentes tâches se croisent souvent dans un même bâtiment. Un bâtiment n’appartient toutefois qu’à un seul portefeuille, jamais à plusieurs simultanément : une grande gare relève toujours du portefeuille Gares, même si elle assure l’accès aux trains, abrite des locaux techniques et accueille des commerces au rez-de-chaussée. Pour le public, l’essentiel est que mobilité, exploitation et qualité de séjour s’articulent avec fiabilité."
         },
         {
           "heading": "Exigences spatiales distinctes entre exploitation ferroviaire et développement d’aires",

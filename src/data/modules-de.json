@@ -325,12 +325,12 @@
       "icon": "train-station-small",
       "h1": "Welche Aufgaben erfüllen Immobilien für die SBB?",
       "shortTitle": "Das Immobilienportfolio im Überblick",
-      "kurzantwort": "Ein funktionierendes Bahnsystem braucht weit mehr als Gleise: Bahnhöfe für Reisende, Werkstätten und Technikgebäude für den Betrieb sowie vermietete Flächen und Areale für künftige Entwicklungen. SBB Immobilien pflegt, bewirtschaftet und entwickelt diesen Bestand als Division ohne eigene Rechtspersönlichkeit innerhalb der bundeseigenen SBB AG (Teil der integrierten Bahn). Das Portfolio umfasst unter anderem Betriebsobjekte für den Bahnbetrieb, Anlageobjekte zur Vermietung und Entwicklungsobjekte für künftige Nutzungen.",
+      "kurzantwort": "Ein funktionierendes Bahnsystem braucht weit mehr als Gleise: Bahnhöfe für Reisende, Werkstätten und Technikgebäude für den Betrieb sowie vermietete Flächen und Areale für künftige Entwicklungen. SBB Immobilien pflegt, bewirtschaftet und entwickelt diesen Bestand als Division ohne eigene Rechtspersönlichkeit innerhalb der bundeseigenen SBB AG (Teil der integrierten Bahn). Das Gesamtportfolio gliedert sich in die drei Portfolios Bahnhöfe (inklusive Läden und Dienstleistungen im Bahnhof), Betriebsobjekte für den Bahnbetrieb sowie Anlageobjekte (Büros und Wohnungen zur Vermietung); innerhalb jedes Portfolios gibt es Bestandes- und Entwicklungsobjekte.",
       "instrumentId": "inst1-portfolio",
       "haeufigeFrage": {
         "question": "Wie setzt sich das Immobilienportfolio der SBB zusammen?",
-        "einordnung": "Die interne Einteilung in Betriebs-, Anlage- und Entwicklungsobjekte orientiert sich an der Funktion der einzelnen Fläche für das Bahnsystem.",
-        "entscheidenderPunkt": "Ein einzelner Bahnhof kann mehrere Kategorien zugleich umfassen; rechtliche Eigentümerin bleibt in allen Fällen die SBB AG."
+        "einordnung": "SBB Immobilien gliedert seinen Bestand in die drei Portfolios Bahnhöfe, Betriebsobjekte und Anlageobjekte. Eine eigene Portfoliokategorie «Entwicklungsobjekte» neben den Anlageobjekten gibt es nicht; innerhalb jedes Portfolios bestehen Bestandes- und Entwicklungsobjekte beziehungsweise -projekte.",
+        "entscheidenderPunkt": "Jedes Gebäude gehört stets genau einem Portfolio an: Ein Bahnhof bleibt immer im Portfolio Bahnhöfe, auch wenn er neben dem Zugang zum Zug auch Läden oder Technikräume umfasst. Rechtliche Eigentümerin bleibt in allen Fällen die SBB AG."
       },
       "sourceIds": [
         "src_sbbg",
@@ -360,16 +360,16 @@
       ],
       "sections": [
         {
-          "heading": "Bahnhöfe, Betriebsgebäude und historische Bausubstanz",
-          "text": "Den Kern des Bestands bilden sogenannte Betriebsobjekte: Bahnhöfe für den Zugang zur Bahn sowie spezialisierte Gebäude für den laufenden Bahnbetrieb wie Werkstätten für Züge, Stellwerke oder Technikgebäude für Strom und Signale. Dazu gehören auch viele historische und denkmalgeschützte Gebäude, welche die SBB mit grosser Sorgfalt pflegt."
+          "heading": "Bahnhöfe und Betriebsobjekte als Kern für Mobilität und Betrieb",
+          "text": "Den Kern des Bestands bilden die Portfolios Bahnhöfe und Betriebsobjekte: Zum Portfolio Bahnhöfe zählen Bahnhofsgebäude für den Zugang zur Bahn samt Läden, Gastronomie und Dienstleistungen im Bahnhof. Das Portfolio Betriebsobjekte umfasst spezialisierte Gebäude für den laufenden Bahnbetrieb wie Werkstätten für Züge, Stellwerke oder Technikgebäude für Strom und Signale. Dazu gehören auch viele historische und denkmalgeschützte Gebäude, welche die SBB mit grosser Sorgfalt pflegt."
         },
         {
-          "heading": "Vermietete Flächen und Areale im Wandel",
-          "text": "Ergänzt wird dieser Kern durch Anlageobjekte: Läden, Gastronomie und Dienstleistungen direkt in den Bahnhöfen sowie Büros und Wohnungen im Bahnhofsumfeld, die langfristig vermietet werden. Sie beleben zentrale Orte am öffentlichen Verkehr und erwirtschaften laufende Erträge, die zu 100 Prozent im Bahnsystem bleiben. Entwicklungsobjekte sind schliesslich Flächen oder Areale, die nicht mehr für den Bahnbetrieb nötig sind und deren neue Nutzung gemeinsam mit Gemeinde und Kanton geprüft oder geplant wird."
+          "heading": "Anlageobjekte sowie Bestandes- und Entwicklungsobjekte",
+          "text": "Ergänzt wird dieser Kern durch das Portfolio Anlageobjekte: Büros, Wohnungen und Gewerbeliegenschaften ausserhalb des Bahnhofs, die langfristig an Dritte vermietet werden. Sie beleben zentrale Orte am öffentlichen Verkehr und erwirtschaften laufende Erträge, die zu 100 Prozent im Bahnsystem bleiben. Eine separate Portfoliokategorie «Entwicklungsobjekte» gibt es nicht; vielmehr bestehen in allen drei Portfolios sowohl Bestandesobjekte als auch Entwicklungsprojekte, etwa wenn nicht mehr für den Bahnbetrieb benötigte Areale gemeinsam mit Gemeinde und Kanton neu geplant werden."
         },
         {
           "heading": "Wenn ein Gebäude mehrere Aufgaben gleichzeitig erfüllt",
-          "text": "Im Alltag greifen diese Rollen oft im selben Gebäude ineinander: Ein grösserer Bahnhof ermöglicht Reisenden den Zugang zum Zug, beherbergt technische Räume für den Betrieb und bietet im Erdgeschoss Platz für Läden. Für die Menschen vor Ort zählt, dass Zugang, Betrieb und Aufenthaltsqualität verlässlich zusammenpassen."
+          "text": "Im Alltag greifen verschiedene Aufgaben oft im selben Gebäude ineinander. Ein Gebäude gehört jedoch stets genau einem Portfolio an, nie mehreren gleichzeitig: Ein grösserer Bahnhof zählt immer zum Portfolio Bahnhöfe, auch wenn er Reisenden den Zugang zum Zug ermöglicht, technische Räume für den Betrieb beherbergt und im Erdgeschoss Platz für Läden bietet. Für die Menschen vor Ort zählt, dass Zugang, Betrieb und Aufenthaltsqualität verlässlich zusammenpassen."
         },
         {
           "heading": "Unterschiedliche Flächenanforderungen von Bahnbetrieb und Arealentwicklung",

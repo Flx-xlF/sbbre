@@ -42,7 +42,7 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
       label: t(lang, 'Bahnbetrieb', 'Exploitation', 'Esercizio'),
       task: t(lang, 'Bahnbetrieb unterstützen', 'Soutenir l’exploitation ferroviaire', 'Sostenere l’esercizio ferroviario'),
       example: t(lang, 'Werkstätten, Betriebs- und Technikgebäude (Gleise: SBB Infrastruktur)', 'Ateliers, bâtiments techniques (voies : CFF Infrastructure)', 'Officine, edifici tecnici (binari: FFS Infrastruttura)'),
-      category: t(lang, 'Betriebsobjekt', 'Objet d’exploitation', 'Oggetto d’esercizio'),
+      category: t(lang, 'Betriebsobjekte', 'Objets d’exploitation', 'Oggetti d’esercizio'),
       outsideIn: t(lang, 'Bahnbetrieb: Hält Züge und Bahnbetrieb technisch am Laufen (Werkstätten, Unterhalts- und Technikbauten).', 'Exploitation : Assure la maintenance des trains et l’exploitation technique (ateliers et bâtiments techniques).', 'Esercizio: Mantiene operativi treni ed esercizio ferroviario (officine ed edifici tecnici).')
     },
     reserve: {
@@ -50,7 +50,7 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
       label: t(lang, 'Reserve', 'Réserve', 'Riserva'),
       task: t(lang, 'Reserven sichern', 'Préserver les réserves', 'Tutelare le riserve'),
       example: t(lang, 'Grundstücke und Rechte für künftige Bahnanforderungen', 'Terrains et droits pour les besoins futurs du rail', 'Terreni e diritti per esigenze ferroviarie future'),
-      category: t(lang, 'Je nach Zweck (Betriebs- oder Entwicklungsobjekt)', 'Selon le but (objet d’exploitation ou de développement)', 'Secondo lo scopo (oggetto d’esercizio o di sviluppo)'),
+      category: t(lang, 'Je nach Zweck (Bahnhöfe, Betriebs- oder Anlageobjekte)', 'Selon le but (Gares, exploitation ou placement)', 'Secondo lo scopo (Stazioni, esercizio o investimento)'),
       outsideIn: t(lang, 'Reserve: Hält Flächen entlang der Gleise für künftige Bahnausbauten frei (Vorrang für den langfristigen Bahnbedarf).', 'Réserve : Préserve des terrains le long des voies pour de futures extensions ferroviaires.', 'Riserva: Mantiene libere superfici lungo i binari per futuri ampliamenti ferroviari.')
     },
     infra: {
@@ -66,7 +66,7 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
       label: t(lang, 'Mobilität', 'Mobilité', 'Mobilità'),
       task: t(lang, 'Mobilität ermöglichen', 'Permettre la mobilité', 'Consentire la mobilità'),
       example: t(lang, 'Bahnhöfe, Zugänge, Unterführungen und Publikumsanlagen', 'Gares, accès, passages souterrains et installations publiques', 'Stazioni, accessi, sottopassaggi e impianti per il pubblico'),
-      category: t(lang, 'Betriebsobjekt (Publikumsanlage)', 'Objet d’exploitation (installation publique)', 'Oggetto d’esercizio (impianto pubblico)'),
+      category: t(lang, 'Bahnhöfe', 'Gares', 'Stazioni'),
       outsideIn: t(lang, 'Mobilität: Sichert Reisenden den Zugang zum Zug und das Umsteigen (Bahnhöfe, Perrons, Unterführungen).', 'Mobilité : Assure aux voyageurs l’accès au train et les correspondances (gares, quais, passages souterrains).', 'Mobilità: Assicura ai viaggiatori l’accesso al treno e gli interscambi (stazioni, marciapiedi, sottopassaggi).')
     },
     commercial: {
@@ -74,7 +74,7 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
       label: t(lang, 'Standort & Kommerz', 'Site & commerces', 'Sito & negozi'),
       task: t(lang, 'Standorte bewirtschaften', 'Gérer les sites', 'Gestire le ubicazioni'),
       example: t(lang, 'Vermietete Läden, Büros und Wohnungen an Verkehrsknoten', 'Commerces, bureaux et logements loués aux nœuds de transport', 'Negozi, uffici e abitazioni locati nei nodi di traffico'),
-      category: t(lang, 'Anlageobjekt', 'Immeuble de placement', 'Immobile d’investimento'),
+      category: t(lang, 'Bahnhöfe (im Bahnhof) / Anlageobjekte (Büros, Wohnen)', 'Gares (en gare) / Immeubles de placement (bureaux, logements)', 'Stazioni (in stazione) / Immobili d’investimento (uffici, abitazioni)'),
       outsideIn: t(lang, 'Standort & Kommerz: Versorgt Reisende, belebt den Bahnhof und erwirtschaftet Erträge für die SBB (Läden, Büros, Wohnungen).', 'Site & commerces : Ravitaille les voyageurs, anime la gare et génère des revenus pour le système CFF.', 'Sito & negozi: Rifornisce i viaggiatori, anima la stazione e genera ricavi per il sistema FFS.')
     },
     development: {
@@ -82,8 +82,8 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
       label: t(lang, 'Entwicklung', 'Développement', 'Sviluppo'),
       task: t(lang, 'Entwicklung ermöglichen', 'Permettre le développement', 'Consentire lo sviluppo'),
       example: t(lang, 'Areale im Wandel mit möglicher neuer Nutzung', 'Aires en mutation susceptibles d’être réaffectées', 'Aree in trasformazione con possibile nuova destinazione'),
-      category: t(lang, 'Entwicklungsobjekt', 'Objet de développement', 'Oggetto di sviluppo'),
-      outsideIn: t(lang, 'Entwicklung: Öffnet nicht mehr betrieblich benötigte Bahnflächen nach Verfahrensprüfung für neue Quartiere.', 'Développement : Ouvre, après examen des procédures, d’anciennes surfaces ferroviaires à de nouveaux quartiers.', 'Sviluppo: Apre, previo esame delle procedure, aree ferroviarie non più operative a nuovi quartieri.')
+      category: t(lang, 'Entwicklungsprojekt im jeweiligen Portfolio', 'Projet de développement par portefeuille', 'Progetto di sviluppo per portafoglio'),
+      outsideIn: t(lang, 'Entwicklung: Öffnet nicht mehr betrieblich benötigte Bahnflächen nach Klärung des Bahnbedarfs und öffentlicher Planung für neue Quartiere.', 'Développement : Ouvre, après vérification des besoins du rail et planification publique, d’anciennes surfaces ferroviaires à de nouveaux quartiers.', 'Sviluppo: Apre, previa verifica del fabbisogno ferroviario e pianificazione pubblica, aree ferroviarie non più operative a nuovi quartieri.')
     }
   };
 
@@ -129,7 +129,7 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
       </div>
 
       <details class="deep-dive-drawer" data-deep-dive ${openAttr(openDeepDive)}>
-        <summary>${t(lang, 'Vollständige Übersicht: 5 Aufgaben & interne Kategorien', 'Vue complète : 5 missions & catégories internes', 'Panoramica completa: 5 compiti & categorie interne')}</summary>
+        <summary>${t(lang, 'Vollständige Übersicht: 5 Aufgaben & Portfolios', 'Vue complète : 5 missions & portefeuilles', 'Panoramica completa: 5 compiti & portafogli')}</summary>
         <div class="deep-dive-body">
           <div class="sbb-table-wrap">
             <table class="sbb-table">
@@ -137,7 +137,7 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
                 <tr>
                   <th>${t(lang, 'Aufgabe', 'Mission', 'Compito')}</th>
                   <th>${t(lang, 'Beispiele vor Ort', 'Exemples sur place', 'Esempi sul posto')}</th>
-                  <th>${t(lang, 'Interne Einordnung (u. a.)', 'Classement interne (notamment)', 'Classificazione interna (tra l’altro)')}</th>
+                  <th>${t(lang, 'Portfolio / Zuständigkeit', 'Portefeuille / compétence', 'Portafoglio / competenza')}</th>
                   <th>${t(lang, 'Beitrag zum Bahnsystem', 'Contribution au système ferroviaire', 'Contributo al sistema ferroviario')}</th>
                 </tr>
               </thead>
@@ -153,7 +153,7 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
               </tbody>
             </table>
           </div>
-          <p class="table-footnote">${t(lang, 'Aufgabe und Objektkategorie beschreiben unterschiedliche Ebenen und sind nicht vollständig deckungsgleich.', 'La mission et la catégorie d’objet décrivent des niveaux distincts qui ne se recouvrent pas entièrement.', 'Compito e categoria d’oggetto descrivono livelli diversi e non coincidono completamente.')}</p>
+          <p class="table-footnote">${t(lang, 'Aufgabe vor Ort und Portfoliozuordnung beschreiben unterschiedliche Ebenen: Jedes Objekt gehört genau einem der drei Portfolios (Bahnhöfe, Betriebsobjekte, Anlageobjekte) an, kann aber mehrere Aufgaben erfüllen.', 'La mission sur place et l’attribution à un portefeuille décrivent des niveaux distincts : chaque objet appartient à un seul des trois portefeuilles (Gares, Objets d’exploitation, Immeubles de placement), mais peut remplir plusieurs missions.', 'Il compito sul posto e l’attribuzione al portafoglio descrivono livelli diversi: ogni oggetto appartiene a un solo dei tre portafogli (Stazioni, Oggetti d’esercizio, Immobili d’investimento), ma può svolgere più compiti.')}</p>
           <p class="table-footnote"><strong>${zonesById.infra.label}:</strong> ${zonesById.infra.outsideIn.replace(/^[^:]+:\s*/, '')}</p>
         </div>
       </details>

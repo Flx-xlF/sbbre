@@ -325,12 +325,12 @@
       "icon": "train-station-small",
       "h1": "Quali compiti svolgono gli immobili per le FFS?",
       "shortTitle": "Panoramica del portafoglio immobiliare",
-      "kurzantwort": "Un sistema ferroviario efficiente richiede molto più dei binari: stazioni per i viaggiatori, officine ed edifici tecnici per l’esercizio nonché superfici locate e aree per sviluppi futuri. FFS Immobili cura, gestisce e sviluppa questo patrimonio quale divisione priva di personalità giuridica propria in seno a FFS SA (parte della ferrovia integrata), comprendendo tra l’altro oggetti d’esercizio, immobili d’investimento e oggetti di sviluppo.",
+      "kurzantwort": "Un sistema ferroviario efficiente richiede molto più dei binari: stazioni per i viaggiatori, officine ed edifici tecnici per l’esercizio nonché superfici locate e aree per sviluppi futuri. FFS Immobili cura, gestisce e sviluppa questo patrimonio quale divisione priva di personalità giuridica propria in seno a FFS SA (parte della ferrovia integrata), suddiviso nei tre portafogli Stazioni (inclusi negozi e servizi in stazione), Oggetti d’esercizio e Immobili d’investimento (uffici e abitazioni in locazione), con oggetti esistenti e di sviluppo in ciascun portafoglio.",
       "instrumentId": "inst1-portfolio",
       "haeufigeFrage": {
         "question": "Come si compone il portafoglio immobiliare delle FFS?",
-        "einordnung": "La suddivisione interna in oggetti d’esercizio, d’investimento e di sviluppo si orienta alla funzione di ciascuna superficie per il sistema ferroviario.",
-        "entscheidenderPunkt": "Una singola stazione può rientrare contemporaneamente in più categorie; proprietaria giuridica resta in tutti i casi FFS SA."
+        "einordnung": "FFS Immobili suddivide il proprio patrimonio nei tre portafogli Stazioni, Oggetti d’esercizio e Immobili d’investimento. Non esiste una categoria a sé stante «oggetti di sviluppo» accanto agli immobili d’investimento; in ogni portafoglio vi sono oggetti esistenti e oggetti o progetti di sviluppo.",
+        "entscheidenderPunkt": "Ogni edificio appartiene sempre a un solo portafoglio: una stazione resta sempre nel portafoglio Stazioni, anche se oltre all’accesso ai treni ospita negozi o locali tecnici. Proprietaria giuridica rimane in tutti i casi FFS SA."
       },
       "sourceIds": [
         "src_sbbg",
@@ -360,16 +360,16 @@
       ],
       "sections": [
         {
-          "heading": "Stazioni, edifici d’esercizio e patrimonio storico",
-          "text": "Il nucleo del patrimonio è costituito dagli oggetti d’esercizio: stazioni per l’accesso alla ferrovia ed edifici specializzati per l’esercizio corrente come officine per treni, apparati centrali o edifici tecnici. Vi rientrano inoltre molti edifici storici e tutelati che le FFS curano con grande attenzione."
+          "heading": "Stazioni e oggetti d’esercizio come nucleo di mobilità ed esercizio",
+          "text": "Il nucleo del patrimonio è costituito dai portafogli Stazioni e Oggetti d’esercizio: il portafoglio Stazioni comprende gli edifici per l’accesso ai treni inclusi negozi, ristorazione e servizi in stazione. Il portafoglio Oggetti d’esercizio riunisce gli edifici specializzati per l’esercizio corrente come officine per treni, apparati centrali o edifici tecnici. Vi rientrano inoltre molti edifici storici e tutelati che le FFS curano con grande attenzione."
         },
         {
-          "heading": "Superfici locate e aree in trasformazione",
-          "text": "Questo nucleo è integrato dagli immobili d’investimento: negozi, ristorazione e servizi direttamente in stazione nonché uffici e abitazioni nei dintorni, locati a lungo termine. Animano luoghi centrali serviti dal trasporto pubblico e generano ricavi correnti che rimangono al 100 per cento nel sistema ferroviario. Gli oggetti di sviluppo sono infine superfici non più necessarie all’esercizio ferroviario, il cui nuovo uso viene valutato con comune e cantone."
+          "heading": "Immobili d’investimento, oggetti esistenti e sviluppi",
+          "text": "Questo nucleo è integrato dal portafoglio Immobili d’investimento: uffici, abitazioni e immobili commerciali fuori stazione, locati a lungo termine a terzi. Animano luoghi centrali serviti dal trasporto pubblico e generano ricavi correnti che rimangono al 100 per cento nel sistema ferroviario. Non esiste un portafoglio separato «oggetti di sviluppo»; in tutti e tre i portafogli convivono oggetti esistenti e progetti di sviluppo, ad esempio quando aree non più necessarie alla ferrovia vengono ripianificate con comune e cantone."
         },
         {
           "heading": "Quando un edificio svolge più compiti insieme",
-          "text": "Nella vita quotidiana questi ruoli si intrecciano spesso nello stesso edificio: una stazione importante offre accesso ai treni, ospita locali tecnici e accoglie negozi al piano terra. Per le persone sul posto conta che accesso, esercizio e qualità di sosta si integrino in modo affidabile."
+          "text": "Nella vita quotidiana più compiti si intrecciano spesso nello stesso edificio. Ogni edificio appartiene però sempre a un solo portafoglio, mai a più portafogli contemporaneamente: una stazione importante rientra sempre nel portafoglio Stazioni, anche se offre accesso ai treni, ospita locali tecnici e accoglie negozi al piano terra. Per le persone sul posto conta che accesso, esercizio e qualità di sosta si integrino in modo affidabile."
         },
         {
           "heading": "Requisiti spaziali diversi tra esercizio ferroviario e sviluppo d’area",
