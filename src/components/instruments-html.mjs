@@ -375,7 +375,11 @@ function renderInstrument2Housing(lang, iconFn, openDeepDive) {
               <p style="margin:0;font-size:0.8125rem;">${t(lang, 'Wegfall des Bahnbedarfs, Lage und Schallschutz, Erschliessung, kommunale Planung sowie der standortspezifische Nutzungsmix.', 'Fin du besoin ferroviaire, protection contre le bruit, desserte, planification communale et mixité du site.', 'Assenza di fabbisogno ferroviario, protezione fonica, accessibilità, pianificazione comunale e mix del sito.')}</p>
             </article>
             <article class="instrument-card">
-              <strong style="display:block;margin-bottom:0.35rem;color:var(--sbb-blue);">${t(lang, '2. Drei Wohnmodelle', '2. Trois modèles', '2. Tre modelli')}</strong>
+              <strong style="display:block;margin-bottom:0.35rem;color:var(--sbb-blue);">${t(lang, '2. Entscheid & Mitwirkung', '2. Décision & participation', '2. Decisione & partecipazione')}</strong>
+              <p style="margin:0;font-size:0.8125rem;">${t(lang, 'Zuständigkeiten und Mitwirkung folgen den projektspezifischen Verfahren (Kapitel 02 und 05).', 'Compétences et participation relèvent des procédures spécifiques au projet (chapitres 02 et 05).', 'Competenze e partecipazione seguono le procedure di progetto (capitoli 02 e 05).')}</p>
+            </article>
+            <article class="instrument-card" style="grid-column:1 / -1;">
+              <strong style="display:block;margin-bottom:0.35rem;color:var(--sbb-blue);">${t(lang, '3. Drei Wohnmodelle', '3. Trois modèles', '3. Tre modelli')}</strong>
               <ul style="margin:0;padding-left:1rem;font-size:0.8125rem;">
                 ${models.map(m => {
     const idx = m.desc.indexOf(':');
@@ -384,10 +388,6 @@ function renderInstrument2Housing(lang, iconFn, openDeepDive) {
       : `<li><strong>${m.label}:</strong> ${m.desc}</li>`;
   }).join('')}
               </ul>
-            </article>
-            <article class="instrument-card">
-              <strong style="display:block;margin-bottom:0.35rem;color:var(--sbb-blue);">${t(lang, '3. Entscheid & Mitwirkung', '3. Décision & participation', '3. Decisione & partecipazione')}</strong>
-              <p style="margin:0;font-size:0.8125rem;">${t(lang, 'Zuständigkeiten und Mitwirkung folgen den projektspezifischen Verfahren (Kapitel 02 und 05).', 'Compétences et participation relèvent des procédures spécifiques au projet (chapitres 02 et 05).', 'Competenze e partecipazione seguono le procedure di progetto (capitoli 02 e 05).')}</p>
             </article>
           </div>
         </div>
