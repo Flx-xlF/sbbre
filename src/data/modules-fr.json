@@ -431,7 +431,7 @@
       "icon": "station-small",
       "h1": "Comment les besoins de mobilité et les offres commerciales en gare sont-ils coordonnés ?",
       "shortTitle": "Gares et offres commerciales",
-      "kurzantwort": "La sécurité, la propreté, la qualité des accès et la fluidité des parcours vers les trains guident l’aménagement de chaque gare. En complément, commerces, restauration et services approvisionnent les voyageurs ainsi que les quartiers voisins du matin au soir et animent les lieux. L’ampleur et le mix de l’offre dépendent de la taille, de la situation, de la fréquentation et de la fonction de chaque gare.",
+      "kurzantwort": "La sécurité, la propreté, la qualité des accès et la fluidité des parcours vers les trains sont essentielles pour chaque gare. En complément, commerces, restauration et services approvisionnent les voyageurs du matin au soir et animent les lieux. L’ampleur et le mix de l’offre dépendent de la taille, de la situation, de la fréquentation et de la fonction de chaque gare.",
       "instrumentId": "inst1-station",
       "haeufigeFrage": {
         "question": "Quelle fonction remplissent les commerces, la restauration et les services dans les gares ?",
@@ -463,15 +463,15 @@
         },
         {
           "heading": "Les offres complètent le site",
-          "text": "CFF Immobilier conçoit les surfaces locatives, le mix de branches et les contrats de bail. Les locataires décident eux-mêmes de l’assortiment, de l’exploitation et des prix."
+          "text": "CFF Immobilier conçoit les surfaces locatives, pilote le mix de branches et fixe les conditions cadres telles que les heures d’ouverture minimales. Les locataires gèrent l’exploitation et déterminent leur assortiment concret ainsi que les prix."
         },
         {
           "heading": "Les surfaces commerciales sont gérées selon le site",
-          "text": "Le loyer d’une surface commerciale ou de restauration suit le marché et le site. Une grande gare très fréquentée offre un autre potentiel de clientèle qu’une petite ou moyenne gare. La fréquentation et l’emplacement exact dans la gare sont déterminants, ainsi que la surface, l’affectation et l’aménagement. Il en résulte, dans les grandes comme dans les plus petites gares, une offre variée pour différents besoins et budgets."
+          "text": "Le loyer d’une surface commerciale ou de restauration dépend du site concerné. Une grande gare très fréquentée offre un autre potentiel de clientèle qu’une petite ou moyenne gare. La fréquentation et l’emplacement exact dans la gare sont déterminants, ainsi que la surface, l’affectation et l’aménagement. Il en résulte, dans les grandes comme dans les plus petites gares, une offre variée pour différents besoins et budgets."
         },
         {
           "heading": "Comment les surfaces commerciales en gare sont attribuées",
-          "text": "Lorsqu’un bail arrive à échéance ou qu’une nouvelle surface est créée, CFF Immobilier met en général le local au concours public. Tous les intéressés connaissent à l’avance les critères d’évaluation et soumettent sur cette base l’offre qui convient économiquement à leur commerce."
+          "text": "Lorsqu’un bail arrive à échéance ou qu’une nouvelle surface est créée, CFF Immobilier met en général le local au concours public. Tous les intéressés connaissent à l’avance les critères d’évaluation et soumettent sur cette base des offres qu’ils jugent économiquement viables."
         }
       ],
       "sourceAttributions": [
