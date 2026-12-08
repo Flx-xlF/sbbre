@@ -295,7 +295,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
         <g class="scene-zone" data-housing="sbb-model" tabindex="0" role="button" style="cursor:pointer;">
           <rect x="222" y="180" width="196" height="46" rx="8" fill="#EDF2FB" stroke="#2D327D" stroke-width="1.3"/>
           <text x="320" y="199" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.8" font-weight="700">${t('Preisgünstig (SBB)', 'Loyer modéré (CFF)', 'Pigione moderata (FFS)')}</text>
-          <text x="320" y="214" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.6">${t('Bestand der SBB · Günstigere Hälfte', 'Parc CFF · Moitié avantageuse', 'Parco FFS · Metà più favorevole')}</text>
+          <text x="320" y="214" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.6">${t('Eigene Wohnungen · unter Marktniveau', 'Parc et projets CFF · sous le marché', 'Parco e progetti FFS · sotto mercato')}</text>
         </g>
         <g class="scene-zone" data-housing="coop" tabindex="0" role="button" style="cursor:pointer;">
           <rect x="428" y="180" width="196" height="46" rx="8" fill="#FFF8F8" stroke="#EB0000" stroke-width="1.2"/>

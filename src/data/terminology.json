@@ -86,15 +86,15 @@
   "term_preisguenstig": {
     "de": {
       "term": "Preisgünstiger Wohnraum bei SBB Immobilien",
-      "definition": "Preisgünstig bedeutet bei SBB Immobilien: Der Mietzins liegt innerhalb der günstigeren Hälfte vergleichbarer lokaler Angebotsmieten. Das Modell ist nicht gleichbedeutend mit Kostenmiete oder gemeinnützigem Wohnungsbau."
+      "definition": "Preisgünstig bedeutet bei SBB Immobilien: Eigene Wohnungen (im Bestand und in Neubauentwicklungen), deren Mietzins gezielt unter dem marktüblichen Niveau liegt. Das Modell ist nicht gleichbedeutend mit Kostenmiete oder gemeinnützigem Wohnungsbau."
     },
     "fr": {
       "term": "Logement à loyer modéré (modèle CFF)",
-      "definition": "Modèle opérationnel de CFF Immobilier : le loyer se situe dans la moitié inférieure des loyers comparables offerts localement. Ce modèle n’équivaut ni au loyer coûtant ni à l’utilité publique."
+      "definition": "Modèle opérationnel de CFF Immobilier : propres logements (dans le parc existant et dans les nouveaux projets) dont le loyer se situe délibérément sous le niveau habituel du marché. Ce modèle n’équivaut ni au loyer coûtant ni à l’utilité publique."
     },
     "it": {
       "term": "Alloggio a pigione moderata (modello FFS)",
-      "definition": "Modello operativo di FFS Immobili: la pigione rientra nella metà più conveniente delle pigioni comparabili offerte localmente. Il modello non equivale a pigione ai costi né a utilità pubblica."
+      "definition": "Modello operativo di FFS Immobili: proprie abitazioni (nel parco esistente e nei nuovi sviluppi) il cui affitto si colloca deliberatamente sotto il livello abituale di mercato. Il modello non equivale a pigione ai costi né a utilità pubblica."
     }
   },
   "term_pgv_rpg": {

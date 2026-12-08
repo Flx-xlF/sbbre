@@ -328,17 +328,17 @@ function renderInstrument2Housing(lang, iconFn, openDeepDive) {
     {
       id: 'free',
       label: t(lang, 'Übrige Wohnungen (SBB)', 'Autres logements (CFF)', 'Altre abitazioni (FFS)'),
-      desc: t(lang, 'Übrige Wohnungen SBB: Auch diese Wohnungen werden mit Blick auf ein moderates Mietniveau positioniert; mindestens ein Drittel der vergleichbaren, angebotenen Wohnungen im näheren Umfeld ist teurer.', 'Autres logements CFF : ces logements sont également positionnés dans l’optique d’un niveau de loyer modéré ; au moins un tiers des logements comparables proposés dans les environs immédiats est plus cher.', 'Altre abitazioni FFS: anche queste abitazioni sono posizionate nell’ottica di un livello di pigione moderato; almeno un terzo delle abitazioni comparabili offerte nelle immediate vicinanze è più caro.')
+      desc: t(lang, 'Übrige Wohnungen SBB: Frei vermietete Wohnungen im Portfolio der SBB zu moderaten, markt- und standortüblichen Mietzinsen.', 'Autres logements CFF : logements loués librement dans le portefeuille des CFF à des loyers modérés conformes au marché et au site.', 'Altre abitazioni FFS: alloggi locati liberamente nel portafoglio delle FFS a pigioni moderate conformi al mercato e al sito.')
     },
     {
       id: 'sbb-model',
       label: t(lang, 'Preisgünstig (SBB)', 'Loyer modéré (CFF)', 'Pigione moderata (FFS)'),
-      desc: t(lang, 'Preisgünstige Wohnungen von SBB Immobilien: Wohnungen im eigenen Bestand der SBB, deren Mietzins innerhalb der günstigeren Hälfte vergleichbarer lokaler Angebotsmieten liegt.', 'Logements à loyer modéré de CFF Immobilier : logements du parc propre des CFF dont le loyer se situe dans la moitié la plus avantageuse des loyers d’offre locaux comparables.', 'Abitazioni a pigione moderata di FFS Immobili: alloggi nel parco proprio delle FFS il cui affitto rientra nella metà più favorevole delle pigioni d’offerta locali comparabili.')
+      desc: t(lang, 'Preisgünstige Wohnungen von SBB Immobilien: Eigene Wohnungen der SBB im Bestand und in Neubauentwicklungen, die gezielt unter dem marktüblichen Mietniveau angeboten werden.', 'Logements à loyer modéré de CFF Immobilier : propres logements des CFF (dans le parc existant et dans les nouveaux projets) proposés délibérément sous le niveau habituel du marché.', 'Abitazioni a pigione moderata di FFS Immobili: proprie abitazioni delle FFS (nel parco esistente e nei nuovi sviluppi) offerte deliberatamente sotto il livello abituale di mercato.')
     },
     {
       id: 'coop',
       label: t(lang, 'Gemeinnützig (Baurecht)', 'Utilité publique (superficie)', 'Utilità pubblica (superficie)'),
-      desc: t(lang, 'Gemeinnütziger Wohnungsbau im Baurecht: SBB Immobilien stellt den Boden langfristig im Baurecht bereit; Baugenossenschaften oder andere gemeinnützige Träger bauen und vermieten nach eigenen Statuten, oft in Kostenmiete.', 'Logement d’utilité publique en droit de superficie : CFF Immobilier met le terrain à disposition en droit de superficie ; des coopératives ou porteurs d’utilité publique construisent et louent selon leurs statuts, souvent au loyer coûtant.', 'Edilizia abitativa di utilità pubblica in diritto di superficie: FFS Immobili mette a disposizione il terreno in diritto di superficie; cooperative o enti di utilità pubblica costruiscono e affittano secondo i propri statuti, spesso a pigione commisurata ai costi.')
+      desc: t(lang, 'Gemeinnütziger Wohnungsbau im Baurecht: SBB Immobilien stellt den Boden langfristig im Baurecht bereit; Wohnbaugenossenschaften, gemeinnützige Stiftungen oder andere gemeinnützige Träger bauen und vermieten nach eigenen Statuten, oft in Kostenmiete.', 'Logement d’utilité publique en droit de superficie : CFF Immobilier met le terrain à disposition en droit de superficie ; coopératives d’habitation, fondations d’utilité publique ou autres porteurs d’utilité publique construisent et louent selon leurs statuts, souvent au loyer coûtant.', 'Edilizia abitativa di utilità pubblica in diritto di superficie: FFS Immobili mette a disposizione il terreno in diritto di superficie; cooperative d’abitazione, fondazioni di utilità pubblica o altri enti di utilità pubblica costruiscono e affittano secondo i propri statuti, spesso a pigione commisurata ai costi.')
     }
   ];
 
@@ -372,7 +372,7 @@ function renderInstrument2Housing(lang, iconFn, openDeepDive) {
           <div class="instrument-grid">
             <article class="instrument-card">
               <strong style="display:block;margin-bottom:0.35rem;color:var(--sbb-blue);">${t(lang, '1. Voraussetzungen', '1. Conditions préalables', '1. Presupposti')}</strong>
-              <p style="margin:0;font-size:0.8125rem;">${t(lang, 'Langfristiger Bahnbedarf, Lage und Schallschutz, Erschliessung, kommunale Planung sowie der standortspezifische Nutzungsmix.', 'Besoins ferroviaires à long terme, protection contre le bruit, desserte, planification communale et mixité du site.', 'Fabbisogno ferroviario a lungo termine, protezione fonica, accessibilità, pianificazione comunale e mix del sito.')}</p>
+              <p style="margin:0;font-size:0.8125rem;">${t(lang, 'Wegfall des Bahnbedarfs, Lage und Schallschutz, Erschliessung, kommunale Planung sowie der standortspezifische Nutzungsmix.', 'Fin du besoin ferroviaire, protection contre le bruit, desserte, planification communale et mixité du site.', 'Assenza di fabbisogno ferroviario, protezione fonica, accessibilità, pianificazione comunale e mix del sito.')}</p>
             </article>
             <article class="instrument-card">
               <strong style="display:block;margin-bottom:0.35rem;color:var(--sbb-blue);">${t(lang, '2. Drei Wohnmodelle', '2. Trois modèles', '2. Tre modelli')}</strong>
