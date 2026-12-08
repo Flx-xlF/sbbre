@@ -251,15 +251,6 @@ function renderInstrument2Process(lang, iconFn, openDeepDive) {
         <h2 class="instrument-title">${iconFn('split-small')} ${t(lang, 'Eigentum, Planungsrecht und vier typische Standorte', 'Propriété, droit applicable et quatre sites types', 'Proprietà, diritto applicabile e quattro siti tipo')}</h2>
       </div>
 
-      <!-- Präzision Eigentum -->
-      <div class="ownership-precision-bar">
-        <span><strong>${t(lang, 'Bund:', 'Confédération :', 'Confederazione:')}</strong> ${t(lang, 'Alleinaktionär (100 % Aktien)', 'Actionnaire unique (100 %)', 'Azionista unico (100 %)')}</span>
-        <span>·</span>
-        <span><strong>${t(lang, 'SBB AG:', 'CFF SA :', 'FFS SA:')}</strong> ${t(lang, 'Rechtliche Grundeigentümerin', 'Propriétaire foncière', 'Proprietaria fondiaria')}</span>
-        <span>·</span>
-        <span><strong>${t(lang, 'SBB Immobilien:', 'CFF Immobilier :', 'FFS Immobili:')}</strong> ${t(lang, 'Zuständige Konzerndivision', 'Division interne compétente', 'Divisione interna competente')}</span>
-      </div>
-
       <!-- Standort-Auswahl schaltet Rechtsspur -->
       <div class="tab-bar" role="tablist" aria-label="${t(lang, 'Vier Standorttypen', 'Quatre types de sites', 'Quattro tipi di siti')}">
         ${focusLabel(lang)}
@@ -277,16 +268,9 @@ function renderInstrument2Process(lang, iconFn, openDeepDive) {
       `).join('')}
 
       <details class="deep-dive-drawer" data-deep-dive ${openAttr(openDeepDive)}>
-        <summary>${t(lang, 'Detailübersicht: Fünf Prüfschritte, Rechtsrahmen & Prüffragen', 'Détail : cinq étapes d’examen, cadres légaux & points clés', 'Dettaglio: cinque passi di verifica, quadri legali & temi chiave')}</summary>
+        <summary>${t(lang, 'Detailübersicht: Die drei Verfahrenswege', 'Détail : les trois voies de procédure', 'Dettaglio: le tre vie procedurali')}</summary>
         <div class="deep-dive-body">
-          <div class="instrument-grid" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:0.45rem;">
-            ${processSteps.map((s, idx) => `
-              <div class="instrument-card" style="padding:0.55rem;font-size:0.75rem;${idx === 2 ? 'border-top:3px solid var(--sbb-blue);' : ''}">
-                <strong>${s}</strong>
-              </div>
-            `).join('')}
-          </div>
-          <div class="instrument-grid" style="margin-top:0.65rem;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.45rem;">
+          <div class="instrument-grid" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.45rem;">
             <div class="instrument-card" style="padding:0.6rem;border-left:3px solid var(--sbb-blue);">
               <strong style="font-size:0.75rem;color:var(--sbb-blue);display:block;">${t(lang, 'Eisenbahnrecht (EBG / PGV)', 'Droit ferroviaire (LCdF / PAP)', 'Diritto ferroviario (Lferr / PAP)')}</strong>
               <span style="font-size:0.75rem;">${t(lang, 'Bahnanlagen → Plangenehmigung durch das Bundesamt für Verkehr (BAV).', 'Installations ferroviaires → approbation des plans par l’OFT.', 'Impianti ferroviari → approvazione dei piani da parte dell’UFT.')}</span>
@@ -299,9 +283,6 @@ function renderInstrument2Process(lang, iconFn, openDeepDive) {
               <strong style="font-size:0.75rem;color:var(--sbb-black);display:block;">${t(lang, 'Koordinierte Verfahren', 'Procédures coordonnées', 'Procedure coordinate')}</strong>
               <span style="font-size:0.75rem;">${t(lang, 'Gemischte Vorhaben → je nach Bahnbezug im PGV des BAV oder ordentlich koordiniert mit Kanton und Gemeinde.', 'Projets mixtes → selon le lien ferroviaire, en PAP de l’OFT ou coordonnés en procédure ordinaire avec canton et commune.', 'Progetti misti → secondo il nesso ferroviario, in PAP dell’UFT o coordinati in via ordinaria con cantone e comune.')}</span>
             </div>
-          </div>
-          <div style="margin-top:0.75rem;font-size:0.8125rem;color:var(--sbb-charcoal);">
-            ${archetypes.map(a => `<p style="margin:0.45rem 0;"><strong>${a.title}</strong> (${a.trackLabel}): ${a.summary} ${a.details}</p>`).join('')}
           </div>
         </div>
       </details>

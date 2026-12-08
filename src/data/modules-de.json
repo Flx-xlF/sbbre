@@ -511,12 +511,12 @@
       "icon": "city-small",
       "h1": "Wer entscheidet über die Entwicklung von Bahnarealen?",
       "shortTitle": "Verfahren und Mitwirkung",
-      "kurzantwort": "Bei Bahnarealen klärt die SBB den heutigen und langfristigen Bahnbedarf sowie betriebliche und strategische Interessen. Als Eigentümerin entwickelt sie Projekt- und Nutzungsabsichten und entscheidet innerhalb ihrer Kompetenzen über deren Weiterverfolgung. Welche Behörden planen oder bewilligen und welche Mitwirkungs- oder Rechtsmittelmöglichkeiten bestehen, hängt von Funktion, Nutzung und Ausgestaltung des Vorhabens ab.",
+      "kurzantwort": "Bei Bahnarealen klärt die SBB zuerst den heutigen und langfristigen Bahnbedarf sowie betriebliche und strategische Interessen. Als Eigentümerin prüft sie mögliche Nutzungen und entscheidet in ihrem Zuständigkeitsbereich über das weitere Vorgehen. Welche Behörden planen oder bewilligen und wie Bevölkerung und Betroffene mitwirken können, hängt von Funktion und Nutzung des Vorhabens ab.",
       "instrumentId": "inst2-process",
       "haeufigeFrage": {
         "question": "Wann wird eine Bahnfläche aus dem Eisenbahnrecht entlassen und was ändert sich dadurch?",
-        "einordnung": "Voraussetzung ist der Nachweis, dass langfristig kein betrieblicher Bedarf mehr besteht; erst dann erfolgt die formelle Entlassung aus dem Eisenbahnrecht.",
-        "entscheidenderPunkt": "Für Anlagen, die überwiegend dem Bahnbetrieb dienen, gilt unabhängig von der Zone das eisenbahnrechtliche Plangenehmigungsverfahren des Bundes. Für eine rein bahnfremde Immobilienentwicklung braucht es dagegen eine Zonenanpassung und eine ordentliche Baubewilligung durch Gemeinde und Kanton."
+        "einordnung": "Voraussetzung ist der Nachweis, dass langfristig kein betrieblicher Bedarf mehr besteht; erst dann wird die Fläche formell aus dem Eisenbahnrecht entlassen.",
+        "entscheidenderPunkt": "Anlagen, die überwiegend dem Bahnbetrieb dienen, laufen unabhängig von der Zone über das Plangenehmigungsverfahren des Bundes. Für eine rein bahnfremde Immobilienentwicklung braucht es hingegen eine Zonenanpassung und eine ordentliche Baubewilligung von Gemeinde und Kanton."
       },
       "sourceIds": [
         "src_sbbg",
@@ -544,11 +544,11 @@
       "sections": [
         {
           "heading": "Rechtsgrundlagen und Zuständigkeiten",
-          "text": "Für Bahnanlagen wie Gleise, Perrons oder Sicherungsanlagen gilt das Eisenbahnrecht des Bundes (EBG): Hier prüft und genehmigt das Bundesamt für Verkehr (BAV) im Plangenehmigungsverfahren. Sollen dagegen Wohnungen, Büros oder öffentliche Plätze entstehen, muss die Fläche zuerst aus dem Eisenbahnrecht entlassen werden. Danach greift die ordentliche Raumplanung (RPG): Gemeinde und Kanton legen über Zonen-, Gestaltungs- oder Sondernutzungspläne fest, was gebaut werden darf, und erteilen die Baubewilligung. Bei gemischten Vorhaben entscheidet das BAV im Plangenehmigungsverfahren mit, soweit ein überwiegender Bahnbezug besteht; eigenständige bahnfremde Bauten laufen über die ordentliche Baubewilligung und werden zwischen den Behörden koordiniert."
+          "text": "Für Bahnanlagen wie Gleise, Perrons oder Sicherungsanlagen gilt das Eisenbahnrecht des Bundes: Das Bundesamt für Verkehr prüft und genehmigt solche Projekte im Plangenehmigungsverfahren. Sollen stattdessen Wohnungen, Büros oder öffentliche Plätze entstehen, wird die Fläche zuerst aus dem Eisenbahnrecht entlassen. Danach greift die ordentliche Raumplanung: Gemeinde und Kanton legen über Zonen- und Gestaltungspläne fest, was gebaut werden darf, und erteilen die Baubewilligung. Bei gemischten Vorhaben entscheidet das Bundesamt für Verkehr im Plangenehmigungsverfahren mit, wenn der Bahnbezug überwiegt; eigenständige bahnfremde Bauten laufen über die ordentliche Baubewilligung und werden zwischen den Behörden abgestimmt."
         },
         {
           "heading": "Beteiligung und Rechtsschutz",
-          "text": "Grössere Arealentwicklungen folgen einem mehrstufigen, partnerschaftlichen Prozess von Machbarkeits- und städtebaulichen Studien über die jeweilige Nutzungs- oder Sondernutzungsplanung und Architekturwettbewerbe bis zur Projektierung und Errichtung. SBB und Gemeinde starten dabei häufig mit frühen Dialogformaten wie Informationsanlässen, Werkstätten oder Testplanungen. Sobald ein konkretes Planungs- oder Bauprojekt vorliegt, folgen die gesetzliche Mitwirkung und die öffentliche Auflage. Bei Zonenänderungen entscheiden je nach Gemeindeordnung zudem Parlament oder Stimmbevölkerung; wer rechtlich betroffen ist, kann Einsprache erheben und Entscheide gerichtlich anfechten."
+          "text": "Grössere Arealentwicklungen entstehen Schritt für Schritt in enger Partnerschaft mit Stadt oder Gemeinde: von ersten Studien über Nutzungsplanung und Architekturwettbewerbe bis zum Bau. Häufig laden SBB und Gemeinde schon früh zu Informationsanlässen, Werkstätten oder Testplanungen ein. Liegt ein konkretes Projekt vor, folgen die gesetzliche Mitwirkung und die öffentliche Auflage. Bei Zonenänderungen entscheiden je nach Gemeindeordnung zudem Parlament oder Stimmbevölkerung; wer betroffen ist, kann Einsprache erheben und Entscheide gerichtlich anfechten."
         }
       ],
       "matrix": {
