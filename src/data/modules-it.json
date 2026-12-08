@@ -834,11 +834,11 @@
       "icon": "finance-lanes-small",
       "h1": "Come funzionano finanziamento, risultato e meccanismi di pagamento presso FFS Immobili?",
       "shortTitle": "Finanziamento, risultato e meccanismi di pagamento",
-      "kurzantwort": "FFS Immobili è finanziato all’interno delle FFS. Tra i ricavi figurano in particolare affitti da terzi, ricavi interni al Gruppo, canoni di superficie e altri proventi immobiliari; a seconda del periodo possono aggiungersi utili da alienazione. Oneri d’esercizio, ammortamenti e costi di finanziamento determinano con i ricavi il risultato di divisione, parte del risultato di Gruppo. Investimenti nel portafoglio, pagamento compensativo a FFS Infrastruttura e contributi legati alla Cassa pensioni vanno tenuti distinti.",
+      "kurzantwort": "FFS Immobili si autofinanzia all’interno di FFS SA tramite ricavi propri e finanziamento di Gruppo. Nel conto economico corrente affitti di terzi, addebiti interni e canoni di superficie coprono esercizio, manutenzione, ammortamenti e interessi; l’eccedenza costituisce il risultato di divisione di FFS SA. I grandi progetti edilizi passano dal conto degli investimenti e incidono sul conto economico solo tramite futuri ammortamenti, mentre il pagamento compensativo a FFS Infrastruttura e i contributi alla Cassa pensioni si basano sulle direttive del Consiglio federale.",
       "instrumentId": "inst3-finance",
       "haeufigeFrage": {
         "question": "Come sono collegati affitti, risultato di divisione e altri contributi?",
-        "einordnung": "Singoli affitti di negozi o abitazioni non vengono destinati direttamente a una spesa specifica: tutti i ricavi e gli oneri correnti formano dapprima il risultato di divisione nel risultato di Gruppo di FFS SA, mentre il pagamento compensativo a FFS Infrastruttura e i contributi alla Cassa pensioni seguono regole, basi di calcolo e periodi propri."
+        "einordnung": "Singoli affitti di negozi o abitazioni non sono attribuiti direttamente a una spesa specifica. Tutti i ricavi e i costi correnti confluiscono dapprima nel conto economico formando il risultato di divisione nel risultato di Gruppo di FFS SA; indipendentemente dai singoli contratti di locazione, FFS Immobili versa inoltre il pagamento compensativo annuo a FFS Infrastruttura e contributi legati alla Cassa pensioni secondo le direttive federali."
       },
       "sourceIds": [
         "src_sbb_gb",
@@ -901,7 +901,7 @@
         "mechanisms": [
           {
             "title": "Investimenti nel portafoglio",
-            "text": "FFS Immobili investe soprattutto in stazioni e oggetti d’esercizio (impianti di manutenzione) nonché in aree dismesse dall’esercizio, pianificati e finanziati separatamente tramite il finanziamento del Gruppo FFS."
+            "text": "FFS Immobili investe soprattutto in stazioni, oggetti d’esercizio e sviluppi d’area; tali progetti passano dal conto degli investimenti e sono coperti da mezzi propri e dal finanziamento centrale del Gruppo FFS."
           },
           {
             "title": "Pagamento compensativo a FFS Infrastruttura",
@@ -909,19 +909,19 @@
           },
           {
             "title": "Contributi legati alla CP",
-            "text": "Impegni definiti nel tempo legati al risanamento, alla stabilizzazione e alle regolamentazioni del prestito della Cassa pensioni."
+            "text": "Impegni legati al risanamento, alla stabilizzazione e alle regolamentazioni della Cassa pensioni secondo le direttive del Consiglio federale."
           }
         ],
-        "footerNote": "Investimenti, pagamento compensativo e contributi legati alla CP poggiano ciascuno su basi di calcolo, regole e periodi propri."
+        "footerNote": "Il pagamento compensativo annuale e i contributi alla Cassa pensioni si basano sugli obiettivi strategici del Consiglio federale, non sui singoli canoni di locazione."
       },
       "sections": [
         {
-          "heading": "Distinzione tra oneri, investimenti e risultato",
-          "text": "Oneri d’esercizio, manutenzione, ammortamenti e costi di finanziamento vanno distinti dagli investimenti nella determinazione del risultato. Gli investimenti sono pianificati e finanziati separatamente e incidono diversamente su bilancio, flussi di cassa e risultato."
+          "heading": "Conto economico e conto degli investimenti in breve",
+          "text": "Nel conto economico i ricavi correnti fronteggiano i costi per esercizio, manutenzione, ammortamenti e interessi; l’eccedenza confluisce quale risultato di divisione nel risultato complessivo delle FFS. Nuove costruzioni, risanamenti e sviluppi d’area passano invece dal conto degli investimenti. Non sono finanziati separatamente, bensì coperti da mezzi propri e dal finanziamento centrale del Gruppo FFS, incidendo poi a lungo termine sul conto economico tramite ammortamenti e interessi."
         },
         {
           "heading": "Proprietà federale, fondi pubblici e attività autofinanziata",
-          "text": "Sebbene le azioni di FFS SA appartengano interamente alla Confederazione, FFS Immobili non riceve sovvenzioni né mezzi dal Fondo per l’infrastruttura ferroviaria (FIF), bensì opera in autofinanziamento tramite i propri ricavi e il finanziamento di Gruppo (senza ricorso diretto al mercato esterno, bensì tramite indebitamento interno remunerato presso il Gruppo). A livello di Gruppo, FFS SA ricorre tra l’altro a prestiti remunerati della Tesoreria federale e beneficia, grazie alla proprietà federale, di condizioni più favorevoli rispetto a società immobiliari private. I mezzi pubblici vincolati, come le indennità o i conferimenti al FIF, finanziano esclusivamente compiti definiti di traffico e infrastruttura. All’inverso non vi è alcuna distribuzione di utili a terzi: dopo la copertura di esercizio, manutenzione e finanziamento, tutte le eccedenze e gli apporti al sistema restano nella ferrovia e rafforzano l’azienda."
+          "text": "Sebbene le azioni di FFS SA appartengano interamente alla Confederazione, FFS Immobili non riceve mezzi dal Fondo per l’infrastruttura ferroviaria (FIF) né indennità per il traffico ordinato, bensì opera in autofinanziamento tramite i propri ricavi e il finanziamento di Gruppo (senza ricorso diretto al mercato esterno, bensì tramite indebitamento interno remunerato presso il Gruppo). A livello di Gruppo, FFS SA ricorre tra l’altro a prestiti remunerati della Tesoreria federale e beneficia, grazie alla proprietà federale, di condizioni più favorevoli rispetto a società immobiliari private. I mezzi pubblici vincolati, come le indennità o i conferimenti al FIF, finanziano esclusivamente compiti definiti di traffico e infrastruttura. All’inverso non vi è alcuna distribuzione di utili a terzi: dopo la copertura di esercizio, manutenzione e finanziamento, tutte le eccedenze e gli apporti al sistema restano nella ferrovia e rafforzano l’azienda."
         }
       ],
       "sourceAttributions": [
@@ -949,12 +949,6 @@
           "sourceId": "src_story_innenentwicklung",
           "role": "Permanenza nel sistema ferroviario",
           "note": "Attesta che i ricavi di FFS Immobili rimangono al 100 % nel sistema ferroviario."
-        }
-      ],
-      "epistemicNotes": [
-        {
-          "label": "Da verificare per progetto",
-          "text": "Nei progetti misti compiti, costi e finanziamento sono attribuiti ai settori competenti secondo le regole vigenti."
         }
       ],
       "glossaryKeys": [
@@ -1169,19 +1163,19 @@
       "overline": "Economicità e meccanismi",
       "title": "Tutti i ricavi immobiliari rimangono nel sistema ferroviario",
       "paragraphs": [
-        "All’interno di FFS SA, FFS Immobili opera in autofinanziamento senza sovvenzioni né fondi del FIF. Il finanziamento avviene tramite ricavi propri e prestiti interni remunerati del Gruppo (con il Gruppo che ricorre tra l’altro a prestiti remunerati della Tesoreria federale). Conto economico, investimenti e contributi a infrastruttura o Cassa pensioni seguono regole contabili e finanziarie distinte:"
+        "All’interno di FFS SA, FFS Immobili opera in autofinanziamento senza fondi del FIF. Il finanziamento avviene tramite ricavi propri e prestiti interni remunerati del Gruppo (con il Gruppo che ricorre tra l’altro a prestiti remunerati della Tesoreria federale). Conto economico, conto degli investimenti e contributi a infrastruttura o Cassa pensioni si collegano come segue:"
       ],
       "levelsTitle": "Come si collegano finanze e contributi",
       "levels": [
         {
           "nr": "1",
-          "title": "Risultato da ricavi e oneri",
+          "title": "Conto economico: ricavi e oneri correnti",
           "text": "Affitti di terzi, ricavi interni e canoni di superficie coprono nel risultato corrente esercizio, manutenzione, ammortamenti e costi di finanziamento. Il risultato di divisione confluisce nel risultato del Gruppo e contribuisce alla stabilità finanziaria e alla riduzione del debito delle FFS."
         },
         {
           "nr": "2",
-          "title": "Investimenti pianificati e finanziati separatamente",
-          "text": "Nuove costruzioni, risanamenti e sviluppi d’area non gravano direttamente sul conto economico corrente, ma sono pianificati a parte come investimenti e coperti tramite mezzi propri e prestiti remunerati del finanziamento del Gruppo FFS, incidendo poi sul risultato tramite ammortamenti e interessi."
+          "title": "Conto degli investimenti e finanziamento di Gruppo",
+          "text": "Nuove costruzioni, risanamenti e sviluppi d’area passano dal conto degli investimenti: non sono finanziati separatamente, ma coperti da mezzi propri e dal finanziamento centrale del Gruppo FFS, incidendo poi sul conto economico tramite ammortamenti e interessi."
         },
         {
           "nr": "3",
@@ -1513,7 +1507,7 @@
         "moduleId": "M06",
         "question": "Dove confluiscono i ricavi locativi di FFS Immobili?",
         "directAnswer": "I ricavi conseguiti da FFS Immobili restano al 100 per cento nel sistema ferroviario. I singoli affitti non finanziano voci specifiche: coprono anzitutto esercizio, manutenzione, ammortamenti e costi finanziari; il risultato di divisione rafforza FFS SA e contribuisce alla stabilità finanziaria nonché alla riduzione del debito delle FFS.",
-        "deepening": "Dal risultato complessivo secondo regole proprie FFS Immobili versa il contributo annuo a FFS Infrastruttura fissato dagli obiettivi federali nonché contributi definiti legati alla CP, senza ripartizione diretta dei singoli canoni.",
+        "deepening": "Secondo gli obiettivi strategici del Consiglio federale FFS Immobili versa inoltre il contributo annuo a FFS Infrastruttura nonché contributi legati alla CP, senza ripartizione diretta dei singoli canoni.",
         "sourceIds": [
           "src_sbb_gb",
           "src_eignerziele",
@@ -1526,7 +1520,7 @@
         "stageLabel": "6 · Finanze",
         "moduleId": "M06",
         "question": "Come si finanzia FFS Immobili, e che ruolo hanno i fondi pubblici?",
-        "directAnswer": "FFS Immobili si autofinanzia senza sovvenzioni né fondi del FIF: gli investimenti sono coperti da ricavi propri e indebitamento interno remunerato verso il Gruppo, che ricorre tra l’altro a prestiti remunerati della Tesoreria federale. Indennità e conferimenti al FIF finanziano esclusivamente traffico e infrastruttura.",
+        "directAnswer": "FFS Immobili si autofinanzia senza fondi del FIF: gli investimenti sono coperti da ricavi propri e indebitamento interno remunerato verso il Gruppo, che ricorre tra l’altro a prestiti remunerati della Tesoreria federale. Indennità e conferimenti al FIF finanziano esclusivamente traffico e infrastruttura.",
         "deepening": "La proprietà federale di tutte le azioni FFS SA va distinta dai fondi pubblici vincolati. Nei progetti misti in stazione compiti, costi e finanziamenti vengono rigorosamente separati tra infrastruttura ferroviaria e quote immobiliari.",
         "sourceIds": [
           "src_sbb_gb",

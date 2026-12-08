@@ -834,11 +834,11 @@
       "icon": "finance-lanes-small",
       "h1": "Wie funktionieren Finanzierung, Ergebnis und Zahlungsmechanismen bei SBB Immobilien?",
       "shortTitle": "Finanzierung, Ergebnis und Zahlungsmechanismen",
-      "kurzantwort": "SBB Immobilien wird innerhalb der SBB finanziert. Zu den Erträgen gehören insbesondere Mieterträge Dritter, konzerninterne Erträge, Baurechtszinsen und weitere Immobilienerträge; je nach Periode können auch Veräusserungsergebnisse hinzukommen. Betriebliche Aufwendungen, Abschreibungen und Finanzierungskosten bestimmen gemeinsam mit den Erträgen das Divisionsergebnis, das Bestandteil des Konzernergebnisses der SBB ist. Investitionen in das Portfolio, die Ausgleichszahlung an SBB Infrastruktur und Beiträge im Zusammenhang mit der Pensionskasse sind davon getrennt einzuordnen.",
+      "kurzantwort": "SBB Immobilien finanziert sich innerhalb der SBB AG selbst über eigene Erträge und Konzernfinanzierung. In der laufenden Erfolgsrechnung stehen Mieterträgen, konzerninternen Verrechnungen und Baurechtszinsen die Kosten für Betrieb, Unterhalt, Abschreibungen und Zinsen gegenüber; der Überschuss bildet das Divisionsergebnis der SBB AG. Grössere Bauvorhaben laufen über die Investitionsrechnung und wirken erst über künftige Abschreibungen auf die Erfolgsrechnung, während die jährliche Ausgleichszahlung an SBB Infrastruktur sowie Pensionskassenbeiträge auf den Vorgaben des Bundesrates beruhen.",
       "instrumentId": "inst3-finance",
       "haeufigeFrage": {
         "question": "Wie hängen Mieterträge, Divisionsergebnis und weitere Beiträge zusammen?",
-        "einordnung": "Einzelne Laden- oder Wohnungsmieten werden keinem bestimmten Ausgabenzweck direkt zugeordnet: Sämtliche Erträge und laufenden Aufwendungen bilden zunächst gemeinsam das Divisionsergebnis im Konzernergebnis der SBB AG, während die Ausgleichszahlung an SBB Infrastruktur und Beiträge an die Pensionskasse eigenen Regeln, Berechnungsgrundlagen und Zeiträumen folgen."
+        "einordnung": "Einzelne Laden- oder Wohnungsmieten werden nicht einem bestimmten Ausgabenzweck direkt zugeteilt. Alle Erträge und laufenden Kosten fliessen zunächst in die Erfolgsrechnung und bilden das Divisionsergebnis im Konzernergebnis der SBB AG; unabhängig von einzelnen Mietverträgen leistet SBB Immobilien zudem die jährliche Ausgleichszahlung an SBB Infrastruktur sowie Beiträge im Zusammenhang mit der Pensionskasse gemäss den Vorgaben des Bundesrates."
       },
       "sourceIds": [
         "src_sbb_gb",
@@ -901,7 +901,7 @@
         "mechanisms": [
           {
             "title": "Investitionen in das Portfolio",
-            "text": "SBB Immobilien investiert vor allem in Bahnhöfe und Betriebsobjekte wie Unterhaltsanlagen sowie zusätzlich in nicht mehr betriebsnotwendige Areale, separat geplant und über die Konzernfinanzierung der SBB finanziert."
+            "text": "SBB Immobilien investiert vor allem in Bahnhöfe und Betriebsobjekte wie Unterhaltsanlagen sowie in Arealentwicklungen; diese Vorhaben laufen über die Investitionsrechnung und werden über eigene Mittel sowie die zentrale Konzernfinanzierung der SBB gedeckt."
           },
           {
             "title": "Ausgleichszahlung an SBB Infrastruktur",
@@ -909,19 +909,19 @@
           },
           {
             "title": "PK‑bezogene Beiträge",
-            "text": "Zeitlich definierte Verpflichtungen im Zusammenhang mit der Sanierung, Stabilisierung und den Darlehensregelungen der Pensionskasse (eigene Grundlagen und Zeiträume)."
+            "text": "Verpflichtungen im Zusammenhang mit der Sanierung, Stabilisierung und den Darlehensregelungen der Pensionskasse gemäss den Vorgaben des Bundesrates."
           }
         ],
-        "footerNote": "Investitionen, Ausgleichszahlung und PK‑bezogene Beiträge beruhen jeweils auf eigenen Berechnungsgrundlagen, Regeln und Zeiträumen."
+        "footerNote": "Die jährliche Ausgleichszahlung und die Pensionskassenbeiträge beruhen auf den strategischen Vorgaben des Bundesrates, nicht auf einzelnen Laden- oder Wohnungsmieten."
       },
       "sections": [
         {
-          "heading": "Abgrenzung von Aufwendungen, Investitionen und Ergebnis",
-          "text": "Laufende Kosten für Betrieb, Unterhalt, Abschreibungen und Finanzierung sind bei der Ergebnisermittlung von Investitionen zu trennen. Investitionen werden separat geplant und finanziert und wirken anders auf Bilanz, Cashflow und Ergebnis als laufender Aufwand."
+          "heading": "Erfolgsrechnung und Investitionsrechnung im Überblick",
+          "text": "In der Erfolgsrechnung stehen den laufenden Erträgen die Kosten für Betrieb, Unterhalt, Abschreibungen und Zinsen gegenüber; was übrig bleibt, fliesst als Divisionsergebnis ins Gesamtergebnis der SBB. Neubauten, Sanierungen und Arealentwicklungen laufen dagegen über die Investitionsrechnung. Sie werden nicht separat finanziert, sondern aus eigenen Mitteln und über die zentrale Konzernfinanzierung der SBB gedeckt, und wirken über künftige Abschreibungen und Zinsen langfristig auf die Erfolgsrechnung."
         },
         {
           "heading": "Bundeseigentum, öffentliche Mittel und eigenwirtschaftliche Tätigkeit",
-          "text": "Obwohl die Aktien der SBB AG vollständig dem Bund gehören, erhält SBB Immobilien keine Subventionen und keine Mittel aus dem Bahninfrastrukturfonds (BIF), sondern arbeitet eigenwirtschaftlich über eigene Erträge und die Konzernfinanzierung (ohne direkte externe Geldaufnahme, sondern über verzinsliche interne Verschuldung beim Konzern). Auf Konzernebene greift die SBB AG unter anderem auf verzinsliche Darlehen der Bundestresorerie zurück und profitiert durch die Bundeseigentümerschaft von günstigeren Konditionen als private Immobiliengesellschaften. Zweckgebundene öffentliche Mittel wie Bestellerabgeltungen und BIF-Einlagen fliessen ausschliesslich in definierte Verkehrs- und Infrastrukturaufgaben. Umgekehrt gibt es keine Gewinnausschüttung an Dritte: Nach Deckung von Betrieb, Unterhalt und Finanzierung bleiben sämtliche Überschüsse und Systembeiträge von SBB Immobilien im Bahnsystem und stärken das Gesamtunternehmen."
+          "text": "Obwohl die Aktien der SBB AG vollständig dem Bund gehören, erhält SBB Immobilien keine Mittel aus dem Bahninfrastrukturfonds (BIF) und keine Abgeltungen für den bestellten Verkehr, sondern arbeitet eigenwirtschaftlich über eigene Erträge und die Konzernfinanzierung (ohne direkte externe Geldaufnahme, sondern über verzinsliche interne Verschuldung beim Konzern). Auf Konzernebene greift die SBB AG unter anderem auf verzinsliche Darlehen der Bundestresorerie zurück und profitiert durch die Bundeseigentümerschaft von günstigeren Konditionen als private Immobiliengesellschaften. Zweckgebundene öffentliche Mittel wie Bestellerabgeltungen und BIF-Einlagen fliessen ausschliesslich in definierte Verkehrs- und Infrastrukturaufgaben. Umgekehrt gibt es keine Gewinnausschüttung an Dritte: Nach Deckung von Betrieb, Unterhalt und Finanzierung bleiben sämtliche Überschüsse und Systembeiträge von SBB Immobilien im Bahnsystem und stärken das Gesamtunternehmen."
         }
       ],
       "sourceAttributions": [
@@ -949,12 +949,6 @@
           "sourceId": "src_story_innenentwicklung",
           "role": "Verbleib im Bahnsystem",
           "note": "Belegt, dass die Erträge von SBB Immobilien zu 100 Prozent im Bahnsystem bleiben."
-        }
-      ],
-      "epistemicNotes": [
-        {
-          "label": "Projektspezifisch zu prüfen",
-          "text": "Bei gemischten Bahnhofs- und Arealprojekten werden Aufgaben, Kosten und Finanzierung nach den geltenden Regeln den jeweils zuständigen Bereichen zugeordnet."
         }
       ],
       "glossaryKeys": [
@@ -1169,19 +1163,19 @@
       "overline": "Wirtschaftlichkeit und Mechanismen",
       "title": "Alle Immobilienerträge bleiben im Bahnsystem",
       "paragraphs": [
-        "SBB Immobilien arbeitet innerhalb der SBB AG eigenwirtschaftlich und erhält keine direkten Subventionen oder Mittel aus dem Bahninfrastrukturfonds. Die Finanzierung erfolgt über eigene Erträge sowie verzinsliche konzerninterne Darlehen (wobei der Konzern unter anderem auf verzinsliche Darlehen der Bundestresorerie zurückgreift). Ergebnisrechnung, Investitionen und Beiträge an Infrastruktur oder Pensionskasse folgen dabei unterschiedlichen Rechnungs- und Finanzierungsregeln:"
+        "SBB Immobilien arbeitet innerhalb der SBB AG eigenwirtschaftlich und erhält keine Mittel aus dem Bahninfrastrukturfonds. Die Finanzierung erfolgt über eigene Erträge sowie verzinsliche konzerninterne Darlehen (wobei der Konzern unter anderem auf verzinsliche Darlehen der Bundestresorerie zurückgreift). Erfolgsrechnung, Investitionsrechnung und Beiträge an Infrastruktur oder Pensionskasse spielen dabei wie folgt zusammen:"
       ],
       "levelsTitle": "Wie Finanzen und Beiträge zusammenspielen",
       "levels": [
         {
           "nr": "1",
-          "title": "Ergebnis aus Erträgen und Aufwendungen",
+          "title": "Erfolgsrechnung: Erträge und laufender Aufwand",
           "text": "Mieterträge Dritter, konzerninterne Erträge und Baurechtszinsen decken im laufenden Ergebnis Betrieb, Unterhalt, Abschreibungen und Finanzierungskosten. Das Divisionsergebnis fliesst in das Konzernergebnis ein und trägt zur finanziellen Stabilität sowie zum Schuldenabbau der SBB bei."
         },
         {
           "nr": "2",
-          "title": "Investitionen eigenständig geplant und finanziert",
-          "text": "Neubauten, Sanierungen und Arealentwicklungen belasten nicht direkt die laufende Erfolgsrechnung, sondern werden als Investitionen separat geplant und über eigene Mittel sowie verzinsliche Darlehen der Konzernfinanzierung der SBB gedeckt; über Abschreibungen und Zinsen wirken sie anschliessend auf das laufende Ergebnis."
+          "title": "Investitionsrechnung und Konzernfinanzierung",
+          "text": "Neubauten, Sanierungen und Arealentwicklungen laufen über die Investitionsrechnung. Sie werden nicht separat finanziert, sondern über eigene Mittel sowie die zentrale Konzernfinanzierung der SBB gedeckt; über Abschreibungen und Zinsen wirken sie anschliessend auf die Erfolgsrechnung."
         },
         {
           "nr": "3",
@@ -1513,7 +1507,7 @@
         "moduleId": "M06",
         "question": "Wohin fliessen die Mieterträge von SBB Immobilien?",
         "directAnswer": "Die Erträge, die SBB Immobilien erwirtschaftet, bleiben zu 100 Prozent im Bahnsystem. Einzelne Mieten werden nicht direkt bestimmten Ausgaben zugeteilt: Sie decken zuerst Betrieb, Unterhalt, Abschreibungen und Finanzierung; das Divisionsergebnis stärkt das Konzernergebnis der SBB AG und trägt zur finanziellen Stabilität sowie zum Schuldenabbau der SBB bei.",
-        "deepening": "Aus dem Gesamtergebnis nach eigenen Regeln leistet SBB Immobilien die jährliche Ausgleichszahlung an SBB Infrastruktur gemäss Eignerzielen sowie zeitlich definierte PK-bezogene Beiträge. Beides beruht auf separaten Grundlagen und nicht auf einer direkten Aufteilung einzelner Ladenmieten.",
+        "deepening": "Gemäss den strategischen Zielen des Bundesrates leistet SBB Immobilien zudem die jährliche Ausgleichszahlung an SBB Infrastruktur sowie Beiträge im Zusammenhang mit der Pensionskasse. Beides wird nicht auf einzelne Laden- oder Wohnungsmieten aufgeschlüsselt.",
         "sourceIds": [
           "src_sbb_gb",
           "src_eignerziele",
@@ -1526,7 +1520,7 @@
         "stageLabel": "6 · Finanzen",
         "moduleId": "M06",
         "question": "Wie finanziert sich SBB Immobilien, und welche Rolle spielen Steuergelder?",
-        "directAnswer": "SBB Immobilien arbeitet eigenwirtschaftlich ohne Subventionen und ohne BIF-Mittel: Investitionen werden über eigene Erträge und verzinsliche interne Verschuldung beim Konzern (Konzernfinanzierung) gedeckt, da der Konzern unter anderem verzinsliche Darlehen der Bundestresorerie nutzt. Öffentliche Abgeltungen und BIF-Einlagen finanzieren gezielt Verkehrs- und Infrastrukturaufgaben.",
+        "directAnswer": "SBB Immobilien arbeitet eigenwirtschaftlich ohne Mittel aus dem Bahninfrastrukturfonds (BIF): Investitionen werden über eigene Erträge und verzinsliche interne Verschuldung beim Konzern (Konzernfinanzierung) gedeckt, da der Konzern unter anderem verzinsliche Darlehen der Bundestresorerie nutzt. Öffentliche Abgeltungen und BIF-Einlagen finanzieren gezielt Verkehrs- und Infrastrukturaufgaben.",
         "deepening": "Dass der Bund alle Aktien der SBB AG hält, ist von zweckgebundenen öffentlichen Geldern klar zu trennen. Bei gemischten Bahnhofs- und Arealvorhaben werden Aufgaben, Kosten und Finanzierung strikt zwischen Bahninfrastruktur und Immobilienteilen abgegrenzt.",
         "sourceIds": [
           "src_sbb_gb",

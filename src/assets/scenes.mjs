@@ -470,69 +470,58 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
       `);
 
     // =========================================================================
-    // SZENE 8: 3-Ebenen-Finanzschema (Modul 06 / Kap. 08)
+    // SZENE 8: Einfache Erfolgsrechnung (ER) & Investitionsrechnung (IR) (Modul 06 / Kap. 08)
     // =========================================================================
     case 'scene-8-finance-circuit':
       return wrap('0 0 680 252', `
         <rect width="680" height="252" fill="#FFFFFF"/>
 
-        <!-- 1. Ertragsquellen -->
+        <!-- Links: Erfolgsrechnung (ER) -->
         <g class="scene-zone" data-fin="revenue" tabindex="0" role="button" style="cursor:pointer;">
-          <rect x="18" y="14" width="144" height="24" rx="12" fill="#F6F6F6" stroke="#2D327D" stroke-width="1.2"/>
-          <text x="90" y="30" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="10" font-weight="700">${t('Bahnhof & Läden', 'Gares & commerces', 'Stazioni & negozi')}</text>
-          <rect x="18" y="44" width="144" height="24" rx="12" fill="#F6F6F6" stroke="#2D327D" stroke-width="1.2"/>
-          <text x="90" y="60" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="10" font-weight="700">${t('Wohnen & Büro', 'Logement & bureaux', 'Abitare & uffici')}</text>
-          <rect x="18" y="74" width="144" height="24" rx="12" fill="#F6F6F6" stroke="#2D327D" stroke-width="1.2"/>
-          <text x="90" y="90" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="10" font-weight="700">${t('Baurecht & Übrige', 'Superficie & autres', 'Superficie & altri')}</text>
+          <rect x="18" y="14" width="312" height="168" rx="8" fill="#F6F6F6" stroke="#2D327D" stroke-width="1.4"/>
+          <rect x="18" y="14" width="312" height="28" rx="8" fill="#2D327D"/>
+          <rect x="18" y="34" width="312" height="8" fill="#2D327D"/>
+          <text x="174" y="32.5" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="10.5" font-weight="700">${t('Erfolgsrechnung (ER)', 'Compte de résultat (CR)', 'Conto economico (CE)')}</text>
 
-          <path d="M162 26C190 26 190 54 218 54M162 56C190 56 190 54 218 54M162 86C190 86 190 54 218 54" stroke="#2D327D" stroke-width="2.2" opacity="0.8"/>
-          <path d="M218 54H274" stroke="#2D327D" stroke-width="11" opacity="0.16"/>
-          <path d="M218 54H274" stroke="#2D327D" stroke-width="2.4"/>
-          <text x="246" y="38" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.5" font-weight="700">${t('Erträge', 'Produits', 'Ricavi')}</text>
+          <rect x="30" y="52" width="288" height="36" rx="5" fill="#FFFFFF" stroke="#DCDCDC" stroke-width="1"/>
+          <text x="40" y="67" fill="#2D327D" font-family="${sans}" font-size="9.4" font-weight="700">${t('+ Erträge', '+ Produits', '+ Ricavi')}</text>
+          <text x="40" y="81" fill="#333333" font-family="${sans}" font-size="8.6">${t('Mieten Dritte, interne Verrechnungen, Baurechtszinsen', 'Loyers de tiers, imputations internes, rentes', 'Affitti terzi, addebiti interni, canoni')}</text>
+
+          <rect x="30" y="94" width="288" height="36" rx="5" fill="#FFFFFF" stroke="#DCDCDC" stroke-width="1"/>
+          <text x="40" y="109" fill="#5A5A5A" font-family="${sans}" font-size="9.4" font-weight="700">${t('− Aufwand', '− Charges', '− Oneri')}</text>
+          <text x="40" y="123" fill="#333333" font-family="${sans}" font-size="8.6">${t('Betrieb, Unterhalt, Abschreibungen & Zinsen', 'Exploitation, entretien, amortissements & intérêts', 'Esercizio, manutenzione, ammortamenti & interessi')}</text>
+
+          <rect x="30" y="136" width="288" height="36" rx="5" fill="#EDF2FB" stroke="#2D327D" stroke-width="1.2"/>
+          <text x="174" y="152" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.6" font-weight="700">${t('= Divisionsergebnis → SBB AG', '= Résultat division → CFF SA', '= Risultato divisione → FFS SA')}</text>
+          <text x="174" y="165" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="8.5">${t('100 % der Erträge bleiben im Bahnsystem', '100 % des produits restent dans le rail', '100 % dei ricavi resta nel sistema ferroviario')}</text>
         </g>
 
-        <!-- 2. Laufender Aufwand (Kurve endet sauber an Oberkante y=78!) -->
+        <!-- Rechts: Investitionsrechnung (IR) & Systembeiträge -->
         <g class="scene-zone" data-fin="costs" tabindex="0" role="button" style="cursor:pointer;">
-          <path d="M274 54C296 54 308 66 322 76" stroke="#444444" stroke-width="1.6" stroke-dasharray="4 2"/>
-          <polygon points="317,75 325,78 322,70" fill="#444444"/>
-          <rect x="282" y="78" width="242" height="23" rx="5" fill="#F6F6F6" stroke="#5A5A5A" stroke-width="1.1"/>
-          <text x="403" y="93" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="9.4" font-weight="700">${t('− Betrieb, Unterhalt, Abschr. & Zins', '− Exploit., entretien, amort. & intérêts', '− Eserc., manut., ammort. & interessi')}</text>
-          <path d="M274 54H390" stroke="#212121" stroke-width="7" opacity="0.13"/>
-          <path d="M274 54H390" stroke="#212121" stroke-width="2.2"/>
-          <polygon points="386,49 396,54 386,59" fill="#212121"/>
+          <rect x="350" y="14" width="312" height="114" rx="8" fill="#F6F6F6" stroke="#2D327D" stroke-width="1.4"/>
+          <rect x="350" y="14" width="312" height="28" rx="8" fill="#2D327D"/>
+          <rect x="350" y="34" width="312" height="8" fill="#2D327D"/>
+          <text x="506" y="32.5" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="10.5" font-weight="700">${t('Investitionsrechnung (IR)', 'Compte d’investissements (CI)', 'Conto investimenti (CI)')}</text>
+
+          <rect x="362" y="52" width="288" height="32" rx="5" fill="#FFFFFF" stroke="#DCDCDC" stroke-width="1"/>
+          <text x="372" y="66" fill="#2D327D" font-family="${sans}" font-size="9.2" font-weight="700">${t('Investitionen in Bahnhöfe, Anlagen & Areale', 'Investissements en gares, installations & aires', 'Investimenti in stazioni, impianti & aree')}</text>
+          <text x="372" y="78" fill="#333333" font-family="${sans}" font-size="8.5">${t('Gedeckt über eigene Mittel & Konzernfinanzierung', 'Couverts par fonds propres & financement du groupe', 'Coperti da mezzi propri & finanziamento di Gruppo')}</text>
+
+          <rect x="362" y="90" width="288" height="30" rx="5" fill="#EDF2FB" stroke="#2D327D" stroke-width="1"/>
+          <text x="506" y="108.5" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.8" font-weight="700">${t('← Wirkt über Abschreibungen & Zinsen auf ER', '← Agit sur le CR via amortissements & intérêts', '← Incide sul CE tramite ammortamenti & interessi')}</text>
         </g>
 
-        <!-- 3. Divisionsergebnis + Getrennte Mechanismen (Ebene B ohne doppelte 1/2/3-Nummern) -->
         <g class="scene-zone" data-fin="result" tabindex="0" role="button" style="cursor:pointer;">
-          <circle cx="408" cy="54" r="11" fill="#2D327D"/>
-          <text x="408" y="58" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="12" font-weight="700">=</text>
-          <path d="M419 54H442" stroke="#2D327D" stroke-width="2.2"/>
-          <polygon points="438,49 448,54 438,59" fill="#2D327D"/>
-          <rect x="448" y="22" width="214" height="48" rx="6" fill="#EDF2FB" stroke="#2D327D" stroke-width="1.6"/>
-          <text x="555" y="42" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="10.5" font-weight="700">${t('Divisionsergebnis → SBB AG', 'Résultat division → CFF SA', 'Risultato divisione → FFS SA')}</text>
-          <text x="555" y="59" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="9.5" font-weight="700">${t('100 % der Erträge im Bahnsystem', '100 % des produits dans le rail', '100 % dei ricavi nel sistema rail')}</text>
-
-          <line x1="18" y1="113" x2="662" y2="113" stroke="#DCDCDC" stroke-width="1.1" stroke-dasharray="4 3"/>
-          <text x="340" y="127" text-anchor="middle" fill="#4A5568" font-family="${sans}" font-size="8.8" font-weight="700">${t('INVESTITIONEN &amp; BEITRÄGE · EIGENE REGELN (KEINE DIREKTE AUFSCHLÜSSELUNG)', 'INVESTISSEMENTS &amp; CONTRIBUTIONS · RÈGLES PROPRES (SANS RÉPARTITION DIRECTE)', 'INVESTIMENTI &amp; CONTRIBUTI · REGOLE PROPRIE (SENZA RIPARTIZIONE DIRETTA)')}</text>
-
-          <rect x="18" y="135" width="206" height="44" rx="6" fill="#FFFFFF" stroke="#2D327D" stroke-width="1.2" stroke-dasharray="4 3"/>
-          <text x="121" y="153" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.5" font-weight="700">${t('Portfolio-Investitionen', 'Investissements portefeuille', 'Investimenti portafoglio')}</text>
-          <text x="121" y="168" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="8.8">${t('Konzernfinanzierung SBB', 'Financement groupe CFF', 'Finanziamento Gruppo FFS')}</text>
-
-          <rect x="237" y="135" width="206" height="44" rx="6" fill="#FFFFFF" stroke="#5A5A5A" stroke-width="1.2" stroke-dasharray="4 3"/>
-          <text x="340" y="153" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="9.5" font-weight="700">${t('Ausgleich SBB Infrastruktur', 'Compensation Infrastructure', 'Compensazione Infrastruttura')}</text>
-          <text x="340" y="168" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="8.8">${t('Jährlich gemäss Eignerzielen', 'Annuelle selon objectifs', 'Annuale secondo obiettivi')}</text>
-
-          <rect x="456" y="135" width="206" height="44" rx="6" fill="#FFFFFF" stroke="#A20013" stroke-width="1.2" stroke-dasharray="4 3"/>
-          <text x="559" y="153" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="9.5" font-weight="700">${t('PK-bezogene Beiträge (ab 2007)', 'Contributions CP (dès 2007)', 'Contributi CP (dal 2007)')}</text>
-          <text x="559" y="168" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="8.8">${t('Eigene Regeln & Zeiträume', 'Règles & périodes propres', 'Regole & periodi propri')}</text>
+          <rect x="350" y="136" width="312" height="46" rx="8" fill="#FFFFFF" stroke="#5A5A5A" stroke-width="1.2"/>
+          <text x="506" y="155" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="9.4" font-weight="700">${t('Ausgleich SBB Infrastruktur & PK-Beiträge', 'Compensation Infrastructure & contributions CP', 'Compensazione Infrastruttura & contributi CP')}</text>
+          <text x="506" y="170" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="8.6">${t('Gemäss strategischen Zielen des Bundesrates', 'Selon les objectifs stratégiques du Conseil fédéral', 'Secondo gli obiettivi strategici del Consiglio federale')}</text>
         </g>
 
         <!-- Trennschranke & Separate BIF-Bundesspur -->
         <g class="scene-zone" data-fin="bif" tabindex="0" role="button" style="cursor:pointer;">
-          <path d="M18 193H662" stroke="#EB0000" stroke-width="1.4" stroke-dasharray="6 4"/>
-          <rect x="18" y="203" width="644" height="36" rx="8" fill="#F6F6F6" stroke="#2D327D" stroke-width="1.3"/>
-          <text x="340" y="225" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="10.2" font-weight="700">${t('Separate Bundesspur: Bund → BIF & Leistungsvereinbarungen → Schienennetz & Stellwerke', 'Voie fédérale séparée : Confédération → FIF & conventions → Réseau ferré & signaux', 'Corsia federale separata: Confederazione → FIF & convenzioni → Rete ferroviaria & impianti')}</text>
+          <path d="M18 194H662" stroke="#EB0000" stroke-width="1.4" stroke-dasharray="6 4"/>
+          <rect x="18" y="204" width="644" height="36" rx="8" fill="#F6F6F6" stroke="#2D327D" stroke-width="1.3"/>
+          <text x="340" y="226" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="10.2" font-weight="700">${t('Keine BIF-Mittel bei Immobilien: Bund → BIF & Abgeltungen → Schienennetz & bestellter Verkehr', 'Aucun fonds FIF pour l’immobilier : Confédération → FIF & indemnités → Réseau & trafic', 'Nessun fondo FIF per gli immobili: Confederazione → FIF & indennità → Rete & traffico')}</text>
         </g>
       `);
 

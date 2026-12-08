@@ -834,11 +834,11 @@
       "icon": "finance-lanes-small",
       "h1": "Comment fonctionnent le financement, le résultat et les mécanismes de paiement chez CFF Immobilier ?",
       "shortTitle": "Financement, résultat et mécanismes de paiement",
-      "kurzantwort": "CFF Immobilier est financé au sein des CFF. Les produits comprennent notamment les loyers de tiers, les produits internes au groupe, les rentes de superficie et d’autres produits immobiliers ; selon les périodes, des résultats de cession peuvent s’y ajouter. Charges d’exploitation, amortissements et coûts de financement déterminent avec les produits le résultat de division, intégré au résultat du groupe. Investissements dans le portefeuille, paiement compensatoire à CFF Infrastructure et contributions liées à la caisse de pensions doivent en être distingués.",
+      "kurzantwort": "CFF Immobilier s’autofinance au sein de CFF SA via ses propres produits et le financement du groupe. Dans le compte de résultat courant, les loyers de tiers, imputations internes et rentes de superficie couvrent exploitation, entretien, amortissements et intérêts ; l’excédent forme le résultat de division de CFF SA. Les grands projets passent par le compte d’investissement et n’agissent sur le compte de résultat que via les amortissements futurs, tandis que le paiement compensatoire à CFF Infrastructure et les apports à la caisse de pensions suivent les directives fédérales.",
       "instrumentId": "inst3-finance",
       "haeufigeFrage": {
         "question": "Comment loyers, résultat de division et autres contributions sont-ils liés ?",
-        "einordnung": "Aucun loyer de commerce ou de logement n’est affecté directement à une dépense précise : tous les produits et charges courants forment d’abord ensemble le résultat de division dans le résultat du groupe CFF SA, tandis que le paiement compensatoire à CFF Infrastructure et les contributions à la caisse de pensions suivent des règles, bases de calcul et périodes propres."
+        "einordnung": "Aucun loyer de commerce ou de logement n’est affecté à une dépense précise. Tous les produits et charges courants passent d’abord par le compte de résultat pour former le résultat de division dans le résultat du groupe CFF SA ; indépendamment des baux individuels, CFF Immobilier verse aussi le paiement compensatoire annuel à CFF Infrastructure et des contributions liées à la caisse de pensions selon les directives du Conseil fédéral."
       },
       "sourceIds": [
         "src_sbb_gb",
@@ -901,7 +901,7 @@
         "mechanisms": [
           {
             "title": "Investissements dans le portefeuille",
-            "text": "CFF Immobilier investit avant tout dans les gares et objets d’exploitation (installations de maintenance) ainsi que dans des aires libérées, planifiés et financés séparément via le financement du groupe CFF."
+            "text": "CFF Immobilier investit avant tout dans les gares et objets d’exploitation ainsi que dans le développement d’aires ; ces projets passent par le compte d’investissement et sont couverts par des fonds propres et le financement central du groupe CFF."
           },
           {
             "title": "Paiement compensatoire à CFF Infrastructure",
@@ -909,19 +909,19 @@
           },
           {
             "title": "Contributions liées à la CP",
-            "text": "Engagements limités dans le temps liés à l’assainissement, à la stabilisation et aux accords de prêt de la caisse de pensions."
+            "text": "Engagements liés à l’assainissement, à la stabilisation et aux accords de prêt de la caisse de pensions selon les directives du Conseil fédéral."
           }
         ],
-        "footerNote": "Les investissements, le paiement compensatoire et les contributions liées à la CP reposent chacun sur des bases de calcul, des règles et des périodes distinctes."
+        "footerNote": "Le paiement compensatoire annuel et les contributions à la caisse de pensions reposent sur les objectifs stratégiques du Conseil fédéral, et non sur des loyers individuels."
       },
       "sections": [
         {
-          "heading": "Distinction entre charges, investissements et résultat",
-          "text": "Les charges d’exploitation, l’entretien, les amortissements et les coûts de financement doivent être distingués des investissements lors de la détermination du résultat. Les investissements sont planifiés et financés séparément et agissent différemment sur le bilan, les flux de trésorerie et le résultat."
+          "heading": "Compte de résultat et compte d’investissement en bref",
+          "text": "Dans le compte de résultat, les produits courants font face aux charges d’exploitation, d’entretien, aux amortissements et aux intérêts ; l’excédent rejoint le résultat du groupe CFF. Constructions neuves, rénovations et développements d’aires passent en revanche par le compte d’investissement. Ils ne sont pas financés séparément, mais couverts par des fonds propres et le financement central du groupe CFF, puis se répercutent à long terme sur le compte de résultat via les amortissements et les intérêts."
         },
         {
           "heading": "Propriété fédérale, fonds publics et activité autofinancée",
-          "text": "Bien que la Confédération détienne l’intégralité des actions de CFF SA, CFF Immobilier ne reçoit ni subventions ni moyens du fonds d’infrastructure ferroviaire (FIF), mais agit de manière autofinancée via ses propres produits et le financement du groupe (sans emprunt externe direct, par endettement interne rémunéré auprès du groupe). Au niveau du groupe, CFF SA recourt notamment à des prêts rémunérés de la Trésorerie fédérale et bénéficie, du fait de la propriété fédérale, de conditions plus favorables que des sociétés immobilières privées. Les fonds publics affectés, tels que les indemnités ou les apports au FIF, financent exclusivement des tâches définies de transport et d’infrastructure. Inversement, aucun bénéfice n’est versé à des tiers : après couverture de l’exploitation, de l’entretien et du financement, tous les excédents et apports au système restent dans le rail et renforcent l’ensemble de l’entreprise."
+          "text": "Bien que la Confédération détienne l’intégralité des actions de CFF SA, CFF Immobilier ne reçoit ni moyens du fonds d’infrastructure ferroviaire (FIF) ni indemnités pour le trafic commandé, mais agit de manière autofinancée via ses propres produits et le financement du groupe (sans emprunt externe direct, par endettement interne rémunéré auprès du groupe). Au niveau du groupe, CFF SA recourt notamment à des prêts rémunérés de la Trésorerie fédérale et bénéficie, du fait de la propriété fédérale, de conditions plus favorables que des sociétés immobilières privées. Les fonds publics affectés, tels que les indemnités ou les apports au FIF, financent exclusivement des tâches définies de transport et d’infrastructure. Inversement, aucun bénéfice n’est versé à des tiers : après couverture de l’exploitation, de l’entretien et du financement, tous les excédents et apports au système restent dans le rail et renforcent l’ensemble de l’entreprise."
         }
       ],
       "sourceAttributions": [
@@ -949,12 +949,6 @@
           "sourceId": "src_story_innenentwicklung",
           "role": "Maintien dans le système ferroviaire",
           "note": "Atteste que les produits de CFF Immobilier restent à 100 % dans le système ferroviaire."
-        }
-      ],
-      "epistemicNotes": [
-        {
-          "label": "À vérifier par projet",
-          "text": "Dans les projets mixtes, tâches, coûts et financement sont attribués aux domaines compétents selon les règles en vigueur."
         }
       ],
       "glossaryKeys": [
@@ -1169,19 +1163,19 @@
       "overline": "Rentabilité et mécanismes",
       "title": "Tous les produits immobiliers restent dans le système ferroviaire",
       "paragraphs": [
-        "Au sein de CFF SA, CFF Immobilier agit de manière autofinancée, sans subventions ni fonds du FIF. Le financement repose sur ses propres produits et des prêts internes rémunérés du groupe (le groupe recourant notamment à des prêts rémunérés de la Trésorerie fédérale). Compte de résultat, investissements et contributions à l’infrastructure ou à la caisse de pensions suivent des règles comptables et financières distinctes :"
+        "Au sein de CFF SA, CFF Immobilier agit de manière autofinancée, sans fonds du FIF. Le financement repose sur ses propres produits et des prêts internes rémunérés du groupe (le groupe recourant notamment à des prêts rémunérés de la Trésorerie fédérale). Compte de résultat, compte d’investissement et contributions à l’infrastructure ou à la caisse de pensions s’articulent comme suit :"
       ],
       "levelsTitle": "Comment s’articulent finances et contributions",
       "levels": [
         {
           "nr": "1",
-          "title": "Résultat issu des produits et charges",
+          "title": "Compte de résultat : produits et charges courants",
           "text": "Loyers de tiers, produits internes et rentes de superficie couvrent dans le résultat courant exploitation, entretien, amortissements et coûts de financement. Le résultat de division intègre le résultat du groupe et contribue à la stabilité financière ainsi qu’au désendettement des CFF."
         },
         {
           "nr": "2",
-          "title": "Investissements planifiés et financés de manière distincte",
-          "text": "Constructions neuves, rénovations et développements d’aires ne grèvent pas directement le compte de résultat courant : ils sont planifiés à part comme investissements et couverts par des fonds propres et des prêts rémunérés du financement du groupe CFF, puis se répercutent sur le résultat via les amortissements et les intérêts."
+          "title": "Compte d’investissement et financement du groupe",
+          "text": "Constructions neuves, rénovations et développements d’aires passent par le compte d’investissement : ils ne sont pas financés séparément, mais couverts par des fonds propres et le financement central du groupe CFF, puis se répercutent sur le compte de résultat via les amortissements et les intérêts."
         },
         {
           "nr": "3",
@@ -1513,7 +1507,7 @@
         "moduleId": "M06",
         "question": "Où vont les revenus locatifs de CFF Immobilier ?",
         "directAnswer": "Les produits générés par CFF Immobilier restent à 100 pour cent dans le système ferroviaire. Les loyers isolés ne financent pas une dépense précise : ils couvrent d’abord exploitation, entretien, amortissements et financement ; le résultat de division renforce le groupe CFF SA et contribue à la stabilité financière ainsi qu’au désendettement des CFF.",
-        "deepening": "Sur son résultat global et selon des règles propres, CFF Immobilier verse la contribution annuelle à CFF Infrastructure prévue par les objectifs fédéraux ainsi que des contributions limitées liées à la CP, sans répartition directe de loyers particuliers.",
+        "deepening": "Selon les objectifs stratégiques du Conseil fédéral, CFF Immobilier verse en outre la contribution annuelle à CFF Infrastructure ainsi que des contributions liées à la CP, sans répartition directe de loyers particuliers.",
         "sourceIds": [
           "src_sbb_gb",
           "src_eignerziele",
@@ -1526,7 +1520,7 @@
         "stageLabel": "6 · Finances",
         "moduleId": "M06",
         "question": "Comment CFF Immobilier se finance-t-il, et quel rôle joue l’argent des contribuables ?",
-        "directAnswer": "CFF Immobilier s’autofinance sans subventions ni fonds du FIF : les investissements passent par ses propres produits et par endettement interne rémunéré auprès du groupe, qui recourt notamment à des prêts rémunérés de la Trésorerie fédérale. Les indemnités et apports au FIF financent exclusivement le trafic et l’infrastructure.",
+        "directAnswer": "CFF Immobilier s’autofinance sans fonds du FIF : les investissements passent par ses propres produits et par endettement interne rémunéré auprès du groupe, qui recourt notamment à des prêts rémunérés de la Trésorerie fédérale. Les indemnités et apports au FIF financent exclusivement le trafic et l’infrastructure.",
         "deepening": "La détention de toutes les actions de CFF SA par la Confédération doit être distinguée des fonds publics affectés. Dans les projets mixtes en gare, tâches, coûts et financements sont strictement séparés entre infrastructure ferroviaire et parts immobilières.",
         "sourceIds": [
           "src_sbb_gb",

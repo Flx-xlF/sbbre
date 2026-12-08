@@ -497,37 +497,37 @@ function renderInstrument3Finance(lang, iconFn, openDeepDive) {
   const paths = [
     {
       id: 'revenue',
-      label: t(lang, '1. Erträge', '1. Produits', '1. Ricavi'),
-      text: t(lang, 'Mieterträge Dritter, konzerninterne Verrechnungen, Baurechtszinsen, übrige Immobilienerträge und Veräusserungsgewinne.', 'Loyers de tiers, imputations internes, rentes de superficie, autres produits immobiliers et gains de cession.', 'Affitti da terzi, addebiti interni, canoni di superficie, altri proventi immobiliari e utili da alienazione.')
+      label: t(lang, '1. Erfolgsrechnung (ER)', '1. Compte de résultat (CR)', '1. Conto economico (CE)'),
+      text: t(lang, 'Laufende Erträge (Mieten Dritte, interne Verrechnungen, Baurechtszinsen, Übrige) minus Betrieb, Unterhalt, Abschreibungen und Zinsen ergeben das Divisionsergebnis der SBB AG.', 'Les produits courants (loyers de tiers, imputations internes, rentes de superficie, autres) moins exploitation, entretien, amortissements et intérêts donnent le résultat de division de CFF SA.', 'I ricavi correnti (affitti terzi, addebiti interni, canoni, altri) meno esercizio, manutenzione, ammortamenti e interessi danno il risultato di divisione di FFS SA.')
     },
     {
       id: 'costs',
-      label: t(lang, '2. Aufwand (vs. Investitionen)', '2. Charges (vs investissements)', '2. Oneri (vs investimenti)'),
-      text: t(lang, 'Betriebs- und Unterhaltskosten, Abschreibungen und Finanzierungskosten bestimmen gemeinsam mit den Erträgen das Ergebnis. Investitionen in das Portfolio werden davon getrennt geplant und über die Konzernfinanzierung der SBB finanziert.', 'Les frais d’exploitation, d’entretien, les amortissements et les coûts de financement déterminent le résultat avec les produits. Les investissements dans le portefeuille sont planifiés et financés séparément via le financement du groupe CFF.', 'Costi d’esercizio e manutenzione, ammortamenti e oneri finanziari determinano il risultato insieme ai ricavi. Gli investimenti nel portafoglio sono pianificati e finanziati separatamente tramite il finanziamento del Gruppo FFS.')
+      label: t(lang, '2. Investitionsrechnung (IR)', '2. Compte d’investissements (CI)', '2. Conto investimenti (CI)'),
+      text: t(lang, 'Neubauten, Sanierungen und Arealentwicklungen laufen über die Investitionsrechnung. Sie werden über eigene Mittel und die zentrale Konzernfinanzierung gedeckt und wirken über Abschreibungen und Zinsen langfristig auf die ER.', 'Constructions neuves, rénovations et développements d’aires passent par le compte d’investissements. Couverts par fonds propres et financement du groupe, ils agissent à terme sur le CR via amortissements et intérêts.', 'Nuove costruzioni, risanamenti e sviluppi d’area passano dal conto investimenti. Coperti da mezzi propri e finanziamento di Gruppo, incidono sul CE tramite ammortamenti e interessi.')
     },
     {
       id: 'result',
-      label: t(lang, '3. Ergebnis & Mechanismen', '3. Résultat & mécanismes', '3. Risultato & meccanismi'),
-      text: t(lang, 'Das Divisionsergebnis fliesst als Ganzes ins Konzernergebnis der SBB AG (100 Prozent im Bahnsystem). Davon zu unterscheiden sind die separat geregelten Mechanismen: Portfolio-Investitionen, Ausgleichszahlungen an SBB Infrastruktur sowie PK-bezogene Beiträge.', 'Le résultat de division intègre le résultat du groupe CFF SA (100 % dans le système ferroviaire). S’en distinguent les mécanismes régis séparément : investissements dans le portefeuille, paiement compensatoire à CFF Infrastructure et contributions liées à la CP.', 'Il risultato di divisione confluisce per intero nel risultato di FFS SA (100 % nel sistema ferroviario). Da distinguere sono i meccanismi regolati separatamente: investimenti nel portafoglio, pagamento compensativo a FFS Infrastruttura e contributi CP.')
+      label: t(lang, '3. Systembeiträge', '3. Contributions système', '3. Contributi di sistema'),
+      text: t(lang, 'Das Divisionsergebnis bleibt zu 100 Prozent im Bahnsystem. Gestützt auf die Vorgaben des Bundesrates leistet SBB Immobilien zudem die jährliche Ausgleichszahlung an SBB Infrastruktur sowie Pensionskassenbeiträge.', 'Le résultat de division reste à 100 % dans le système ferroviaire. Selon les directives fédérales, CFF Immobilier verse en plus la compensation annuelle à CFF Infrastructure et des contributions à la CP.', 'Il risultato di divisione resta al 100 % nel sistema ferroviario. Secondo le direttive federali, FFS Immobili versa inoltre il contributo annuo a FFS Infrastruttura e contributi CP.')
     },
     {
       id: 'bif',
-      label: t(lang, 'Separat: Bundesspur BIF', 'Séparé : voie fédérale FIF', 'Separato: corsia federale FIF'),
-      text: t(lang, 'Die Bahninfrastruktur wird separat über den Bahninfrastrukturfonds (BIF) und Leistungsvereinbarungen des Bundes finanziert. Einzelne Mieten sind nicht direkt zweckgebunden.', 'L’infrastructure ferroviaire est financée séparément via le FIF et les conventions fédérales. Aucun loyer isolé n’est directement affecté.', 'L’infrastruttura ferroviaria è finanziata separatamente tramite FIF e convenzioni federali. Nessun affitto singolo è vincolato direttamente.')
+      label: t(lang, '4. Keine BIF-Mittel', '4. Aucun fonds FIF', '4. Nessun fondo FIF'),
+      text: t(lang, 'SBB Immobilien erhält keine Mittel aus dem Bahninfrastrukturfonds (BIF). Die Bahninfrastruktur wird separat über den BIF und Leistungsvereinbarungen des Bundes finanziert.', 'CFF Immobilier ne reçoit aucun fonds du FIF. L’infrastructure ferroviaire est financée séparément via le FIF et les conventions fédérales.', 'FFS Immobili non riceve fondi dal FIF. L’infrastruttura ferroviaria è finanziata separatamente tramite FIF e convenzioni federali.')
     }
   ];
 
   const defaultReadout = t(
     lang,
-    'Erträge abzüglich laufender Aufwendungen ergeben das Divisionsergebnis (100 % im Bahnsystem); Investitionen, Infrastruktur-Ausgleich, PK-Beiträge und BIF folgen getrennten Regeln.',
-    'Les produits moins les charges courantes donnent le résultat de division (100 % dans le rail) ; investissements, compensation, CP et FIF suivent des règles distinctes.',
-    'I ricavi meno gli oneri correnti determinano il risultato di divisione (100 % nella ferrovia); investimenti, compensazione, CP e FIF seguono regole distinte.'
+    'Links die laufende Erfolgsrechnung (ER), rechts die Investitionsrechnung (IR) mit Konzernfinanzierung und Systembeiträgen, unten die klare Trennung zum BIF.',
+    'À gauche le compte de résultat (CR), à droite le compte d’investissements (CI) et les contributions, en bas la séparation claire d’avec le FIF.',
+    'A sinistra il conto economico (CE), a destra il conto investimenti (CI) e i contributi, in basso la chiara separazione dal FIF.'
   );
 
   return `
     <div class="instrument-stage" data-instrument="inst3-finance">
       <div class="instrument-header-row">
-        <h2 class="instrument-title">${iconFn('finance-lanes-small')} ${t(lang, 'Ergebnisrechnung und getrennte Finanzmechanismen', 'Compte de résultat et mécanismes financiers distincts', 'Conto economico e meccanismi finanziari distinti')}</h2>
+        <h2 class="instrument-title">${iconFn('finance-lanes-small')} ${t(lang, 'Erfolgsrechnung (ER) und Investitionsrechnung (IR)', 'Compte de résultat (CR) et compte d’investissements (CI)', 'Conto economico (CE) e conto investimenti (CI)')}</h2>
         <div class="interactive-pills" role="group">
           ${focusLabel(lang)}
           ${paths.map((p) => `
@@ -562,7 +562,7 @@ function renderInstrument3Finance(lang, iconFn, openDeepDive) {
               <div class="instrument-grid" style="margin-top:0.4rem;">
                 <div class="instrument-card" style="padding:0.5rem;font-size:0.75rem;"><strong>${t(lang, 'Konzernergebnis', 'Résultat du groupe', 'Risultato di gruppo')}</strong><br>${t(lang, 'Teil der Gesamtrechnung SBB AG.', 'Intégré aux comptes de CFF SA.', 'Parte dei conti di FFS SA.')}</div>
                 <div class="instrument-card" style="padding:0.5rem;font-size:0.75rem;"><strong>${t(lang, 'SBB Infrastruktur', 'CFF Infrastructure', 'FFS Infrastruttura')}</strong><br>${t(lang, 'Ausgleichszahlungen gemäss Eignerzielen.', 'Paiements compensatoires selon objectifs.', 'Pagamenti compensativi secondo obiettivi.')}</div>
-                <div class="instrument-card" style="padding:0.5rem;font-size:0.75rem;"><strong>${t(lang, 'Pensionskasse', 'Caisse de pensions', 'Cassa pensioni')}</strong><br>${t(lang, 'Seit 2007 zeitlich definierte Mechanismen.', 'Mécanismes définis dès 2007.', 'Meccanismi definiti dal 2007.')}</div>
+                <div class="instrument-card" style="padding:0.5rem;font-size:0.75rem;"><strong>${t(lang, 'Pensionskasse', 'Caisse de pensions', 'Cassa pensioni')}</strong><br>${t(lang, 'Beiträge gemäss Vorgaben des Bundesrates.', 'Contributions selon directives fédérales.', 'Contributi secondo direttive federali.')}</div>
               </div>
             </div>
           </div>
