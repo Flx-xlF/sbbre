@@ -342,7 +342,7 @@
       "icon": "train-station-small",
       "h1": "Quali compiti svolgono gli immobili per le FFS?",
       "shortTitle": "Panoramica del portafoglio immobiliare",
-      "kurzantwort": "Un sistema ferroviario efficiente richiede molto più dei binari: stazioni per i viaggiatori, officine ed edifici tecnici per l’esercizio nonché superfici locate e aree per sviluppi futuri. All’interno di FFS SA, interamente di proprietà della Confederazione, FFS Immobili cura, gestisce e sviluppa questo patrimonio quale parte della ferrovia integrata e divisione priva di personalità giuridica propria. Il portafoglio complessivo si suddivide in tre portafogli: Stazioni, Oggetti d’esercizio per l’esercizio ferroviario e Immobili d’investimento; in ciascun portafoglio vi sono oggetti esistenti e di sviluppo.",
+      "kurzantwort": "Una ferrovia affidabile richiede molto più dei binari: stazioni per i viaggiatori, officine ed edifici tecnici per l’esercizio nonché uffici, abitazioni e aree. Quale divisione di FFS SA, FFS Immobili cura, gestisce e sviluppa l’intero patrimonio. Esso comprende tre ambiti: Stazioni, Oggetti d’esercizio e Immobili d’investimento. In ciascuno convivono immobili esistenti e nuovi progetti di sviluppo.",
       "instrumentId": "inst1-portfolio",
       "haeufigeFrage": {
         "question": "Come si compone il portafoglio immobiliare delle FFS?",
@@ -378,19 +378,19 @@
       "sections": [
         {
           "heading": "Stazioni e oggetti d’esercizio come nucleo di mobilità ed esercizio",
-          "text": "Il nucleo del patrimonio è costituito dai portafogli Stazioni e Oggetti d’esercizio: il portafoglio Stazioni comprende gli edifici per l’accesso ai treni inclusi negozi, ristorazione e servizi in stazione. Il portafoglio Oggetti d’esercizio riunisce gli edifici specializzati per l’esercizio corrente come officine per treni, apparati centrali o edifici tecnici. Vi rientrano inoltre molti edifici storici e tutelati che le FFS curano con grande attenzione."
+          "text": "Le stazioni e gli oggetti d’esercizio formano il cuore del patrimonio. Alle stazioni appartengono i fabbricati viaggiatori e gli accessi ai treni insieme a negozi, ristorazione e servizi sul posto. Gli oggetti d’esercizio comprendono edifici specializzati per l’esercizio come officine, apparati centrali ed edifici tecnici per energia e segnali, inclusi molti edifici storici e tutelati curati con attenzione."
         },
         {
           "heading": "Immobili d’investimento, oggetti esistenti e sviluppi",
-          "text": "Questo nucleo è integrato dal portafoglio Immobili d’investimento: uffici, abitazioni e immobili commerciali fuori stazione, locati a lungo termine a terzi. Animano luoghi centrali serviti dal trasporto pubblico e generano ricavi correnti che rimangono al 100 per cento nel sistema ferroviario. Non esiste un portafoglio separato «oggetti di sviluppo»; in tutti e tre i portafogli convivono oggetti esistenti e progetti di sviluppo, ad esempio quando aree non più necessarie alla ferrovia vengono ripianificate con comune e cantone."
+          "text": "Completano questo nucleo gli immobili d’investimento: uffici, abitazioni e superfici commerciali fuori stazione, locati a lungo termine a terzi. Animano quartieri centrali ben serviti dal trasporto pubblico e generano ricavi correnti che restano integralmente nel sistema ferroviario. I progetti di sviluppo si inseriscono in tutti e tre i portafogli, ad esempio quando ex aree ferroviarie vengono ripianificate con Comune e Cantone."
         },
         {
           "heading": "Quando un edificio svolge più compiti insieme",
-          "text": "Nella vita quotidiana più compiti si intrecciano spesso nello stesso edificio. Ogni edificio appartiene però sempre a un solo portafoglio, mai a più portafogli contemporaneamente: una stazione importante rientra sempre nel portafoglio Stazioni, anche se offre accesso ai treni, ospita locali tecnici e accoglie negozi al piano terra. Per le persone sul posto conta che accesso, esercizio e qualità di sosta si integrino in modo affidabile."
+          "text": "Nella vita quotidiana diversi usi si intrecciano spesso nello stesso edificio. Ogni edificio è assegnato chiaramente a un solo portafoglio: una stazione principale rientra sempre nell’ambito Stazioni, anche se garantisce l’accesso ai treni, ospita locali tecnici e offre spazi commerciali. Conta che mobilità, esercizio ferroviario e qualità di sosta si integrino in modo affidabile."
         },
         {
           "heading": "Requisiti spaziali diversi tra esercizio ferroviario e sviluppo d’area",
-          "text": "Non ogni particella ferroviaria si presta a qualsiasi funzione del sistema. I moderni impianti di manutenzione, ricovero e servizio per treni lunghi richiedono superfici piane e continue, con geometria dei binari adeguata, scambi performanti e una posizione nella rete che riduca le corse a vuoto e stabilizzi l’orario. Molte ex superfici storiche nel tessuto urbano risultano invece troppo corte, strette o non più ampliabili dal profilo ferroviario. Può quindi accadere che le FFS cerchino terreni idonei per nuovi impianti operativi mentre altrove sviluppano abitazioni e uffici su particelle non più utilizzabili per i treni. La priorità resta invariata: ogni area viene anzitutto verificata rispetto al fabbisogno ferroviario attuale e futuro."
+          "text": "Ogni area ferroviaria ha punti di forza propri. I moderni impianti di manutenzione e ricovero per treni lunghi richiedono ampie superfici piane, geometria dei binari adeguata, buon collegamento alla rete e accessi brevi per mantenere stabile l’orario. Parcelle urbane più vecchie, strette o articolate si prestano spesso meglio ad abitazioni, uffici e usi di quartiere. Perciò le FFS cercano altrove aree operative idonee e sviluppano comparti liberati per città e comuni, verificando sempre prima il fabbisogno ferroviario presente e futuro."
         }
       ],
       "sourceAttributions": [

@@ -342,7 +342,7 @@
       "icon": "train-station-small",
       "h1": "Welche Aufgaben erfüllen Immobilien für die SBB?",
       "shortTitle": "Das Immobilienportfolio im Überblick",
-      "kurzantwort": "Ein funktionierendes Bahnsystem braucht weit mehr als Gleise: Bahnhöfe für Reisende, Werkstätten und Technikgebäude für den Betrieb sowie vermietete Flächen und Areale für künftige Entwicklungen. Innerhalb der bundeseigenen SBB AG pflegt, bewirtschaftet und entwickelt SBB Immobilien diesen Bestand als Teil der integrierten Bahn und als Division ohne eigene Rechtspersönlichkeit. Das Gesamtportfolio gliedert sich in die drei Portfolios Bahnhöfe, Betriebsobjekte für den Bahnbetrieb sowie Anlageobjekte; innerhalb jedes Portfolios gibt es Bestandes- und Entwicklungsobjekte.",
+      "kurzantwort": "Für eine zuverlässige Bahn braucht es weit mehr als Gleise: Bahnhöfe für Reisende, Werkstätten und Technikbauten für den Betrieb sowie Büros, Wohnungen und Areale. Als Konzerndivision der SBB AG pflegt, bewirtschaftet und entwickelt SBB Immobilien diesen gesamten Bestand. Er umfasst drei Bereiche: Bahnhöfe, Betriebsobjekte und Anlageobjekte. In jedem dieser drei Bereiche gibt es sowohl bestehende Liegenschaften als auch neue Entwicklungsprojekte.",
       "instrumentId": "inst1-portfolio",
       "haeufigeFrage": {
         "question": "Wie setzt sich das Immobilienportfolio der SBB zusammen?",
@@ -378,19 +378,19 @@
       "sections": [
         {
           "heading": "Bahnhöfe und Betriebsobjekte als Kern für Mobilität und Betrieb",
-          "text": "Den Kern des Bestands bilden die Portfolios Bahnhöfe und Betriebsobjekte: Zum Portfolio Bahnhöfe zählen Bahnhofsgebäude für den Zugang zur Bahn samt Läden, Gastronomie und Dienstleistungen im Bahnhof. Das Portfolio Betriebsobjekte umfasst spezialisierte Gebäude für den laufenden Bahnbetrieb wie Werkstätten für Züge, Stellwerke oder Technikgebäude für Strom und Signale. Dazu gehören auch viele historische und denkmalgeschützte Gebäude, welche die SBB mit grosser Sorgfalt pflegt."
+          "text": "Den Kern des Bestands bilden die Bahnhöfe und die Betriebsobjekte. Zu den Bahnhöfen gehören die Empfangsgebäude und Zugänge zu den Zügen samt Läden, Gastronomie und Dienstleistungen vor Ort. Die Betriebsobjekte umfassen spezialisierte Bauten für den Zugbetrieb wie Werkstätten, Stellwerke und Technikgebäude für Strom und Signale. Darunter sind auch viele historische und denkmalgeschützte Gebäude, welche die SBB sorgfältig pflegt."
         },
         {
           "heading": "Anlageobjekte sowie Bestandes- und Entwicklungsobjekte",
-          "text": "Ergänzt wird dieser Kern durch das Portfolio Anlageobjekte: Büros, Wohnungen und Gewerbeliegenschaften ausserhalb des Bahnhofs, die langfristig an Dritte vermietet werden. Sie beleben zentrale Orte am öffentlichen Verkehr und erwirtschaften laufende Erträge, die zu 100 Prozent im Bahnsystem bleiben. Eine separate Portfoliokategorie «Entwicklungsobjekte» gibt es nicht; vielmehr bestehen in allen drei Portfolios sowohl Bestandesobjekte als auch Entwicklungsprojekte, etwa wenn nicht mehr für den Bahnbetrieb benötigte Areale gemeinsam mit Gemeinde und Kanton neu geplant werden."
+          "text": "Ergänzt wird dieser Kern durch die Anlageobjekte: Büros, Wohnungen und Gewerbeflächen ausserhalb des Bahnhofs, die langfristig an Dritte vermietet werden. Sie beleben zentrale Quartiere am öffentlichen Verkehr und erwirtschaften laufende Erträge, die vollständig im Bahnsystem bleiben. Entwicklungsprojekte bilden dabei keinen separaten Bereich, sondern finden in allen drei Portfolios statt, etwa wenn ehemalige Bahnareale gemeinsam mit Gemeinde und Kanton neu geplant werden."
         },
         {
           "heading": "Wenn ein Gebäude mehrere Aufgaben gleichzeitig erfüllt",
-          "text": "Im Alltag greifen verschiedene Aufgaben oft im selben Gebäude ineinander. Ein Gebäude gehört jedoch stets genau einem Portfolio an, nie mehreren gleichzeitig: Ein grösserer Bahnhof zählt immer zum Portfolio Bahnhöfe, auch wenn er Reisenden den Zugang zum Zug ermöglicht, technische Räume für den Betrieb beherbergt und im Erdgeschoss Platz für Läden bietet. Für die Menschen vor Ort zählt, dass Zugang, Betrieb und Aufenthaltsqualität verlässlich zusammenpassen."
+          "text": "Im Alltag greifen verschiedene Nutzungen oft im selben Gebäude ineinander. Jedes Gebäude wird dabei eindeutig genau einem Portfolio zugeordnet: Ein grösserer Bahnhof zählt immer zum Bereich Bahnhöfe, auch wenn er Reisenden den Zugang zum Zug ermöglicht, technische Räume für den Betrieb beherbergt und Platz für Läden bietet. Entscheidend ist, dass Mobilität, Bahnbetrieb und Aufenthaltsqualität vor Ort verlässlich zusammenspielen."
         },
         {
           "heading": "Unterschiedliche Flächenanforderungen von Bahnbetrieb und Arealentwicklung",
-          "text": "Nicht jede Bahnparzelle eignet sich für jede Aufgabe im Bahnsystem. Moderne Unterhalts-, Abstell- und Serviceanlagen für lange Züge benötigen zusammenhängende, ebene Flächen mit passender Gleisgeometrie, leistungsfähigen Weichenverbindungen und einer netzlogischen Lage, die Leerfahrten minimiert und den Fahrplan stabil hält. Historisch gewachsene Teilflächen mitten im Siedlungsgebiet sind dafür oft zu kurz, zu schmal oder gleistechnisch nicht mehr erweiterbar. Deshalb kann es vorkommen, dass die SBB an einem Ort geeignete Betriebsflächen sucht und gleichzeitig andernorts nicht mehr bahntaugliche Parzellen für Wohn- und Geschäftsraum entwickelt. Entscheidend bleibt die Reihenfolge: Jede Fläche wird zuerst auf heutigen und langfristigen Bahnbedarf geprüft."
+          "text": "Jede Bahnfläche hat eigene Stärken. Moderne Unterhalts- und Abstellanlagen für lange Züge brauchen grosse, ebene Flächen mit passender Gleisgeometrie, guter Anbindung ans Netz und kurzen Zufahrtswegen, damit der Fahrplan stabil bleibt. Ältere, schmale oder verwinkelte Parzellen mitten im Stadtgebiet eignen sich dagegen oft besser für Wohnungen, Büros und Quartiernutzungen als für neue Zugsanlagen. Deshalb sucht die SBB am einen Ort gezielt geeignete Betriebsflächen und entwickelt anderswo frei gewordene Areale für Stadt und Gemeinde. Vor jeder Entwicklung prüft sie zuerst den heutigen und langfristigen Bahnbedarf."
         }
       ],
       "sourceAttributions": [
