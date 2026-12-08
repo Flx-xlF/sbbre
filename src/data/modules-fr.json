@@ -908,7 +908,7 @@
         },
         {
           "heading": "Propriété fédérale, fonds publics et activité autofinancée",
-          "text": "Bien que la Confédération détienne l’intégralité des actions de CFF SA, CFF Immobilier n’est pas financé par l’impôt, mais agit de manière autofinancée via ses propres produits et le financement du groupe (sans emprunt externe direct, mais par endettement interne auprès du groupe contre intérêts correspondants). Les fonds publics affectés, tels que les indemnités ou les apports au fonds d’infrastructure ferroviaire (FIF), financent exclusivement des tâches définies de transport et d’infrastructure. Inversement, aucun bénéfice n’est versé à des tiers : après couverture de l’exploitation, de l’entretien et du financement, tous les excédents et apports au système restent dans le rail et renforcent l’ensemble de l’entreprise."
+          "text": "Bien que la Confédération détienne l’intégralité des actions de CFF SA, CFF Immobilier ne reçoit ni subventions ni moyens du fonds d’infrastructure ferroviaire (FIF), mais agit de manière autofinancée via ses propres produits et le financement du groupe (sans emprunt externe direct, par endettement interne rémunéré auprès du groupe). Au niveau du groupe, CFF SA recourt notamment à des prêts rémunérés de la Trésorerie fédérale et bénéficie, du fait de la propriété fédérale, de conditions plus favorables que des sociétés immobilières privées. Les fonds publics affectés, tels que les indemnités ou les apports au FIF, financent exclusivement des tâches définies de transport et d’infrastructure. Inversement, aucun bénéfice n’est versé à des tiers : après couverture de l’exploitation, de l’entretien et du financement, tous les excédents et apports au système restent dans le rail et renforcent l’ensemble de l’entreprise."
         }
       ],
       "sourceAttributions": [
@@ -1019,8 +1019,8 @@
           "id": "fn-mobility",
           "title": "Accès au train",
           "sub": "Gare, accès et liaisons de quartier",
-          "text": "Gares et passages mènent les voyageurs aux quais et relient les quartiers. Là où le trafic croît, les CFF étendent les accès en alliant performance, haute culture du bâti, îlots de fraîcheur et espaces accueillants.",
-          "boundary": "Compétence : CFF Infrastructure assure voies et quais ; CFF Immobilier gère bâtiments de gare et accès selon l’installation.",
+          "text": "Gares et passages mènent les voyageurs aux quais et relient les quartiers. Là où le trafic croît, les CFF étendent les accès en alliant performance, bonne culture du bâti, îlots de fraîcheur et espaces accueillants.",
+          "boundary": "Compétence : CFF Infrastructure assure voies et quais ; CFF Immobilier gère en principe bâtiments de gare et accès.",
           "deepDiveId": "M02",
           "deepDiveLabel": "Approfondissement : Gares et offres commerciales",
           "icon": "train-station-small",
@@ -1035,7 +1035,7 @@
           "title": "Espaces pour les tâches d’exploitation",
           "sub": "Ateliers, bâtiments techniques et d’exploitation",
           "text": "Outre les voies, le rail requiert ateliers de maintenance, postes d’enclenchement, bâtiments techniques et locaux opérationnels, répartis entre halles modernes et édifices ferroviaires historiques.",
-          "boundary": "Délimitation : CFF Immobilier gère les bâtiments ; les divisions opérationnelles assurent la circulation.",
+          "boundary": "Délimitation : CFF Immobilier gère les bâtiments ; les divisions Voyageurs, Infrastructure et Trafic marchandises assurent l’exploitation ferroviaire.",
           "deepDiveId": "M01",
           "deepDiveLabel": "Approfondissement : Portefeuille immobilier en bref",
           "icon": "workshop-tracks-small"
@@ -1055,8 +1055,8 @@
           "id": "fn-development",
           "title": "Développement et réserve",
           "sub": "Développement vers l’intérieur sur terrains déjà bâtis",
-          "text": "Là où aucun besoin ferroviaire durable ne subsiste, CFF Immobilier crée logements, activités et espaces verts sur des terrains déjà bâtis, préservant ainsi les surfaces naturelles hors zone à bâtir.",
-          "boundary": "Priorité : installations actives et réserves à long terme sont assurées en premier.",
+          "text": "Là où aucun besoin ferroviaire durable ne subsiste, CFF Immobilier valorise des terrains déjà bâtis pour des logements, des activités et des espaces verts. Par ce développement vers l’intérieur ancré dans la loi sur l’aménagement du territoire, de nouveaux espaces voient le jour en zone déjà bâtie plutôt que sur des surfaces vertes ou agricoles à l’extérieur.",
+          "boundary": "Priorité : l’exploitation ferroviaire (y compris les surfaces de réserve nécessaires) prime. CFF Immobilier ne développe que lorsqu’il est établi que la surface n’est plus requise pour l’exploitation ferroviaire.",
           "deepDiveId": "M04",
           "deepDiveLabel": "Approfondissement : Mixité, logement et loyers",
           "icon": "building-tree-small"
@@ -1093,7 +1093,7 @@
     "step3": {
       "nr": "3",
       "id": "step-3",
-      "overline": "Décisions sur les aires libérées",
+      "overline": "Décisions concernant les aires libérées",
       "title": "Sur les surfaces libérées : priorité au rail, puis planification publique",
       "paragraphs": [
         "Lorsqu’une surface partielle n’est plus nécessaire à l’exploitation ferroviaire, on examine d’abord si le site se prête à un nouvel usage et lequel. Si un développement entre en ligne de compte, il suit cinq étapes contraignantes avec les autorités et la population :"
@@ -1156,7 +1156,7 @@
       "overline": "Rentabilité et mécanismes",
       "title": "Tous les produits immobiliers restent dans le système ferroviaire",
       "paragraphs": [
-        "Au sein de CFF SA, CFF Immobilier agit de manière autofinancée et sans subventions fiscales. Compte de résultat, investissements et contributions à l’infrastructure ou à la caisse de pensions suivent des mécanismes clairement distincts :"
+        "Au sein de CFF SA, CFF Immobilier agit de manière autofinancée, sans subventions ni fonds du FIF. Le financement repose sur ses propres produits et des prêts internes rémunérés du groupe (le groupe recourant notamment à des prêts rémunérés de la Trésorerie fédérale). Compte de résultat, investissements et contributions à l’infrastructure ou à la caisse de pensions suivent des mécanismes distincts :"
       ],
       "levelsTitle": "Comment s’articulent finances et contributions",
       "levels": [
@@ -1513,7 +1513,7 @@
         "stageLabel": "6 · Finances",
         "moduleId": "M06",
         "question": "Comment CFF Immobilier se finance-t-il, et quel rôle joue l’argent des contribuables ?",
-        "directAnswer": "CFF Immobilier s’autofinance sans impôts : ses investissements passent par endettement interne auprès du groupe (sans emprunt externe direct) contre versement d’intérêts. Les fonds publics, tels que les indemnités ou le fonds d’infrastructure ferroviaire (FIF), financent exclusivement des tâches de transport et d’infrastructure.",
+        "directAnswer": "CFF Immobilier s’autofinance sans subventions ni fonds du FIF : les investissements passent par ses propres produits et par endettement interne rémunéré auprès du groupe, qui recourt notamment à des prêts rémunérés de la Trésorerie fédérale. Les indemnités et apports au FIF financent exclusivement le trafic et l’infrastructure.",
         "deepening": "La détention de toutes les actions de CFF SA par la Confédération doit être distinguée des fonds publics affectés. Dans les projets mixtes en gare, tâches, coûts et financements sont strictement séparés entre infrastructure ferroviaire et parts immobilières.",
         "sourceIds": [
           "src_sbb_gb",

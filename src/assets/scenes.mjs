@@ -1137,7 +1137,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
 
               <line x1="510" y1="464" x2="510" y2="470" stroke="#334155" stroke-width="1.6"/>
               <circle cx="510" cy="464" r="3.2" fill="#334155"/>
-              ${mapBadge(342, 492, 'building', t('Raumplanung (Gemeinde / Kanton)', 'Aménagement (commune / canton)', 'Pianificazione (Comune / Cantone)'), t('Regelt Nutzung, Dichte und Wohnen', 'Règle usages, densité et logements', 'Regola usi, densità e abitazioni'), { accent: '#334155', align: 'left' })}
+              ${mapBadge(342, 492, 'building', t('Raumplanung (Gemeinde / Kanton)', 'Aménagement (commune / canton)', 'Pianificazione (Comune / Cantone)'), t('Regelt Nutzung, Dichte & Freiraum', 'Règle usages, densité & espaces verts', 'Regola usi, densità & spazi verdi'), { accent: '#334155', align: 'left' })}
 
               <rect x="14" y="526" width="652" height="102" rx="6" fill="#FFFFFF" opacity="0.96" stroke="#CBD5E1" stroke-width="1"/>
               <line x1="${n1x}" y1="${n1y}" x2="${n5x}" y2="${n5y}" stroke="#BDBDBD" stroke-width="2.5"/>

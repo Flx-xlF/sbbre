@@ -908,7 +908,7 @@
         },
         {
           "heading": "Bundeseigentum, öffentliche Mittel und eigenwirtschaftliche Tätigkeit",
-          "text": "Obwohl die Aktien der SBB AG vollständig dem Bund gehören, wird SBB Immobilien nicht über Steuergelder finanziert, sondern arbeitet eigenwirtschaftlich über eigene Erträge und die Konzernfinanzierung (ohne direkte externe Geldaufnahme, sondern über interne Verschuldung beim Konzern gegen entsprechende Zinsen). Zweckgebundene öffentliche Mittel wie Bestellerabgeltungen und Einlagen in den Bahninfrastrukturfonds (BIF) fliessen ausschliesslich in definierte Verkehrs- und Infrastrukturaufgaben. Umgekehrt gibt es keine Gewinnausschüttung an Dritte: Nach Deckung von Betrieb, Unterhalt und Finanzierung bleiben sämtliche Überschüsse und Systembeiträge von SBB Immobilien im Bahnsystem und stärken das Gesamtunternehmen."
+          "text": "Obwohl die Aktien der SBB AG vollständig dem Bund gehören, erhält SBB Immobilien keine Subventionen und keine Mittel aus dem Bahninfrastrukturfonds (BIF), sondern arbeitet eigenwirtschaftlich über eigene Erträge und die Konzernfinanzierung (ohne direkte externe Geldaufnahme, sondern über verzinsliche interne Verschuldung beim Konzern). Auf Konzernebene greift die SBB AG unter anderem auf verzinsliche Darlehen der Bundestresorerie zurück und profitiert durch die Bundeseigentümerschaft von günstigeren Konditionen als private Immobiliengesellschaften. Zweckgebundene öffentliche Mittel wie Bestellerabgeltungen und BIF-Einlagen fliessen ausschliesslich in definierte Verkehrs- und Infrastrukturaufgaben. Umgekehrt gibt es keine Gewinnausschüttung an Dritte: Nach Deckung von Betrieb, Unterhalt und Finanzierung bleiben sämtliche Überschüsse und Systembeiträge von SBB Immobilien im Bahnsystem und stärken das Gesamtunternehmen."
         }
       ],
       "sourceAttributions": [
@@ -1019,8 +1019,8 @@
           "id": "fn-mobility",
           "title": "Zugang zur Bahn",
           "sub": "Bahnhof, Zugänge und Quartierverbindungen",
-          "text": "Bahnhöfe und Durchgänge führen Reisende sicher zum Zug und verbinden Quartiere. Wo Frequenzen steigen, baut die SBB die Zugänge aus und verbindet Leistungsfähigkeit mit hoher Baukultur, Hitzeschutz und einladenden Freiräumen.",
-          "boundary": "Zuständigkeit: Gleise und Perrons betreut SBB Infrastruktur, Bahnhofsgebäude und Zugänge je nach Anlage SBB Immobilien.",
+          "text": "Bahnhöfe und Durchgänge führen Reisende sicher zum Zug und verbinden Quartiere. Wo Frequenzen steigen, baut die SBB die Zugänge aus und verbindet Leistungsfähigkeit mit guter Baukultur, Hitzeschutz und einladenden Freiräumen.",
+          "boundary": "Zuständigkeit: Gleise und Perrons betreut SBB Infrastruktur, Bahnhofsgebäude und Zugänge grundsätzlich SBB Immobilien.",
           "deepDiveId": "M02",
           "deepDiveLabel": "Vertiefung: Bahnhöfe und kommerzielle Angebote",
           "icon": "train-station-small",
@@ -1035,7 +1035,7 @@
           "title": "Räume für betriebliche Aufgaben",
           "sub": "Werkstätten, Technik- und Betriebsgebäude",
           "text": "Neben den Gleisen braucht der Bahnbetrieb Unterhaltswerke, Stellwerke, Technikbauten und Arbeitsräume. Diese Funktionen verteilen sich auf moderne Werkhallen und erhaltene historische Bahnbauten.",
-          "boundary": "Abgrenzung: SBB Immobilien stellt und unterhält die Bauten; den Bahnbetrieb führen die operativen Divisionen.",
+          "boundary": "Abgrenzung: SBB Immobilien stellt und unterhält die Bauten; den Bahnbetrieb führen die Divisionen Personenverkehr, Infrastruktur und Güterverkehr.",
           "deepDiveId": "M01",
           "deepDiveLabel": "Vertiefung: Das Immobilienportfolio im Überblick",
           "icon": "workshop-tracks-small"
@@ -1055,8 +1055,8 @@
           "id": "fn-development",
           "title": "Entwicklung und Reserve",
           "sub": "Innenentwicklung auf bereits bebauten Arealen",
-          "text": "Wo langfristig kein Bahnbedarf mehr besteht, schafft SBB Immobilien Wohn- und Geschäftsraum sowie begrünte Freiräume auf bereits bebautem Land und schont so Grünflächen ausserhalb der Siedlung.",
-          "boundary": "Vorrangprinzip: Aktive Bahnanlagen und Reserven werden zuerst gesichert.",
+          "text": "Wo langfristig kein Bahnbedarf mehr besteht, nutzt SBB Immobilien bereits bebautes Land für Wohn- und Geschäftsraum sowie begrünte Freiräume. Durch diese im Raumplanungsgesetz verankerte Siedlungsentwicklung nach innen entsteht neuer Raum im bestehenden Siedlungsgebiet statt auf Grün- und Landwirtschaftsflächen ausserhalb.",
+          "boundary": "Vorrangprinzip: Der Bahnbetrieb (einschliesslich allfällig nötiger Reserveflächen) hat Priorität. SBB Immobilien entwickelt nur, wenn sichergestellt ist, dass die Fläche nicht mehr für den Bahnbetrieb benötigt wird.",
           "deepDiveId": "M04",
           "deepDiveLabel": "Vertiefung: Nutzungsmix, Wohnen und Mietzinse",
           "icon": "building-tree-small"
@@ -1093,7 +1093,7 @@
     "step3": {
       "nr": "3",
       "id": "step-3",
-      "overline": "Entscheide auf frei werdenden Arealen",
+      "overline": "Entscheide über frei werdende Areale",
       "title": "Auf frei werdenden Flächen gilt: zuerst Bahnbedarf, dann öffentliche Planung",
       "paragraphs": [
         "Wird eine Teilfläche nicht mehr für den Bahnbetrieb benötigt, wird zunächst geprüft, ob und für welche Nutzung sich das Areal eignet. Kommt eine Entwicklung infrage, durchläuft sie fünf verbindliche Schritte gemeinsam mit Behörden und Bevölkerung:"
@@ -1156,7 +1156,7 @@
       "overline": "Wirtschaftlichkeit und Mechanismen",
       "title": "Alle Immobilienerträge bleiben im Bahnsystem",
       "paragraphs": [
-        "SBB Immobilien arbeitet innerhalb der SBB AG eigenwirtschaftlich und ohne Steuergelder. Ergebnisrechnung, Investitionen und Beiträge an Infrastruktur oder Pensionskasse folgen dabei klar getrennten Mechanismen:"
+        "SBB Immobilien arbeitet innerhalb der SBB AG eigenwirtschaftlich und erhält keine direkten Subventionen oder Mittel aus dem Bahninfrastrukturfonds. Die Finanzierung erfolgt über eigene Erträge sowie verzinsliche konzerninterne Darlehen (wobei der Konzern unter anderem auf verzinsliche Darlehen der Bundestresorerie zurückgreift). Ergebnisrechnung, Investitionen und Beiträge an Infrastruktur oder Pensionskasse folgen dabei klar getrennten Mechanismen:"
       ],
       "levelsTitle": "Wie Finanzen und Beiträge zusammenspielen",
       "levels": [
@@ -1513,7 +1513,7 @@
         "stageLabel": "6 · Finanzen",
         "moduleId": "M06",
         "question": "Wie finanziert sich SBB Immobilien, und welche Rolle spielen Steuergelder?",
-        "directAnswer": "SBB Immobilien arbeitet eigenwirtschaftlich und nicht mit Steuergeldern: Investitionen werden über interne Verschuldung beim Konzern (Konzernfinanzierung) gedeckt, da SBB Immobilien keine direkte externe Geldaufnahme vornehmen kann und dafür entsprechende Zinsen an den Konzern zahlt. Öffentliche Mittel wie Bestellerabgeltungen oder Einlagen in den Bahninfrastrukturfonds (BIF) finanzieren gezielt Verkehrs- und Infrastrukturaufgaben.",
+        "directAnswer": "SBB Immobilien arbeitet eigenwirtschaftlich ohne Subventionen und ohne BIF-Mittel: Investitionen werden über eigene Erträge und verzinsliche interne Verschuldung beim Konzern (Konzernfinanzierung) gedeckt, da der Konzern unter anderem verzinsliche Darlehen der Bundestresorerie nutzt. Öffentliche Abgeltungen und BIF-Einlagen finanzieren gezielt Verkehrs- und Infrastrukturaufgaben.",
         "deepening": "Dass der Bund alle Aktien der SBB AG hält, ist von zweckgebundenen öffentlichen Geldern klar zu trennen. Bei gemischten Bahnhofs- und Arealvorhaben werden Aufgaben, Kosten und Finanzierung strikt zwischen Bahninfrastruktur und Immobilienteilen abgegrenzt.",
         "sourceIds": [
           "src_sbb_gb",

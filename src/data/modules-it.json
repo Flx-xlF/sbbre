@@ -908,7 +908,7 @@
         },
         {
           "heading": "Proprietà federale, fondi pubblici e attività autofinanziata",
-          "text": "Sebbene le azioni di FFS SA appartengano interamente alla Confederazione, FFS Immobili non è finanziato dalle imposte, bensì opera in autofinanziamento tramite i propri ricavi e il finanziamento di Gruppo (senza ricorso diretto al mercato esterno, bensì tramite indebitamento interno verso il Gruppo con relativi interessi). I mezzi pubblici vincolati, come le indennità o i conferimenti al Fondo per l’infrastruttura ferroviaria (FIF), finanziano esclusivamente compiti definiti di traffico e infrastruttura. All’inverso non vi è alcuna distribuzione di utili a terzi: dopo la copertura di esercizio, manutenzione e finanziamento, tutte le eccedenze e gli apporti al sistema restano nella ferrovia e rafforzano l’azienda."
+          "text": "Sebbene le azioni di FFS SA appartengano interamente alla Confederazione, FFS Immobili non riceve sovvenzioni né mezzi dal Fondo per l’infrastruttura ferroviaria (FIF), bensì opera in autofinanziamento tramite i propri ricavi e il finanziamento di Gruppo (senza ricorso diretto al mercato esterno, bensì tramite indebitamento interno remunerato presso il Gruppo). A livello di Gruppo, FFS SA ricorre tra l’altro a prestiti remunerati della Tesoreria federale e beneficia, grazie alla proprietà federale, di condizioni più favorevoli rispetto a società immobiliari private. I mezzi pubblici vincolati, come le indennità o i conferimenti al FIF, finanziano esclusivamente compiti definiti di traffico e infrastruttura. All’inverso non vi è alcuna distribuzione di utili a terzi: dopo la copertura di esercizio, manutenzione e finanziamento, tutte le eccedenze e gli apporti al sistema restano nella ferrovia e rafforzano l’azienda."
         }
       ],
       "sourceAttributions": [
@@ -1019,8 +1019,8 @@
           "id": "fn-mobility",
           "title": "Accesso al treno",
           "sub": "Stazione, accessi e collegamenti di quartiere",
-          "text": "Stazioni e sottopassi conducono ai binari e collegano i quartieri. Dove cresce il traffico, le FFS potenziano gli accessi coniugando capacità, alta cultura edilizia, mitigazione del calore e spazi accoglienti.",
-          "boundary": "Competenza: FFS Infrastruttura cura binari e marciapiedi; FFS Immobili gestisce edifici di stazione e accessi secondo l’impianto.",
+          "text": "Stazioni e sottopassi conducono ai binari e collegano i quartieri. Dove cresce il traffico, le FFS potenziano gli accessi coniugando capacità, buona cultura edilizia, mitigazione del calore e spazi accoglienti.",
+          "boundary": "Competenza: FFS Infrastruttura cura binari e marciapiedi; FFS Immobili gestisce di principio edifici di stazione e accessi.",
           "deepDiveId": "M02",
           "deepDiveLabel": "Approfondimento: Stazioni e offerte commerciali",
           "icon": "train-station-small",
@@ -1035,7 +1035,7 @@
           "title": "Spazi per compiti d’esercizio",
           "sub": "Officine, edifici tecnici e d’esercizio",
           "text": "Oltre ai binari occorrono officine di manutenzione, apparati centrali, edifici tecnici e spazi di lavoro, distribuiti tra capannoni moderni ed edifici ferroviari storici tutelati.",
-          "boundary": "Delimitazione: FFS Immobili gestisce gli edifici; l’esercizio ferroviario spetta alle divisioni operative.",
+          "boundary": "Delimitazione: FFS Immobili gestisce gli edifici; l’esercizio ferroviario spetta alle divisioni Viaggiatori, Infrastruttura e Traffico merci.",
           "deepDiveId": "M01",
           "deepDiveLabel": "Approfondimento: Portafoglio immobiliare in breve",
           "icon": "workshop-tracks-small"
@@ -1055,8 +1055,8 @@
           "id": "fn-development",
           "title": "Sviluppo e riserva",
           "sub": "Sviluppo centripeto su aree già edificate",
-          "text": "Dove non sussiste più fabbisogno ferroviario durevole, FFS Immobili crea abitazioni, spazi commerciali e aree verdi su suolo già edificato, tutelando gli spazi verdi esterni agli insediamenti.",
-          "boundary": "Priorità: impianti attivi e riserve a lungo termine vengono garantiti per primi.",
+          "text": "Dove non sussiste più fabbisogno ferroviario durevole, FFS Immobili utilizza suolo già edificato per abitazioni, spazi commerciali e aree verdi. Grazie a questo sviluppo centripeto previsto dalla legge sulla pianificazione del territorio, i nuovi spazi sorgono nell’abitato esistente anziché su superfici verdi o agricole esterne.",
+          "boundary": "Priorità: l’esercizio ferroviario (incluse eventuali superfici di riserva necessarie) ha la precedenza. FFS Immobili sviluppa solo quando è accertato che l’area non serve più all’esercizio ferroviario.",
           "deepDiveId": "M04",
           "deepDiveLabel": "Approfondimento: Mix d’uso, abitazione e pigioni",
           "icon": "building-tree-small"
@@ -1156,7 +1156,7 @@
       "overline": "Economicità e meccanismi",
       "title": "Tutti i ricavi immobiliari rimangono nel sistema ferroviario",
       "paragraphs": [
-        "All’interno di FFS SA, FFS Immobili opera in autofinanziamento e senza fondi fiscali. Conto economico, investimenti e contributi a infrastruttura o Cassa pensioni seguono meccanismi chiaramente distinti:"
+        "All’interno di FFS SA, FFS Immobili opera in autofinanziamento senza sovvenzioni né fondi del FIF. Il finanziamento avviene tramite ricavi propri e prestiti interni remunerati del Gruppo (con il Gruppo che ricorre tra l’altro a prestiti remunerati della Tesoreria federale). Conto economico, investimenti e contributi a infrastruttura o Cassa pensioni seguono meccanismi distinti:"
       ],
       "levelsTitle": "Come si collegano finanze e contributi",
       "levels": [
@@ -1513,7 +1513,7 @@
         "stageLabel": "6 · Finanze",
         "moduleId": "M06",
         "question": "Come si finanzia FFS Immobili, e che ruolo hanno i fondi pubblici?",
-        "directAnswer": "FFS Immobili si autofinanzia senza imposte: gli investimenti sono coperti tramite indebitamento interno verso il Gruppo (finanziamento di Gruppo), poiché FFS Immobili non può raccogliere capitali direttamente all’esterno e versa i relativi interessi al Gruppo. I fondi pubblici, come le indennità per il traffico regionale o il Fondo infrastruttura ferroviaria (FIF), finanziano esclusivamente compiti di trasporto e infrastruttura.",
+        "directAnswer": "FFS Immobili si autofinanzia senza sovvenzioni né fondi del FIF: gli investimenti sono coperti da ricavi propri e indebitamento interno remunerato verso il Gruppo, che ricorre tra l’altro a prestiti remunerati della Tesoreria federale. Indennità e conferimenti al FIF finanziano esclusivamente traffico e infrastruttura.",
         "deepening": "La proprietà federale di tutte le azioni FFS SA va distinta dai fondi pubblici vincolati. Nei progetti misti in stazione compiti, costi e finanziamenti vengono rigorosamente separati tra infrastruttura ferroviaria e quote immobiliari.",
         "sourceIds": [
           "src_sbb_gb",
