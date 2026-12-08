@@ -452,7 +452,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
           <text x="51" y="99" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.6" font-weight="700">${t('SBB', 'CFF', 'FFS')}</text>
           <text x="101" y="99" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="8.6" font-weight="700">${t('Partner', 'Part.', 'Partner')}</text>
           <rect x="14" y="114" width="124" height="26" fill="#5A5A5A"/>
-          <text x="76" y="131" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="9.2" font-weight="700">${t('Nur bei Fremdbesitz', 'Si sol hors CFF', 'Se suolo di terzi')}</text>
+          <text x="76" y="131" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="9.2" font-weight="700">${t('Geteiltes Eigentum', 'Propriété partagée', 'Proprietà condivisa')}</text>
           <text x="76" y="166" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="10.2" font-weight="700">${t('→ Anteilige Erträge', '→ Revenus partagés', '→ Ricavi ripartiti')}</text>
         </g>
 

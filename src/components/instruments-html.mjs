@@ -420,8 +420,8 @@ function renderInstrument2Comp(lang, iconFn, openDeepDive) {
       id: 'partner',
       name: t(lang, 'Partnerschaft (Ausnahme)', 'Partenariat (exception)', 'Partenariato (eccezione)'),
       icon: 'merge-small',
-      influence: t(lang, 'Geteilt / vertraglich (bei Fremdbesitz)', 'Partagée / contractuelle (sol tiers)', 'Condivisa / contrattuale (suolo terzi)'),
-      capital: t(lang, 'Projektspezifisch (nie aus Finanzgründen)', 'Selon le projet (jamais financier)', 'Per progetto (mai per motivi finanziari)'),
+      influence: t(lang, 'Geteilt / vertraglich (geteiltes Eigentum)', 'Partagée / contrat (propriété partagée)', 'Condivisa / contratto (proprietà condivisa)'),
+      capital: t(lang, 'Projektspezifisch (keine Finanzierungsnot)', 'Selon le projet (pas pour financer)', 'Per progetto (non per finanziamento)'),
       risk: t(lang, 'Geteilt zwischen Partnern', 'Partagée entre partenaires', 'Condiviso tra partner'),
       revenue: t(lang, 'Anteilige Erträge', 'Revenus partagés', 'Ricavi proporzionali')
     },
@@ -438,9 +438,9 @@ function renderInstrument2Comp(lang, iconFn, openDeepDive) {
 
   const defaultReadout = t(
     lang,
-    'Grundsatz ist das langfristige Halten des Bodens (Eigenentwicklung oder Baurecht); Partnerschaften (nur bei Fremdbesitz) und Verkäufe bleiben seltene Ausnahmen.',
-    'Le principe est la détention à long terme du sol (en propre ou en droit de superficie) ; partenariats (sol tiers) et ventes restent de rares exceptions.',
-    'Il principio è il mantenimento a lungo termine del suolo (in proprio o in diritto di superficie); partenariati (suolo terzi) e vendite restano rare eccezioni.'
+    'Grundsatz ist das langfristige Halten des Bodens (Eigenentwicklung oder Baurecht); Partnerschaften bei geteiltem Eigentum und Verkäufe bleiben seltene Ausnahmen.',
+    'Le principe est la détention à long terme du sol (en propre ou en droit de superficie) ; partenariats en propriété partagée et ventes restent de rares exceptions.',
+    'Il principio è il mantenimento a lungo termine del suolo (in proprio o in diritto di superficie); partenariati in proprietà condivisa e vendite restano rare eccezioni.'
   );
 
   return `
