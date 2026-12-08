@@ -634,8 +634,8 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
         <!-- Rechter Zielpunkt: Heute -->
         <rect x="586" y="34" width="82" height="154" rx="8" fill="#EDF2FB" stroke="#2D327D" stroke-width="1.4"/>
         <text x="627" y="64" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.8" font-weight="700">${t('Heute', 'Aujourd’hui', 'Oggi')}</text>
-        <text x="627" y="92" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="9.5" font-weight="700">${t('Mehrfach-', 'Mandat', 'Mandato')}</text>
-        <text x="627" y="106" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="9.5" font-weight="700">${t('auftrag', 'multiple', 'multiplo')}</text>
+        <text x="627" y="92" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="9.5" font-weight="700">${t('Halten &amp;', 'Détenir &amp;', 'Mantenere &amp;')}</text>
+        <text x="627" y="106" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="9.5" font-weight="700">${t('Entwickeln', 'développer', 'sviluppare')}</text>
         <text x="627" y="134" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.6" font-weight="700">${t('100 % Bahn', '100 % rail', '100 % ferrovia')}</text>
 
         <!-- Spur Organisation -->

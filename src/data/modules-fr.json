@@ -129,18 +129,18 @@
       "icon": "merge-small",
       "h1": "Comment l’actuelle division CFF Immobilier est-elle née ?",
       "shortTitle": "Genèse de CFF Immobilier",
-      "kurzantwort": "Le rôle actuel de CFF Immobilier s’est construit par étapes. Avec le nouveau cadre d’entreprise de CFF SA, les compétences immobilières ont été regroupées dès 2001 et détachées d’Infrastructure en 2003. Depuis 2009, CFF Immobilier est une division du groupe. Des programmes stratégiques ultérieurs ont renforcé les investissements propres, le développement à long terme et les revenus durables à l’échelle du portefeuille.",
+      "kurzantwort": "Le rôle actuel de CFF Immobilier s’est construit par étapes. Avec le nouveau cadre d’entreprise de CFF SA, les compétences immobilières ont été regroupées dès 2001 et détachées d’Infrastructure en 2003. Depuis 2009, CFF Immobilier est une division du groupe. Par la suite, les investissements propres, le développement à long terme et les revenus durables ont pris le pas sur les ventes.",
       "soFunktioniertEs": {
         "paragraphs": [
-          "Avec la loi sur les CFF (1998/1999) et la création de CFF SA, l’entreprise a reçu un cadre de gestion économique. Après le détachement organisationnel d’Infrastructure (2003), la comptabilité des immobilisations a été apurée jusqu’en 2006 afin de séparer clairement infrastructure ferroviaire et parc immobilier.",
-          "Dès 2003 déjà, CFF Immobilier a versé des paiements compensatoires variables à CFF Infrastructure. En 2006, le concept d’assainissement de la caisse de pensions CFF a été adopté ; dès 2007 ont suivi les contributions d’assainissement correspondantes ainsi que le paiement compensatoire annuel fixé à 150 mio CHF par an à CFF Infrastructure. En 2009, CFF Immobilier a obtenu le statut de division du groupe.",
-          "Avec les programmes stratégiques et d’investissement de 2011 et 2017, les investissements propres et la diversification des revenus ont gagné en poids. En 2019, l’orientation vers la détention à long terme a été confirmée, tout en maintenant la possibilité de ventes d’apurement."
+          "Avec la loi sur les CFF (1998/1999) et la création de CFF SA, l’entreprise a reçu un cadre de gestion économique. Après le détachement organisationnel d’Infrastructure (2003), la comptabilité des immobilisations a été apurée jusqu’en 2006 afin d’attribuer en interne les terrains soit à CFF Infrastructure (si nécessaires à l’exploitation ferroviaire), soit à CFF Immobilier (s’ils ne sont plus nécessaires à l’exploitation ferroviaire).",
+          "Dès 2003 déjà, CFF Immobilier a versé des paiements compensatoires variables à CFF Infrastructure. Depuis 2007, le montant est fixé à 150 mio CHF par an. En 2006, le concept d’assainissement de la caisse de pensions CFF a été adopté ; dès 2007 ont suivi les contributions correspondantes. En 2009, CFF Immobilier a obtenu le statut de division du groupe.",
+          "Si, dans les premières années suivant la création, les ventes jouaient encore un rôle important aux côtés du développement, la hausse des revenus courants et des investissements propres les a progressivement rendues superflues. Depuis 2019 prévaut une claire orientation vers la détention, tout en maintenant la possibilité de ventes d’apurement."
         ]
       },
       "instrumentId": "timeline-history",
       "haeufigeFrage": {
         "question": "Quel rôle la caisse de pensions a-t-elle joué dans la création de CFF Immobilier ?",
-        "einordnung": "Le regroupement organisationnel a débuté dès la réforme ferroviaire de 1998/1999.",
+        "einordnung": "Lors de la création de CFF Immobilier (2001–2003), la caisse de pensions n’a joué aucun rôle : le regroupement organisationnel a débuté dès la réforme ferroviaire de 1998/1999.",
         "entscheidenderPunkt": "Le concept d’assainissement CP (2006) et les contributions correspondantes dès 2007 ne se sont ajoutés que plusieurs années plus tard comme fonction financière définie."
       },
       "sourceIds": [
@@ -694,7 +694,7 @@
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Comment l’instrument de mise en œuvre est-il choisi ?",
-        "einordnung": "Dans le prolongement des programmes stratégiques de 2011 et 2017, la détention à long terme sert depuis 2019 de ligne directrice claire : par développement propre, partenariat ou droit de superficie selon le CC, le sol reste en principe propriété de CFF SA.",
+        "einordnung": "Depuis 2019, la détention à long terme sert de ligne directrice claire : par développement propre, partenariat ou droit de superficie selon le CC, le sol reste en principe propriété de CFF SA.",
         "entscheidenderPunkt": "Les ventes se limitent à de rares exceptions d’apurement du portefeuille lorsqu’il n’existe ni besoin ferroviaire ni importance stratégique du site."
       },
       "sourceIds": [
@@ -980,7 +980,7 @@
         },
         {
           "lead": "100 pour cent en faveur du rail :",
-          "text": "Aucun bénéfice n’est versé à des tiers : après couverture de l’exploitation, de l’entretien et du financement, tous les excédents et contributions à l’infrastructure renforcent les CFF et le système ferroviaire."
+          "text": "Aucun bénéfice n’est versé à des tiers. Après couverture de l’exploitation, de l’entretien et du financement, tous les excédents et contributions à l’infrastructure renforcent les CFF et le système ferroviaire."
         }
       ],
       "keyFigures": [
@@ -1322,7 +1322,7 @@
         {
           "period": "2011–2019",
           "title": "Investissements & détention",
-          "text": "Programmes stratégiques et d’investissement (2011/2017) ; depuis 2019 prévaut une claire priorité à la détention (ventes limitées à de rares exceptions d’apurement)."
+          "text": "Passage des ventes initiales aux investissements propres ; depuis 2019 prévaut une claire priorité à la détention (ventes limitées à de rares exceptions d’apurement)."
         },
         {
           "period": "Aujourd’hui",

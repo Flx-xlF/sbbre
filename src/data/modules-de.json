@@ -129,18 +129,18 @@
       "icon": "merge-small",
       "h1": "Wie ist die heutige Division SBB Immobilien entstanden?",
       "shortTitle": "Entstehung von SBB Immobilien",
-      "kurzantwort": "Die heutige Rolle von SBB Immobilien entstand schrittweise. Mit dem neuen Unternehmensrahmen der SBB AG wurden die Immobilienkompetenzen ab 2001 gebündelt und 2003 organisatorisch aus Infrastruktur herausgelöst. Seit 2009 ist SBB Immobilien eine Konzerndivision. Spätere Strategieprogramme stärkten Eigeninvestitionen, die langfristige Portfolioentwicklung und nachhaltige Erträge über das Immobilienportfolio hinweg.",
+      "kurzantwort": "Die heutige Rolle von SBB Immobilien entstand schrittweise. Mit dem neuen Unternehmensrahmen der SBB AG wurden die Immobilienkompetenzen ab 2001 gebündelt und 2003 organisatorisch aus Infrastruktur herausgelöst. Seit 2009 ist SBB Immobilien eine Konzerndivision. In der Folge rückten Eigeninvestitionen, die langfristige Portfolioentwicklung und nachhaltige Erträge anstelle von Verkäufen ins Zentrum.",
       "soFunktioniertEs": {
         "paragraphs": [
-          "Mit dem Bundesgesetz über die Schweizerischen Bundesbahnen (SBBG) von 1998/1999 und dem Start der SBB AG erhielt das Unternehmen einen betriebswirtschaftlichen Rahmen. Nach der Herauslösung der Immobilienaktivitäten aus Infrastruktur (2003) wurde bis 2006 die Anlagenrechnung bereinigt, um Bahninfrastruktur und Immobilienbestand klar voneinander abzugrenzen.",
-          "Bereits ab 2003 leistete SBB Immobilien variierende Ausgleichszahlungen an SBB Infrastruktur. 2006 wurde das Sanierungskonzept für die Pensionskasse SBB beschlossen; ab 2007 folgten die entsprechenden Sanierungsbeiträge sowie die auf 150 Mio. CHF pro Jahr fixierte Ausgleichszahlung an SBB Infrastruktur. 2009 erhielt SBB Immobilien den Status einer Konzerndivision.",
-          "Mit den Strategie- und Investitionsprogrammen von 2011 und 2017 gewannen Eigeninvestitionen und die Diversifikation der Erträge zusätzlich an Gewicht. 2019 wurde die klare Halteorientierung bestätigt, bei weiterhin möglichen Verkäufen zur Portfoliobereinigung."
+          "Mit dem Bundesgesetz über die Schweizerischen Bundesbahnen (SBBG) von 1998/1999 und dem Start der SBB AG erhielt das Unternehmen einen betriebswirtschaftlichen Rahmen. Nach der Herauslösung der Immobilienaktivitäten aus Infrastruktur (2003) wurde bis 2006 die Anlagenrechnung bereinigt, um die Grundstücke intern entweder SBB Infrastruktur (falls bahnbetrieblich benötigt) oder SBB Immobilien (falls nicht mehr bahnbetrieblich benötigt) zuzuweisen.",
+          "Bereits ab 2003 leistete SBB Immobilien variierende Ausgleichszahlungen an SBB Infrastruktur. Seit 2007 ist die Summe auf 150 Mio. CHF pro Jahr fixiert. 2006 wurde das Sanierungskonzept für die Pensionskasse SBB beschlossen; ab 2007 folgten die entsprechenden Sanierungsbeiträge. 2009 erhielt SBB Immobilien den Status einer Konzerndivision.",
+          "Standen in den ersten Jahren nach der Gründung neben der Entwicklung auch Verkäufe im Vordergrund, wurden diese dank zunehmender laufender Erträge und Eigeninvestitionen schrittweise entbehrlich. Seit 2019 gilt eine klare Halteorientierung, bei weiterhin möglichen Verkäufen zur Portfoliobereinigung."
         ]
       },
       "instrumentId": "timeline-history",
       "haeufigeFrage": {
         "question": "Welche Rolle spielte die Pensionskasse bei der Entstehung von SBB Immobilien?",
-        "einordnung": "Die organisatorische Bündelung begann bereits direkt nach der Bahnreform von 1998/1999.",
+        "einordnung": "Bei der Entstehung von SBB Immobilien (2001–2003) spielte die Pensionskasse keine Rolle: Die organisatorische Bündelung begann bereits direkt nach der Bahnreform von 1998/1999.",
         "entscheidenderPunkt": "Das PK-Sanierungskonzept (2006) und die entsprechenden Beiträge ab 2007 kamen erst Jahre später als definierte finanzielle Funktion hinzu."
       },
       "sourceIds": [
@@ -694,7 +694,7 @@
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Wie wird das passende Umsetzungsinstrument gewählt?",
-        "einordnung": "Aufbauend auf den Strategieprogrammen von 2011 und 2017 gilt seit 2019 die klare Halteorientierung als Leitlinie: Über Eigenentwicklung, Partnerschaft oder Baurecht nach ZGB bleibt der Boden grundsätzlich im Eigentum der SBB AG.",
+        "einordnung": "Seit 2019 gilt die klare Halteorientierung als Leitlinie: Über Eigenentwicklung, Partnerschaft oder Baurecht nach ZGB bleibt der Boden grundsätzlich im Eigentum der SBB AG.",
         "entscheidenderPunkt": "Verkäufe beschränken sich auf seltene Ausnahmen zur Portfoliobereinigung, wenn weder Bahnbedarf noch strategische Standortbedeutung bestehen."
       },
       "sourceIds": [
@@ -980,7 +980,7 @@
         },
         {
           "lead": "100 Prozent zugunsten der Bahn:",
-          "text": "Es gibt keine Gewinnausschüttung an Dritte: Nach Deckung von Betrieb, Unterhalt und Finanzierung stärken sämtliche Überschüsse und Infrastrukturbeiträge die SBB und das Bahnsystem."
+          "text": "Es gibt keine Gewinnausschüttung an Dritte. Nach Deckung von Betrieb, Unterhalt und Finanzierung stärken sämtliche Überschüsse und Infrastrukturbeiträge die SBB und das Bahnsystem."
         }
       ],
       "keyFigures": [
@@ -1322,7 +1322,7 @@
         {
           "period": "2011–2019",
           "title": "Eigeninvestitionen & Halten",
-          "text": "Strategie- und Investitionsprogramme (2011/2017); seit 2019 gilt eine klare Halteorientierung (Verkäufe nur noch ausnahmsweise zur Bereinigung)."
+          "text": "Wandel von anfänglichen Verkäufen zu Eigeninvestitionen; seit 2019 gilt eine klare Halteorientierung (Verkäufe nur noch ausnahmsweise zur Bereinigung)."
         },
         {
           "period": "Heute",
