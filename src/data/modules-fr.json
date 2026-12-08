@@ -74,8 +74,8 @@
     "standLabel": "État",
     "dateModified": "2026-11-23",
     "glossaryLinksLabel": "Termes clés dans le glossaire",
-    "expandAllFaqsLabel": "Tout déplier",
-    "collapseAllFaqsLabel": "Tout replier",
+    "expandAllFaqsLabel": "Ouvrir les 12 cadrages",
+    "collapseAllFaqsLabel": "Fermer les 12 cadrages",
     "storyRail": [
       {
         "href": "#einstieg",
@@ -110,7 +110,7 @@
     "dossierGlossaryLabel": "Glossaire & sources",
     "fullReadExpandLabel": "Tout déployer",
     "fullReadCollapseLabel": "Replier les détails",
-    "allChaptersOverline": "Huit chapitres d’approfondissement",
+    "allChaptersOverline": "Partie 2 · Huit chapitres d’approfondissement",
     "allChaptersLead": "Les six étapes ci-dessus montrent la vue d’ensemble autour d’un site ferroviaire. Huit chapitres autonomes approfondissent chaque thème, de la genèse historique aux mécanismes financiers.",
     "chaptersReadStatusLabel": "{n} sur 8 chapitres lus",
     "chaptersResetLabel": "Réinitialiser la lecture",
@@ -130,7 +130,10 @@
     "arc2Kicker": "2 · 8 chapitres thématiques",
     "arc2Title": "Approfondir chaque sujet en détail",
     "arc2Lead": "Huit chapitres autonomes approfondissent histoire, portefeuille, gares, procédures de planification, logement, finances et pilotage.",
-    "arc2Cta": "Voir les 8 chapitres ↓"
+    "arc2Cta": "Voir les 8 chapitres ↓",
+    "stageCounterLabel": "Étape {n} sur 6",
+    "panoramaOverline": "Partie 1 · Vue d’ensemble en 6 étapes",
+    "arcReferenceNote": "En complément en bas de page : 12 questions fréquentes, 12 termes du glossaire et les 18 sources."
   },
   "modules": [
     {

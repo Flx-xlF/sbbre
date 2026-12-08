@@ -106,9 +106,9 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
 
   const defaultReadout = t(
     lang,
-    'Klicken Sie auf eine Zone oder Schaltfläche, um ihren konkreten Beitrag zum Gesamtsystem Bahn anzuzeigen.',
-    'Cliquez sur une zone ou un bouton pour afficher sa contribution concrète au système ferroviaire.',
-    'Clicca su una zona o su un pulsante per vedere il contributo concreto al sistema ferroviario.'
+    'Jede Zone am Bahnknoten erfüllt eine eigene Aufgabe für den Bahnbetrieb, die Reisenden oder das Gesamtportfolio (alle fünf Aufgaben sind unten in der Tabelle vollständig beschrieben).',
+    'Chaque zone du nœud ferroviaire remplit une mission distincte pour l’exploitation, les voyageurs ou le portefeuille (les cinq missions sont détaillées dans le tableau ci-dessous).',
+    'Ogni zona del nodo ferroviario svolge un compito distinto per l’esercizio, i viaggiatori o il portafoglio (tutti e cinque i compiti sono descritti nella tabella sottostante).'
   );
 
   return `
@@ -138,6 +138,7 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
                   <th>${t(lang, 'Aufgabe', 'Mission', 'Compito')}</th>
                   <th>${t(lang, 'Beispiele vor Ort', 'Exemples sur place', 'Esempi sul posto')}</th>
                   <th>${t(lang, 'Interne Einordnung (u. a.)', 'Classement interne (notamment)', 'Classificazione interna (tra l’altro)')}</th>
+                  <th>${t(lang, 'Beitrag zum Bahnsystem', 'Contribution au système ferroviaire', 'Contributo al sistema ferroviario')}</th>
                 </tr>
               </thead>
               <tbody>
@@ -146,6 +147,7 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
                     <td><strong>${r.task}</strong></td>
                     <td>${r.example}</td>
                     <td>${r.category}</td>
+                    <td>${r.outsideIn.replace(/^[^:]+:\s*/, '')}</td>
                   </tr>
                 `).join('')}
               </tbody>
@@ -180,9 +182,9 @@ function renderInstrument1Station(lang, iconFn, openDeepDive) {
 
   const defaultReadout = t(
     lang,
-    'Mobilität setzt den Rahmen; Läden ergänzen den Bahnhof, wobei SBB Mietflächen vergibt und Mietparteien Sortiment und Preise bestimmen. (Ebene wählen für Details)',
-    'La mobilité fixe le cadre ; les commerces complètent la gare, CFF attribuant les surfaces et les locataires fixant offre et prix. (Choisir un niveau)',
-    'La mobilità fissa il quadro; i negozi completano la stazione, con FFS per gli spazi e i locatari per offerta e prezzi. (Scegliere un livello)'
+    'Mobilität setzt den Rahmen; Läden ergänzen den Bahnhof, wobei SBB Mietflächen vergibt und Mietparteien Sortiment und Preise bestimmen.',
+    'La mobilité fixe le cadre ; les commerces complètent la gare, CFF attribuant les surfaces et les locataires fixant offre et prix.',
+    'La mobilità fissa il quadro; i negozi completano la stazione, con FFS per gli spazi e i locatari per offerta e prezzi.'
   );
 
   return `
@@ -352,9 +354,9 @@ function renderInstrument2Housing(lang, iconFn, openDeepDive) {
 
   const defaultReadout = t(
     lang,
-    'Klicken Sie auf ein Wohnmodell oben oder in der Grafik, um seine Funktionsweise und Abgrenzung anzuzeigen.',
-    'Cliquez sur un modèle ci-dessus ou dans le graphique pour afficher son fonctionnement et ses distinctions.',
-    'Cliccare su un modello sopra o nel grafico per visualizzarne il funzionamento e le distinzioni.'
+    'Am Gleisrand schützen Büro- und Gewerbebauten dahinterliegende Wohnungen vor Lärm; drei Wohnmodelle decken unterschiedliche Bedürfnisse ab.',
+    'En bordure des voies, bureaux et activités protègent les logements en retrait ; trois modèles d’habitat répondent à des besoins distincts.',
+    'Lungo i binari uffici e attività proteggono dal rumore le abitazioni retrostanti; tre modelli abitativi coprono esigenze diverse.'
   );
 
   return `
@@ -446,9 +448,9 @@ function renderInstrument2Comp(lang, iconFn, openDeepDive) {
 
   const defaultReadout = t(
     lang,
-    'Grundsatz ist das langfristige Halten des Bodens (Eigenbestand, Partnerschaft oder Baurecht); Verkäufe sind seltene Ausnahmen zur Portfoliobereinigung. (Instrument wählen)',
-    'Le principe est la détention à long terme du sol (en propre, partenariat ou droit de superficie) ; la vente reste une rare exception. (Choisir un instrument)',
-    'Il principio è il mantenimento a lungo termine del suolo (in proprio, partenariato o diritto di superficie); la vendita resta una rara eccezione. (Scegliere uno strumento)'
+    'Grundsatz ist das langfristige Halten des Bodens (Eigenbestand, Partnerschaft oder Baurecht); Verkäufe sind seltene Ausnahmen zur Portfoliobereinigung.',
+    'Le principe est la détention à long terme du sol (en propre, partenariat ou droit de superficie) ; la vente reste une rare exception.',
+    'Il principio è il mantenimento a lungo termine del suolo (in proprio, partenariato o diritto di superficie); la vendita resta una rara eccezione.'
   );
 
   return `
@@ -527,9 +529,9 @@ function renderInstrument3Finance(lang, iconFn, openDeepDive) {
 
   const defaultReadout = t(
     lang,
-    'Erträge abzüglich laufender Aufwendungen ergeben das Divisionsergebnis (100 % im Bahnsystem); Investitionen, Infrastruktur-Ausgleich, PK-Beiträge und BIF folgen getrennten Regeln. (Bereich wählen)',
-    'Les produits moins les charges courantes donnent le résultat de division (100 % dans le rail) ; investissements, compensation, CP et FIF suivent des règles distinctes. (Choisir une zone)',
-    'I ricavi meno gli oneri correnti determinano il risultato di divisione (100 % nella ferrovia); investimenti, compensazione, CP e FIF seguono regole distinte. (Scegliere un ambito)'
+    'Erträge abzüglich laufender Aufwendungen ergeben das Divisionsergebnis (100 % im Bahnsystem); Investitionen, Infrastruktur-Ausgleich, PK-Beiträge und BIF folgen getrennten Regeln.',
+    'Les produits moins les charges courantes donnent le résultat de division (100 % dans le rail) ; investissements, compensation, CP et FIF suivent des règles distinctes.',
+    'I ricavi meno gli oneri correnti determinano il risultato di divisione (100 % nella ferrovia); investimenti, compensazione, CP e FIF seguono regole distinte.'
   );
 
   return `
@@ -606,9 +608,9 @@ function renderInstrument4Governance(lang, iconFn, openDeepDive) {
 
   const defaultReadout = t(
     lang,
-    'Eignersteuerung, Unternehmensführung, Behördenbewilligung sowie Finanz- und Rechtskontrolle sind klar getrennte Ebenen. (Ebene wählen für Details)',
-    'Pilotage du propriétaire, conduite des CFF, autorisations publiques ainsi qu’audit et contrôle judiciaire constituent des niveaux distincts. (Choisir un niveau)',
-    'Indirizzo del proprietario, conduzione FFS, autorizzazioni pubbliche nonché revisione e controllo giudiziario costituiscono livelli distinti. (Scegliere un livello)'
+    'Eignersteuerung, Unternehmensführung, Behördenbewilligung sowie Finanz- und Rechtskontrolle sind klar getrennte Ebenen.',
+    'Pilotage du propriétaire, conduite des CFF, autorisations publiques ainsi qu’audit et contrôle judiciaire constituent des niveaux distincts.',
+    'Indirizzo del proprietario, conduzione FFS, autorizzazioni pubbliche nonché revisione e controllo giudiziario costituiscono livelli distinti.'
   );
 
   return `

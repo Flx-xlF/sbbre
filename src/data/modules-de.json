@@ -74,8 +74,8 @@
     "standLabel": "Stand",
     "dateModified": "2026-11-23",
     "glossaryLinksLabel": "Zentrale Begriffe im Glossar",
-    "expandAllFaqsLabel": "Alle öffnen",
-    "collapseAllFaqsLabel": "Alle schliessen",
+    "expandAllFaqsLabel": "Alle 12 Einordnungen öffnen",
+    "collapseAllFaqsLabel": "Alle 12 Einordnungen schliessen",
     "storyRail": [
       {
         "href": "#einstieg",
@@ -110,7 +110,7 @@
     "dossierGlossaryLabel": "Glossar & Quellen",
     "fullReadExpandLabel": "Alle Details ausklappen",
     "fullReadCollapseLabel": "Details einklappen",
-    "allChaptersOverline": "Acht Vertiefungskapitel",
+    "allChaptersOverline": "Teil 2 · Acht Vertiefungskapitel",
     "allChaptersLead": "Die sechs Etappen oben zeigen das Zusammenspiel am Bahnstandort im Überblick. Acht eigenständige Kapitel vertiefen einzelne Fragen im Detail, von der historischen Entstehung bis zu den Finanzmechanismen.",
     "chaptersReadStatusLabel": "{n} von 8 Kapiteln gelesen",
     "chaptersResetLabel": "Lesestatus zurücksetzen",
@@ -130,7 +130,10 @@
     "arc2Kicker": "2 · 8 Vertiefungskapitel",
     "arc2Title": "Einzelne Themen im Detail nachschlagen",
     "arc2Lead": "Acht eigenständige Kapitel vertiefen Geschichte, Portfolio, Bahnhöfe, Planungsverfahren, Wohnen, Finanzen und Steuerung.",
-    "arc2Cta": "Zu den 8 Kapiteln ↓"
+    "arc2Cta": "Zu den 8 Kapiteln ↓",
+    "stageCounterLabel": "Etappe {n} von 6",
+    "panoramaOverline": "Teil 1 · Gesamtüberblick in 6 Etappen",
+    "arcReferenceNote": "Ergänzend am Seitenende: 12 häufige Fragen, 12 Glossarbegriffe und alle 18 Quellen."
   },
   "modules": [
     {

@@ -5055,7 +5055,27 @@ body {
 }
 
 .sbb-erklaert-root .chapter-pager-overview {
-  display: none;
+  display: inline-flex;
+  grid-column: 1 / -1;
+  order: 3;
+  justify-self: start;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0.75rem 0 0;
+  min-height: auto;
+  font-weight: 400;
+  color: var(--sbb-granite);
+}
+
+.sbb-erklaert-root .chapter-pager-overview:hover,
+.sbb-erklaert-root .chapter-pager-overview:focus-visible {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  color: var(--sbb-red);
+  text-decoration: underline;
 }
 
 .sbb-erklaert-root .band-white.is-studio .dependency-strip {
@@ -5110,4 +5130,135 @@ body {
   border-top: 1px solid var(--sbb-cloud);
   border-radius: 0;
   padding: 1rem 0;
+}
+
+/* ============================================================================
+   Two-Arc Editorial Signpost, Panorama Section Head & Beat Step Counter
+   ============================================================================ */
+.dossier-guide {
+  margin-top: clamp(2.25rem, 4vw, 3.25rem);
+  padding-top: clamp(1.75rem, 3vw, 2.25rem);
+  border-top: 1px solid var(--sbb-cloud);
+}
+
+.dossier-guide-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--sbb-granite);
+  margin-bottom: 1rem;
+}
+
+.dossier-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem clamp(2rem, 4.5vw, 4rem);
+}
+
+.dossier-guide-col {
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--sbb-cloud);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.dossier-guide-kicker {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--sbb-red);
+}
+
+.dossier-guide-title {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.3;
+  color: var(--sbb-charcoal);
+}
+
+.dossier-guide-lead {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--sbb-iron);
+}
+
+.sbb-erklaert-root .dossier-guide-cta {
+  margin-top: 0.25rem;
+  align-self: flex-start;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--sbb-charcoal);
+  text-decoration: none;
+}
+
+.sbb-erklaert-root .dossier-guide-cta:hover,
+.sbb-erklaert-root .dossier-guide-cta:focus-visible {
+  color: var(--sbb-red);
+  text-decoration: underline;
+}
+
+.dossier-guide-ref {
+  margin: 1.25rem 0 0;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--sbb-cloud);
+  font-size: 0.875rem;
+  color: var(--sbb-granite);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 1rem;
+}
+
+.dossier-guide-ref-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+}
+
+.sbb-erklaert-root .dossier-guide-ref-links a {
+  font-weight: 600;
+  color: var(--sbb-charcoal);
+  text-decoration: none;
+}
+
+.sbb-erklaert-root .dossier-guide-ref-links a:hover,
+.sbb-erklaert-root .dossier-guide-ref-links a:focus-visible {
+  color: var(--sbb-red);
+  text-decoration: underline;
+}
+
+.panorama-section-head {
+  margin-bottom: clamp(1.75rem, 3vw, 2.5rem);
+}
+
+.panorama-section-head h2 {
+  margin: 0.2rem 0 0;
+}
+
+.beat-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.sbb-erklaert-root .panorama-beat .beat-meta-row .block-overline {
+  margin-bottom: 0;
+}
+
+.beat-step-count {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--sbb-granite);
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .dossier-guide-grid {
+    grid-template-columns: 1fr;
+  }
 }

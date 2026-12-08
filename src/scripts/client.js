@@ -23,6 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initChapterBackMemory();
   initChapterSwitcher();
   initFullReadMode();
+  initPrintAutoExpand();
 });
 
 function initMobilePanoramaClones() {
@@ -606,8 +607,7 @@ function initChapterReadTracking() {
       else el.setAttribute('hidden', '');
     });
     document.querySelectorAll('[data-chapters-progress-wrap]').forEach(wrap => {
-      if (count > 0) wrap.removeAttribute('hidden');
-      else wrap.setAttribute('hidden', '');
+      wrap.removeAttribute('hidden');
     });
     document.querySelectorAll('[data-chapters-reset]').forEach(btn => {
       if (count > 0) btn.removeAttribute('hidden');
@@ -717,4 +717,21 @@ function initFullReadMode() {
       applyExpandState(isExpanded);
     });
   }
+}
+
+function initPrintAutoExpand() {
+  let openedForPrint = [];
+  window.addEventListener('beforeprint', () => {
+    openedForPrint = [];
+    document.querySelectorAll('details.faq-deep-details, details[data-deep-dive]').forEach(det => {
+      if (!det.hasAttribute('open')) {
+        det.setAttribute('open', '');
+        openedForPrint.push(det);
+      }
+    });
+  });
+  window.addEventListener('afterprint', () => {
+    openedForPrint.forEach(det => det.removeAttribute('open'));
+    openedForPrint = [];
+  });
 }

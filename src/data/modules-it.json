@@ -74,8 +74,8 @@
     "standLabel": "Stato",
     "dateModified": "2026-11-23",
     "glossaryLinksLabel": "Concetti chiave nel glossario",
-    "expandAllFaqsLabel": "Apri tutto",
-    "collapseAllFaqsLabel": "Chiudi tutto",
+    "expandAllFaqsLabel": "Apri i 12 inquadramenti",
+    "collapseAllFaqsLabel": "Chiudi i 12 inquadramenti",
     "storyRail": [
       {
         "href": "#einstieg",
@@ -110,7 +110,7 @@
     "dossierGlossaryLabel": "Glossario & fonti",
     "fullReadExpandLabel": "Espandi tutti i dettagli",
     "fullReadCollapseLabel": "Comprimi i dettagli",
-    "allChaptersOverline": "Otto capitoli di approfondimento",
+    "allChaptersOverline": "Parte 2 · Otto capitoli di approfondimento",
     "allChaptersLead": "Le sei tappe precedenti mostrano la visione d’insieme lungo un sito ferroviario. Otto capitoli autonomi approfondiscono i singoli temi, dalla nascita storica ai meccanismi finanziari.",
     "chaptersReadStatusLabel": "{n} su 8 capitoli letti",
     "chaptersResetLabel": "Ripristina stato di lettura",
@@ -130,7 +130,10 @@
     "arc2Kicker": "2 · 8 capitoli tematici",
     "arc2Title": "Approfondire i singoli temi nel dettaglio",
     "arc2Lead": "Otto capitoli autonomi approfondiscono storia, portafoglio, stazioni, procedure di pianificazione, abitazioni, finanze e governance.",
-    "arc2Cta": "Vai agli 8 capitoli ↓"
+    "arc2Cta": "Vai agli 8 capitoli ↓",
+    "stageCounterLabel": "Tappa {n} di 6",
+    "panoramaOverline": "Parte 1 · Panoramica in 6 tappe",
+    "arcReferenceNote": "In fondo alla pagina: 12 domande frequenti, 12 voci di glossario e tutte le 18 fonti."
   },
   "modules": [
     {
