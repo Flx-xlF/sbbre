@@ -987,13 +987,13 @@
         },
         {
           "lead": "100 per cento a favore della ferrovia:",
-          "text": "Non vi è alcuna distribuzione di utili a terzi. Dopo la copertura di esercizio, manutenzione e finanziamento, tutte le eccedenze e i contributi all’infrastruttura rafforzano le FFS e il sistema ferroviario."
+          "text": "Dopo la copertura di esercizio, manutenzione e finanziamento, tutte le eccedenze e i contributi all’infrastruttura restano alle FFS e rafforzano il sistema ferroviario svizzero."
         }
       ],
       "keyFigures": [
         {
           "value": "100 %",
-          "label": "delle azioni di FFS SA detenute dalla Confederazione, senza azionisti privati"
+          "label": "delle azioni di FFS SA detenute dalla Confederazione"
         },
         {
           "value": "ca. 800",
@@ -1063,7 +1063,7 @@
           "title": "Sviluppo e riserva",
           "sub": "Sviluppo centripeto su aree già edificate",
           "text": "Dove non sussiste più fabbisogno ferroviario durevole, FFS Immobili utilizza suolo già edificato per abitazioni, spazi commerciali e aree verdi. Grazie a questo sviluppo centripeto previsto dalla legge sulla pianificazione del territorio, i nuovi spazi sorgono nell’abitato esistente anziché su superfici verdi o agricole esterne.",
-          "boundary": "Priorità: l’esercizio ferroviario (incluse eventuali superfici di riserva necessarie) ha la precedenza. FFS Immobili sviluppa solo quando è accertato che l’area non serve più all’esercizio ferroviario.",
+          "boundary": "Priorità: l’esercizio ferroviario e le relative riserve hanno sempre la precedenza. FFS Immobili sviluppa singole aree solo quando cessa ogni fabbisogno operativo.",
           "deepDiveId": "M04",
           "deepDiveLabel": "Approfondimento: Mix d’uso, abitazione e pigioni",
           "icon": "building-tree-small"
@@ -1125,7 +1125,7 @@
         {
           "nr": "4",
           "title": "Pianificare e coinvolgere",
-          "text": "Pianificazione, partecipazione, autorizzazione e ricorsi"
+          "text": "Pianificazione, partecipazione, autorizzazione e decisioni"
         },
         {
           "nr": "5",
@@ -1163,7 +1163,7 @@
       "overline": "Economicità e meccanismi",
       "title": "Tutti i ricavi immobiliari rimangono nel sistema ferroviario",
       "paragraphs": [
-        "All’interno di FFS SA, FFS Immobili opera in autofinanziamento senza fondi del FIF. Il finanziamento avviene tramite ricavi propri e prestiti interni remunerati del Gruppo, che ricorre tra l’altro a prestiti remunerati della Tesoreria federale. Conto economico, conto degli investimenti e contributi a infrastruttura o Cassa pensioni si collegano come segue:"
+        "Mentre il Fondo per l’infrastruttura ferroviaria finanzia la rete ferrata, FFS Immobili opera in autofinanziamento all’interno di FFS SA. Il finanziamento avviene tramite ricavi propri e prestiti interni remunerati del Gruppo, che ricorre tra l’altro a prestiti remunerati della Tesoreria federale. Conto economico, conto degli investimenti e contributi a infrastruttura o Cassa pensioni si collegano come segue:"
       ],
       "levelsTitle": "Come si collegano finanze e contributi",
       "levels": [
@@ -1238,7 +1238,7 @@
       "overline": "Anni 1850–1950: origine del suolo",
       "title": "Il suolo è stato acquisito o permutato",
       "paragraphs": [
-        "Per binari, stazioni, officine e trasbordo merci la ferrovia necessitò di superfici continue. Precedenti ferrovie private o statali e poi le FFS acquisirono questi fondi tramite acquisti ordinari, rilevamenti onerosi e permute. Anche nei singoli casi di espropriazione ferroviaria avvenne una corrispondente compensazione finanziaria (acquisizione) al valore di mercato dell’epoca. Oggi appartengono giuridicamente a FFS SA."
+        "Per binari, stazioni, officine e trasbordo merci la ferrovia necessitò di superfici continue. Precedenti ferrovie private o statali e poi le FFS acquisirono questi fondi tramite acquisti ordinari, rilevamenti onerosi e permute. Anche nei singoli casi di espropriazione ferroviaria avvenne una corrispondente compensazione finanziaria al valore di mercato dell’epoca. Oggi appartengono giuridicamente a FFS SA."
       ],
       "highlights": [
         {
@@ -1324,7 +1324,7 @@
         {
           "period": "2006–2009",
           "title": "Impegni & divisione",
-          "text": "Risanamento della Cassa pensioni (2006), contributi CP e contributo fisso di 150 mio CHF all’infrastruttura (dal 2007), statuto di divisione (2009)."
+          "text": "Risanamento della Cassa pensioni (2006), contributi alla Cassa pensioni nonché contributo annuo di 150 mio CHF all’infrastruttura (dal 2007), statuto di divisione (2009)."
         },
         {
           "period": "2011–2019",
@@ -1334,7 +1334,7 @@
         {
           "period": "Oggi",
           "title": "Obiettivi & controllo",
-          "text": "Il Consiglio federale fissa gli obiettivi e ne verifica il raggiungimento (rapporto del proprietario); la Confederazione agisce quale proprietario, committente, regolatore e vigilanza, insieme a Parlamento, revisione, CDF e tribunali."
+          "text": "Il Consiglio federale fissa gli obiettivi strategici e li verifica ogni anno nel rapporto al Parlamento; ufficio di revisione, Controllo federale delle finanze e tribunali svolgono gli altri controlli."
         }
       ],
       "sourceRefs": [

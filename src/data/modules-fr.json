@@ -987,13 +987,13 @@
         },
         {
           "lead": "100 pour cent en faveur du rail :",
-          "text": "Aucun bénéfice n’est versé à des tiers. Après couverture de l’exploitation, de l’entretien et du financement, tous les excédents et contributions à l’infrastructure renforcent les CFF et le système ferroviaire."
+          "text": "Après couverture de l’exploitation, de l’entretien et du financement, tous les excédents et contributions à l’infrastructure restent auprès des CFF et renforcent le système ferroviaire suisse."
         }
       ],
       "keyFigures": [
         {
           "value": "100 %",
-          "label": "des actions de CFF SA détenues par la Confédération, sans actionnaires privés"
+          "label": "des actions de CFF SA détenues par la Confédération"
         },
         {
           "value": "env. 800",
@@ -1063,7 +1063,7 @@
           "title": "Développement et réserve",
           "sub": "Développement vers l’intérieur sur terrains déjà bâtis",
           "text": "Là où aucun besoin ferroviaire durable ne subsiste, CFF Immobilier valorise des terrains déjà bâtis pour des logements, des activités et des espaces verts. Par ce développement vers l’intérieur ancré dans la loi sur l’aménagement du territoire, de nouveaux espaces voient le jour en zone déjà bâtie plutôt que sur des surfaces vertes ou agricoles à l’extérieur.",
-          "boundary": "Priorité : l’exploitation ferroviaire (y compris les surfaces de réserve nécessaires) prime. CFF Immobilier ne développe que lorsqu’il est établi que la surface n’est plus requise pour l’exploitation ferroviaire.",
+          "boundary": "Priorité : l’exploitation ferroviaire et ses réserves priment toujours. CFF Immobilier ne développe une parcelle que lorsqu’aucun besoin ferroviaire ne subsiste.",
           "deepDiveId": "M04",
           "deepDiveLabel": "Approfondissement : Mixité, logement et loyers",
           "icon": "building-tree-small"
@@ -1125,7 +1125,7 @@
         {
           "nr": "4",
           "title": "Planifier et associer",
-          "text": "Planification, participation, autorisation et recours"
+          "text": "Planification, participation, autorisation et décisions"
         },
         {
           "nr": "5",
@@ -1163,7 +1163,7 @@
       "overline": "Rentabilité et mécanismes",
       "title": "Tous les produits immobiliers restent dans le système ferroviaire",
       "paragraphs": [
-        "Au sein de CFF SA, CFF Immobilier agit de manière autofinancée, sans fonds du FIF. Le financement repose sur ses propres produits et des prêts internes rémunérés du groupe, lequel recourt notamment à des prêts rémunérés de la Trésorerie fédérale. Compte de résultat, compte d’investissement et contributions à l’infrastructure ou à la caisse de pensions s’articulent comme suit :"
+        "Tandis que le fonds d’infrastructure ferroviaire finance le réseau ferré, CFF Immobilier agit de manière autofinancée au sein de CFF SA. Le financement repose sur ses propres produits et des prêts internes rémunérés du groupe, lequel recourt notamment à des prêts rémunérés de la Trésorerie fédérale. Compte de résultat, compte d’investissement et contributions à l’infrastructure ou à la caisse de pensions s’articulent comme suit :"
       ],
       "levelsTitle": "Comment s’articulent finances et contributions",
       "levels": [
@@ -1238,7 +1238,7 @@
       "overline": "Années 1850–1950 : origine du sol",
       "title": "Le sol a été acquis ou échangé",
       "paragraphs": [
-        "Pour les voies, les gares, les ateliers et le transbordement des marchandises, le chemin de fer a eu besoin de surfaces continues. Les anciennes compagnies privées ou étatiques puis les CFF ont acquis ces parcelles par achats ordinaires, reprises onéreuses et échanges. Même dans les cas ponctuels d’expropriation ferroviaire, une compensation financière équivalente (acquisition) à la valeur de marché de l’époque a été versée. Ces biens appartiennent aujourd’hui à CFF SA."
+        "Pour les voies, les gares, les ateliers et le transbordement des marchandises, le chemin de fer a eu besoin de surfaces continues. Les anciennes compagnies privées ou étatiques puis les CFF ont acquis ces parcelles par achats ordinaires, reprises onéreuses et échanges. Même dans les cas ponctuels d’expropriation ferroviaire, une compensation financière équivalente à la valeur de marché de l’époque a été versée. Ces biens appartiennent aujourd’hui à CFF SA."
       ],
       "highlights": [
         {
@@ -1324,7 +1324,7 @@
         {
           "period": "2006–2009",
           "title": "Contributions & division",
-          "text": "Assainissement de la caisse de pensions (2006), apports CP et contribution fixe de 150 mio CHF à l’infrastructure (dès 2007), statut de division (2009)."
+          "text": "Assainissement de la caisse de pensions (2006), apports à la caisse de pensions ainsi que contribution de 150 mio CHF par an à l’infrastructure (dès 2007), statut de division (2009)."
         },
         {
           "period": "2011–2019",
@@ -1334,7 +1334,7 @@
         {
           "period": "Aujourd’hui",
           "title": "Objectifs & contrôle",
-          "text": "Le Conseil fédéral fixe les objectifs et en vérifie l’atteinte (rapport du propriétaire) ; la Confédération agit comme propriétaire, commanditaire, régulateur et surveillance, avec le Parlement, la révision, le CDF et les tribunaux."
+          "text": "Le Conseil fédéral fixe les objectifs stratégiques et les vérifie chaque année dans son rapport au Parlement ; organe de révision, Contrôle fédéral des finances et tribunaux assurent les autres contrôles."
         }
       ],
       "sourceRefs": [

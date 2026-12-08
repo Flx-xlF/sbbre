@@ -987,13 +987,13 @@
         },
         {
           "lead": "100 Prozent zugunsten der Bahn:",
-          "text": "Es gibt keine Gewinnausschüttung an Dritte. Nach Deckung von Betrieb, Unterhalt und Finanzierung stärken sämtliche Überschüsse und Infrastrukturbeiträge die SBB und das Bahnsystem."
+          "text": "Nach Deckung von Betrieb, Unterhalt und Finanzierung bleiben sämtliche Überschüsse und Infrastrukturbeiträge bei der SBB und stärken das Schweizer Bahnsystem."
         }
       ],
       "keyFigures": [
         {
           "value": "100 %",
-          "label": "Aktien der SBB AG beim Bund; es gibt keine privaten Aktionäre"
+          "label": "Aktien der SBB AG im Eigentum des Bundes"
         },
         {
           "value": "rund 800",
@@ -1063,7 +1063,7 @@
           "title": "Entwicklung und Reserve",
           "sub": "Innenentwicklung auf bereits bebauten Arealen",
           "text": "Wo langfristig kein Bahnbedarf mehr besteht, nutzt SBB Immobilien bereits bebautes Land für Wohn- und Geschäftsraum sowie begrünte Freiräume. Durch diese im Raumplanungsgesetz verankerte Siedlungsentwicklung nach innen entsteht neuer Raum im bestehenden Siedlungsgebiet statt auf Grün- und Landwirtschaftsflächen ausserhalb.",
-          "boundary": "Vorrangprinzip: Der Bahnbetrieb (einschliesslich allfällig nötiger Reserveflächen) hat Priorität. SBB Immobilien entwickelt nur, wenn sichergestellt ist, dass die Fläche nicht mehr für den Bahnbetrieb benötigt wird.",
+          "boundary": "Vorrangprinzip: Der Bahnbetrieb und seine Reserven haben stets Priorität. SBB Immobilien entwickelt Teilflächen erst dann, wenn kein betrieblicher Bedarf mehr besteht.",
           "deepDiveId": "M04",
           "deepDiveLabel": "Vertiefung: Nutzungsmix, Wohnen und Mietzinse",
           "icon": "building-tree-small"
@@ -1125,7 +1125,7 @@
         {
           "nr": "4",
           "title": "Planen und beteiligen",
-          "text": "Planung, Mitwirkung, Bewilligung und Rechtsmittel"
+          "text": "Planung, Mitwirkung, Bewilligung und Entscheide"
         },
         {
           "nr": "5",
@@ -1163,7 +1163,7 @@
       "overline": "Wirtschaftlichkeit und Mechanismen",
       "title": "Alle Immobilienerträge bleiben im Bahnsystem",
       "paragraphs": [
-        "SBB Immobilien arbeitet innerhalb der SBB AG eigenwirtschaftlich und erhält keine Mittel aus dem Bahninfrastrukturfonds. Die Finanzierung erfolgt über eigene Erträge sowie verzinsliche konzerninterne Darlehen, für die der Konzern unter anderem auf verzinsliche Darlehen der Bundestresorerie zurückgreift. Erfolgsrechnung, Investitionsrechnung und Beiträge an Infrastruktur oder Pensionskasse spielen dabei wie folgt zusammen:"
+        "Während der Bahninfrastrukturfonds die Schieneninfrastruktur finanziert, arbeitet SBB Immobilien innerhalb der SBB AG eigenwirtschaftlich. Die Finanzierung erfolgt über eigene Erträge sowie verzinsliche konzerninterne Darlehen, für die der Konzern unter anderem auf verzinsliche Darlehen der Bundestresorerie zurückgreift. Erfolgsrechnung, Investitionsrechnung und Beiträge an Infrastruktur oder Pensionskasse spielen dabei wie folgt zusammen:"
       ],
       "levelsTitle": "Wie Finanzen und Beiträge zusammenspielen",
       "levels": [
@@ -1238,7 +1238,7 @@
       "overline": "1850er–1950er: Herkunft des Bodens",
       "title": "Der Boden wurde erworben oder getauscht",
       "paragraphs": [
-        "Für Gleise, Bahnhöfe, Werkstätten und Güterumschlag brauchte die Eisenbahn zusammenhängende Flächen. Frühere Privat- und Staatsbahnen sowie die SBB erwarben diese Parzellen durch Kaufverträge, entgeltliche Übernahmen und Landabtausch. Auch bei den vereinzelten eisenbahnrechtlichen Enteignungen erfolgte ein entsprechender finanzieller Ausgleich (Erwerb) zum damaligen Marktwert. Heute gehören die Flächen rechtlich der SBB AG."
+        "Für Gleise, Bahnhöfe, Werkstätten und Güterumschlag brauchte die Eisenbahn zusammenhängende Flächen. Frühere Privat- und Staatsbahnen sowie die SBB erwarben diese Parzellen durch Kaufverträge, entgeltliche Übernahmen und Landabtausch. Auch bei den vereinzelten eisenbahnrechtlichen Enteignungen erfolgte ein entsprechender finanzieller Ausgleich zum damaligen Marktwert. Heute gehören die Flächen rechtlich der SBB AG."
       ],
       "highlights": [
         {
@@ -1324,7 +1324,7 @@
         {
           "period": "2006–2009",
           "title": "Systempflichten & Division",
-          "text": "Sanierungskonzept Pensionskasse (2006), PK-Beiträge sowie fixierter Infrastrukturbeitrag von 150 Mio. CHF (ab 2007) und Divisionsstatus (2009)."
+          "text": "Sanierung der Pensionskasse (2006), Pensionskassenbeiträge sowie Infrastrukturbeitrag von 150 Mio. CHF pro Jahr (ab 2007) und Divisionsstatus (2009)."
         },
         {
           "period": "2011–2019",
@@ -1334,7 +1334,7 @@
         {
           "period": "Heute",
           "title": "Eignerziele & Kontrolle",
-          "text": "Bundesrat setzt Ziele und prüft deren Erfüllung (Eignerbericht); der Bund wirkt als Eigner, Besteller, Regulator und Aufsicht, ergänzt durch Parlament, Revision, EFK und Gerichte."
+          "text": "Der Bundesrat setzt die strategischen Ziele und prüft sie jährlich im Eignerbericht an das Parlament; weitere Kontrollen übernehmen Revisionsstelle, Eidgenössische Finanzkontrolle und Gerichte."
         }
       ],
       "sourceRefs": [
