@@ -511,12 +511,12 @@
       "icon": "city-small",
       "h1": "Chi decide sullo sviluppo delle aree ferroviarie?",
       "shortTitle": "Procedure e partecipazione",
-      "kurzantwort": "Per le aree ferroviarie vengono chiariti il fabbisogno ferroviario attuale e futuro nonché gli interessi operativi e strategici. Quale proprietaria, FFS SA sviluppa intenzioni progettuali e decide entro le proprie competenze se proseguirle. Le autorità competenti e le vie di partecipazione o ricorso dipendono da funzione, uso e impostazione del progetto.",
+      "kurzantwort": "Per le aree ferroviarie FFS SA chiarisce il fabbisogno ferroviario attuale e futuro nonché gli interessi operativi e strategici. Quale proprietaria sviluppa intenzioni progettuali e d’uso e decide entro le proprie competenze se proseguirle. Le autorità competenti e le vie di partecipazione o ricorso dipendono da funzione, uso e impostazione del progetto.",
       "instrumentId": "inst2-process",
       "haeufigeFrage": {
         "question": "Quando una superficie ferroviaria viene svincolata dal diritto ferroviario e cosa cambia?",
-        "einordnung": "Il presupposto è accertare che non sussistano più né fabbisogno ferroviario né riserve a lungo termine; solo allora avviene lo svincolo formale dal diritto ferroviario.",
-        "entscheidenderPunkt": "Da quel momento la competenza passa dalla Confederazione (UFT) al comune e al cantone nella procedura ordinaria di pianificazione e licenza edilizia."
+        "einordnung": "Il presupposto è accertare che non sussista più alcun fabbisogno d’esercizio a lungo termine; solo allora avviene lo svincolo formale dal diritto ferroviario.",
+        "entscheidenderPunkt": "Per gli impianti che servono prevalentemente all’esercizio ferroviario vale, indipendentemente dalla zona, la procedura federale di approvazione dei piani. Per uno sviluppo immobiliare puramente non ferroviario occorrono invece un adeguamento di zona e una licenza edilizia ordinaria di comune e cantone."
       },
       "sourceIds": [
         "src_sbbg",
@@ -544,11 +544,11 @@
       "sections": [
         {
           "heading": "Basi legali e competenze",
-          "text": "Per impianti ferroviari come binari, marciapiedi o officine vale il diritto ferroviario federale (Lferr): l’Ufficio federale dei trasporti (UFT) esamina e approva i piani. Se invece devono sorgere abitazioni, uffici o piazze pubbliche, la superficie deve prima essere svincolata dal diritto ferroviario. Segue la pianificazione ordinaria del territorio (LPT): Comune e Cantone stabiliscono tramite piani delle zone o di quartiere cosa si può costruire e rilasciano la licenza edilizia. Nei progetti misti in stazione entrambe le procedure sono coordinate."
+          "text": "Per impianti ferroviari come binari, marciapiedi o impianti di sicurezza vale il diritto ferroviario federale (Lferr): l’Ufficio federale dei trasporti (UFT) esamina e approva i piani. Se invece devono sorgere abitazioni, uffici o piazze pubbliche, la superficie deve prima essere svincolata dal diritto ferroviario. Segue la pianificazione ordinaria del territorio (LPT): Comune e Cantone stabiliscono tramite piani delle zone o di quartiere cosa si può costruire e rilasciano la licenza edilizia. Nei progetti misti l’UFT decide nella procedura di approvazione dei piani se prevale il nesso ferroviario; gli edifici autonomi non ferroviari seguono la licenza ordinaria e sono coordinati tra le autorità."
         },
         {
           "heading": "Partecipazione e tutela giuridica",
-          "text": "I grandi sviluppi seguono un processo partecipativo in più fasi, dagli studi di fattibilità e urbanistici alla pianificazione di utilizzazione o speciale secondo il cantone, fino a concorsi di architettura, progettazione e realizzazione. FFS e comuni avviano spesso un dialogo precoce prima della partecipazione legale e del deposito pubblico. Chi è toccato giuridicamente può presentare opposizione e ricorrere fino a tribunali indipendenti."
+          "text": "I grandi sviluppi seguono un processo partecipativo in più fasi, dagli studi di fattibilità e urbanistici alla pianificazione di utilizzazione o speciale secondo il cantone, fino a concorsi di architettura, progettazione e realizzazione. FFS e comuni avviano spesso un dialogo precoce prima della partecipazione legale e del deposito pubblico. Chi è toccato giuridicamente può presentare opposizione e impugnare le decisioni per via giudiziaria."
         }
       ],
       "matrix": {

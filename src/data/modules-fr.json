@@ -511,12 +511,12 @@
       "icon": "city-small",
       "h1": "Qui décide du développement des périmètres ferroviaires ?",
       "shortTitle": "Procédures et participation",
-      "kurzantwort": "Pour les aires ferroviaires, les besoins actuels et futurs du rail ainsi que les intérêts d’exploitation et stratégiques sont clarifiés. En tant que propriétaire, CFF SA développe des intentions de projet et décide dans le cadre de ses compétences de leur poursuite. Les autorités compétentes et les voies de participation ou de recours dépendent de la fonction, de l’affectation et du projet.",
+      "kurzantwort": "Pour les aires ferroviaires, CFF SA clarifie les besoins actuels et futurs du rail ainsi que les intérêts d’exploitation et stratégiques. En tant que propriétaire, elle développe des intentions de projet et d’affectation et décide dans le cadre de ses compétences de leur poursuite. Les autorités compétentes et les voies de participation ou de recours dépendent de la fonction, de l’affectation et du projet.",
       "instrumentId": "inst2-process",
       "haeufigeFrage": {
         "question": "Quand une surface ferroviaire sort-elle du droit ferroviaire et qu’est-ce que cela change ?",
-        "einordnung": "La condition préalable est la preuve qu’aucun besoin ferroviaire ni aucune réserve à long terme ne subsiste ; la désaffectation formelle du droit ferroviaire n’intervient qu’ensuite.",
-        "entscheidenderPunkt": "La compétence passe alors de la Confédération (OFT) à la commune et au canton dans le cadre de la procédure ordinaire d’aménagement et d’autorisation de construire."
+        "einordnung": "La condition préalable est la preuve qu’aucun besoin d’exploitation à long terme ne subsiste ; la désaffectation formelle du droit ferroviaire n’intervient qu’ensuite.",
+        "entscheidenderPunkt": "Pour les installations servant principalement à l’exploitation ferroviaire, la procédure fédérale d’approbation des plans s’applique quelle que soit la zone. Pour un développement immobilier purement non ferroviaire, une adaptation du zonage et un permis de construire ordinaire de la commune et du canton sont nécessaires."
       },
       "sourceIds": [
         "src_sbbg",
@@ -544,11 +544,11 @@
       "sections": [
         {
           "heading": "Bases légales et compétences",
-          "text": "Pour les installations ferroviaires (voies, quais, ateliers), c’est le droit ferroviaire fédéral (LCdF) qui s’applique : l’Office fédéral des transports (OFT) examine et approuve les plans. Si des logements, bureaux ou places publiques doivent voir le jour, la surface doit d’abord sortir du droit ferroviaire. S’applique ensuite l’aménagement du territoire ordinaire (LAT) : commune et canton fixent par plans d’affectation ou de quartier ce qui peut être bâti et délivrent le permis de construire. Pour les projets mixtes en gare, les deux procédures sont coordonnées."
+          "text": "Pour les installations ferroviaires (voies, quais, installations de sécurité), c’est le droit ferroviaire fédéral (LCdF) qui s’applique : l’Office fédéral des transports (OFT) examine et approuve les plans. Si des logements, bureaux ou places publiques doivent voir le jour, la surface doit d’abord sortir du droit ferroviaire. S’applique ensuite l’aménagement du territoire ordinaire (LAT) : commune et canton fixent par plans d’affectation ou de quartier ce qui peut être bâti et délivrent le permis de construire. Pour les projets mixtes, l’OFT statue dans la procédure d’approbation des plans si le lien ferroviaire prédomine ; les bâtiments autonomes non ferroviaires relèvent du permis ordinaire et sont coordonnés entre autorités."
         },
         {
           "heading": "Participation et protection juridique",
-          "text": "Les grands développements suivent un processus partenarial en plusieurs étapes, des études de faisabilité et d’urbanisme aux plans d’affectation ou spéciaux selon le canton, puis aux concours d’architecture, au projet et à la réalisation. CFF et communes engagent souvent un dialogue précoce avant la participation légale et l’enquête publique. Les personnes touchées peuvent former opposition et recourir jusqu’aux tribunaux indépendants."
+          "text": "Les grands développements suivent un processus partenarial en plusieurs étapes, des études de faisabilité et d’urbanisme aux plans d’affectation ou spéciaux selon le canton, puis aux concours d’architecture, au projet et à la réalisation. CFF et communes engagent souvent un dialogue précoce avant la participation légale et l’enquête publique. Les personnes touchées peuvent former opposition et contester les décisions en justice."
         }
       ],
       "matrix": {

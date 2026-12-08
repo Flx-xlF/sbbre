@@ -311,7 +311,7 @@ function renderInstrument2Process(lang, iconFn, openDeepDive) {
             </div>
             <div class="instrument-card" style="padding:0.6rem;border-left:3px solid var(--sbb-charcoal);">
               <strong style="font-size:0.75rem;color:var(--sbb-black);display:block;">${t(lang, 'Koordinierte Verfahren', 'Procédures coordonnées', 'Procedure coordinate')}</strong>
-              <span style="font-size:0.75rem;">${t(lang, 'Gemischte Bahnknoten → enge Abstimmung zwischen Bundes-, Kantons- und Gemeindebehörden.', 'Nœuds mixtes → coordination étroite entre autorités fédérales, cantonales et communales.', 'Nodi misti → stretto coordinamento tra autorità federali, cantonali e comunali.')}</span>
+              <span style="font-size:0.75rem;">${t(lang, 'Gemischte Vorhaben → je nach Bahnbezug im PGV des BAV oder ordentlich koordiniert mit Kanton und Gemeinde.', 'Projets mixtes → selon le lien ferroviaire, en PAP de l’OFT ou coordonnés en procédure ordinaire avec canton et commune.', 'Progetti misti → secondo il nesso ferroviario, in PAP dell’UFT o coordinati in via ordinaria con cantone e comune.')}</span>
             </div>
           </div>
           <div style="margin-top:0.75rem;font-size:0.8125rem;color:var(--sbb-charcoal);">
