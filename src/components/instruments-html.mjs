@@ -388,11 +388,11 @@ function renderInstrument2Housing(lang, iconFn, openDeepDive) {
               <strong style="display:block;margin-bottom:0.35rem;color:var(--sbb-blue);">${t(lang, '2. Drei Wohnmodelle', '2. Trois modèles', '2. Tre modelli')}</strong>
               <ul style="margin:0;padding-left:1rem;font-size:0.8125rem;">
                 ${models.map(m => {
-                  const idx = m.desc.indexOf(':');
-                  return idx > 0
-                    ? `<li><strong>${m.desc.slice(0, idx + 1)}</strong>${m.desc.slice(idx + 1)}</li>`
-                    : `<li><strong>${m.label}:</strong> ${m.desc}</li>`;
-                }).join('')}
+    const idx = m.desc.indexOf(':');
+    return idx > 0
+      ? `<li><strong>${m.desc.slice(0, idx + 1)}</strong>${m.desc.slice(idx + 1)}</li>`
+      : `<li><strong>${m.label}:</strong> ${m.desc}</li>`;
+  }).join('')}
               </ul>
             </article>
             <article class="instrument-card">
@@ -606,40 +606,20 @@ function renderInstrument4Governance(lang, iconFn, openDeepDive) {
     }
   ];
 
-  const defaultReadout = t(
-    lang,
-    'Eignersteuerung, Unternehmensführung, Behördenbewilligung sowie Finanz- und Rechtskontrolle sind klar getrennte Ebenen.',
-    'Pilotage du propriétaire, conduite des CFF, autorisations publiques ainsi qu’audit et contrôle judiciaire constituent des niveaux distincts.',
-    'Indirizzo del proprietario, conduzione FFS, autorizzazioni pubbliche nonché revisione e controllo giudiziario costituiscono livelli distinti.'
-  );
-
   return `
     <div class="instrument-stage" data-instrument="inst4-governance">
       <div class="instrument-header-row">
         <h2 class="instrument-title">${iconFn('governance-layers-small')} ${t(lang, 'Zusammenspiel der vier Steuerungsebenen', 'Interaction des quatre niveaux de pilotage', 'Interazione dei quattro livelli di guida')}</h2>
-        <div class="interactive-pills" role="group">
-          <span class="pills-focus-label">${t(lang, 'Ebene wählen:', 'Choisir un niveau :', 'Scegliere un livello:')}</span>
-          ${actors.map((a) => `
-            <button type="button" class="sbb-pill-btn" data-gov-btn="${a.id}" data-gov-summary="${a.text}" aria-pressed="false">${a.label}</button>
-          `).join('')}
-        </div>
       </div>
 
-      <div class="live-inspector" style="margin-bottom:1rem;" data-gov-readout data-default-summary="${defaultReadout}">${defaultReadout}</div>
-
-      <details class="deep-dive-drawer" data-deep-dive>
-        <summary>${t(lang, 'Detailübersicht: Die 4 Ebenen und ihre Kontrollfunktionen', 'Détail : les 4 niveaux et leurs fonctions de contrôle', 'Dettaglio: i 4 livelli e le funzioni di controllo')}</summary>
-        <div class="deep-dive-body">
-          <div class="instrument-grid">
-            ${actors.map(a => `
-              <div class="finance-node">
-                <div class="finance-node-head"><span>${a.label}</span></div>
-                <p style="margin:0;font-size:0.8125rem;">${a.text.replace(/^[^:]+:\s*/, '')}</p>
-              </div>
-            `).join('')}
+      <div class="instrument-grid">
+        ${actors.map(a => `
+          <div class="finance-node">
+            <div class="finance-node-head"><span>${a.label}</span></div>
+            <p style="margin:0;font-size:0.8125rem;">${a.text.replace(/^[^:]+:\s*/, '')}</p>
           </div>
-        </div>
-      </details>
+        `).join('')}
+      </div>
     </div>
   `;
 }
