@@ -498,7 +498,7 @@ function renderInstrument3Finance(lang, iconFn, openDeepDive) {
     {
       id: 'revenue',
       label: t(lang, '1. Erfolgsrechnung (ER)', '1. Compte de résultat (CR)', '1. Conto economico (CE)'),
-      text: t(lang, 'Laufende Erträge (Mieten Dritte, interne Verrechnungen, Baurechtszinsen, Übrige) minus Betrieb, Unterhalt, Abschreibungen und Zinsen ergeben das Divisionsergebnis der SBB AG.', 'Les produits courants (loyers de tiers, imputations internes, rentes de superficie, autres) moins exploitation, entretien, amortissements et intérêts donnent le résultat de division de CFF SA.', 'I ricavi correnti (affitti terzi, addebiti interni, canoni, altri) meno esercizio, manutenzione, ammortamenti e interessi danno il risultato di divisione di FFS SA.')
+      text: t(lang, 'Mieterträge Liegenschaften und Nebenerträge decken Betriebsaufwand, Unterhalt, Abschreibungen, Ausgleichszahlungen und Zinsen; das Ergebnis bleibt zu 100 Prozent im Bahnsystem.', 'Revenus locatifs et produits accessoires couvrent charges d’exploitation, entretien, amortissements, paiements compensatoires et intérêts ; le résultat reste à 100 % dans le rail.', 'Ricavi locativi e accessori coprono costi d’esercizio, manutenzione, ammortamenti, pagamenti compensativi e interessi; il risultato resta al 100 % nella ferrovia.')
     },
     {
       id: 'costs',
@@ -507,8 +507,8 @@ function renderInstrument3Finance(lang, iconFn, openDeepDive) {
     },
     {
       id: 'result',
-      label: t(lang, '3. Systembeiträge', '3. Contributions système', '3. Contributi di sistema'),
-      text: t(lang, 'Das Divisionsergebnis bleibt zu 100 Prozent im Bahnsystem. Gestützt auf die Vorgaben des Bundesrates leistet SBB Immobilien zudem die jährliche Ausgleichszahlung an SBB Infrastruktur sowie Pensionskassenbeiträge.', 'Le résultat de division reste à 100 % dans le système ferroviaire. Selon les directives fédérales, CFF Immobilier verse en plus la compensation annuelle à CFF Infrastructure et des contributions à la CP.', 'Il risultato di divisione resta al 100 % nel sistema ferroviario. Secondo le direttive federali, FFS Immobili versa inoltre il contributo annuo a FFS Infrastruttura e contributi CP.')
+      label: t(lang, '3. Entlastung öffentliche Hand', '3. Allègement collectivités', '3. Sgravio ente pubblico'),
+      text: t(lang, 'Ausgleichszahlungen an SBB Infrastruktur sowie Beiträge an die Konzernbereiche (inkl. Pensionskasse) entlasten gemäss den Zielen des Bundesrates direkt die öffentliche Hand.', 'Les paiements compensatoires à CFF Infrastructure et les contributions aux domaines du groupe (incl. CP) allègent directement les collectivités publiques selon les objectifs fédéraux.', 'I pagamenti compensativi a FFS Infrastruttura e i contributi ai settori del Gruppo (incl. CP) sgravano direttamente l’ente pubblico secondo gli obiettivi federali.')
     },
     {
       id: 'bif',
@@ -519,9 +519,9 @@ function renderInstrument3Finance(lang, iconFn, openDeepDive) {
 
   const defaultReadout = t(
     lang,
-    'Links die laufende Erfolgsrechnung (ER), rechts die Investitionsrechnung (IR) mit Konzernfinanzierung und Systembeiträgen, unten die klare Trennung zum BIF.',
-    'À gauche le compte de résultat (CR), à droite le compte d’investissements (CI) et les contributions, en bas la séparation claire d’avec le FIF.',
-    'A sinistra il conto economico (CE), a destra il conto investimenti (CI) e i contributi, in basso la chiara separazione dal FIF.'
+    'Oben das ausgeglichene ER-Konto (Aufwand + Ergebnis = Ertrag) mit Entlastung der öffentlichen Hand, darunter Investitionsrechnung (IR) und Trennung zum BIF.',
+    'En haut le compte CR équilibré (charges + résultat = produits) avec allègement public, en bas le compte d’investissements (CI) et la séparation d’avec le FIF.',
+    'Sopra il conto CE in equilibrio (costi + risultato = ricavi) con sgravio pubblico, sotto il conto investimenti (CI) e la separazione dal FIF.'
   );
 
   return `
