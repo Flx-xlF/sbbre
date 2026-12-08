@@ -707,12 +707,12 @@
       "icon": "leasehold-layers-small",
       "h1": "Wie entscheidet die SBB zwischen Halten, Baurecht und Verkauf?",
       "shortTitle": "Halten, Baurecht und Verkauf",
-      "kurzantwort": "Grundsätzlich behält die SBB ihre Grundstücke im Eigentum: Sie entwickelt und vermietet Arealteile selbst oder gibt den Boden langfristig im Baurecht ab. Ob Eigenentwicklung oder Baurecht besser passt, entscheiden die Nähe zum Bahnbetrieb, die Vorgaben von Gemeinde und Kanton sowie die wirtschaftliche Tragfähigkeit. In Ausnahmefällen werden Partnerschaften eingegangen, bspw. wenn ein Projekt benachbarte Grundstücke einbezieht, sowie einzelne Grundstücke zur Bereinigung des Portfolios verkauft.",
+      "kurzantwort": "Grundsätzlich behält die SBB ihre Grundstücke im Eigentum: Sie entwickelt und vermietet Arealteile selbst oder gibt den Boden langfristig im Baurecht ab. Ob Eigenentwicklung oder Baurecht besser passt, entscheiden die Nähe zum Bahnbetrieb, die Vorgaben von Gemeinde und Kanton sowie die wirtschaftliche Tragfähigkeit. In Ausnahmefällen geht sie auch Partnerschaften ein, etwa wenn ein Projekt benachbarte Grundstücke einbezieht, oder verkauft einzelne Grundstücke zur Bereinigung des Portfolios.",
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Wie wird das passende Umsetzungsinstrument gewählt?",
         "einordnung": "Seit 2019 gilt die klare Halteorientierung als Leitlinie: Über Eigenentwicklung oder Baurecht nach ZGB bleibt der Boden grundsätzlich im Eigentum der SBB AG.",
-        "entscheidenderPunkt": "Verkäufe bleiben seltene Ausnahmen zur Portfoliobereinigung bei einzelnen Flächen ohne Bahnbedarf und ohne Perspektive für eine eigene Entwicklung; Partnerschaften kommen nur dort infrage, wo ein Areal nicht vollständig der SBB gehört."
+        "entscheidenderPunkt": "Verkäufe beschränken sich auf seltene Ausnahmen zur Portfoliobereinigung bei einzelnen Randflächen. Partnerschaften prüft die SBB ebenfalls nur ausnahmsweise, wenn ein Projekt auch benachbarte Grundstücke einbezieht."
       },
       "sourceIds": [
         "src_sbbg",
@@ -744,11 +744,11 @@
       "sections": [
         {
           "heading": "Halten und Baurecht als Regelfall, gezielte Ausnahmen",
-          "text": "Entwickelt und hält die SBB ein Areal selbst, investiert sie eigenes Kapital und trägt die Bau- und Marktrisiken. Deshalb verfolgt sie eigene Projekte nur dort, wo langfristig wiederkehrende Erträge tragfähig sind. Bei einem Baurecht bleibt das Grundstück grundsätzlich bei der SBB, während Baurechtsnehmende auf eigene Rechnung bauen und einen vertraglich geregelten Baurechtszins zahlen. Bezieht ein Vorhaben auch Nachbargrundstücke ein, kann die SBB ausnahmsweise partnerschaftlich mit den anderen Eigentümern zusammenarbeiten und Zuständigkeiten gemeinsam regeln. Bei einem seltenen Verkauf gehen Eigentum und Verantwortung gegen einen einmaligen Erlös an die Käuferschaft über."
+          "text": "Entwickelt und hält die SBB ein Areal selbst, investiert sie eigenes Kapital und trägt die Bau- und Marktrisiken. Deshalb verfolgt sie eigene Projekte dort, wo sich langfristig verlässliche Mieterträge erzielen lassen. Bei einem Baurecht bleibt das Grundstück grundsätzlich bei der SBB, während die Bauherrschaft auf eigene Rechnung baut und einen vertraglich geregelten Baurechtszins zahlt. Bezieht ein Vorhaben auch Nachbargrundstücke ein, kann die SBB ausnahmsweise partnerschaftlich mit den anderen Eigentümern zusammenarbeiten und Zuständigkeiten gemeinsam regeln. Verkauft die SBB ausnahmsweise eine Parzelle, gehen Eigentum und Verantwortung gegen einen einmaligen Erlös an die Käuferschaft über."
         },
         {
           "heading": "Was im Einzelfall den Ausschlag gibt",
-          "text": "An stark genutzten Bahnknoten mit engen Schnittstellen zum Bahnbetrieb entwickelt und hält die SBB in der Regel selbst, um Zugänge, Betrieb und Entwicklung langfristig aus einer Hand zu steuern. Baurechte nach ZGB nutzt sie insbesondere für Baurechtsvergaben an gemeinnützige Wohnbauträger. Partnerschaften setzt die SBB nur in Ausnahmefällen für gemeinsame Entwicklungen über mehrere Parzellen hinweg ein. Verkäufe bleiben seltene Ausnahmen, um das Portfolio gezielt um einzelne Randflächen zu bereinigen."
+          "text": "An stark genutzten Bahnknoten, nah am Bahnbetrieb, entwickelt und hält die SBB in der Regel selbst, um Zugänge, Betrieb und Entwicklung langfristig aus einer Hand zu steuern. Baurechte nach ZGB vergibt sie vor allem an gemeinnützige Wohnbauträger. Partnerschaften setzt die SBB ausnahmsweise für gemeinsame Entwicklungen über mehrere Parzellen hinweg ein, und einzelne Verkäufe dienen gezielt dazu, das Portfolio um Randflächen zu bereinigen."
         }
       ],
       "matrix": {
