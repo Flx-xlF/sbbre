@@ -1156,24 +1156,24 @@
       "overline": "Wirtschaftlichkeit und Mechanismen",
       "title": "Alle Immobilienerträge bleiben im Bahnsystem",
       "paragraphs": [
-        "SBB Immobilien arbeitet innerhalb der SBB AG eigenwirtschaftlich und erhält keine direkten Subventionen oder Mittel aus dem Bahninfrastrukturfonds. Die Finanzierung erfolgt über eigene Erträge sowie verzinsliche konzerninterne Darlehen (wobei der Konzern unter anderem auf verzinsliche Darlehen der Bundestresorerie zurückgreift). Ergebnisrechnung, Investitionen und Beiträge an Infrastruktur oder Pensionskasse folgen dabei klar getrennten Mechanismen:"
+        "SBB Immobilien arbeitet innerhalb der SBB AG eigenwirtschaftlich und erhält keine direkten Subventionen oder Mittel aus dem Bahninfrastrukturfonds. Die Finanzierung erfolgt über eigene Erträge sowie verzinsliche konzerninterne Darlehen (wobei der Konzern unter anderem auf verzinsliche Darlehen der Bundestresorerie zurückgreift). Ergebnisrechnung, Investitionen und Beiträge an Infrastruktur oder Pensionskasse folgen dabei unterschiedlichen Rechnungs- und Finanzierungsregeln:"
       ],
       "levelsTitle": "Wie Finanzen und Beiträge zusammenspielen",
       "levels": [
         {
           "nr": "1",
           "title": "Ergebnis aus Erträgen und Aufwendungen",
-          "text": "Mieterträge Dritter, konzerninterne Erträge und Baurechtszinsen decken Betrieb, Unterhalt, Abschreibungen und Finanzierung. Das Divisionsergebnis fliesst in das Konzernergebnis ein und trägt zur finanziellen Stabilität sowie zum Schuldenabbau der SBB bei."
+          "text": "Mieterträge Dritter, konzerninterne Erträge und Baurechtszinsen decken im laufenden Ergebnis Betrieb, Unterhalt, Abschreibungen und Finanzierungskosten. Das Divisionsergebnis fliesst in das Konzernergebnis ein und trägt zur finanziellen Stabilität sowie zum Schuldenabbau der SBB bei."
         },
         {
           "nr": "2",
-          "title": "Investitionen separat finanziert",
-          "text": "Investitionen in Bahnhöfe, Unterhaltsanlagen und Arealentwicklungen werden separat innerhalb der Konzernfinanzierung der SBB geplant und finanziert."
+          "title": "Investitionen eigenständig geplant und finanziert",
+          "text": "Neubauten, Sanierungen und Arealentwicklungen belasten nicht direkt die laufende Erfolgsrechnung, sondern werden als Investitionen separat geplant und über eigene Mittel sowie verzinsliche Darlehen der Konzernfinanzierung der SBB gedeckt; über Abschreibungen und Zinsen wirken sie anschliessend auf das laufende Ergebnis."
         },
         {
           "nr": "3",
           "title": "Beiträge an Infrastruktur und Pensionskasse getrennt geregelt",
-          "text": "Gemäss Bundesratszielen leistet SBB Immobilien jährliche Beiträge an SBB Infrastruktur sowie zeitlich definierte Beiträge an die Pensionskasse, im Gleichgewicht mit dem eigenen Investitionsspielraum."
+          "text": "Gemäss den strategischen Zielen des Bundesrates für die SBB AG leistet SBB Immobilien jährliche Beiträge an SBB Infrastruktur sowie zeitlich definierte Beiträge an die Sanierung der Pensionskasse SBB, im Gleichgewicht mit dem Investitionsspielraum der SBB."
         }
       ],
       "sourceRefs": [

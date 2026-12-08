@@ -513,7 +513,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
           <text x="555" y="59" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="9.5" font-weight="700">${t('100 % der Erträge im Bahnsystem', '100 % des produits dans le rail', '100 % dei ricavi nel sistema rail')}</text>
 
           <line x1="18" y1="113" x2="662" y2="113" stroke="#DCDCDC" stroke-width="1.1" stroke-dasharray="4 3"/>
-          <text x="340" y="127" text-anchor="middle" fill="#4A5568" font-family="${sans}" font-size="8.8" font-weight="700">${t('EBENE B · GETRENNTE MECHANISMEN (KEINE DIREKTE AUFTEILUNG DES ERGEBNISSES)', 'NIVEAU B · MÉCANISMES DISTINCTS (SANS RÉPARTITION DIRECTE DU RÉSULTAT)', 'LIVELLO B · MECCANISMI DISTINTI (SENZA RIPARTIZIONE DIRETTA DEL RISULTATO)')}</text>
+          <text x="340" y="127" text-anchor="middle" fill="#4A5568" font-family="${sans}" font-size="8.8" font-weight="700">${t('INVESTITIONEN &amp; BEITRÄGE · EIGENE REGELN (KEINE DIREKTE AUFSCHLÜSSELUNG)', 'INVESTISSEMENTS &amp; CONTRIBUTIONS · RÈGLES PROPRES (SANS RÉPARTITION DIRECTE)', 'INVESTIMENTI &amp; CONTRIBUTI · REGOLE PROPRIE (SENZA RIPARTIZIONE DIRETTA)')}</text>
 
           <rect x="18" y="135" width="206" height="44" rx="6" fill="#FFFFFF" stroke="#2D327D" stroke-width="1.2" stroke-dasharray="4 3"/>
           <text x="121" y="153" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.5" font-weight="700">${t('Portfolio-Investitionen', 'Investissements portefeuille', 'Investimenti portafoglio')}</text>
@@ -1241,8 +1241,8 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <text x="560" y="100" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="13" font-weight="700">${t('100 % der Erträge', '100 % des produits', '100 % dei ricavi')}</text>
             <text x="560" y="119" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="11.5" font-weight="700">${t('bleiben im Bahnsystem', 'restent dans le rail', 'restano nel sistema rail')}</text>
 
-            <!-- EBENE A label tucked neatly left of mini-map -->
-            <text x="20" y="196" fill="#2D327D" font-family="${sans}" font-size="11.5" font-weight="700">${t('EBENE A', 'NIVEAU A', 'LIVELLO A')}</text>
+            <!-- ERFOLGSRECHNUNG label tucked neatly left of mini-map -->
+            <text x="20" y="196" fill="#2D327D" font-family="${sans}" font-size="11.5" font-weight="700">${t('ERFOLGSRECHNUNG', 'COMPTE DE RÉSULTAT', 'CONTO ECONOMICO')}</text>
             <text x="20" y="212" fill="#4A5568" font-family="${sans}" font-size="11.5" font-weight="700">${t('Divisionsergebnis', 'Résultat de division', 'Risultato di divisione')}</text>
 
             <!-- Clean labeled curves from docked mini-map -->
@@ -1254,8 +1254,9 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <circle cx="340" cy="268" r="2.8" fill="#64748B"/>
             <rect x="20" y="268" width="188" height="106" fill="#FFFFFF" stroke="#444444" stroke-width="1.5"/>
             <text x="114" y="295" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="15" font-weight="700">${t('Erträge', 'Produits', 'Ricavi')}</text>
-            <text x="114" y="321" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="12.2">${t('Mieterträge Dritter · intern', 'Loyers de tiers · internes', 'Affitti terzi · interni')}</text>
-            <text x="114" y="342" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="12.2">${t('Baurechtszinsen · weitere', 'Rentes de superficie · autres', 'Canoni di superficie · altri')}</text>
+            <text x="114" y="318" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="12.2">${t('Mieten (Dritte &amp; intern)', 'Loyers (tiers &amp; internes)', 'Affitti (terzi &amp; interni)')}</text>
+            <text x="114" y="336" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="12.2">${t('Baurechtszinsen', 'Rentes de superficie', 'Canoni di superficie')}</text>
+            <text x="114" y="354" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="12.2">${t('Weitere Erträge', 'Autres produits', 'Altri ricavi')}</text>
 
             <circle cx="227" cy="321" r="13" fill="#F6F6F6" stroke="#5A5A5A" stroke-width="1.35"/>
             <text x="227" y="326.5" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="17" font-weight="700">−</text>
@@ -1275,7 +1276,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <text x="566" y="345" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="12.2" font-weight="700">${t('Stabilität &amp; Schuldenabbau', 'Stabilité &amp; désendettement', 'Stabilità &amp; riduzione debito')}</text>
 
             <line x1="20" y1="394" x2="660" y2="394" stroke="#DCDCDC" stroke-width="1.2" stroke-dasharray="5 3"/>
-            <text x="20" y="416" fill="#4A5568" font-family="${sans}" font-size="11.6" font-weight="700">${t('EBENE B · GETRENNTE MECHANISMEN', 'NIVEAU B · MÉCANISMES DISTINCTS', 'LIVELLO B · MECCANISMI DISTINTI')}</text>
+            <text x="20" y="416" fill="#4A5568" font-family="${sans}" font-size="11.6" font-weight="700">${t('INVESTITIONEN &amp; BEITRÄGE · EIGENE REGELN', 'INVESTISSEMENTS &amp; CONTRIBUTIONS · RÈGLES PROPRES', 'INVESTIMENTI &amp; CONTRIBUTI · REGOLE PROPRIE')}</text>
 
             <rect x="20" y="428" width="200" height="86" fill="#FFFFFF" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="4 3"/>
             <text x="120" y="458" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="13.5" font-weight="700">${t('Investitionen Portfolio', 'Investissements portefeuille', 'Investimenti portafoglio')}</text>
