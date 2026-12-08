@@ -1035,6 +1035,7 @@ body {
 .module-open-grid {
   display: grid;
   grid-template-columns: minmax(21rem, 0.88fr) minmax(0, 1.12fr);
+  grid-template-rows: auto 1fr;
   grid-template-areas:
     "lead visual"
     "body visual";
