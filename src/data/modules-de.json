@@ -133,8 +133,8 @@
       "soFunktioniertEs": {
         "paragraphs": [
           "Mit dem Bundesgesetz über die Schweizerischen Bundesbahnen (SBBG) von 1998/1999 und dem Start der SBB AG erhielt das Unternehmen einen betriebswirtschaftlichen Rahmen. Nach der Herauslösung der Immobilienaktivitäten aus Infrastruktur (2003) wurde bis 2006 die Anlagenrechnung bereinigt, um Bahninfrastruktur und Immobilienbestand klar voneinander abzugrenzen.",
-          "2006 wurde das Sanierungskonzept für die Pensionskasse SBB beschlossen; ab 2007 folgten die entsprechenden Sanierungsbeiträge sowie die jährliche Ausgleichszahlung an SBB Infrastruktur. 2009 erhielt SBB Immobilien den Status einer Konzerndivision.",
-          "Mit den Strategie- und Investitionsprogrammen von 2011 und 2017 («WIWA I» und «WIWA II») gewannen Eigeninvestitionen und die Diversifikation der Erträge zusätzlich an Gewicht. 2019 wurde die klare Halteorientierung bestätigt, bei weiterhin möglichen Verkäufen zur Portfoliobereinigung."
+          "Bereits ab 2003 leistete SBB Immobilien variierende Ausgleichszahlungen an SBB Infrastruktur. 2006 wurde das Sanierungskonzept für die Pensionskasse SBB beschlossen; ab 2007 folgten die entsprechenden Sanierungsbeiträge sowie die auf 150 Mio. CHF pro Jahr fixierte Ausgleichszahlung an SBB Infrastruktur. 2009 erhielt SBB Immobilien den Status einer Konzerndivision.",
+          "Mit den Strategie- und Investitionsprogrammen von 2011 und 2017 gewannen Eigeninvestitionen und die Diversifikation der Erträge zusätzlich an Gewicht. 2019 wurde die klare Halteorientierung bestätigt, bei weiterhin möglichen Verkäufen zur Portfoliobereinigung."
         ]
       },
       "instrumentId": "timeline-history",
@@ -888,7 +888,7 @@
         "mechanisms": [
           {
             "title": "Investitionen in das Portfolio",
-            "text": "SBB Immobilien investiert vor allem in Bahnhöfe und Betriebsobjekte wie Unterhaltsanlagen sowie zusätzlich in nicht mehr betriebsnotwendige Areale, separat geplant und innerhalb der Konzernfinanzierung oder mit Partnern finanziert."
+            "text": "SBB Immobilien investiert vor allem in Bahnhöfe und Betriebsobjekte wie Unterhaltsanlagen sowie zusätzlich in nicht mehr betriebsnotwendige Areale, separat geplant und über die Konzernfinanzierung der SBB finanziert."
           },
           {
             "title": "Ausgleichszahlung an SBB Infrastruktur",
@@ -908,7 +908,7 @@
         },
         {
           "heading": "Bundeseigentum, öffentliche Mittel und eigenwirtschaftliche Tätigkeit",
-          "text": "Obwohl die Aktien der SBB AG vollständig dem Bund gehören, wird SBB Immobilien nicht über Steuergelder finanziert, sondern arbeitet eigenwirtschaftlich über eigene Erträge, die Konzernfinanzierung oder mit Partnern. Zweckgebundene öffentliche Mittel wie Bestellerabgeltungen und Einlagen in den Bahninfrastrukturfonds (BIF) fliessen ausschliesslich in definierte Verkehrs- und Infrastrukturaufgaben. Umgekehrt gibt es keine Gewinnausschüttung an Dritte: Nach Deckung von Betrieb, Unterhalt und Finanzierung bleiben sämtliche Überschüsse und Systembeiträge von SBB Immobilien im Bahnsystem und stärken das Gesamtunternehmen."
+          "text": "Obwohl die Aktien der SBB AG vollständig dem Bund gehören, wird SBB Immobilien nicht über Steuergelder finanziert, sondern arbeitet eigenwirtschaftlich über eigene Erträge und die Konzernfinanzierung (ohne direkte externe Geldaufnahme, sondern über interne Verschuldung beim Konzern gegen entsprechende Zinsen). Zweckgebundene öffentliche Mittel wie Bestellerabgeltungen und Einlagen in den Bahninfrastrukturfonds (BIF) fliessen ausschliesslich in definierte Verkehrs- und Infrastrukturaufgaben. Umgekehrt gibt es keine Gewinnausschüttung an Dritte: Nach Deckung von Betrieb, Unterhalt und Finanzierung bleiben sämtliche Überschüsse und Systembeiträge von SBB Immobilien im Bahnsystem und stärken das Gesamtunternehmen."
         }
       ],
       "sourceAttributions": [
@@ -968,7 +968,7 @@
       "keyPoints": [
         {
           "lead": "Historisch gewachsener Bestand:",
-          "text": "Die Parzellen kamen über Kaufverträge, Landabtausch, entgeltliche Übernahmen oder entschädigte Enteignungen zur Bahn und gehören heute der SBB AG."
+          "text": "Die Parzellen wurden über Kaufverträge, entgeltliche Übernahmen, Landabtausch oder vereinzelt gegen vollen finanziellen Ausgleich zum Marktwert erworben und gehören heute der SBB AG."
         },
         {
           "lead": "Bahnbetrieb und Reserven zuerst:",
@@ -1168,7 +1168,7 @@
         {
           "nr": "2",
           "title": "Investitionen separat finanziert",
-          "text": "Investitionen in Bahnhöfe, Unterhaltsanlagen und Arealentwicklungen werden separat innerhalb der Konzernfinanzierung oder mit Partnern geplant und finanziert."
+          "text": "Investitionen in Bahnhöfe, Unterhaltsanlagen und Arealentwicklungen werden separat innerhalb der Konzernfinanzierung der SBB geplant und finanziert."
         },
         {
           "nr": "3",
@@ -1229,14 +1229,14 @@
     ],
     "herkunft": {
       "overline": "1850er–1950er: Herkunft des Bodens",
-      "title": "Der Boden wurde gekauft, getauscht oder entschädigt",
+      "title": "Der Boden wurde erworben oder getauscht",
       "paragraphs": [
-        "Für Gleise, Bahnhöfe, Werkstätten und Güterumschlag brauchte die Eisenbahn zusammenhängende Flächen. Frühere Privat- und Staatsbahnen sowie die SBB erwarben diese Parzellen durch Kaufverträge, entgeltliche Übernahmen und Landabtausch oder vereinzelt über Enteignungen gegen gesetzliche Entschädigung. Heute gehören sie rechtlich der SBB AG."
+        "Für Gleise, Bahnhöfe, Werkstätten und Güterumschlag brauchte die Eisenbahn zusammenhängende Flächen. Frühere Privat- und Staatsbahnen sowie die SBB erwarben diese Parzellen durch Kaufverträge, entgeltliche Übernahmen und Landabtausch. Auch bei den vereinzelten eisenbahnrechtlichen Enteignungen erfolgte ein entsprechender finanzieller Ausgleich (Erwerb) zum damaligen Marktwert. Heute gehören die Flächen rechtlich der SBB AG."
       ],
       "highlights": [
         {
           "title": "Historisch belegte Erwerbsformen",
-          "text": "Freihändige Käufe erfolgten zu vereinbarten Preisen, Landabtausch gegen gleichwertigen Ersatz; bei Enteignungen galt die gesetzliche Entschädigungspflicht, wie Aktenstudien etwa zum Areal Neugasse (2017) belegen."
+          "text": "Freihändige Käufe erfolgten zu vereinbarten Preisen, Landabtausch gegen gleichwertigen Ersatz; auch bei Enteignungen erfolgte ein voller finanzieller Ausgleich zum Marktwert, wie Aktenstudien etwa zum Areal Neugasse (2017) belegen."
         },
         {
           "title": "Bauzeitlicher Wert, späterer Lagewert",
@@ -1312,12 +1312,12 @@
         {
           "period": "2001–2006",
           "title": "Bündelung & Anlagenbereinigung",
-          "text": "Immobilienkompetenz gebündelt (2001), von Infrastruktur getrennt (2003), Bestände und Bilanz geordnet."
+          "text": "Immobilienkompetenz gebündelt (2001), von Infrastruktur getrennt und erste variierende Infrastrukturbeiträge (ab 2003), Bestände geordnet."
         },
         {
           "period": "2006–2009",
           "title": "Systempflichten & Division",
-          "text": "Sanierungskonzept Pensionskasse (2006), Infrastrukturbeitrag (ab 2007) und Divisionsstatus (2009)."
+          "text": "Sanierungskonzept Pensionskasse (2006), PK-Beiträge sowie fixierter Infrastrukturbeitrag von 150 Mio. CHF (ab 2007) und Divisionsstatus (2009)."
         },
         {
           "period": "2011–2019",
@@ -1364,7 +1364,7 @@
         "stageLabel": "1 · Herkunft",
         "moduleId": "M08",
         "question": "Woher stammen die Grundstücke der SBB?",
-        "directAnswer": "Der Bestand wuchs über einen langen Zeitraum durch reguläre Kaufverträge, entgeltliche Übernahmen früherer Bahngesellschaften, Landabtausch und vereinzelt eisenbahnrechtliche Enteignungen. Bezahlt wurden die vereinbarten Preise oder eine gesetzlich geregelte Entschädigung nach damaligem Verkehrswert; heute gehören die Flächen der SBB AG.",
+        "directAnswer": "Der Bestand wuchs über einen langen Zeitraum durch reguläre Kaufverträge, entgeltliche Übernahmen früherer Bahngesellschaften und Landabtausch. Auch bei vereinzelten eisenbahnrechtlichen Enteignungen erfolgte ein entsprechender finanzieller Ausgleich (Erwerb) zum damaligen Marktwert; heute gehören die Flächen der SBB AG.",
         "deepening": "Ab 1902 führte der Bund die Vermögen früherer Privat- und Staatsbahnen in den SBB zusammen. Erwerbswege und Zahlungen sind je Parzelle unterschiedlich dokumentiert; Untersuchungen wie zum Areal Neugasse (2017) belegen Kaufpreise und Entschädigungen im Detail.",
         "sourceIds": [
           "src_sbbg",
@@ -1378,7 +1378,7 @@
         "stageLabel": "1 · Herkunft",
         "moduleId": "M03",
         "question": "Was bedeutet die Herkunft eines Grundstücks für seine heutige Nutzung?",
-        "directAnswer": "Die über Kauf, Landabtausch oder gegen Entschädigung erworbenen Parzellen stehen regulär im Eigentum der SBB AG. Jede neue Nutzung richtet sich nach dem langfristigen Bahnbedarf, den Einträgen im Grundbuch und den ordentlichen Planungs- und Bewilligungsverfahren.",
+        "directAnswer": "Die erworbenen oder getauschten Parzellen (einschliesslich der gegen Marktwertausgleich enteigneten Flächen) stehen regulär im Eigentum der SBB AG. Jede neue Nutzung richtet sich nach dem langfristigen Bahnbedarf, den Einträgen im Grundbuch und den ordentlichen Planungs- und Bewilligungsverfahren.",
         "deepening": "Solange Betrieb oder künftige Ausbauten die Fläche benötigen, gilt das Eisenbahnrecht des Bundes. Entfällt der Bahnbedarf dauerhaft und wird das Grundstück daraus entlassen, gelten für die SBB AG dieselben kommunalen Zonen- und Bauvorschriften wie für andere Grundeigentümerinnen, einschliesslich bestehender Verträge und Dienstbarkeiten.",
         "sourceIds": [
           "src_entg",
@@ -1391,7 +1391,7 @@
         "stageLabel": "3 · Auftrag",
         "moduleId": "M08",
         "question": "Weshalb entstand SBB Immobilien als eigene Einheit?",
-        "directAnswer": "Die Bahnreform 1998/1999 schuf die spezialgesetzliche SBB AG; darauf bündelte das Unternehmen 2001 seine Immobilienkompetenz und löste sie 2003 aus Infrastruktur heraus. Die Beiträge an die Pensionskasse kamen erst ab 2006/2007 als separate finanzielle Pflicht hinzu.",
+        "directAnswer": "Die Bahnreform 1998/1999 schuf die spezialgesetzliche SBB AG; darauf bündelte das Unternehmen 2001 seine Immobilienkompetenz und löste sie 2003 aus Infrastruktur heraus. Die Beiträge an die Pensionskasse kamen erst ab 2007 als separate finanzielle Pflicht hinzu.",
         "deepening": "Die Pensionskassensanierung war nicht der Gründungsanlass von 2001/2003. Zuerst standen professionelle Führung des Portfolios und die Anlagenbereinigung (2003–2006) im Zentrum; 2009 folgte der Status als Konzerndivision ohne eigene Rechtspersönlichkeit.",
         "sourceIds": [
           "src_sbbg",
@@ -1499,7 +1499,7 @@
         "stageLabel": "6 · Finanzen",
         "moduleId": "M06",
         "question": "Wohin fliessen die Mieterträge von SBB Immobilien?",
-        "directAnswer": "Die Erträge, die SBB Immobilien erwirtschaftet, bleiben zu 100 Prozent im Bahnsystem. Einzelne Mieten werden nicht direkt bestimmten Ausgaben zugeteilt: Sie decken zuerst Betrieb, Unterhalt, Abschreibungen und Finanzierung; das Divisionsergebnis stärkt das Konzernergebnis der SBB AG.",
+        "directAnswer": "Die Erträge, die SBB Immobilien erwirtschaftet, bleiben zu 100 Prozent im Bahnsystem. Einzelne Mieten werden nicht direkt bestimmten Ausgaben zugeteilt: Sie decken zuerst Betrieb, Unterhalt, Abschreibungen und Finanzierung; das Divisionsergebnis stärkt das Konzernergebnis der SBB AG und trägt zur finanziellen Stabilität sowie zum Schuldenabbau der SBB bei.",
         "deepening": "Aus dem Gesamtergebnis nach eigenen Regeln leistet SBB Immobilien die jährliche Ausgleichszahlung an SBB Infrastruktur gemäss Eignerzielen sowie zeitlich definierte PK-bezogene Beiträge. Beides beruht auf separaten Grundlagen und nicht auf einer direkten Aufteilung einzelner Ladenmieten.",
         "sourceIds": [
           "src_sbb_gb",
@@ -1513,7 +1513,7 @@
         "stageLabel": "6 · Finanzen",
         "moduleId": "M06",
         "question": "Wie finanziert sich SBB Immobilien, und welche Rolle spielen Steuergelder?",
-        "directAnswer": "SBB Immobilien arbeitet eigenwirtschaftlich: Investitionen werden über die Konzernfinanzierung oder mit Partnern gedeckt, nicht durch Steuergelder. Öffentliche Mittel wie Bestellerabgeltungen oder Einlagen in den Bahninfrastrukturfonds (BIF) finanzieren gezielt Verkehrs- und Infrastrukturaufgaben.",
+        "directAnswer": "SBB Immobilien arbeitet eigenwirtschaftlich und nicht mit Steuergeldern: Investitionen werden über interne Verschuldung beim Konzern (Konzernfinanzierung) gedeckt, da SBB Immobilien keine direkte externe Geldaufnahme vornehmen kann und dafür entsprechende Zinsen an den Konzern zahlt. Öffentliche Mittel wie Bestellerabgeltungen oder Einlagen in den Bahninfrastrukturfonds (BIF) finanzieren gezielt Verkehrs- und Infrastrukturaufgaben.",
         "deepening": "Dass der Bund alle Aktien der SBB AG hält, ist von zweckgebundenen öffentlichen Geldern klar zu trennen. Bei gemischten Bahnhofs- und Arealvorhaben werden Aufgaben, Kosten und Finanzierung strikt zwischen Bahninfrastruktur und Immobilienteilen abgegrenzt.",
         "sourceIds": [
           "src_sbb_gb",

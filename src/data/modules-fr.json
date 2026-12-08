@@ -133,8 +133,8 @@
       "soFunktioniertEs": {
         "paragraphs": [
           "Avec la loi sur les CFF (1998/1999) et la création de CFF SA, l’entreprise a reçu un cadre de gestion économique. Après le détachement organisationnel d’Infrastructure (2003), la comptabilité des immobilisations a été apurée jusqu’en 2006 afin de séparer clairement infrastructure ferroviaire et parc immobilier.",
-          "En 2006, le concept d’assainissement de la caisse de pensions CFF a été adopté ; dès 2007 ont suivi les contributions d’assainissement correspondantes et le paiement compensatoire annuel à CFF Infrastructure. En 2009, CFF Immobilier a obtenu le statut de division du groupe.",
-          "Avec les programmes stratégiques et d’investissement de 2011 et 2017 (« WIWA I » et « WIWA II »), les investissements propres et la diversification des revenus ont gagné en poids. En 2019, l’orientation vers la détention à long terme a été confirmée, tout en maintenant la possibilité de ventes d’apurement."
+          "Dès 2003 déjà, CFF Immobilier a versé des paiements compensatoires variables à CFF Infrastructure. En 2006, le concept d’assainissement de la caisse de pensions CFF a été adopté ; dès 2007 ont suivi les contributions d’assainissement correspondantes ainsi que le paiement compensatoire annuel fixé à 150 mio CHF par an à CFF Infrastructure. En 2009, CFF Immobilier a obtenu le statut de division du groupe.",
+          "Avec les programmes stratégiques et d’investissement de 2011 et 2017, les investissements propres et la diversification des revenus ont gagné en poids. En 2019, l’orientation vers la détention à long terme a été confirmée, tout en maintenant la possibilité de ventes d’apurement."
         ]
       },
       "instrumentId": "timeline-history",
@@ -888,7 +888,7 @@
         "mechanisms": [
           {
             "title": "Investissements dans le portefeuille",
-            "text": "CFF Immobilier investit avant tout dans les gares et objets d’exploitation (installations de maintenance) ainsi que dans des aires libérées, financés séparément au sein du groupe ou avec des partenaires."
+            "text": "CFF Immobilier investit avant tout dans les gares et objets d’exploitation (installations de maintenance) ainsi que dans des aires libérées, planifiés et financés séparément via le financement du groupe CFF."
           },
           {
             "title": "Paiement compensatoire à CFF Infrastructure",
@@ -908,7 +908,7 @@
         },
         {
           "heading": "Propriété fédérale, fonds publics et activité autofinancée",
-          "text": "Bien que la Confédération détienne l’intégralité des actions de CFF SA, CFF Immobilier n’est pas financé par l’impôt, mais agit de manière autofinancée via ses produits, le financement du groupe ou avec des partenaires. Les fonds publics affectés, tels que les indemnités ou les apports au fonds d’infrastructure ferroviaire (FIF), financent exclusivement des tâches définies de transport et d’infrastructure. Inversement, aucun bénéfice n’est versé à des tiers : après couverture de l’exploitation, de l’entretien et du financement, tous les excédents et apports au système restent dans le rail et renforcent l’ensemble de l’entreprise."
+          "text": "Bien que la Confédération détienne l’intégralité des actions de CFF SA, CFF Immobilier n’est pas financé par l’impôt, mais agit de manière autofinancée via ses propres produits et le financement du groupe (sans emprunt externe direct, mais par endettement interne auprès du groupe contre intérêts correspondants). Les fonds publics affectés, tels que les indemnités ou les apports au fonds d’infrastructure ferroviaire (FIF), financent exclusivement des tâches définies de transport et d’infrastructure. Inversement, aucun bénéfice n’est versé à des tiers : après couverture de l’exploitation, de l’entretien et du financement, tous les excédents et apports au système restent dans le rail et renforcent l’ensemble de l’entreprise."
         }
       ],
       "sourceAttributions": [
@@ -968,7 +968,7 @@
       "keyPoints": [
         {
           "lead": "Patrimoine constitué avec le rail :",
-          "text": "Les parcelles proviennent d’achats, d’échanges, de reprises onéreuses ou d’expropriations indemnisées et appartiennent aujourd’hui à CFF SA."
+          "text": "Les parcelles proviennent d’achats, d’échanges, de reprises onéreuses ou, ponctuellement, d’expropriations contre pleine compensation financière à la valeur de marché, et appartiennent aujourd’hui à CFF SA."
         },
         {
           "lead": "Priorité au rail et aux réserves :",
@@ -1168,7 +1168,7 @@
         {
           "nr": "2",
           "title": "Investissements financés séparément",
-          "text": "Les investissements dans les gares, ateliers et développements d’aires sont planifiés et financés à part au sein du groupe ou avec des partenaires."
+          "text": "Les investissements dans les gares, ateliers et développements d’aires sont planifiés et financés à part au sein du financement du groupe CFF."
         },
         {
           "nr": "3",
@@ -1229,14 +1229,14 @@
     ],
     "herkunft": {
       "overline": "Années 1850–1950 : origine du sol",
-      "title": "Les terrains ont été achetés, échangés ou indemnisés",
+      "title": "Le sol a été acquis ou échangé",
       "paragraphs": [
-        "Pour les voies, les gares, les ateliers et le transbordement des marchandises, le chemin de fer a eu besoin de surfaces continues. Les anciennes compagnies privées ou étatiques puis les CFF ont acquis ces parcelles par achats ordinaires, reprises onéreuses et échanges ou, ponctuellement, par expropriation contre indemnité légale. Ces biens appartiennent aujourd’hui à CFF SA."
+        "Pour les voies, les gares, les ateliers et le transbordement des marchandises, le chemin de fer a eu besoin de surfaces continues. Les anciennes compagnies privées ou étatiques puis les CFF ont acquis ces parcelles par achats ordinaires, reprises onéreuses et échanges. Même dans les cas ponctuels d’expropriation ferroviaire, une compensation financière équivalente (acquisition) à la valeur de marché de l’époque a été versée. Ces biens appartiennent aujourd’hui à CFF SA."
       ],
       "highlights": [
         {
           "title": "Modes d’acquisition documentés",
-          "text": "Les achats de gré à gré se faisaient aux prix convenus et les échanges contre des terrains équivalents ; en cas d’expropriation, l’indemnisation légale s’appliquait, comme le documentent les archives de Neugasse (2017)."
+          "text": "Les achats de gré à gré se faisaient aux prix convenus et les échanges contre des terrains équivalents ; même en cas d’expropriation, une pleine compensation financière à la valeur de marché a été versée, comme le documentent les archives de Neugasse (2017)."
         },
         {
           "title": "Valeur à la construction, valeur urbaine ultérieure",
@@ -1312,12 +1312,12 @@
         {
           "period": "2001–2006",
           "title": "Regroupement & apurement",
-          "text": "Compétences regroupées (2001), séparées d’Infrastructure (2003), inventaires et bilan clarifiés."
+          "text": "Compétences regroupées (2001), séparées d’Infrastructure avec premières contributions variables à l’infrastructure (dès 2003), inventaires clarifiés."
         },
         {
           "period": "2006–2009",
           "title": "Contributions & division",
-          "text": "Assainissement de la caisse de pensions (2006), contribution à l’infrastructure (2007) et statut de division (2009)."
+          "text": "Assainissement de la caisse de pensions (2006), apports CP et contribution fixe de 150 mio CHF à l’infrastructure (dès 2007), statut de division (2009)."
         },
         {
           "period": "2011–2019",
@@ -1364,7 +1364,7 @@
         "stageLabel": "1 · Origine",
         "moduleId": "M08",
         "question": "D’où proviennent les terrains des CFF ?",
-        "directAnswer": "Le parc s’est constitué sur une longue période par contrats d’achat ordinaires, reprises onéreuses d’anciennes compagnies, échanges de terrains et expropriations ferroviaires ponctuelles. Ont été payés les prix convenus ou une indemnité réglée par la loi selon la valeur vénale d’époque ; aujourd’hui, les biens appartiennent à CFF SA.",
+        "directAnswer": "Le parc s’est constitué sur une longue période par contrats d’achat ordinaires, reprises onéreuses d’anciennes compagnies et échanges de terrains. Même lors des expropriations ferroviaires ponctuelles, une compensation financière équivalente (acquisition) à la valeur de marché d’époque a été versée ; aujourd’hui, les biens appartiennent à CFF SA.",
         "deepening": "Dès 1902, la Confédération a réuni les actifs d’anciennes compagnies privées et étatiques au sein des CFF. Voies d’acquisition et paiements sont documentés par parcelle, comme le montrent les études d’archives sur le site Neugasse (2017).",
         "sourceIds": [
           "src_sbbg",
@@ -1378,7 +1378,7 @@
         "stageLabel": "1 · Origine",
         "moduleId": "M03",
         "question": "Qu’implique l’origine d’un terrain pour son usage actuel ?",
-        "directAnswer": "Acquises par achat, échange ou contre indemnité, les parcelles appartiennent régulièrement à CFF SA. Tout nouvel usage dépend du besoin ferroviaire à long terme, des inscriptions au registre foncier et des procédures ordinaires d’aménagement et d’autorisation de construire.",
+        "directAnswer": "Les parcelles acquises ou échangées (y compris celles expropriées contre compensation à la valeur de marché) appartiennent régulièrement à CFF SA. Tout nouvel usage dépend du besoin ferroviaire à long terme, des inscriptions au registre foncier et des procédures ordinaires d’aménagement et d’autorisation de construire.",
         "deepening": "Tant que l’exploitation ou de futures extensions exigent la surface, le droit ferroviaire fédéral s’applique. Si ce besoin cesse durablement et que le terrain sort du droit ferroviaire, CFF SA est soumise aux mêmes règles communales de zone et de construction que tout autre propriétaire, contrats et servitudes compris.",
         "sourceIds": [
           "src_entg",
@@ -1391,7 +1391,7 @@
         "stageLabel": "3 · Mandat",
         "moduleId": "M08",
         "question": "Pourquoi CFF Immobilier a-t-il été créé comme unité propre ?",
-        "directAnswer": "La réforme de 1998/1999 a créé la société anonyme spéciale CFF SA ; l’entreprise a regroupé ses compétences immobilières en 2001 et les a détachées d’Infrastructure en 2003. Les apports à la caisse de pensions sont venus plus tard, dès 2006/2007, comme charge financière séparée.",
+        "directAnswer": "La réforme de 1998/1999 a créé la société anonyme spéciale CFF SA ; l’entreprise a regroupé ses compétences immobilières en 2001 et les a détachées d’Infrastructure en 2003. Les apports à la caisse de pensions sont venus plus tard, dès 2007, comme charge financière séparée.",
         "deepening": "L’assainissement de la caisse de pensions n’était pas le motif fondateur de 2001/2003. La gestion professionnelle du portefeuille et l’apurement des immobilisations (2003–2006) ont primé ; le statut de division sans personnalité juridique propre a suivi en 2009.",
         "sourceIds": [
           "src_sbbg",
@@ -1499,7 +1499,7 @@
         "stageLabel": "6 · Finances",
         "moduleId": "M06",
         "question": "Où vont les revenus locatifs de CFF Immobilier ?",
-        "directAnswer": "Les produits générés par CFF Immobilier restent à 100 pour cent dans le système ferroviaire. Les loyers isolés ne financent pas une dépense précise : ils couvrent d’abord exploitation, entretien, amortissements et financement ; le résultat de division renforce le groupe CFF SA.",
+        "directAnswer": "Les produits générés par CFF Immobilier restent à 100 pour cent dans le système ferroviaire. Les loyers isolés ne financent pas une dépense précise : ils couvrent d’abord exploitation, entretien, amortissements et financement ; le résultat de division renforce le groupe CFF SA et contribue à la stabilité financière ainsi qu’au désendettement des CFF.",
         "deepening": "Sur son résultat global et selon des règles propres, CFF Immobilier verse la contribution annuelle à CFF Infrastructure prévue par les objectifs fédéraux ainsi que des contributions limitées liées à la CP, sans répartition directe de loyers particuliers.",
         "sourceIds": [
           "src_sbb_gb",
@@ -1513,7 +1513,7 @@
         "stageLabel": "6 · Finances",
         "moduleId": "M06",
         "question": "Comment CFF Immobilier se finance-t-il, et quel rôle joue l’argent des contribuables ?",
-        "directAnswer": "CFF Immobilier s’autofinance : ses investissements passent par le financement du groupe ou des partenaires, et non par l’impôt. Les fonds publics, tels les indemnités du trafic régional ou le fonds d’infrastructure ferroviaire (FIF), financent exclusivement des tâches de transport et d’infrastructure.",
+        "directAnswer": "CFF Immobilier s’autofinance sans impôts : ses investissements passent par endettement interne auprès du groupe (sans emprunt externe direct) contre versement d’intérêts. Les fonds publics, tels que les indemnités ou le fonds d’infrastructure ferroviaire (FIF), financent exclusivement des tâches de transport et d’infrastructure.",
         "deepening": "La détention de toutes les actions de CFF SA par la Confédération doit être distinguée des fonds publics affectés. Dans les projets mixtes en gare, tâches, coûts et financements sont strictement séparés entre infrastructure ferroviaire et parts immobilières.",
         "sourceIds": [
           "src_sbb_gb",

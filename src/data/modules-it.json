@@ -133,8 +133,8 @@
       "soFunktioniertEs": {
         "paragraphs": [
           "Con la legge sulle FFS (1998/1999) e l’avvio di FFS SA l’azienda ha ricevuto un quadro economico-aziendale. Dopo lo scorporo organizzativo da Infrastruttura (2003), fino al 2006 è stata rettificata la contabilità degli investimenti per separare chiaramente infrastruttura ferroviaria e patrimonio immobiliare.",
-          "Nel 2006 fu deciso il piano di risanamento della Cassa pensioni FFS; dal 2007 seguirono i relativi contributi di risanamento e il pagamento compensativo annuale a FFS Infrastruttura. Nel 2009 FFS Immobili ottenne lo statuto di divisione del Gruppo.",
-          "Con i programmi strategici e d’investimento del 2011 e del 2017 («WIWA I» e «WIWA II») gli investimenti propri e la diversificazione dei ricavi hanno assunto maggior peso. Nel 2019 è stato confermato il mantenimento a lungo termine, pur restando possibili vendite di rettifica."
+          "Già dal 2003 FFS Immobili ha versato pagamenti compensativi variabili a FFS Infrastruttura. Nel 2006 fu deciso il piano di risanamento della Cassa pensioni FFS; dal 2007 seguirono i relativi contributi di risanamento e il pagamento compensativo annuale fissato a 150 mio CHF l’anno a FFS Infrastruttura. Nel 2009 FFS Immobili ottenne lo statuto di divisione del Gruppo.",
+          "Con i programmi strategici e d’investimento del 2011 e del 2017 gli investimenti propri e la diversificazione dei ricavi hanno assunto maggior peso. Nel 2019 è stato confermato il mantenimento a lungo termine, pur restando possibili vendite di rettifica."
         ]
       },
       "instrumentId": "timeline-history",
@@ -888,7 +888,7 @@
         "mechanisms": [
           {
             "title": "Investimenti nel portafoglio",
-            "text": "FFS Immobili investe soprattutto in stazioni e oggetti d’esercizio (impianti di manutenzione) nonché in aree dismesse dall’esercizio, finanziati separatamente nel Gruppo o con partner."
+            "text": "FFS Immobili investe soprattutto in stazioni e oggetti d’esercizio (impianti di manutenzione) nonché in aree dismesse dall’esercizio, pianificati e finanziati separatamente tramite il finanziamento del Gruppo FFS."
           },
           {
             "title": "Pagamento compensativo a FFS Infrastruttura",
@@ -908,7 +908,7 @@
         },
         {
           "heading": "Proprietà federale, fondi pubblici e attività autofinanziata",
-          "text": "Sebbene le azioni di FFS SA appartengano interamente alla Confederazione, FFS Immobili non è finanziato dalle imposte, bensì opera in autofinanziamento tramite i propri ricavi, il finanziamento di Gruppo o con partner. I mezzi pubblici vincolati, come le indennità o i conferimenti al Fondo per l’infrastruttura ferroviaria (FIF), finanziano esclusivamente compiti definiti di traffico e infrastruttura. All’inverso non vi è alcuna distribuzione di utili a terzi: dopo la copertura di esercizio, manutenzione e finanziamento, tutte le eccedenze e gli apporti al sistema restano nella ferrovia e rafforzano l’azienda."
+          "text": "Sebbene le azioni di FFS SA appartengano interamente alla Confederazione, FFS Immobili non è finanziato dalle imposte, bensì opera in autofinanziamento tramite i propri ricavi e il finanziamento di Gruppo (senza ricorso diretto al mercato esterno, bensì tramite indebitamento interno verso il Gruppo con relativi interessi). I mezzi pubblici vincolati, come le indennità o i conferimenti al Fondo per l’infrastruttura ferroviaria (FIF), finanziano esclusivamente compiti definiti di traffico e infrastruttura. All’inverso non vi è alcuna distribuzione di utili a terzi: dopo la copertura di esercizio, manutenzione e finanziamento, tutte le eccedenze e gli apporti al sistema restano nella ferrovia e rafforzano l’azienda."
         }
       ],
       "sourceAttributions": [
@@ -968,7 +968,7 @@
       "keyPoints": [
         {
           "lead": "Patrimonio cresciuto con la ferrovia:",
-          "text": "Le particelle provengono da acquisti, permute, rilevamenti onerosi o espropriazioni indennizzate e appartengono oggi a FFS SA."
+          "text": "Le particelle provengono da acquisti, permute, rilevamenti onerosi o, in singoli casi, da espropriazioni con piena compensazione finanziaria al valore di mercato, e appartengono oggi a FFS SA."
         },
         {
           "lead": "Priorità a esercizio e riserve:",
@@ -1168,7 +1168,7 @@
         {
           "nr": "2",
           "title": "Investimenti finanziati separatamente",
-          "text": "Gli investimenti in stazioni, officine e aree di sviluppo sono pianificati e finanziati a parte nel Gruppo o con partner."
+          "text": "Gli investimenti in stazioni, officine e aree di sviluppo sono pianificati e finanziati a parte nel quadro del finanziamento del Gruppo FFS."
         },
         {
           "nr": "3",
@@ -1229,14 +1229,14 @@
     ],
     "herkunft": {
       "overline": "Anni 1850–1950: origine del suolo",
-      "title": "I terreni sono stati acquistati, permutati o indennizzati",
+      "title": "Il suolo è stato acquisito o permutato",
       "paragraphs": [
-        "Per binari, stazioni, officine e trasbordo merci la ferrovia necessitò di superfici continue. Precedenti ferrovie private o statali e poi le FFS acquisirono questi fondi tramite acquisti ordinari, rilevamenti onerosi e permute oppure, in singoli casi, tramite espropriazione contro indennità legale. Oggi appartengono giuridicamente a FFS SA."
+        "Per binari, stazioni, officine e trasbordo merci la ferrovia necessitò di superfici continue. Precedenti ferrovie private o statali e poi le FFS acquisirono questi fondi tramite acquisti ordinari, rilevamenti onerosi e permute. Anche nei singoli casi di espropriazione ferroviaria avvenne una corrispondente compensazione finanziaria (acquisizione) al valore di mercato dell’epoca. Oggi appartengono giuridicamente a FFS SA."
       ],
       "highlights": [
         {
           "title": "Modalità d’acquisto documentate",
-          "text": "Gli acquisti a trattativa privata avvenivano ai prezzi pattuiti e le permute contro terreni equivalenti; in caso di espropriazione vigeva l’obbligo legale d’indennizzo, come attestano gli atti di Neugasse (2017)."
+          "text": "Gli acquisti a trattativa privata avvenivano ai prezzi pattuiti e le permute contro terreni equivalenti; anche in caso di espropriazione fu versata una piena compensazione finanziaria al valore di mercato, come attestano gli atti di Neugasse (2017)."
         },
         {
           "title": "Valore all’epoca di costruzione, valore urbano successivo",
@@ -1312,12 +1312,12 @@
         {
           "period": "2001–2006",
           "title": "Raggruppamento & riordino",
-          "text": "Competenze riunite (2001), scorporate da Infrastruttura (2003), inventari e bilancio riordinati."
+          "text": "Competenze riunite (2001), scorporate da Infrastruttura con primi contributi variabili all’infrastruttura (dal 2003), inventari riordinati."
         },
         {
           "period": "2006–2009",
           "title": "Impegni & divisione",
-          "text": "Risanamento della Cassa pensioni (2006), contributo all’infrastruttura (2007) e statuto di divisione (2009)."
+          "text": "Risanamento della Cassa pensioni (2006), contributi CP e contributo fisso di 150 mio CHF all’infrastruttura (dal 2007), statuto di divisione (2009)."
         },
         {
           "period": "2011–2019",
@@ -1364,7 +1364,7 @@
         "stageLabel": "1 · Origine",
         "moduleId": "M08",
         "question": "Da dove provengono i terreni delle FFS?",
-        "directAnswer": "Il patrimonio crebbe nel tempo mediante regolari contratti d’acquisto, rilevamenti onerosi di precedenti società ferroviarie, permute di terreni e parziali espropriazioni. Furono pagati i prezzi pattuiti o un’indennità regolata dalla legge secondo il valore venale di allora; oggi i fondi appartengono a FFS SA.",
+        "directAnswer": "Il patrimonio crebbe nel tempo mediante regolari contratti d’acquisto, rilevamenti onerosi di precedenti società ferroviarie e permute di terreni. Anche nelle parziali espropriazioni ferroviarie avvenne una corrispondente compensazione finanziaria (acquisizione) al valore di mercato di allora; oggi i fondi appartengono a FFS SA.",
         "deepening": "Dal 1902 la Confederazione riunì nelle FFS gli attivi di precedenti ferrovie private e statali. Vie d’acquisizione e pagamenti sono documentati per particella, come attestano gli studi storici sull’area Neugasse (2017).",
         "sourceIds": [
           "src_sbbg",
@@ -1378,7 +1378,7 @@
         "stageLabel": "1 · Origine",
         "moduleId": "M03",
         "question": "Cosa implica l’origine di un terreno per il suo utilizzo attuale?",
-        "directAnswer": "Acquisite tramite compravendita, permuta o contro indennità, le particelle appartengono regolarmente a FFS SA. Ogni nuovo utilizzo dipende dal fabbisogno ferroviario a lungo termine, dalle iscrizioni a registro fondiario e dalle ordinarie procedure pianificatorie ed edilizie.",
+        "directAnswer": "Le particelle acquisite o permutate (incluse quelle espropriate contro compensazione al valore di mercato) appartengono regolarmente a FFS SA. Ogni nuovo utilizzo dipende dal fabbisogno ferroviario a lungo termine, dalle iscrizioni a registro fondiario e dalle ordinarie procedure pianificatorie ed edilizie.",
         "deepening": "Finché l’esercizio o futuri potenziamenti richiedono il fondo, vige il diritto ferroviario federale. Se tale fabbisogno cessa durevolmente e il terreno viene svincolato, per FFS SA valgono le stesse norme comunali di zona ed edilizie applicabili agli altri proprietari, inclusi contratti e servitù esistenti.",
         "sourceIds": [
           "src_entg",
@@ -1391,7 +1391,7 @@
         "stageLabel": "3 · Mandato",
         "moduleId": "M08",
         "question": "Perché FFS Immobili è stata creata come unità propria?",
-        "directAnswer": "La riforma ferroviaria del 1998/1999 istituì la società anonima speciale FFS SA; nel 2001 l’azienda riunì le competenze immobiliari e nel 2003 le separò da Infrastruttura. I contributi alla Cassa pensioni si aggiunsero dal 2006/2007 quale onere finanziario distinto.",
+        "directAnswer": "La riforma ferroviaria del 1998/1999 istituì la società anonima speciale FFS SA; nel 2001 l’azienda riunì le competenze immobiliari e nel 2003 le separò da Infrastruttura. I contributi alla Cassa pensioni si aggiunsero dal 2007 quale onere finanziario distinto.",
         "deepening": "Il risanamento della Cassa pensioni non fu il motivo fondativo del 2001/2003. Prima venne la gestione professionale del portafoglio e il riordino contabile (2003–2006); nel 2009 seguì lo status di divisione priva di personalità giuridica.",
         "sourceIds": [
           "src_sbbg",
@@ -1499,7 +1499,7 @@
         "stageLabel": "6 · Finanze",
         "moduleId": "M06",
         "question": "Dove confluiscono i ricavi locativi di FFS Immobili?",
-        "directAnswer": "I ricavi conseguiti da FFS Immobili restano al 100 per cento nel sistema ferroviario. I singoli affitti non finanziano voci specifiche: coprono anzitutto esercizio, manutenzione, ammortamenti e costi finanziari; il risultato di divisione rafforza FFS SA.",
+        "directAnswer": "I ricavi conseguiti da FFS Immobili restano al 100 per cento nel sistema ferroviario. I singoli affitti non finanziano voci specifiche: coprono anzitutto esercizio, manutenzione, ammortamenti e costi finanziari; il risultato di divisione rafforza FFS SA e contribuisce alla stabilità finanziaria nonché alla riduzione del debito delle FFS.",
         "deepening": "Dal risultato complessivo secondo regole proprie FFS Immobili versa il contributo annuo a FFS Infrastruttura fissato dagli obiettivi federali nonché contributi definiti legati alla CP, senza ripartizione diretta dei singoli canoni.",
         "sourceIds": [
           "src_sbb_gb",
@@ -1513,7 +1513,7 @@
         "stageLabel": "6 · Finanze",
         "moduleId": "M06",
         "question": "Come si finanzia FFS Immobili, e che ruolo hanno i fondi pubblici?",
-        "directAnswer": "FFS Immobili si autofinanzia: gli investimenti passano per il finanziamento di Gruppo o partner, non tramite imposte. I fondi pubblici, come le indennità per il traffico regionale o il Fondo infrastruttura ferroviaria (FIF), finanziano esclusivamente compiti di trasporto e infrastruttura.",
+        "directAnswer": "FFS Immobili si autofinanzia senza imposte: gli investimenti sono coperti tramite indebitamento interno verso il Gruppo (finanziamento di Gruppo), poiché FFS Immobili non può raccogliere capitali direttamente all’esterno e versa i relativi interessi al Gruppo. I fondi pubblici, come le indennità per il traffico regionale o il Fondo infrastruttura ferroviaria (FIF), finanziano esclusivamente compiti di trasporto e infrastruttura.",
         "deepening": "La proprietà federale di tutte le azioni FFS SA va distinta dai fondi pubblici vincolati. Nei progetti misti in stazione compiti, costi e finanziamenti vengono rigorosamente separati tra infrastruttura ferroviaria e quote immobiliari.",
         "sourceIds": [
           "src_sbb_gb",

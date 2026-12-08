@@ -517,7 +517,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
 
           <rect x="18" y="135" width="206" height="44" rx="6" fill="#FFFFFF" stroke="#2D327D" stroke-width="1.2" stroke-dasharray="4 3"/>
           <text x="121" y="153" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.5" font-weight="700">${t('Portfolio-Investitionen', 'Investissements portefeuille', 'Investimenti portafoglio')}</text>
-          <text x="121" y="168" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="8.8">${t('Konzernfinanzierung / Partner', 'Financement groupe / partenaires', 'Finanziamento Gruppo / partner')}</text>
+          <text x="121" y="168" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="8.8">${t('Konzernfinanzierung SBB', 'Financement groupe CFF', 'Finanziamento Gruppo FFS')}</text>
 
           <rect x="237" y="135" width="206" height="44" rx="6" fill="#FFFFFF" stroke="#5A5A5A" stroke-width="1.2" stroke-dasharray="4 3"/>
           <text x="340" y="153" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="9.5" font-weight="700">${t('Ausgleich SBB Infrastruktur', 'Compensation Infrastructure', 'Compensazione Infrastruttura')}</text>
@@ -629,7 +629,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
         <text x="243" y="19.5" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.6" font-weight="700">${t('1998–2006 · Aufbau, Bündelung & Bereinigung', '1998–2006 · Création, regroupement & apurement', '1998–2006 · Avvio, accorpamento & rettifica')}</text>
         <line x1="372" y1="10" x2="372" y2="190" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="3 3"/>
         <rect x="378" y="6" width="200" height="20" rx="4" fill="#FFF8F8"/>
-        <text x="478" y="19.5" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="8.6" font-weight="700">${t('Ab 2006/07 · Beiträge, Division & Halten', 'Dès 2006/07 · Contributions & détention', 'Dal 2006/07 · Contributi & mantenimento')}</text>
+        <text x="478" y="19.5" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="8.6" font-weight="700">${t('Ab 2007 · PK, Fix-Infra & Halten', 'Dès 2007 · CP, Infra fixe & détention', 'Dal 2007 · CP, Infra fissa & mantenimento')}</text>
 
         <!-- Rechter Zielpunkt: Heute -->
         <rect x="586" y="34" width="82" height="154" rx="8" fill="#EDF2FB" stroke="#2D327D" stroke-width="1.4"/>
@@ -651,8 +651,8 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
         <g data-metro-track="finance">
           <path d="M114 112H586" stroke="#EB0000" stroke-width="3"/>
           <text x="124" y="100" fill="#A20013" font-family="${sans}" font-size="9.6" font-weight="700">${t('Finanzen', 'Finances', 'Finanze')}</text>
-          <circle cx="312" cy="112" r="5.5" fill="#EB0000"/><text x="304" y="130" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="9" font-weight="700">${t('2003–06 Bereinigung', '2003–06 Apurement', '2003–06 Rettifica')}</text>
-          <circle cx="436" cy="112" r="5.5" fill="#EB0000"/><text x="444" y="130" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="9" font-weight="700">${t('ab 2006/07 PK & Infra', 'dès 2006/07 CP & Infra', 'dal 2006/07 CP & Infra')}</text>
+          <circle cx="312" cy="112" r="5.5" fill="#EB0000"/><text x="304" y="130" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="9" font-weight="700">${t('2003–06 Bereinigung & AZ', '2003–06 Apurement & PC', '2003–06 Rettifica & PC')}</text>
+          <circle cx="436" cy="112" r="5.5" fill="#EB0000"/><text x="444" y="130" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="9" font-weight="700">${t('ab 2007 PK & 150 Mio. Infra', 'dès 2007 CP & 150 mio Infra', 'dal 2007 CP & 150 mio Infra')}</text>
         </g>
 
         <!-- Spur Strategie -->
@@ -1094,7 +1094,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
               ${mapBadge(330, 108, 'train', t('Flächen für den Bahnbetrieb', 'Surfaces pour l’exploitation', 'Spazi per l’esercizio ferroviario'), t('Platz für Gleise, Bahnhof und Güter', 'Espace pour voies, gare et marchandises', 'Posto per binari, stazione e merci'), { accent: '#2D327D', align: 'left' })}
               <line x1="454" y1="468" x2="454" y2="507" stroke="#475569" stroke-width="1.4" stroke-dasharray="3 2"/>
               <circle cx="454" cy="468" r="3.2" fill="#475569"/>
-              ${mapBadge(324, 530, 'layers', t('Grundstücke im Eigentum der Bahn', 'Terrains propriété du rail', 'Terreni di proprietà della ferrovia'), t('Gekauft, getauscht oder entschädigt', 'Achetés, échangés ou indemnisés', 'Acquistati, permutati o indennizzati'), { accent: '#475569', align: 'left' })}
+              ${mapBadge(324, 530, 'layers', t('Grundstücke im Eigentum der Bahn', 'Terrains propriété du rail', 'Terreni di proprietà della ferrovia'), t('Erworben oder getauscht', 'Acquis ou échangés', 'Acquisiti o permutati'), { accent: '#475569', align: 'left' })}
             </g>
 
             <!-- STAGE 2 BADGES -->
@@ -1291,7 +1291,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
 
             <rect x="20" y="534" width="640" height="64" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
             <text x="340" y="559" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="11.8" font-weight="700">${t('Abgrenzung zu öffentlichen Mitteln &amp; Bahninfrastrukturfonds (BIF)', 'Délimitation face aux fonds publics &amp; au fonds d’infrastructure ferroviaire (FIF)', 'Delimitazione rispetto ai fondi pubblici &amp; al Fondo infrastruttura (FIF)')}</text>
-            <text x="340" y="581" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="11.4">${t('BIF finanziert die Bundesinfrastruktur; Immobilien laufen über Konzernfinanzierung &amp; Partner.', 'Le FIF finance l’infrastructure fédérale ; l’immobilier passe par le groupe &amp; partenaires.', 'Il FIF finanzia l’infrastruttura federale; gli immobili passano per Gruppo &amp; partner.')}</text>
+            <text x="340" y="581" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="11.4">${t('BIF finanziert die Bundesinfrastruktur; Immobilien laufen über Konzernfinanzierung.', 'Le FIF finance l’infrastructure fédérale ; l’immobilier passe par le financement du groupe.', 'Il FIF finanzia l’infrastruttura federale; gli immobili passano per il finanziamento di Gruppo.')}</text>
           </g>
 
         </svg>`;
