@@ -431,12 +431,12 @@
       "icon": "station-small",
       "h1": "Wie werden Mobilitätsanforderungen und kommerzielle Angebote am Bahnhof aufeinander abgestimmt?",
       "shortTitle": "Bahnhöfe und kommerzielle Angebote",
-      "kurzantwort": "Sicherheit, guter Zugang und ein flüssiger Weg zum Zug prägen die Gestaltung jedes Bahnhofs. Ergänzend versorgen Läden, Gastronomie und Dienstleistungen die Reisenden sowie die umliegenden Quartiere von früh bis spät und beleben den Ort. Umfang und Mix des Angebots richten sich nach Grösse, Lage, Fahrgastaufkommen und Funktion der jeweiligen Station.",
+      "kurzantwort": "Sicherheit, Sauberkeit, guter Zugang und ein flüssiger Weg zum Zug prägen jeden Bahnhof. Ergänzend versorgen Läden, Gastronomie und Dienstleistungen die Reisenden sowie die umliegenden Quartiere von früh bis spät und beleben den Ort. Umfang und Mix des Angebots richten sich nach Grösse, Lage, Fahrgastaufkommen und Funktion der jeweiligen Station.",
       "instrumentId": "inst1-station",
       "haeufigeFrage": {
         "question": "Welche Funktion erfüllen Läden, Gastronomie und Dienstleistungen in Bahnhöfen?",
         "einordnung": "Sie steigern die Aufenthaltsqualität und können durch ihre belebende Wirkung das Sicherheitsempfinden stärken, etwa in Unterführungen oder zu Randzeiten.",
-        "entscheidenderPunkt": "Gleichzeitig erwirtschaften sie laufende Erträge für das Divisionsergebnis; Sicherheit und ein flüssiger Weg zum Zug behalten dabei stets Vorrang."
+        "entscheidenderPunkt": "Gleichzeitig erwirtschaften sie laufende Erträge für die SBB und das Bahnsystem; Sicherheit und ein flüssiger Weg zum Zug behalten dabei stets Vorrang."
       },
       "sourceIds": [
         "src_ebg",
@@ -467,7 +467,7 @@
         },
         {
           "heading": "Mietflächen werden standortbezogen bewirtschaftet",
-          "text": "Wie hoch die Miete für eine Laden- oder Gastronomiefläche ausfällt, hängt von den konkreten Gegebenheiten vor Ort ab: Ein stark frequentierter Grossbahnhof bietet ein anderes Kundenpotenzial als eine kleinere Regionalstation. Entscheidend sind Lage im Bahnhof, Passantenfrequenz, Flächengrösse, Nutzungsart sowie allfällige bauliche Anforderungen. SBB Immobilien schliesst markt- und standortbezogene Verträge ab und achtet auf ein vielfältiges Angebot für unterschiedliche Bedürfnisse und jedes Budget, an grossen Knotenpunkten ebenso wie an Regionalbahnhöfen."
+          "text": "Wie hoch die Miete für eine Laden- oder Gastronomiefläche ausfällt, hängt von den konkreten Gegebenheiten vor Ort ab: Ein stark frequentierter Grossbahnhof bietet ein anderes Kundenpotenzial als ein kleinerer oder mittlerer Bahnhof. Entscheidend sind Lage im Bahnhof, Passantenfrequenz, Flächengrösse, Nutzungsart sowie allfällige bauliche Anforderungen. SBB Immobilien schliesst markt- und standortbezogene Verträge ab und achtet auf ein vielfältiges Angebot für unterschiedliche Bedürfnisse und jedes Budget, an grossen, mittleren und kleineren Bahnhöfen."
         },
         {
           "heading": "Wie Mietflächen im Bahnhof vergeben werden",
@@ -1435,7 +1435,7 @@
         "moduleId": "M02",
         "question": "Wie werden Läden und Gastronomie in Bahnhöfen vergeben, und wer bestimmt die Preise?",
         "directAnswer": "Bei auslaufenden Mietverträgen oder neuen Flächen schreibt SBB Immobilien in der Regel öffentlich aus und legt den Ausschreibungsteilnehmenden die Bewertungskriterien offen. Interessierte Unternehmen reichen daraufhin Angebote ein, die sie als wirtschaftlich tragfähig erachten; Sortiment und Verkaufspreise bestimmen die Mietparteien eigenständig.",
-        "deepening": "Bei der Vergabe zählen neben den Mietkonditionen insbesondere Konzeptqualität und ein stimmiger Mix für den jeweiligen Standort. Ziel ist ein vielfältiges Angebot für unterschiedliche Bedürfnisse und jedes Budget, vom schnellen Kaffee unterwegs bis zum Einkauf für den Alltag, an grossen Knotenpunkten ebenso wie an Regionalbahnhöfen.",
+        "deepening": "Bei der Vergabe zählen neben den Mietkonditionen insbesondere Konzeptqualität und ein stimmiger Mix für den jeweiligen Standort. Ziel ist ein vielfältiges Angebot für unterschiedliche Bedürfnisse und jedes Budget, vom schnellen Kaffee unterwegs bis zum Einkauf für den Alltag, an grossen, mittleren und kleineren Bahnhöfen.",
         "sourceIds": [
           "src_story_einkauf",
           "src_story_aufenthalt",

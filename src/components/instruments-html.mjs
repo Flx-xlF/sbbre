@@ -156,7 +156,7 @@ function renderInstrument1Station(lang, iconFn, openDeepDive) {
     {
       id: 'mobility-frame',
       label: t(lang, '1. Mobilitätsrahmen', '1. Cadre mobilité', '1. Quadro mobilità'),
-      text: t(lang, '1. Mobilitätsrahmen: Sicherheit, Zugänglichkeit, Personenfluss und Bahnbetrieb bilden die grundlegenden Anforderungen.', '1. Cadre mobilité : sécurité, accessibilité, flux de personnes et exploitation forment les exigences fondamentales.', '1. Quadro mobilità: sicurezza, accessibilità, flussi di persone ed esercizio formano i requisiti fondamentali.')
+      text: t(lang, '1. Mobilitätsrahmen: Sicherheit, Sauberkeit, Zugänglichkeit, Personenfluss und Bahnbetrieb bilden die grundlegenden Anforderungen.', '1. Cadre mobilité : sécurité, propreté, accessibilité, flux de personnes et exploitation forment les exigences fondamentales.', '1. Quadro mobilità: sicurezza, pulizia, accessibilità, flussi di persone ed esercizio formano i requisiti fondamentali.')
     },
     {
       id: 'commercial-offers',
@@ -165,8 +165,8 @@ function renderInstrument1Station(lang, iconFn, openDeepDive) {
     },
     {
       id: 'roles',
-      label: t(lang, '3. Verantwortungsteilung', '3. Répartition des rôles', '3. Ripartizione dei ruoli'),
-      text: t(lang, '3. Verantwortungsteilung: SBB Immobilien gestaltet Flächen, Ausschreibungen und Mietbedingungen; die Mietparteien verantworten Sortiment, Betrieb und Verkaufspreise.', '3. Répartition des rôles : CFF Immobilier gère les surfaces, appels d’offres et baux ; les locataires assument assortiment, exploitation et prix.', '3. Ripartizione dei ruoli: FFS Immobili gestisce superfici, bandi e locazioni ; i locatari rispondono di assortimento, gestione e prezzi.')
+      label: t(lang, '3. Klare Zuständigkeiten', '3. Compétences distinctes', '3. Competenze distinte'),
+      text: t(lang, '3. Klare Zuständigkeiten: SBB Immobilien und Mietparteien tragen je eigene Verantwortung; SBB Immobilien gestaltet Flächen, Ausschreibungen und Mietbedingungen, die Mietparteien verantworten Sortiment, Betrieb und Verkaufspreise.', '3. Compétences distinctes : CFF Immobilier et les locataires assument chacun leurs responsabilités ; CFF Immobilier gère surfaces, appels d’offres et baux, les locataires assument assortiment, exploitation et prix.', '3. Competenze distinte: FFS Immobili e i locatari assumono ciascuno le proprie responsabilità; FFS Immobili gestisce superfici, bandi e locazioni, i locatari rispondono di assortimento, gestione e prezzi.')
     }
   ];
 
@@ -243,7 +243,7 @@ function renderInstrument2Process(lang, iconFn, openDeepDive) {
       id: 'arch-c',
       track: 'track-c',
       trackLabel: t(lang, 'Abstimmung von Bahnbetrieb (BAV) und Bahnhofplatz (Gemeinde)', 'Coordination entre installations ferroviaires (OFT) et place de gare (commune)', 'Coordinamento tra impianti ferroviari (UFT) e piazzale della stazione (Comune)'),
-      title: t(lang, 'Regionalbahnhof', 'Gare régionale', 'Stazione regionale'),
+      title: t(lang, 'Mittlerer Bahnhof', 'Gare moyenne', 'Stazione media'),
       scene: 'scene-5-regional-station',
       summary: t(lang, 'Lokaler Umsteigeort mit Schwerpunkt auf Verknüpfung zu Velo, Bus und Gemeindeumfeld.', 'Lieu de correspondance local axé sur l’intermodalité vélo/bus et le tissu communal.', 'Luogo d’interscambio locale incentrato su bici, bus e contesto comunale.'),
       details: t(lang, 'Prüffragen: Platzgestaltung, kommunale Abstimmung und wirtschaftliche Tragfähigkeit.', 'Points d’examen : qualité de place, coordination communale et viabilité.', 'Temi di verifica: qualità della piazza, coordinamento comunale e sostenibilità.')

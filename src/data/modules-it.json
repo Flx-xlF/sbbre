@@ -431,12 +431,12 @@
       "icon": "station-small",
       "h1": "Come vengono coordinate le esigenze di mobilità e le offerte commerciali in stazione?",
       "shortTitle": "Stazioni e offerte commerciali",
-      "kurzantwort": "Sicurezza, buona accessibilità e percorsi fluidi verso i treni guidano la progettazione di ogni stazione. A complemento, negozi, ristorazione e servizi riforniscono i viaggiatori e i quartieri circostanti dal mattino alla sera, animando gli spazi. Ampiezza e composizione dell’offerta dipendono da dimensioni, ubicazione, affluenza e funzione della singola stazione.",
+      "kurzantwort": "Sicurezza, pulizia, buona accessibilità e percorsi fluidi verso i treni guidano la progettazione di ogni stazione. A complemento, negozi, ristorazione e servizi riforniscono i viaggiatori e i quartieri circostanti dal mattino alla sera, animando gli spazi. Ampiezza e composizione dell’offerta dipendono da dimensioni, ubicazione, affluenza e funzione della singola stazione.",
       "instrumentId": "inst1-station",
       "haeufigeFrage": {
         "question": "Quale funzione svolgono negozi, ristorazione e servizi nelle stazioni?",
         "einordnung": "Migliorano la qualità di permanenza e, grazie alla loro funzione animatrice, possono rafforzare la percezione di sicurezza, ad esempio nei sottopassaggi o nelle ore marginali.",
-        "entscheidenderPunkt": "Al contempo generano ricavi correnti per il risultato di divisione, fermo restando il primato della sicurezza e dell’accesso fluido ai treni."
+        "entscheidenderPunkt": "Al contempo generano ricavi correnti per le FFS e il sistema ferroviario, fermo restando il primato della sicurezza e dell’accesso fluido ai treni."
       },
       "sourceIds": [
         "src_ebg",
@@ -459,7 +459,7 @@
       "sections": [
         {
           "heading": "La mobilità definisce il quadro",
-          "text": "La ripartizione concreta delle superfici dipende dalla singola stazione. I grandi nodi pongono esigenze diverse a flussi e accessi rispetto alle stazioni regionali. Che si tratti di un nuovo sottopasso, accessi ampliati o di un atrio di stazione rinnovato, gli interventi seguono l’evoluzione di viaggiatori, interscambi ed esigenze di città o Comune."
+          "text": "La ripartizione concreta delle superfici dipende dalla singola stazione. I grandi nodi pongono esigenze diverse a flussi e accessi rispetto alle stazioni più piccole. Che si tratti di un nuovo sottopasso, accessi ampliati o di un atrio di stazione rinnovato, gli interventi seguono l’evoluzione di viaggiatori, interscambi ed esigenze di città o Comune."
         },
         {
           "heading": "Le offerte completano il sito",
@@ -467,7 +467,7 @@
         },
         {
           "heading": "Le superfici locative sono gestite per singolo sito",
-          "text": "L’importo del canone per una superficie commerciale o di ristorazione dipende dalla situazione locale: una grande stazione molto frequentata offre un potenziale di clientela diverso rispetto a una fermata regionale. Posizione in stazione, flussi di passanti, superficie, tipo di utilizzo ed esigenze costruttive sono determinanti. FFS Immobili stipula contratti adeguati al mercato e al sito e cura un’offerta variegata per ogni esigenza e ogni budget, nei grandi nodi come nelle stazioni regionali."
+          "text": "L’importo del canone per una superficie commerciale o di ristorazione dipende dalla situazione locale: una grande stazione molto frequentata offre un potenziale di clientela diverso rispetto a una stazione piccola o media. Posizione in stazione, flussi di passanti, superficie, tipo di utilizzo ed esigenze costruttive sono determinanti. FFS Immobili stipula contratti adeguati al mercato e al sito e cura un’offerta variegata per ogni esigenza e ogni budget, nelle stazioni grandi, medie e piccole."
         },
         {
           "heading": "Come vengono assegnate le superfici commerciali in stazione",
@@ -1435,7 +1435,7 @@
         "moduleId": "M02",
         "question": "Come vengono assegnati negozi e ristorazione in stazione, e chi fissa i prezzi?",
         "directAnswer": "Alla scadenza dei contratti o per nuove superfici, FFS Immobili procede di norma tramite concorso rendendo noti ai partecipanti al concorso i criteri di valutazione. Le imprese interessate presentano offerte che ritengono economicamente sostenibili e stabiliscono in autonomia assortimento e prezzi di vendita.",
-        "deepening": "Nell’assegnazione contano, oltre alle condizioni locative, la qualità del concetto e un mix adatto alla singola località. L’obiettivo è offrire una gamma variegata per ogni esigenza e ogni budget, dal caffè veloce agli acquisti quotidiani, nei grandi nodi come nelle stazioni regionali.",
+        "deepening": "Nell’assegnazione contano, oltre alle condizioni locative, la qualità del concetto e un mix adatto alla singola località. L’obiettivo è offrire una gamma variegata per ogni esigenza e ogni budget, dal caffè veloce agli acquisti quotidiani, nelle stazioni grandi, medie e piccole.",
         "sourceIds": [
           "src_story_einkauf",
           "src_story_aufenthalt",

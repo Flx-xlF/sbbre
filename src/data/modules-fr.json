@@ -431,12 +431,12 @@
       "icon": "station-small",
       "h1": "Comment les besoins de mobilité et les offres commerciales en gare sont-ils coordonnés ?",
       "shortTitle": "Gares et offres commerciales",
-      "kurzantwort": "La sécurité, la qualité des accès et la fluidité des parcours vers les trains guident l’aménagement de chaque gare. En complément, commerces, restauration et services approvisionnent les voyageurs ainsi que les quartiers voisins du matin au soir et animent les lieux. L’ampleur et le mix de l’offre dépendent de la taille, de la situation et de la fréquentation.",
+      "kurzantwort": "La sécurité, la propreté, la qualité des accès et la fluidité des parcours vers les trains guident l’aménagement de chaque gare. En complément, commerces, restauration et services approvisionnent les voyageurs ainsi que les quartiers voisins du matin au soir et animent les lieux. L’ampleur et le mix de l’offre dépendent de la taille, de la situation et de la fréquentation.",
       "instrumentId": "inst1-station",
       "haeufigeFrage": {
         "question": "Quelle fonction remplissent les commerces, la restauration et les services dans les gares ?",
         "einordnung": "Elles améliorent la qualité de séjour et, par l’animation qu’elles créent, peuvent renforcer le sentiment de sécurité, notamment dans les passages inférieurs ou aux heures creuses.",
-        "entscheidenderPunkt": "Elles génèrent en parallèle des produits courants pour le résultat de division, tandis que la sécurité et la fluidité d’accès aux trains priment toujours."
+        "entscheidenderPunkt": "Elles génèrent en parallèle des produits courants pour les CFF et le système ferroviaire, tandis que la sécurité et la fluidité d’accès aux trains priment toujours."
       },
       "sourceIds": [
         "src_ebg",
@@ -459,7 +459,7 @@
       "sections": [
         {
           "heading": "La mobilité fixe le cadre",
-          "text": "La répartition concrète des surfaces dépend de chaque gare. Les grands nœuds posent d’autres exigences aux flux et aux accès que les stations régionales. Qu’il s’agisse d’un nouveau passage inférieur, d’accès élargis ou d’un hall de gare réaménagé, les transformations suivent l’évolution de la fréquentation, des correspondances et des besoins de la ville ou de la commune."
+          "text": "La répartition concrète des surfaces dépend de chaque gare. Les grands nœuds posent d’autres exigences aux flux et aux accès que les petites gares. Qu’il s’agisse d’un nouveau passage inférieur, d’accès élargis ou d’un hall de gare réaménagé, les transformations suivent l’évolution de la fréquentation, des correspondances et des besoins de la ville ou de la commune."
         },
         {
           "heading": "Les offres complètent le site",
@@ -467,7 +467,7 @@
         },
         {
           "heading": "Les surfaces commerciales sont gérées selon le site",
-          "text": "Le niveau de loyer d’une surface commerciale ou de restauration dépend des réalités locales : une grande gare très fréquentée offre un autre potentiel de clientèle qu’une halte régionale. Emplacement en gare, flux de passants, surface, type d’usage et exigences constructives sont déterminants. CFF Immobilier conclut des contrats adaptés au marché et au site et veille à une offre variée pour tous les besoins et tous les budgets, dans les grands nœuds comme dans les gares régionales."
+          "text": "Le niveau de loyer d’une surface commerciale ou de restauration dépend des réalités locales : une grande gare très fréquentée offre un autre potentiel de clientèle qu’une petite ou moyenne gare. Emplacement en gare, flux de passants, surface, type d’usage et exigences constructives sont déterminants. CFF Immobilier conclut des contrats adaptés au marché et au site et veille à une offre variée pour tous les besoins et tous les budgets, dans les grandes, moyennes et petites gares."
         },
         {
           "heading": "Comment les surfaces commerciales en gare sont attribuées",
@@ -1435,7 +1435,7 @@
         "moduleId": "M02",
         "question": "Comment les commerces et restaurants en gare sont-ils attribués, et qui fixe les prix ?",
         "directAnswer": "À l’échéance des baux ou pour de nouvelles surfaces, CFF Immobilier procède en règle générale par appel d’offres et communique les critères d’évaluation aux participantes et participants à l’appel d’offres. Les entreprises intéressées soumettent alors des offres qu’elles jugent économiquement viables ; elles fixent librement leur assortiment et leurs prix de vente.",
-        "deepening": "Lors de l’attribution, la qualité du concept et un mix adapté au lieu comptent autant que les conditions locatives. L’objectif est de proposer une offre variée pour tous les besoins et tous les budgets, du café sur le pouce aux achats du quotidien, dans les grands nœuds comme dans les gares régionales.",
+        "deepening": "Lors de l’attribution, la qualité du concept et un mix adapté au lieu comptent autant que les conditions locatives. L’objectif est de proposer une offre variée pour tous les besoins et tous les budgets, du café sur le pouce aux achats du quotidien, dans les grandes, moyennes et petites gares.",
         "sourceIds": [
           "src_story_einkauf",
           "src_story_aufenthalt",
