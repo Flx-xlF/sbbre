@@ -707,7 +707,7 @@
       "icon": "leasehold-layers-small",
       "h1": "Comment les CFF choisissent-ils entre détention, droit de superficie et vente ?",
       "shortTitle": "Détenir, droit de superficie et vente",
-      "kurzantwort": "En principe, les CFF conservent la propriété de leurs terrains : ils développent et louent eux-mêmes des secteurs ou cèdent le sol à long terme en droit de superficie. Le choix entre développement propre et droit de superficie dépend de la proximité de l’exploitation ferroviaire, des règles communales et cantonales et de la viabilité économique. Partenariats sur des aires partagées et ventes ponctuelles d’apurement du portefeuille complètent l’éventail dans des situations particulières.",
+      "kurzantwort": "En principe, les CFF conservent la propriété de leurs terrains : ils développent et louent eux-mêmes des secteurs ou cèdent le sol à long terme en droit de superficie. Le choix entre développement propre et droit de superficie dépend de la proximité de l’exploitation ferroviaire, des règles communales et cantonales et de la viabilité économique. Dans des situations particulières s’ajoutent des partenariats, lorsqu’un projet inclut des parcelles voisines, ainsi que des ventes ponctuelles d’apurement du portefeuille.",
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Comment l’instrument de mise en œuvre est-il choisi ?",
@@ -744,11 +744,11 @@
       "sections": [
         {
           "heading": "Détention et droit de superficie comme règle, exceptions ciblées",
-          "text": "Lorsque les CFF développent et conservent un site eux-mêmes, ils investissent leurs propres fonds et assument les risques de construction et de marché ; ils ne mènent donc des projets propres que là où des rendements récurrents sont viables à long terme. En droit de superficie, le terrain reste en principe aux CFF, tandis que le superficiaire construit pour son compte contre une rente de superficie contractuelle. Sur des aires englobant plusieurs parcelles, les CFF peuvent exceptionnellement collaborer avec d’autres propriétaires et régler les compétences en commun. Lors d’une rare vente, propriété et responsabilité passent à l’acquéreur contre un produit unique."
+          "text": "Lorsque les CFF développent et conservent un site eux-mêmes, ils investissent leurs propres fonds et assument les risques de construction et de marché ; ils ne mènent donc des projets propres que là où des rendements récurrents sont viables à long terme. En droit de superficie, le terrain reste en principe aux CFF, tandis que le superficiaire construit pour son compte contre une rente de superficie contractuelle. Lorsqu’un projet inclut aussi des parcelles voisines, les CFF peuvent exceptionnellement collaborer avec les autres propriétaires et régler les compétences en commun. Lors d’une rare vente, propriété et responsabilité passent à l’acquéreur contre un produit unique."
         },
         {
           "heading": "Ce qui fait pencher la balance au cas par cas",
-          "text": "Aux grands nœuds ferroviaires présentant d’étroites interfaces d’exploitation, les CFF développent et conservent en règle générale eux-mêmes pour piloter accès, exploitation et aménagement d’un seul tenant. Le droit de superficie selon le CC sert notamment à l’octroi de droits de superficie à des maîtres d’ouvrage d’utilité publique. Les CFF ne recourent aux partenariats qu’à titre exceptionnel lorsqu’un projet englobe des parcelles voisines développées en commun. Les ventes restent de rares exceptions visant à apurer le portefeuille de quelques surfaces marginales."
+          "text": "Aux grands nœuds ferroviaires présentant d’étroites interfaces d’exploitation, les CFF développent et conservent en règle générale eux-mêmes pour piloter accès, exploitation et aménagement d’un seul tenant. Le droit de superficie selon le CC sert notamment à l’octroi de droits de superficie à des maîtres d’ouvrage d’utilité publique. Les CFF ne recourent aux partenariats qu’à titre exceptionnel pour des développements conjoints sur plusieurs parcelles. Les ventes restent de rares exceptions visant à apurer le portefeuille de quelques surfaces marginales."
         }
       ],
       "matrix": {

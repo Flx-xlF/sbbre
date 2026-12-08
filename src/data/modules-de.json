@@ -707,7 +707,7 @@
       "icon": "leasehold-layers-small",
       "h1": "Wie entscheidet die SBB zwischen Halten, Baurecht und Verkauf?",
       "shortTitle": "Halten, Baurecht und Verkauf",
-      "kurzantwort": "Grundsätzlich behält die SBB ihre Grundstücke im Eigentum: Sie entwickelt und vermietet Arealteile selbst oder gibt den Boden langfristig im Baurecht ab. Ob Eigenentwicklung oder Baurecht besser passt, entscheiden die Nähe zum Bahnbetrieb, die Vorgaben von Gemeinde und Kanton sowie die wirtschaftliche Tragfähigkeit. Partnerschaften bei übergreifenden Arealen und einzelne Verkäufe zur Bereinigung des Portfolios ergänzen das Instrumentarium in besonderen Lagen.",
+      "kurzantwort": "Grundsätzlich behält die SBB ihre Grundstücke im Eigentum: Sie entwickelt und vermietet Arealteile selbst oder gibt den Boden langfristig im Baurecht ab. Ob Eigenentwicklung oder Baurecht besser passt, entscheiden die Nähe zum Bahnbetrieb, die Vorgaben von Gemeinde und Kanton sowie die wirtschaftliche Tragfähigkeit. In besonderen Lagen kommen ergänzend Partnerschaften hinzu, wenn ein Projekt benachbarte Grundstücke einbezieht, sowie einzelne Verkäufe zur Bereinigung des Portfolios.",
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Wie wird das passende Umsetzungsinstrument gewählt?",
@@ -744,11 +744,11 @@
       "sections": [
         {
           "heading": "Halten und Baurecht als Regelfall, gezielte Ausnahmen",
-          "text": "Entwickelt und hält die SBB ein Areal selbst, investiert sie eigenes Kapital und trägt die Bau- und Marktrisiken. Deshalb verfolgt sie eigene Projekte nur dort, wo langfristig wiederkehrende Erträge tragfähig sind. Bei einem Baurecht bleibt das Grundstück grundsätzlich bei der SBB, während Baurechtsnehmende auf eigene Rechnung bauen und einen vertraglich geregelten Baurechtszins zahlen. Bei übergreifenden Arealen kann die SBB ausnahmsweise partnerschaftlich mit anderen Grundeigentümern zusammenarbeiten und Zuständigkeiten gemeinsam regeln. Bei einem seltenen Verkauf gehen Eigentum und Verantwortung gegen einen einmaligen Erlös an die Käuferschaft über."
+          "text": "Entwickelt und hält die SBB ein Areal selbst, investiert sie eigenes Kapital und trägt die Bau- und Marktrisiken. Deshalb verfolgt sie eigene Projekte nur dort, wo langfristig wiederkehrende Erträge tragfähig sind. Bei einem Baurecht bleibt das Grundstück grundsätzlich bei der SBB, während Baurechtsnehmende auf eigene Rechnung bauen und einen vertraglich geregelten Baurechtszins zahlen. Bezieht ein Vorhaben auch Nachbargrundstücke ein, kann die SBB ausnahmsweise partnerschaftlich mit den anderen Eigentümern zusammenarbeiten und Zuständigkeiten gemeinsam regeln. Bei einem seltenen Verkauf gehen Eigentum und Verantwortung gegen einen einmaligen Erlös an die Käuferschaft über."
         },
         {
           "heading": "Was im Einzelfall den Ausschlag gibt",
-          "text": "An stark genutzten Bahnknoten mit engen Schnittstellen zum Bahnbetrieb entwickelt und hält die SBB in der Regel selbst, um Zugänge, Betrieb und Entwicklung langfristig aus einer Hand zu steuern. Baurechte nach ZGB nutzt sie insbesondere für Baurechtsvergaben an gemeinnützige Wohnbauträger. Partnerschaften setzt die SBB nur in Ausnahmefällen ein, wenn ein Projekt benachbarte Grundstücke einbezieht und gemeinsam entwickelt wird. Verkäufe bleiben seltene Ausnahmen, um das Portfolio gezielt um einzelne Randflächen zu bereinigen."
+          "text": "An stark genutzten Bahnknoten mit engen Schnittstellen zum Bahnbetrieb entwickelt und hält die SBB in der Regel selbst, um Zugänge, Betrieb und Entwicklung langfristig aus einer Hand zu steuern. Baurechte nach ZGB nutzt sie insbesondere für Baurechtsvergaben an gemeinnützige Wohnbauträger. Partnerschaften setzt die SBB nur in Ausnahmefällen für gemeinsame Entwicklungen über mehrere Parzellen hinweg ein. Verkäufe bleiben seltene Ausnahmen, um das Portfolio gezielt um einzelne Randflächen zu bereinigen."
         }
       ],
       "matrix": {
