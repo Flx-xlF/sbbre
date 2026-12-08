@@ -705,14 +705,14 @@
       "number": "07",
       "slug": "developper-droit-de-superficie-ou-vendre",
       "icon": "leasehold-layers-small",
-      "h1": "Comment les CFF choisissent-ils entre détention, partenariat, droit de superficie et vente ?",
-      "shortTitle": "Détenir, droit de superficie, partenariat et vente",
-      "kurzantwort": "CFF Immobilier peut développer et conserver lui-même des terrains, collaborer avec des partenaires, octroyer un droit de superficie ou, dans de rares cas exceptionnels d’apurement du portefeuille, vendre. Le choix dépend des besoins du rail, de l’importance stratégique du site, de la planification, de la maîtrise souhaitée, du capital, des risques et de l’effet sur le portefeuille ; aucun instrument n’est supérieur dans l’absolu.",
+      "h1": "Comment les CFF choisissent-ils entre détention, droit de superficie et vente ?",
+      "shortTitle": "Détenir, droit de superficie et vente",
+      "kurzantwort": "CFF Immobilier développe et conserve en règle générale les terrains lui-même ou les cède en droit de superficie ; partenariats et ventes restent de rares exceptions. Le choix dépend des besoins du rail, de l’adéquation du site, de la planification, de la maîtrise souhaitée, du capital et des risques. Les CFF n’engagent jamais de partenariat pour des raisons financières, mais uniquement en cas de propriété partagée ; les ventes se limitent à des parcelles isolées sans perspective ferroviaire ni immobilière.",
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Comment l’instrument de mise en œuvre est-il choisi ?",
-        "einordnung": "Depuis 2019, la détention à long terme sert de ligne directrice claire : par développement propre, partenariat ou droit de superficie selon le CC, le sol reste en principe propriété de CFF SA.",
-        "entscheidenderPunkt": "Les ventes se limitent à de rares exceptions d’apurement du portefeuille lorsqu’il n’existe ni besoin ferroviaire ni importance stratégique du site."
+        "einordnung": "Depuis 2019, la détention à long terme sert de ligne directrice claire : par développement propre ou droit de superficie selon le CC, le sol reste en principe propriété de CFF SA.",
+        "entscheidenderPunkt": "Les ventes se limitent à de rares exceptions d’apurement du portefeuille pour des surfaces sans besoin ferroviaire ni potentiel de développement propre ; les partenariats ne s’utilisent aussi qu’exceptionnellement en cas de propriété foncière partagée."
       },
       "sourceIds": [
         "src_sbbg",
@@ -743,20 +743,16 @@
       ],
       "sections": [
         {
-          "heading": "Quatre instruments possibles",
-          "text": "En conservant le bien, les CFF gardent l’influence à long terme ; en développement propre, ils assument l’investissement et les risques, avec des revenus récurrents possibles selon l’usage. En partenariat, compétences, apports, risques et influence sont réglés par contrat. En droit de superficie, le sol reste en principe propriété de CFF SA contre une rente de superficie (Baurechtszins). Lors d’une vente, propriété, opportunités et risques passent à l’acquéreur contre un produit unique."
+          "heading": "Deux instruments courants et deux exceptions",
+          "text": "En conservant le bien, les CFF gardent l’influence à long terme ; lors d’un développement propre, ils assument l’investissement ainsi que les risques de développement et de marché et génèrent par la location des revenus récurrents durables. En droit de superficie, le sol reste en principe propriété de CFF SA contre une rente de superficie (Baurechtszins). Les CFF évitent les partenariats autant que possible ; compétences, apports, risques et influence ne sont réglés par contrat que lorsque les CFF ne sont pas seuls propriétaires du terrain. Lors d’une vente exceptionnelle, propriété, opportunités et risques passent à l’acquéreur contre un produit unique."
         },
         {
           "heading": "Choix lié au site et au projet",
-          "text": "L’instrument retenu dépend du lieu et de la tâche : aux grands nœuds ferroviaires présentant d’étroites interfaces d’exploitation, les CFF développent et conservent en règle générale eux-mêmes afin de piloter durablement accès et exploitation. Les partenariats conviennent lorsque des compétences complémentaires ou un co-investissement sont recherchés, tandis que le droit de superficie selon le CC permet notamment à des coopératives ou à des tiers de construire sans céder la propriété du sol."
-        },
-        {
-          "heading": "Séquence d’examen lors d’un changement d’usage et pesée des critères",
-          "text": "Chaque changement d’usage suit trois étapes successives : clarifier d’abord les besoins et réserves ferroviaires, examiner ensuite les titres juridiques issus de l’acquisition et du registre foncier, et appliquer enfin les procédures publiques d’aménagement et de construction. La rentabilité s’apprécie avec la culture du bâti, le climat, l’économie circulaire et les besoins du quartier."
+          "text": "L’instrument retenu dépend du lieu et de la tâche : aux grands nœuds ferroviaires présentant d’étroites interfaces d’exploitation, les CFF développent et conservent en règle générale eux-mêmes afin de piloter durablement accès et exploitation. Le droit de superficie selon le CC sert notamment aux maîtres d’ouvrage d’utilité publique, respectivement aux coopératives d’habitation ou à des tiers, sans céder la propriété du sol. Les CFF ne concluent jamais de partenariat pour des raisons financières, mais uniquement comme rare exception lorsqu’ils ne possèdent pas tout le terrain. Les ventes servent seulement à apurer le portefeuille pour des parcelles isolées impropres au rail ou au développement."
         }
       ],
       "matrix": {
-        "caption": "Comparaison descriptive des quatre formes (sans classement)",
+        "caption": "Comparaison des quatre formes (règle générale et exceptions)",
         "headers": [
           "Forme",
           "Propriété / Influence",
@@ -770,14 +766,7 @@
             "à long terme chez CFF",
             "CFF",
             "chez CFF",
-            "récurrents selon l’usage"
-          ],
-          [
-            "Partenariat",
-            "réglé par contrat",
-            "selon le projet",
-            "réglés par contrat",
-            "selon le projet"
+            "récurrents (loyers)"
           ],
           [
             "Droit de superficie",
@@ -787,7 +776,14 @@
             "rente de superficie"
           ],
           [
-            "Vente",
+            "Partenariat (exception)",
+            "réglé par contrat (sol tiers)",
+            "selon le projet",
+            "réglés par contrat",
+            "selon le projet"
+          ],
+          [
+            "Vente (exception)",
             "aucune propriété ni influence directe à long terme des CFF",
             "aucun lien CFF ultérieur",
             "transférés",
@@ -818,8 +814,8 @@
         },
         {
           "sourceId": "src_story_innenentwicklung",
-          "role": "Critères & pesée d’intérêts",
-          "note": "Atteste la mise en balance avec culture du bâti, durabilité et participation."
+          "role": "Détention & droit de superficie",
+          "note": "Atteste l’orientation détention, le développement vers l’intérieur et les droits de superficie."
         }
       ],
       "glossaryKeys": [
@@ -829,7 +825,7 @@
         "term_entwicklungsareal"
       ],
       "relatedFaqIds": [],
-      "bridgeSummary": "Cascade d’examen et comparaison entre détention, partenariat, droit de superficie et vente."
+      "bridgeSummary": "Comparaison entre détention, droit de superficie et cas d’exception (partenariat et vente)."
     },
     {
       "id": "M06",
@@ -1140,7 +1136,7 @@
         {
           "nr": "5",
           "title": "Choisir la réalisation",
-          "text": "Développer et conserver, partenariat, droit de superficie ou vente exceptionnelle"
+          "text": "Développer et conserver, droit de superficie ou exceptionnellement partenariat et vente"
         }
       ],
       "criteriaNote": "L’Office fédéral des transports est compétent pour les installations ferroviaires. Ce qui voit le jour sur les aires libérées, soit l’affectation, les gabarits, la part de logements et les espaces ouverts, est fixé par la commune, le canton et, selon le projet, le parlement ou la population votante dans le cadre des procédures ordinaires d’aménagement.",

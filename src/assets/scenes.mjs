@@ -409,11 +409,11 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
         ${defs('m05')}
         <rect width="680" height="242" fill="#FFFFFF"/>
 
-        <!-- Top grouping: Halteorientierung vs Ausnahme -->
-        <rect x="14" y="8" width="484" height="22" rx="4" fill="#EDF2FB" stroke="#2D327D" stroke-width="1.1"/>
-        <text x="256" y="22.5" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="10" font-weight="700">${t('Strategische Halteorientierung (Boden bleibt grundsätzlich bei SBB AG)', 'Détention stratégique (le sol reste en principe CFF SA)', 'Mantenimento strategico (il suolo resta di regola FFS SA)')}</text>
-        <rect x="512" y="8" width="152" height="22" rx="4" fill="#F6F6F6" stroke="#5A5A5A" stroke-width="1.1" stroke-dasharray="4 2"/>
-        <text x="588" y="22.5" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="10" font-weight="700">${t('Seltene Ausnahme', 'Rare exception', 'Rara eccezione')}</text>
+        <!-- Top grouping: Regelfall (Halteorientierung) vs Seltene Ausnahmen -->
+        <rect x="14" y="8" width="318" height="22" rx="4" fill="#EDF2FB" stroke="#2D327D" stroke-width="1.1"/>
+        <text x="173" y="22.5" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.6" font-weight="700">${t('Regelfall: Halteorientierung (Boden bei SBB AG)', 'Règle : détention (sol chez CFF SA)', 'Regola: mantenimento (suolo FFS SA)')}</text>
+        <rect x="346" y="8" width="318" height="22" rx="4" fill="#F6F6F6" stroke="#5A5A5A" stroke-width="1.1" stroke-dasharray="4 2"/>
+        <text x="505" y="22.5" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="9.6" font-weight="700">${t('Seltene Ausnahmen', 'Rares exceptions', 'Rare eccezioni')}</text>
 
         <!-- 1. Selbst halten -->
         <g class="scene-zone" data-inst="hold" tabindex="0" role="button" style="cursor:pointer;" transform="translate(14, 40)">
@@ -427,26 +427,10 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
           <text x="76" y="166" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="10.2" font-weight="700">${t('→ Laufende Mieten', '→ Loyers courants', '→ Affitti correnti')}</text>
         </g>
 
-        <!-- 2. Partnerschaft (Boden bleibt im Projekt/SBB-Verbund, Gebäude geteilt — OHNE Fenster-/Text-Kollision!) -->
-        <g class="scene-zone" data-inst="partner" tabindex="0" role="button" style="cursor:pointer;" transform="translate(180, 40)">
+        <!-- 2. Baurecht (ZGB Art. 779) -->
+        <g class="scene-zone" data-inst="baurecht" tabindex="0" role="button" style="cursor:pointer;" transform="translate(180, 40)">
           <rect width="152" height="186" rx="8" fill="#F6F6F6" stroke="#DCDCDC" stroke-width="1.1"/>
-          <text x="76" y="23" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="10.8" font-weight="700">${t('2. Partnerschaft', '2. Partenariat', '2. Partenariato')}</text>
-          <rect x="26" y="40" width="50" height="68" fill="#FFFFFF" stroke="#2D327D" stroke-width="1.5"/>
-          <rect x="76" y="40" width="50" height="68" fill="#E9ECEF" stroke="#212121" stroke-width="1.5"/>
-          <line x1="76" y1="40" x2="76" y2="108" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="3 2"/>
-          ${windowGrid(33, 48, 2, 2, 14, 11, 8, 5)}
-          ${windowGrid(83, 48, 2, 2, 14, 11, 8, 5)}
-          <text x="51" y="99" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.6" font-weight="700">${t('SBB', 'CFF', 'FFS')}</text>
-          <text x="101" y="99" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="8.6" font-weight="700">${t('Partner', 'Part.', 'Partner')}</text>
-          <rect x="14" y="114" width="124" height="26" fill="#2D327D"/>
-          <text x="76" y="131" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="9.5" font-weight="700">${t('Boden: SBB AG / Projekt', 'Sol : CFF SA / projet', 'Suolo: FFS SA / prog.')}</text>
-          <text x="76" y="166" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="10.2" font-weight="700">${t('→ Anteilige Erträge', '→ Revenus partagés', '→ Ricavi ripartiti')}</text>
-        </g>
-
-        <!-- 3. Baurecht (ZGB Art. 779) -->
-        <g class="scene-zone" data-inst="baurecht" tabindex="0" role="button" style="cursor:pointer;" transform="translate(346, 40)">
-          <rect width="152" height="186" rx="8" fill="#F6F6F6" stroke="#DCDCDC" stroke-width="1.1"/>
-          <text x="76" y="23" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="10.8" font-weight="700">${t('3. Baurecht (ZGB)', '3. Superficie (CC)', '3. Superficie (CC)')}</text>
+          <text x="76" y="23" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="10.8" font-weight="700">${t('2. Baurecht (ZGB)', '2. Superficie (CC)', '2. Superficie (CC)')}</text>
           <rect x="26" y="38" width="100" height="65" fill="#FFFFFF" stroke="#212121" stroke-width="1.6"/>
           ${windowGrid(38, 46, 3, 2, 18, 11, 11, 5)}
           <text x="76" y="96" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="8.8" font-weight="700">${t('Gebäude: Dritte', 'Bâtiment : tiers', 'Edificio: terzi')}</text>
@@ -454,6 +438,22 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
           <rect x="14" y="114" width="124" height="26" fill="#2D327D"/>
           <text x="76" y="131" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="10" font-weight="700">${t('Boden bleibt SBB AG', 'Sol reste CFF SA', 'Suolo resta FFS SA')}</text>
           <text x="76" y="166" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="10.2" font-weight="700">${t('→ Baurechtszins', '→ Rente superficie', '→ Canone superficie')}</text>
+        </g>
+
+        <!-- 3. Partnerschaft (Seltene Ausnahme bei Fremdbesitz) -->
+        <g class="scene-zone" data-inst="partner" tabindex="0" role="button" style="cursor:pointer;" transform="translate(346, 40)">
+          <rect width="152" height="186" rx="8" fill="#F6F6F6" stroke="#DCDCDC" stroke-width="1.1"/>
+          <text x="76" y="23" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="10.2" font-weight="700">${t('3. Partnerschaft (Ausn.)', '3. Partenariat (exc.)', '3. Partenariato (ecc.)')}</text>
+          <rect x="26" y="40" width="50" height="68" fill="#FFFFFF" stroke="#2D327D" stroke-width="1.5"/>
+          <rect x="76" y="40" width="50" height="68" fill="#E9ECEF" stroke="#212121" stroke-width="1.5"/>
+          <line x1="76" y1="40" x2="76" y2="108" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="3 2"/>
+          ${windowGrid(33, 48, 2, 2, 14, 11, 8, 5)}
+          ${windowGrid(83, 48, 2, 2, 14, 11, 8, 5)}
+          <text x="51" y="99" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.6" font-weight="700">${t('SBB', 'CFF', 'FFS')}</text>
+          <text x="101" y="99" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="8.6" font-weight="700">${t('Partner', 'Part.', 'Partner')}</text>
+          <rect x="14" y="114" width="124" height="26" fill="#5A5A5A"/>
+          <text x="76" y="131" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="9.2" font-weight="700">${t('Nur bei Fremdbesitz', 'Si sol hors CFF', 'Se suolo di terzi')}</text>
+          <text x="76" y="166" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="10.2" font-weight="700">${t('→ Anteilige Erträge', '→ Revenus partagés', '→ Ricavi ripartiti')}</text>
         </g>
 
         <!-- 4. Verkauf -->

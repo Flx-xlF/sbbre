@@ -217,7 +217,7 @@ function renderInstrument2Process(lang, iconFn, openDeepDive) {
     t(lang, '2. Anwendbares Recht & Behörden', '2. Droit applicable & autorités', '2. Diritto applicabile & autorità'),
     t(lang, '3. Nutzungs- & Planungsvarianten', '3. Variantes d’usage & planification', '3. Varianti d’uso & pianificazione'),
     t(lang, '4. Mitwirkung, Bewilligung & Rechtsmittel', '4. Participation, permis & recours', '4. Partecipazione, permessi & ricorsi'),
-    t(lang, '5. Umsetzungsform (Halten, Partnerschaft, Baurecht)', '5. Instrument (détention, partenariat, superficie)', '5. Strumento (mantenimento, partenariato, superficie)')
+    t(lang, '5. Umsetzungsform (Halten, Baurecht, Ausnahmen)', '5. Instrument (détention, superficie, exceptions)', '5. Strumento (mantenimento, superficie, eccezioni)')
   ];
 
   const archetypes = [
@@ -408,15 +408,6 @@ function renderInstrument2Comp(lang, iconFn, openDeepDive) {
       revenue: t(lang, 'Laufende Mieterträge', 'Revenus locatifs courants', 'Ricavi locativi correnti')
     },
     {
-      id: 'partner',
-      name: t(lang, 'Mit Partnern entwickeln', 'Développer avec partenaires', 'Sviluppare con partner'),
-      icon: 'merge-small',
-      influence: t(lang, 'Geteilt / vertraglich', 'Partagée / contractuelle', 'Condivisa / contrattuale'),
-      capital: t(lang, 'Geteilt', 'Partagée', 'Condiviso'),
-      risk: t(lang, 'Geteilt zwischen Partnern', 'Partagée entre partenaires', 'Condiviso tra partner'),
-      revenue: t(lang, 'Anteilige Erträge', 'Revenus partagés', 'Ricavi proporzionali')
-    },
-    {
       id: 'baurecht',
       name: t(lang, 'Im Baurecht abgeben (ZGB)', 'Droit de superficie (CC)', 'Diritto di superficie (CC)'),
       icon: 'leasehold-layers-small',
@@ -426,8 +417,17 @@ function renderInstrument2Comp(lang, iconFn, openDeepDive) {
       revenue: t(lang, 'Wiederkehrende Baurechtszinsen', 'Rentes de superficie récurrentes', 'Canoni di superficie ricorrenti')
     },
     {
+      id: 'partner',
+      name: t(lang, 'Partnerschaft (Ausnahme)', 'Partenariat (exception)', 'Partenariato (eccezione)'),
+      icon: 'merge-small',
+      influence: t(lang, 'Geteilt / vertraglich (bei Fremdbesitz)', 'Partagée / contractuelle (sol tiers)', 'Condivisa / contrattuale (suolo terzi)'),
+      capital: t(lang, 'Projektspezifisch (nie aus Finanzgründen)', 'Selon le projet (jamais financier)', 'Per progetto (mai per motivi finanziari)'),
+      risk: t(lang, 'Geteilt zwischen Partnern', 'Partagée entre partenaires', 'Condiviso tra partner'),
+      revenue: t(lang, 'Anteilige Erträge', 'Revenus partagés', 'Ricavi proporzionali')
+    },
+    {
       id: 'sale',
-      name: t(lang, 'Verkaufen', 'Vendre', 'Vendere'),
+      name: t(lang, 'Verkauf (Ausnahme)', 'Vente (exception)', 'Vendita (eccezione)'),
       icon: 'ownership-transfer-small',
       influence: t(lang, 'Übergang an Käuferschaft', 'Cédée à l’acquéreur', 'Ceduta all’acquirente'),
       capital: t(lang, 'Keine weitere Bindung', 'Plus d’immobilisation', 'Nessun ulteriore vincolo'),
@@ -438,9 +438,9 @@ function renderInstrument2Comp(lang, iconFn, openDeepDive) {
 
   const defaultReadout = t(
     lang,
-    'Grundsatz ist das langfristige Halten des Bodens (Eigenbestand, Partnerschaft oder Baurecht); Verkäufe sind seltene Ausnahmen zur Portfoliobereinigung.',
-    'Le principe est la détention à long terme du sol (en propre, partenariat ou droit de superficie) ; la vente reste une rare exception.',
-    'Il principio è il mantenimento a lungo termine del suolo (in proprio, partenariato o diritto di superficie); la vendita resta una rara eccezione.'
+    'Grundsatz ist das langfristige Halten des Bodens (Eigenentwicklung oder Baurecht); Partnerschaften (nur bei Fremdbesitz) und Verkäufe bleiben seltene Ausnahmen.',
+    'Le principe est la détention à long terme du sol (en propre ou en droit de superficie) ; partenariats (sol tiers) et ventes restent de rares exceptions.',
+    'Il principio è il mantenimento a lungo termine del suolo (in proprio o in diritto di superficie); partenariati (suolo terzi) e vendite restano rare eccezioni.'
   );
 
   return `
@@ -456,7 +456,7 @@ function renderInstrument2Comp(lang, iconFn, openDeepDive) {
       </div>
 
       <div class="scene-stage">
-        ${renderScene('scene-7-leasehold-architecture', t(lang, 'Schematischer Vergleich von Halten, Partnerschaft, Baurecht und Verkauf', 'Comparaison schématique des 4 instruments', 'Confronto schematico dei 4 strumenti'), lang)}
+        ${renderScene('scene-7-leasehold-architecture', t(lang, 'Schematischer Vergleich von Halten, Baurecht sowie den Ausnahmen Partnerschaft und Verkauf', 'Comparaison schématique de la détention, du droit de superficie et des exceptions', 'Confronto schematico tra mantenimento, diritto di superficie ed eccezioni'), lang)}
         <div class="live-inspector" data-inst-readout data-default-summary="${defaultReadout}">${defaultReadout}</div>
       </div>
 

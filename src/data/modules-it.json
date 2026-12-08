@@ -705,14 +705,14 @@
       "number": "07",
       "slug": "sviluppare-diritto-di-superficie-o-vendere",
       "icon": "leasehold-layers-small",
-      "h1": "Come scelgono le FFS tra mantenimento, partenariato, diritto di superficie e vendita?",
-      "shortTitle": "Mantenimento, diritto di superficie, partenariato e vendita",
-      "kurzantwort": "FFS Immobili può sviluppare e mantenere in proprio i fondi, collaborare con partner, concederli in diritto di superficie oppure, in rari casi eccezionali di ottimizzazione del portafoglio, venderli. La scelta dipende da fabbisogno ferroviario, importanza strategica, pianificazione, influsso auspicato, fabbisogno di capitale, rischi ed effetto sul portafoglio; nessuno strumento è superiore in assoluto.",
+      "h1": "Come scelgono le FFS tra mantenimento, diritto di superficie e vendita?",
+      "shortTitle": "Mantenimento, diritto di superficie e vendita",
+      "kurzantwort": "FFS Immobili sviluppa e mantiene di regola in proprio i fondi oppure li concede in diritto di superficie; partenariati e vendite restano rare eccezioni. La scelta dipende da fabbisogno ferroviario, idoneità del sito, condizioni pianificatorie, influsso a lungo termine auspicato, investimenti e rischi. Le FFS non avviano mai partenariati per motivi finanziari, ma solo in caso di proprietà fondiaria condivisa; le vendite si limitano a singole aree prive di prospettiva ferroviaria o di sviluppo.",
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Come viene scelto lo strumento di attuazione?",
-        "einordnung": "Dal 2019 vige un chiaro orientamento al mantenimento: tramite sviluppo proprio, partenariato o diritto di superficie secondo il CC, il suolo rimane di norma proprietà di FFS SA.",
-        "entscheidenderPunkt": "Le vendite si limitano a rare eccezioni di rettifica del portafoglio quando non sussistono né fabbisogno ferroviario né importanza strategica del sito."
+        "einordnung": "Dal 2019 vige un chiaro orientamento al mantenimento: tramite sviluppo proprio o diritto di superficie secondo il CC, il suolo rimane di norma proprietà di FFS SA.",
+        "entscheidenderPunkt": "Le vendite si limitano a rare eccezioni di rettifica del portafoglio per superfici prive di fabbisogno ferroviario e di prospettive di sviluppo proprio; anche i partenariati sono usati solo eccezionalmente in caso di proprietà fondiaria condivisa."
       },
       "sourceIds": [
         "src_sbbg",
@@ -743,20 +743,16 @@
       ],
       "sections": [
         {
-          "heading": "Quattro possibili strumenti",
-          "text": "Con il mantenimento le FFS conservano l’influenza a lungo termine; nello sviluppo proprio assumono investimento e rischi, con possibili ricavi ricorrenti secondo l’uso. Nei partenariati competenze, apporti, rischi e influenza sono regolati contrattualmente. Nel diritto di superficie il suolo resta in linea di principio di proprietà di FFS SA contro un canone (Baurechtszins). Con la vendita proprietà, opportunità e rischi passano all’acquirente contro un ricavo unico."
+          "heading": "Due strumenti ordinari e due eccezioni",
+          "text": "Con il mantenimento le FFS conservano l’influenza a lungo termine; nello sviluppo proprio assumono investimento e rischi di sviluppo e di mercato, generando dalla locazione ricavi ricorrenti duraturi. Nel diritto di superficie il suolo resta in linea di principio di proprietà di FFS SA contro un canone (Baurechtszins). Le FFS evitano per quanto possibile i partenariati; competenze, apporti, rischi e influenza sono regolati per contratto solo quando le FFS non sono uniche proprietarie del terreno. Con una vendita eccezionale proprietà, opportunità e rischi passano all’acquirente contro un ricavo unico."
         },
         {
           "heading": "Scelta legata al sito e al progetto",
-          "text": "Lo strumento adatto dipende dal luogo e dal compito: nei nodi ferroviari centrali con strette interfacce operative le FFS sviluppano e mantengono di norma in proprio per gestire direttamente accessi ed esercizio nel lungo periodo. I partenariati si prestano quando occorrono competenze complementari o investimenti condivisi, mentre il diritto di superficie secondo il CC consente in particolare a cooperative o terzi di costruire senza cedere la proprietà del suolo."
-        },
-        {
-          "heading": "Sequenza di verifica in caso di mutato utilizzo e ponderazione dei criteri",
-          "text": "Ogni mutamento d’uso segue tre tappe successive: verificare prima fabbisogno ferroviario presente e futuro con le riserve, esaminare poi i vincoli giuridici derivanti da acquisto e registro fondiario, e applicare infine le procedure pubbliche pianificatorie ed edilizie. L’economicità è ponderata con cultura edilizia, clima, economia circolare ed esigenze del quartiere."
+          "text": "Lo strumento adatto dipende dal luogo e dal compito: nei nodi ferroviari centrali con strette interfacce operative le FFS sviluppano e mantengono di norma in proprio per gestire direttamente accessi ed esercizio nel lungo periodo. Il diritto di superficie secondo il CC serve in particolare a enti di utilità pubblica, rispettivamente cooperative d’abitazione o terzi, senza cedere la proprietà del suolo. Le FFS non avviano mai partenariati per motivi finanziari, bensì esclusivamente come rara eccezione quando non detengono tutto il terreno. Le vendite avvengono solo per rettificare il portafoglio su singole aree non adatte né all’esercizio né allo sviluppo proprio."
         }
       ],
       "matrix": {
-        "caption": "Confronto descrittivo delle quattro forme (nessuna graduatoria)",
+        "caption": "Confronto delle quattro forme (regola generale ed eccezioni)",
         "headers": [
           "Forma",
           "Proprietà / Influenza",
@@ -770,14 +766,7 @@
             "a lungo termine presso FFS",
             "FFS",
             "presso FFS",
-            "ricorrenti secondo l’uso"
-          ],
-          [
-            "Partenariato",
-            "regolato contrattualmente",
-            "per progetto",
-            "regolati contrattualmente",
-            "per progetto"
+            "ricorrenti (pigioni)"
           ],
           [
             "Diritto di superficie",
@@ -787,7 +776,14 @@
             "canone di superficie"
           ],
           [
-            "Vendita",
+            "Partenariato (eccezione)",
+            "regolato contrattualmente (suolo terzi)",
+            "per progetto",
+            "regolati contrattualmente",
+            "per progetto"
+          ],
+          [
+            "Vendita (eccezione)",
             "nessuna proprietà né influenza diretta a lungo termine delle FFS",
             "nessun vincolo FFS ulteriore",
             "trasferiti",
@@ -818,8 +814,8 @@
         },
         {
           "sourceId": "src_story_innenentwicklung",
-          "role": "Criteri & ponderazione",
-          "note": "Attesta la ponderazione tra economicità, cultura della costruzione, sostenibilità e partecipazione."
+          "role": "Mantenimento & diritto di superficie",
+          "note": "Attesta orientamento al mantenimento, sviluppo centripeto e concessioni di diritti di superficie."
         }
       ],
       "glossaryKeys": [
@@ -829,7 +825,7 @@
         "term_entwicklungsareal"
       ],
       "relatedFaqIds": [],
-      "bridgeSummary": "Sequenza di verifica e confronto tra sviluppo proprio, partenariato, diritto di superficie e vendita."
+      "bridgeSummary": "Confronto tra sviluppo proprio, diritto di superficie e casi eccezionali di partenariato e vendita."
     },
     {
       "id": "M06",
@@ -1140,7 +1136,7 @@
         {
           "nr": "5",
           "title": "Scegliere l’attuazione",
-          "text": "Sviluppare e mantenere, partenariato, diritto di superficie o vendita eccezionale"
+          "text": "Sviluppare e mantenere, diritto di superficie o eccezionalmente partenariato e vendita"
         }
       ],
       "criteriaNote": "Per gli impianti ferroviari è competente l’Ufficio federale dei trasporti. Ciò che sorge invece sulle aree liberate, ossia destinazioni d’uso, volumi edilizi, quote abitative e spazi aperti, viene stabilito da Comune, Cantone e, a seconda del progetto, dal Parlamento o dagli aventi diritto di voto nelle ordinarie procedure pianificatorie.",
