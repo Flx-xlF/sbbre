@@ -626,7 +626,7 @@
       "icon": "building-tree-small",
       "h1": "Comment le logement sur les aires CFF est-il planifié et réglé ?",
       "shortTitle": "Mixité d’affectation, logement et loyers",
-      "kurzantwort": "Sur d’anciennes aires ferroviaires sans besoin ferroviaire à long terme, des logements et des surfaces d’activités peuvent voir le jour si le site et la planification le permettent. Ce qui est construit, comme des bureaux, commerces, logements ou places publiques, dépend des possibilités locales, de la viabilité durable ainsi que d’éventuelles planifications publiques. Sur l’ensemble du portefeuille résidentiel, les CFF visent près de la moitié de logements abordables : soit avec leurs propres logements, soit via des logements rendus possibles par des droits de superficie.",
+      "kurzantwort": "Sur d’anciennes aires ferroviaires sans besoin ferroviaire à long terme, des logements et des surfaces d’activités peuvent voir le jour si le site et la planification le permettent. Ce qui est construit, comme des bureaux, commerces, logements ou places publiques, dépend des possibilités locales, de la viabilité durable ainsi que d’éventuelles planifications publiques. Sur l’ensemble du portefeuille résidentiel, les CFF visent près de la moitié de logements abordables : soit avec leurs propres logements, soit via des logements rendus possibles au moyen de droits de superficie.",
       "instrumentId": "inst2-housing",
       "haeufigeFrage": {
         "question": "Comment CFF Immobilier met-il en œuvre la part visée de logements abordables ?",
@@ -664,8 +664,8 @@
           "heading": "Quels modèles de logement et de loyer naissent sur les aires CFF",
           "text": "Selon le site et l’accord avec la ville ou la commune, trois modèles s’appliquent seuls ou combinés :",
           "items": [
-            "Logements à loyer modéré de CFF Immobilier : propres logements des CFF (dans le parc existant et dans les nouveaux développements) proposés à un prix inférieur à la moitié des logements environnants.",
-            "Autres logements CFF : ces logements sont également positionnés dans l’optique d’un niveau de loyer modéré ; au moins un tiers des logements comparables proposés dans les environs immédiats est plus cher.",
+            "Logements à loyer modéré des CFF : logements proposés à un prix inférieur à la moitié des logements environnants.",
+            "Autres logements CFF : logements positionnés dans l’optique d’un niveau de loyer modéré ; au moins un tiers des logements comparables proposés dans les environs immédiats est plus cher.",
             "Logements d’utilité publique en droit de superficie : CFF Immobilier met le sol à disposition à long terme ; des maîtres d’ouvrage d’utilité publique, respectivement des coopératives d’habitation, construisent et louent selon leurs statuts, souvent au loyer coûtant. Un contrat-cadre avec l’Office fédéral du logement et Coopératives d’habitation Suisse en facilite la mise en œuvre."
           ]
         }
