@@ -1371,7 +1371,7 @@
         "stageLabel": "1 · Herkunft",
         "moduleId": "M08",
         "question": "Woher stammen die Grundstücke der SBB?",
-        "directAnswer": "Die Grundstücke kamen über viele Jahrzehnte durch reguläre Käufe, bezahlte Übernahmen früherer Bahngesellschaften und Landabtausch zusammen. Auch bei einzelnen Enteignungen für den Bahnbau erhielten die damaligen Eigentümerinnen und Eigentümer eine finanzielle Entschädigung zum damaligen Marktwert. Heute gehören die Flächen der SBB AG.",
+        "directAnswer": "Die Grundstücke kamen über viele Jahrzehnte durch reguläre Käufe, bezahlte Übernahmen früherer Bahngesellschaften und Landabtausch zusammen. Auch bei einzelnen Enteignungen für den Bahnbau erhielten die damaligen Eigentümerinnen und Eigentümer eine finanzielle Entschädigung zum damaligen Marktwert. Heute gehören die Flächen der SBB.",
         "deepening": "Ab 1902 führte der Bund die Vermögen früherer Privat- und Staatsbahnen in den SBB zusammen. Erwerbswege und Zahlungen sind je Parzelle unterschiedlich dokumentiert; Untersuchungen wie zum Areal Neugasse (2017) belegen Kaufpreise und Entschädigungen im Detail.",
         "sourceIds": [
           "src_sbbg",
@@ -1385,8 +1385,8 @@
         "stageLabel": "1 · Herkunft",
         "moduleId": "M03",
         "question": "Was bedeutet die Herkunft eines Grundstücks für seine heutige Nutzung?",
-        "directAnswer": "Die erworbenen, getauschten oder gegen Entschädigung übernommenen Parzellen gehören regulär der SBB AG. Jede neue Nutzung richtet sich nach dem langfristigen Bahnbedarf, den Einträgen im Grundbuch und den ordentlichen Planungs- und Bewilligungsverfahren.",
-        "deepening": "Solange Betrieb oder künftige Ausbauten die Fläche benötigen, gilt das Eisenbahnrecht des Bundes. Entfällt der Bahnbedarf dauerhaft und wird das Grundstück daraus entlassen, gelten für die SBB AG dieselben kommunalen Zonen- und Bauvorschriften wie für andere Grundeigentümerinnen, einschliesslich bestehender Verträge und Dienstbarkeiten.",
+        "directAnswer": "Die erworbenen, getauschten oder gegen Entschädigung übernommenen Parzellen gehören regulär der SBB. Jede neue Nutzung richtet sich nach dem langfristigen Bahnbedarf, den Einträgen im Grundbuch und den ordentlichen Planungs- und Bewilligungsverfahren.",
+        "deepening": "Solange Betrieb oder künftige Ausbauten die Fläche benötigen, gilt das Eisenbahnrecht des Bundes. Entfällt der Bahnbedarf dauerhaft und wird das Grundstück daraus entlassen, gelten für die SBB dieselben kommunalen Zonen- und Bauvorschriften wie für andere Grundeigentümerinnen, einschliesslich bestehender Verträge und Dienstbarkeiten.",
         "sourceIds": [
           "src_entg",
           "src_neugasse_gutachten"
@@ -1398,8 +1398,8 @@
         "stageLabel": "3 · Auftrag",
         "moduleId": "M08",
         "question": "Weshalb entstand SBB Immobilien als eigene Einheit?",
-        "directAnswer": "Die Bahnreform 1998/1999 schuf die SBB AG als eigenständiges Unternehmen. 2001 bündelte die SBB ihre Immobilienkompetenzen und löste sie 2003 aus dem Bereich Infrastruktur heraus. Die Beiträge an die Pensionskasse kamen erst ab 2007 als separate finanzielle Pflicht hinzu.",
-        "deepening": "Im Zentrum der Gründung standen eine professionelle Führung des Portfolios und die saubere Aufteilung der Grundstücke zwischen Bahnbetrieb und Immobilien (2003–2006). 2009 wurde der Bereich zur eigenen Konzerndivision innerhalb der SBB AG.",
+        "directAnswer": "Die Bahnreform 1998/1999 schuf die SBB als eigenständiges Unternehmen. 2001 bündelte die SBB ihre Immobilienkompetenzen und löste sie 2003 aus dem Bereich Infrastruktur heraus. Im Zentrum standen eine professionelle Führung des Portfolios und die saubere Aufteilung der Grundstücke zwischen Bahnbetrieb und Immobilien (2003–2006).",
+        "deepening": "Seit 2009 führt die SBB diesen Bereich als eigene Konzerndivision innerhalb des Unternehmens. Die Beiträge an die Pensionskasse kamen erst ab 2007 als separate finanzielle Pflicht hinzu.",
         "sourceIds": [
           "src_sbbg",
           "src_sbb_geschichte"
@@ -1411,8 +1411,8 @@
         "stageLabel": "3 · Auftrag",
         "moduleId": "M05",
         "question": "Warum hält die SBB ihre Grundstücke langfristig im Eigentum?",
-        "directAnswer": "Seit 2019 gilt für Entwicklungsareale ein klares Prinzip: Die SBB behält ihre Grundstücke langfristig. So bleiben Flächenreserven für künftige Bahnausbauten, die Steuerung wichtiger Verkehrsknoten sowie wiederkehrende Erträge für das Bahnsystem gesichert.",
-        "deepening": "Die SBB entwickelt selbst oder vergibt Baurechte nach ZGB, bei denen der Boden bei der SBB AG bleibt. Verkäufe sind seltene Ausnahmen, um das Portfolio gezielt zu bereinigen.",
+        "directAnswer": "Seit 2019 gilt für Entwicklungsareale ein klares Prinzip: Die SBB behält ihre Grundstücke langfristig. So bleiben Flächenreserven für künftige Bahnausbauten, Gestaltungsspielraum an wichtigen Bahnhöfen sowie wiederkehrende Erträge für das Bahnsystem gesichert.",
+        "deepening": "Die SBB entwickelt selbst oder vergibt Baurechte nach ZGB, bei denen der Boden bei der SBB bleibt. Verkäufe sind seltene Ausnahmen, um das Portfolio gezielt zu bereinigen.",
         "sourceIds": [
           "src_eignerziele",
           "src_sbb_gb"
@@ -1424,7 +1424,7 @@
         "stageLabel": "4 · Aufgaben",
         "moduleId": "M02",
         "question": "Wie werden Läden und Gastronomie in Bahnhöfen vergeben, und wer bestimmt die Preise?",
-        "directAnswer": "Bei auslaufenden Mietverträgen oder neuen Flächen schreibt SBB Immobilien in der Regel öffentlich aus und legt die Bewertungskriterien von Anfang an offen. Interessierte Unternehmen reichen passende Angebote ein; ihr Sortiment und die Verkaufspreise bestimmen sie danach eigenständig.",
+        "directAnswer": "Bei auslaufenden Mietverträgen oder neuen Flächen schreibt SBB Immobilien in der Regel öffentlich aus und legt die Bewertungskriterien von Anfang an offen. Interessierte Unternehmen reichen Angebote ein, die sie selbst für sinnvoll und wirtschaftlich tragfähig halten; ihr Sortiment und die Verkaufspreise bestimmen sie eigenständig.",
         "deepening": "Bei der Vergabe zählen neben den Mietkonditionen insbesondere Konzeptqualität und ein stimmiger Mix für den jeweiligen Standort. Ziel ist ein vielfältiges Angebot für unterschiedliche Bedürfnisse und jedes Budget, vom schnellen Kaffee unterwegs bis zum Einkauf für den Alltag, an grossen, mittleren und kleineren Bahnhöfen.",
         "sourceIds": [
           "src_story_einkauf",
@@ -1438,8 +1438,8 @@
         "stageLabel": "2 · Wertwandel",
         "moduleId": "M01",
         "question": "Warum entwickelt die SBB auf gewissen Arealen Wohnungen und Büros, während sie anderswo Flächen für Betriebsanlagen sucht?",
-        "directAnswer": "Bahnfläche ist nicht gleich Bahnfläche: Moderne Unterhalts- und Serviceanlagen für bis zu 400 Meter lange Züge brauchen lange, ebene Korridore mit passender Gleisgeometrie und direkter Netzanbindung. Ältere, verwinkelte oder kurze Flächen bei Bahnhöfen bieten diesen Platz meist nicht, eignen sich aber sehr gut für neue Wohnungen, Büros und Quartiere im bestehenden Stadtgebiet.",
-        "deepening": "Wo eine neue Betriebsanlage entsteht, bestimmen Netzlage, Fahrplanstabilität, kurze Zufahrten ohne Leerfahrten und Betriebsabläufe. Aktive Anlagen und geeignete Bahnreserven haben stets Vorrang: Für Wohnen und Arbeiten entwickelt die SBB nur Flächen, die der Bahnbetrieb heute und langfristig nicht braucht.",
+        "directAnswer": "Bahnfläche ist nicht gleich Bahnfläche: Moderne Unterhalts- und Serviceanlagen für bis zu 400 Meter lange Züge brauchen lange, ebene Korridore mit passender Gleisgeometrie und direkter Netzanbindung. Schmale, verwinkelte oder kurze Flächen bei Bahnhöfen bieten diesen Platz meist nicht, eignen sich aber sehr gut für neue Wohnungen, Büros und Quartiere im bestehenden Stadtgebiet.",
+        "deepening": "Wo eine neue Betriebsanlage entsteht, bestimmen Netzlage, Fahrplanstabilität, kurze Zufahrten und reibungslose Betriebsabläufe. Aktive Anlagen und geeignete Bahnreserven haben stets Vorrang. Indem die SBB frei werdende Flächen direkt bei Bahnhöfen nutzt, entsteht neuer Wohn- und Arbeitsraum mitten im Ort, was hilft, unbebautes Land zu schonen.",
         "sourceIds": [
           "src_sbb_gb",
           "src_story_innenentwicklung"
@@ -1451,7 +1451,7 @@
         "stageLabel": "2 · Wertwandel",
         "moduleId": "M05",
         "question": "Was geschieht mit Bahnflächen, die der Bahnbetrieb nicht mehr gleich nutzt?",
-        "directAnswer": "Ändert sich die betriebliche Nutzung, prüft die SBB zuerst den laufenden und langfristigen Bahnbedarf. Erst danach wird entschieden, ob eine Fläche als Reserve gesichert bleibt, neu entwickelt, im Baurecht abgegeben oder ausnahmsweise verkauft wird.",
+        "directAnswer": "Ändert sich die betriebliche Nutzung, prüft die SBB zuerst den laufenden und langfristigen Bahnbedarf. Erst danach wird entschieden, ob eine Fläche als Reserve gesichert bleibt, entwickelt, im Baurecht abgegeben oder ausnahmsweise verkauft wird.",
         "deepening": "Aktiver Bahnbetrieb und langfristige Bahnreserven haben stets Vorrang. Nur Teilflächen ohne langfristigen Bahnbedarf können aus dem Eisenbahnrecht entlassen und anschliessend von Gemeinde und Kanton regulär eingezont werden.",
         "sourceIds": [
           "src_ebg",
@@ -1465,7 +1465,7 @@
         "stageLabel": "5 · Entscheide",
         "moduleId": "M03",
         "question": "Wer entscheidet, was auf Arealen der SBB gebaut wird, und nach welchen Kriterien?",
-        "directAnswer": "Die SBB AG entscheidet als Eigentümerin über ihre Projekte und Investitionen, plant und baut aber im Rahmen der öffentlichen Ordnung: Verbindliche Entscheide über Nutzung und Bau fällen Gemeinde, Kanton oder Bund in öffentlichen Verfahren. Dabei werden Bahnbedarf, Städtebau, Baukultur, Klima, Freiräume, Nachfrage und Wirtschaftlichkeit abgewogen.",
+        "directAnswer": "Die SBB entscheidet als Eigentümerin über ihre Projekte und Investitionen, plant und baut aber im Rahmen der öffentlichen Ordnung: Verbindliche Entscheide über Nutzung und Bau fällen Gemeinde, Kanton oder Bund in öffentlichen Verfahren. Dabei werden Bahnbedarf, Städtebau, Baukultur, Klima, Freiräume, Nachfrage und Wirtschaftlichkeit abgewogen.",
         "deepening": "Grössere Arealentwicklungen durchlaufen Studien, Wettbewerbe, Mitwirkung sowie Nutzungsplanung und Baubewilligung. Über Zonenordnungen entscheiden Behörden, Parlamente oder Stimmberechtigte, einschliesslich Einsprache- und Beschwerderechten. Wirtschaftliche Tragfähigkeit sichert Unterhalt und Erneuerung über Jahrzehnte, ist aber stets ein Kriterium unter mehreren.",
         "sourceIds": [
           "src_rpg",
@@ -1479,7 +1479,7 @@
         "stageLabel": "5 · Entscheide",
         "moduleId": "M04",
         "question": "Warum entstehen auf Bahnarealen oft Büros und wonach richtet sich der Nutzungsmix?",
-        "directAnswer": "Der Nutzungsmix entsteht für jedes Areal aus Bahnbedarf, kommunaler Nutzungsplanung, Nachfrage und langfristiger Wirtschaftlichkeit. Unmittelbar am stark befahrenen Gleisrand eignen sich Büros und Gewerbe besonders gut, weil sie tagsüber genutzt werden, lärmunempfindlicher sind als Schlafräume und als Schallpuffer für dahinterliegende oder lärmgeschützte Wohnungen wirken.",
+        "directAnswer": "Der Nutzungsmix entsteht für jedes Areal aus der kommunalen Nutzungsplanung, der Nachfrage vor Ort und der langfristigen Wirtschaftlichkeit. Unmittelbar am stark befahrenen Gleisrand eignen sich Büros und Gewerbe besonders gut, weil sie tagsüber genutzt werden, lärmunempfindlicher sind als Schlafräume und als Schallpuffer für dahinterliegende Wohnungen, Frei- oder Grünflächen wirken.",
         "deepening": "Wohnungen entstehen auf vielen Bahnarealen ebenfalls in grosser Zahl: Durch kluge Gebäudeanordnung, zur ruhigen Seite orientierte Grundrisse sowie Schall- und Erschütterungsschutz lässt sich Wohnen oft auch nahe am Gleis realisieren. Zudem wünschen Städte an grossen Bahnknoten bewusst Arbeitsplätze direkt am öffentlichen Verkehr.",
         "sourceIds": [
           "src_rpg",
@@ -1493,7 +1493,7 @@
         "stageLabel": "5 · Entscheide",
         "moduleId": "M04",
         "question": "Welche Wohnungen entstehen auf Arealen der SBB, und was heisst «preisgünstig»?",
-        "directAnswer": "Über ihr gesamtes Wohnportfolio strebt die SBB an, knapp die Hälfte der Wohnungen preisgünstig bereitzustellen: sowohl über eigene Wohnungen als auch über Wohnungen, die durch Baurechtsvergaben ermöglicht wurden. «Preisgünstig» bedeutet bei SBB Immobilien, dass ihre eigenen bestehenden und neuen Wohnungen günstiger sind als die Hälfte der vergleichbaren Wohnungen in der Umgebung.",
+        "directAnswer": "Über ihr gesamtes Wohnportfolio strebt die SBB an, knapp die Hälfte der Wohnungen preisgünstig bereitzustellen: sowohl über eigene Wohnungen als auch über Wohnungen, die durch Baurechtsvergaben ermöglicht wurden. «Preisgünstig» bedeutet bei der SBB, dass diese Wohnungen günstiger angeboten werden als die Hälfte der vergleichbaren Wohnungen in der Umgebung.",
         "deepening": "Auch die übrigen eigenen Wohnungen positioniert die SBB moderat (mindestens ein Drittel vergleichbarer lokaler Angebote ist teurer). Für Baurechte an gemeinnützige Wohnbauträger respektive Wohnbaugenossenschaften besteht ein Rahmenvertrag mit dem Bundesamt für Wohnungswesen und Wohnbaugenossenschaften Schweiz; das eigene Modell «preisgünstig» unterscheidet sich dabei von Kostenmiete und Subventionierung.",
         "sourceIds": [
           "src_story_innenentwicklung",
@@ -1506,7 +1506,7 @@
         "stageLabel": "6 · Finanzen",
         "moduleId": "M06",
         "question": "Wohin fliessen die Mieterträge von SBB Immobilien?",
-        "directAnswer": "Die Erträge, die SBB Immobilien erwirtschaftet, bleiben zu 100 Prozent im Bahnsystem. Alle Mieten fliessen in den Gesamtertrag der Division: Sie decken zuerst Betrieb, Unterhalt, Abschreibungen und Finanzierung; der Überschuss stärkt das Konzernergebnis der SBB AG und hilft, Schulden abzubauen.",
+        "directAnswer": "Die Erträge, die SBB Immobilien erwirtschaftet, bleiben zu 100 Prozent im Bahnsystem. Alle Mieten fliessen in den Gesamtertrag der Division: Sie decken zuerst Betrieb, Unterhalt, Abschreibungen und Finanzierung; der Überschuss stärkt das Konzernergebnis der SBB und hilft, Schulden abzubauen.",
         "deepening": "Gemäss den strategischen Zielen des Bundesrates leistet SBB Immobilien zudem die jährliche Ausgleichszahlung an SBB Infrastruktur sowie Beiträge im Zusammenhang mit der Pensionskasse. Beide Zahlungen leistet die Division aus ihrem Gesamtergebnis.",
         "sourceIds": [
           "src_sbb_gb",
@@ -1521,7 +1521,7 @@
         "moduleId": "M06",
         "question": "Wie finanziert sich SBB Immobilien, und welche Rolle spielen Steuergelder?",
         "directAnswer": "SBB Immobilien finanziert sich selbst: Sie deckt ihre Investitionen aus eigenen Erträgen und über verzinsliche Darlehen innerhalb des Konzerns SBB, der sich unter anderem über verzinsliche Darlehen des Bundes refinanziert. Öffentliche Abgeltungen und der Bahninfrastrukturfonds (BIF) fliessen gezielt in den Bahnverkehr und die Bahninfrastruktur.",
-        "deepening": "Der Bund ist Alleinaktionär der SBB AG; diese Eigentümerrolle ist klar getrennt von zweckgebundenen öffentlichen Geldern. Bei gemischten Bahnhofs- und Arealprojekten werden Aufgaben, Kosten und Finanzierung sauber zwischen Bahninfrastruktur und Immobilien aufgeteilt.",
+        "deepening": "Der Bund ist Alleinaktionär der SBB; diese Eigentümerrolle ist klar getrennt von zweckgebundenen öffentlichen Geldern. Bei gemischten Bahnhofs- und Arealprojekten werden Aufgaben, Kosten und Finanzierung sauber zwischen Bahninfrastruktur und Immobilien aufgeteilt.",
         "sourceIds": [
           "src_sbb_gb",
           "src_ebg",

@@ -1371,7 +1371,7 @@
         "stageLabel": "1 · Origine",
         "moduleId": "M08",
         "question": "D’où proviennent les terrains des CFF ?",
-        "directAnswer": "Les terrains ont été réunis sur plusieurs décennies par des achats réguliers, des reprises payées d’anciennes compagnies ferroviaires et des échanges fonciers. Même lors de rares expropriations pour la construction ferroviaire, les propriétaires de l’époque ont reçu une indemnité financière à la valeur de marché d’alors. Aujourd’hui, ces biens appartiennent à CFF SA.",
+        "directAnswer": "Les terrains ont été réunis sur plusieurs décennies par des achats réguliers, des reprises payées d’anciennes compagnies ferroviaires et des échanges fonciers. Même lors de rares expropriations pour la construction ferroviaire, les propriétaires de l’époque ont reçu une indemnité financière à la valeur de marché d’alors. Aujourd’hui, ces biens appartiennent aux CFF.",
         "deepening": "Dès 1902, la Confédération a réuni les actifs d’anciennes compagnies privées et étatiques au sein des CFF. Voies d’acquisition et paiements sont documentés par parcelle, comme le montrent les études d’archives sur le site Neugasse (2017).",
         "sourceIds": [
           "src_sbbg",
@@ -1385,8 +1385,8 @@
         "stageLabel": "1 · Origine",
         "moduleId": "M03",
         "question": "Qu’implique l’origine d’un terrain pour son usage actuel ?",
-        "directAnswer": "Les parcelles achetées, échangées ou reprises contre indemnisation appartiennent régulièrement à CFF SA. Tout nouvel usage dépend du besoin ferroviaire à long terme, des inscriptions au registre foncier et des procédures ordinaires d’aménagement et d’autorisation de construire.",
-        "deepening": "Tant que l’exploitation ou de futures extensions exigent la surface, le droit ferroviaire fédéral s’applique. Si ce besoin cesse durablement et que le terrain sort du droit ferroviaire, CFF SA est soumise aux mêmes règles communales de zone et de construction que tout autre propriétaire, contrats et servitudes compris.",
+        "directAnswer": "Les parcelles achetées, échangées ou reprises contre indemnisation appartiennent régulièrement aux CFF. Tout nouvel usage dépend du besoin ferroviaire à long terme, des inscriptions au registre foncier et des procédures ordinaires d’aménagement et d’autorisation de construire.",
+        "deepening": "Tant que l’exploitation ou de futures extensions exigent la surface, le droit ferroviaire fédéral s’applique. Si ce besoin cesse durablement et que le terrain sort du droit ferroviaire, les CFF sont soumis aux mêmes règles communales de zone et de construction que tout autre propriétaire, contrats et servitudes compris.",
         "sourceIds": [
           "src_entg",
           "src_neugasse_gutachten"
@@ -1398,8 +1398,8 @@
         "stageLabel": "3 · Mandat",
         "moduleId": "M08",
         "question": "Pourquoi CFF Immobilier a-t-il été créé comme unité propre ?",
-        "directAnswer": "La réforme ferroviaire de 1998/1999 a créé l’entreprise autonome CFF SA. En 2001, les CFF ont regroupé leurs compétences immobilières avant de les détacher d’Infrastructure en 2003. Les contributions à la caisse de pensions sont venues plus tard, dès 2007, comme charge financière distincte.",
-        "deepening": "Au cœur de cette création figuraient une gestion professionnelle du portefeuille et la répartition claire des terrains entre exploitation ferroviaire et immobilier (2003–2006). En 2009, le domaine est devenu une division à part entière au sein de CFF SA.",
+        "directAnswer": "La réforme ferroviaire de 1998/1999 a créé les CFF en tant qu’entreprise autonome. En 2001, les CFF ont regroupé leurs compétences immobilières avant de les détacher d’Infrastructure en 2003, avec au cœur une gestion professionnelle et une répartition claire des terrains entre rail et immobilier (2003–2006).",
+        "deepening": "En 2009, le domaine est devenu une division à part entière au sein des CFF. Les contributions à la caisse de pensions sont venues plus tard, dès 2007, comme charge financière distincte.",
         "sourceIds": [
           "src_sbbg",
           "src_sbb_geschichte"
@@ -1411,8 +1411,8 @@
         "stageLabel": "3 · Mandat",
         "moduleId": "M05",
         "question": "Pourquoi les CFF conservent-ils leurs terrains à long terme ?",
-        "directAnswer": "Depuis 2019, un principe clair s’applique aux aires de développement : les CFF conservent leurs terrains à long terme. Les réserves pour de futures extensions ferroviaires, la maîtrise des nœuds de transport et des revenus récurrents pour le système ferroviaire restent ainsi garantis.",
-        "deepening": "Les CFF développent eux-mêmes ou octroient des droits de superficie selon le CC, le sol restant propriété de CFF SA. Les ventes demeurent de rares exceptions visant à ajuster le portefeuille de manière ciblée.",
+        "directAnswer": "Depuis 2019, un principe clair s’applique aux aires de développement : les CFF conservent leurs terrains à long terme. Les réserves pour de futures extensions ferroviaires, une marge de manœuvre dans les gares importantes et des revenus récurrents pour le système ferroviaire restent ainsi garantis.",
+        "deepening": "Les CFF développent eux-mêmes ou octroient des droits de superficie selon le CC, le sol restant propriété des CFF. Les ventes demeurent de rares exceptions visant à ajuster le portefeuille de manière ciblée.",
         "sourceIds": [
           "src_eignerziele",
           "src_sbb_gb"
@@ -1424,7 +1424,7 @@
         "stageLabel": "4 · Missions",
         "moduleId": "M02",
         "question": "Comment les commerces et restaurants en gare sont-ils attribués, et qui fixe les prix ?",
-        "directAnswer": "À l’échéance des baux ou pour de nouvelles surfaces, CFF Immobilier procède en règle générale par appel d’offres public et communique d’emblée les critères d’évaluation. Les entreprises intéressées soumettent des offres adaptées ; elles fixent ensuite librement leur assortiment et leurs prix de vente.",
+        "directAnswer": "À l’échéance des baux ou pour de nouvelles surfaces, CFF Immobilier procède en règle générale par appel d’offres public et communique d’emblée les critères d’évaluation. Les entreprises intéressées soumettent les offres qu’elles jugent pertinentes et économiquement viables ; elles fixent ensuite librement leur assortiment et leurs prix de vente.",
         "deepening": "Lors de l’attribution, la qualité du concept et un mix adapté au lieu comptent autant que les conditions locatives. L’objectif est de proposer une offre variée pour tous les besoins et tous les budgets, du café sur le pouce aux achats du quotidien, dans les grandes, moyennes et petites gares.",
         "sourceIds": [
           "src_story_einkauf",
@@ -1438,8 +1438,8 @@
         "stageLabel": "2 · Mutation",
         "moduleId": "M01",
         "question": "Pourquoi les CFF développent-ils des logements et des bureaux sur certaines aires tout en cherchant ailleurs des terrains pour leurs installations d’exploitation ?",
-        "directAnswer": "Toutes les surfaces ferroviaires n’ont pas les mêmes atouts : les ateliers modernes pour trains jusqu’à 400 mètres exigent de longs corridors plats, une géométrie de voies précise et un raccordement direct au réseau. D’anciennes parcelles courtes ou enclavées près des gares se prêtent plutôt à de nouveaux logements, bureaux et quartiers.",
-        "deepening": "L’implantation d’une installation d’exploitation dépend de la position dans le réseau, de la stabilité de l’horaire, de trajets courts sans courses à vide et des processus techniques. Les installations actives et les réserves ferroviaires adaptées priment toujours : pour le logement et les activités, les CFF ne développent que les surfaces dont l’exploitation ferroviaire actuelle et future n’a pas besoin.",
+        "directAnswer": "Toutes les surfaces ferroviaires n’ont pas les mêmes atouts : les ateliers modernes pour trains jusqu’à 400 mètres exigent de longs corridors plats, une géométrie de voies précise et un raccordement direct au réseau. Des parcelles étroites, morcelées ou courtes près des gares se prêtent plutôt à de nouveaux logements, bureaux et quartiers.",
+        "deepening": "L’implantation d’une installation d’exploitation dépend de la position dans le réseau, de la stabilité de l’horaire, de trajets courts et des processus techniques. Les installations actives et les réserves ferroviaires adaptées priment toujours. En valorisant ces surfaces près des gares, les CFF créent des logements et des emplois au cœur des localités et aident à préserver les terres non bâties.",
         "sourceIds": [
           "src_sbb_gb",
           "src_story_innenentwicklung"
@@ -1451,7 +1451,7 @@
         "stageLabel": "2 · Mutation",
         "moduleId": "M05",
         "question": "Que deviennent les surfaces dont l’exploitation ferroviaire n’a plus le même usage ?",
-        "directAnswer": "Lorsque l’usage d’exploitation évolue, les CFF vérifient d’abord les besoins actuels et à long terme du rail. Ensuite seulement se décide si la surface demeure en réserve, change d’affectation, passe en droit de superficie ou est exceptionnellement vendue.",
+        "directAnswer": "Lorsque l’usage d’exploitation évolue, les CFF vérifient d’abord les besoins actuels et à long terme du rail. Ensuite seulement se décide si la surface demeure en réserve, est développée, passe en droit de superficie ou est exceptionnellement vendue.",
         "deepening": "Exploitation active et réserves ferroviaires à long terme priment toujours. Seules les parcelles sans besoin ferroviaire durable peuvent sortir du droit ferroviaire pour être affectées par la commune et le canton en procédure ordinaire.",
         "sourceIds": [
           "src_ebg",
@@ -1465,7 +1465,7 @@
         "stageLabel": "5 · Aires",
         "moduleId": "M03",
         "question": "Qui décide de ce qui est construit sur les aires des CFF, et selon quels critères ?",
-        "directAnswer": "En tant que propriétaire, CFF SA décide de ses projets et investissements, tout en planifiant et construisant dans le cadre des procédures publiques : les décisions contraignantes sur l’affectation et la construction relèvent de la commune, du canton ou de la Confédération, en pesant besoin ferroviaire, urbanisme, culture du bâti, climat, espaces ouverts, demande et viabilité financière.",
+        "directAnswer": "En tant que propriétaires, les CFF décident de leurs projets et investissements, tout en planifiant et construisant dans le cadre des procédures publiques : les décisions contraignantes sur l’affectation et la construction relèvent de la commune, du canton ou de la Confédération, en pesant besoin ferroviaire, urbanisme, culture du bâti, climat, espaces ouverts, demande et viabilité financière.",
         "deepening": "Les grands sites passent par études, concours, participation, plan d’affectation et permis de construire. Autorités, parlements ou électeurs statuent sur le zonage, avec droits d’opposition et de recours. La viabilité financière garantit l’entretien sur des décennies mais reste un critère parmi d’autres.",
         "sourceIds": [
           "src_rpg",
@@ -1479,7 +1479,7 @@
         "stageLabel": "5 · Aires",
         "moduleId": "M04",
         "question": "Pourquoi des bureaux voient-ils souvent le jour sur les aires ferroviaires et comment la mixité est-elle définie ?",
-        "directAnswer": "La mixité d’affectation résulte, pour chaque site, des besoins du rail, de la planification communale, de la demande et de la viabilité à long terme. En bordure immédiate de voies très fréquentées, bureaux et activités conviennent particulièrement bien et servent souvent d’écran phonique aux logements voisins.",
+        "directAnswer": "La mixité d’affectation résulte, pour chaque site, de la planification communale, de la demande locale et de la viabilité à long terme. En bordure immédiate de voies très fréquentées, bureaux et activités conviennent particulièrement bien et servent souvent d’écran phonique pour les logements, espaces ouverts ou espaces verts situés derrière.",
         "deepening": "De nombreux logements voient aussi le jour sur les aires ferroviaires : l’implantation des volumes, des plans orientés vers le calme ainsi qu’une isolation contre le bruit et les vibrations permettent souvent d’habiter près des voies, tandis que les villes souhaitent des emplois aux nœuds ferroviaires.",
         "sourceIds": [
           "src_rpg",
@@ -1493,7 +1493,7 @@
         "stageLabel": "5 · Aires",
         "moduleId": "M04",
         "question": "Quels logements naissent sur les aires CFF, et que signifie « à loyer modéré » ?",
-        "directAnswer": "Sur l’ensemble du parc résidentiel, les CFF visent près de la moitié de logements abordables, via leurs propres logements et ceux en droit de superficie. « À loyer modéré » signifie chez CFF Immobilier que ses propres logements, existants et nouveaux, sont proposés à un prix inférieur à la moitié des logements comparables des environs.",
+        "directAnswer": "Sur l’ensemble du parc résidentiel, les CFF visent près de la moitié de logements abordables, via leurs propres logements et ceux en droit de superficie. « À loyer modéré » signifie aux CFF que ces logements sont proposés à un prix inférieur à la moitié des logements comparables des environs.",
         "deepening": "Les autres logements propres des CFF sont eux aussi positionnés à un niveau modéré (au moins un tiers des offres locales comparables est plus cher). Un contrat-cadre avec l’Office fédéral du logement et les coopératives facilite les droits de superficie pour les maîtres d’ouvrage d’utilité publique, respectivement les coopératives d’habitation ; le modèle CFF se distingue du loyer coûtant et des subventions.",
         "sourceIds": [
           "src_story_innenentwicklung",
@@ -1506,7 +1506,7 @@
         "stageLabel": "6 · Finances",
         "moduleId": "M06",
         "question": "Où vont les revenus locatifs de CFF Immobilier ?",
-        "directAnswer": "Les produits générés par CFF Immobilier restent à 100 pour cent dans le système ferroviaire. Tous les loyers alimentent le résultat global de la division : ils couvrent d’abord l’exploitation, l’entretien, les amortissements et le financement ; l’excédent renforce le résultat du groupe CFF SA et contribue à réduire sa dette.",
+        "directAnswer": "Les produits générés par CFF Immobilier restent à 100 pour cent dans le système ferroviaire. Tous les loyers alimentent le résultat global de la division : ils couvrent d’abord l’exploitation, l’entretien, les amortissements et le financement ; l’excédent renforce le résultat du groupe CFF et contribue à réduire sa dette.",
         "deepening": "Selon les objectifs stratégiques du Conseil fédéral, CFF Immobilier verse en outre la contribution annuelle à CFF Infrastructure ainsi que des contributions liées à la caisse de pensions. La division finance ces deux versements à partir de son résultat global.",
         "sourceIds": [
           "src_sbb_gb",
@@ -1521,7 +1521,7 @@
         "moduleId": "M06",
         "question": "Comment CFF Immobilier se finance-t-il, et quel rôle joue l’argent des contribuables ?",
         "directAnswer": "CFF Immobilier s’autofinance : elle couvre ses investissements par ses propres revenus et par des prêts rémunérés au sein du groupe CFF, qui se refinance notamment via des prêts rémunérés de la Confédération. Les indemnités publiques et le Fonds d’infrastructure ferroviaire (FIF) financent spécifiquement le trafic ferroviaire et l’infrastructure.",
-        "deepening": "La Confédération est l’actionnaire unique de CFF SA ; ce rôle de propriétaire est clairement distinct des fonds publics affectés. Dans les projets mixtes en gare et sur les aires, tâches, coûts et financements sont proprement répartis entre infrastructure ferroviaire et immobilier.",
+        "deepening": "La Confédération est l’actionnaire unique des CFF ; ce rôle de propriétaire est clairement distinct des fonds publics affectés. Dans les projets mixtes en gare et sur les aires, tâches, coûts et financements sont proprement répartis entre infrastructure ferroviaire et immobilier.",
         "sourceIds": [
           "src_sbb_gb",
           "src_ebg",
