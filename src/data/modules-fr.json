@@ -511,7 +511,7 @@
       "icon": "city-small",
       "h1": "Qui décide du développement des périmètres ferroviaires ?",
       "shortTitle": "Procédures et participation",
-      "kurzantwort": "Pour les aires ferroviaires, CFF SA clarifie d’abord les besoins actuels et futurs du rail ainsi que les intérêts d’exploitation et stratégiques. En tant que propriétaire, elle examine les affectations possibles et décide dans son champ de compétences de la suite du projet. Les autorités compétentes et les voies de participation dépendent de la fonction et de l’usage du projet.",
+      "kurzantwort": "Pour les aires ferroviaires, CFF SA clarifie d’abord les besoins actuels et futurs du rail ainsi que les intérêts d’exploitation et stratégiques. En tant que propriétaire, elle examine les affectations possibles et décide dans son champ de compétences de la suite du projet. Les autorités compétentes et les possibilités de participation dépendent du fait qu’il s’agisse d’installations ferroviaires ou d’une nouvelle affectation du site.",
       "instrumentId": "inst2-process",
       "haeufigeFrage": {
         "question": "Quand une surface ferroviaire sort-elle du droit ferroviaire et qu’est-ce que cela change ?",
@@ -544,11 +544,11 @@
       "sections": [
         {
           "heading": "Bases légales et compétences",
-          "text": "Pour les installations ferroviaires comme les voies, les quais ou les installations de sécurité, le droit ferroviaire fédéral s’applique : l’Office fédéral des transports examine et approuve ces projets dans la procédure d’approbation des plans. Si des logements, des bureaux ou des places publiques doivent voir le jour, la surface sort d’abord du droit ferroviaire. S’applique ensuite l’aménagement ordinaire du territoire : commune et canton fixent par plans d’affectation ou de quartier ce qui peut être bâti et délivrent le permis de construire. Pour les projets mixtes, l’Office fédéral des transports statue dans la procédure d’approbation des plans lorsque le lien ferroviaire prédomine ; les bâtiments autonomes non ferroviaires relèvent du permis ordinaire et sont coordonnés entre autorités."
+          "text": "Pour les installations ferroviaires comme les voies, les quais ou les installations de sécurité, le droit ferroviaire fédéral s’applique : l’Office fédéral des transports examine et approuve ces projets dans la procédure d’approbation des plans. Si des logements, des bureaux ou des places publiques doivent voir le jour, la surface doit d’abord sortir du droit ferroviaire. S’applique ensuite l’aménagement ordinaire du territoire : commune et canton fixent par plans d’affectation ou de quartier ce qui peut être bâti et délivrent le permis de construire. Pour les projets mixtes, l’Office fédéral des transports statue dans la procédure d’approbation des plans lorsque le lien ferroviaire prédomine ; les bâtiments autonomes non ferroviaires relèvent du permis ordinaire."
         },
         {
-          "heading": "Participation et protection juridique",
-          "text": "Les grands développements avancent étape par étape en partenariat étroit avec la ville ou la commune, des premières études aux plans d’affectation et concours d’architecture jusqu’à la construction. CFF et communes invitent souvent très tôt à des séances d’information, ateliers ou mandats d’étude parallèles. Dès qu’un projet concret existe suivent la participation légale et l’enquête publique. Les personnes touchées peuvent former opposition et contester les décisions en justice."
+          "heading": "Dialogue et participation",
+          "text": "Les grands développements avancent étape par étape en partenariat étroit avec la ville ou la commune, des premières études aux plans d’affectation et concours d’architecture jusqu’à la construction. CFF et communes invitent souvent très tôt à des séances d’information, ateliers participatifs ou mandats d’étude parallèles. Dès qu’un projet concret existe suivent la participation légale et l’enquête publique. Les personnes touchées peuvent former opposition et contester les décisions en justice."
         }
       ],
       "matrix": {

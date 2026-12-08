@@ -511,7 +511,7 @@
       "icon": "city-small",
       "h1": "Chi decide sullo sviluppo delle aree ferroviarie?",
       "shortTitle": "Procedure e partecipazione",
-      "kurzantwort": "Per le aree ferroviarie FFS SA chiarisce anzitutto il fabbisogno ferroviario attuale e futuro nonché gli interessi operativi e strategici. Quale proprietaria esamina gli usi possibili e decide nel proprio ambito di competenza come procedere. Le autorità competenti e le vie di partecipazione dipendono da funzione e uso del progetto.",
+      "kurzantwort": "Per le aree ferroviarie FFS SA chiarisce anzitutto il fabbisogno ferroviario attuale e futuro nonché gli interessi operativi e strategici. Quale proprietaria esamina gli usi possibili e decide nel proprio ambito di competenza come procedere. Le autorità competenti e le modalità di partecipazione dipendono dal fatto che si tratti di impianti ferroviari o di un nuovo uso dell’area.",
       "instrumentId": "inst2-process",
       "haeufigeFrage": {
         "question": "Quando una superficie ferroviaria viene svincolata dal diritto ferroviario e cosa cambia?",
@@ -544,11 +544,11 @@
       "sections": [
         {
           "heading": "Basi legali e competenze",
-          "text": "Per impianti ferroviari come binari, marciapiedi o impianti di sicurezza vale il diritto ferroviario federale: l’Ufficio federale dei trasporti esamina e approva questi progetti nella procedura di approvazione dei piani. Se devono sorgere abitazioni, uffici o piazze pubbliche, la superficie viene prima svincolata dal diritto ferroviario. Segue la pianificazione ordinaria del territorio: Comune e Cantone stabiliscono tramite piani delle zone e di quartiere cosa si può costruire e rilasciano la licenza edilizia. Nei progetti misti l’Ufficio federale dei trasporti decide nella procedura di approvazione dei piani se prevale il nesso ferroviario; gli edifici autonomi non ferroviari seguono la licenza ordinaria e sono coordinati tra le autorità."
+          "text": "Per impianti ferroviari come binari, marciapiedi o impianti di sicurezza vale il diritto ferroviario federale: l’Ufficio federale dei trasporti esamina e approva questi progetti nella procedura di approvazione dei piani. Se devono sorgere abitazioni, uffici o piazze pubbliche, la superficie deve prima essere svincolata dal diritto ferroviario. Segue la pianificazione ordinaria del territorio: Comune e Cantone stabiliscono tramite piani delle zone e di quartiere cosa si può costruire e rilasciano la licenza edilizia. Nei progetti misti l’Ufficio federale dei trasporti decide nella procedura di approvazione dei piani se prevale il nesso ferroviario; gli edifici autonomi non ferroviari seguono la licenza ordinaria."
         },
         {
-          "heading": "Partecipazione e tutela giuridica",
-          "text": "I grandi sviluppi procedono passo dopo passo in stretta collaborazione con città o comune: dai primi studi ai piani di utilizzazione e concorsi di architettura fino alla costruzione. Spesso FFS e comune invitano già presto a incontri informativi, laboratori o mandati di studio in parallelo. Quando esiste un progetto concreto seguono la partecipazione legale e il deposito pubblico. Chi è toccato giuridicamente può presentare opposizione e impugnare le decisioni per via giudiziaria."
+          "heading": "Dialogo e partecipazione",
+          "text": "I grandi sviluppi procedono passo dopo passo in stretta collaborazione con città o comune: dai primi studi ai piani di utilizzazione e concorsi di architettura fino alla costruzione. Spesso FFS e comune invitano già presto a incontri informativi, workshop o mandati di studio in parallelo. Quando esiste un progetto concreto seguono la partecipazione legale e il deposito pubblico. Chi è toccato giuridicamente può presentare opposizione e impugnare le decisioni per via giudiziaria."
         }
       ],
       "matrix": {

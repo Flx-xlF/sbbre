@@ -270,20 +270,11 @@ function renderInstrument2Process(lang, iconFn, openDeepDive) {
       <details class="deep-dive-drawer" data-deep-dive ${openAttr(openDeepDive)}>
         <summary>${t(lang, 'Detailübersicht: Die drei Verfahrenswege', 'Détail : les trois voies de procédure', 'Dettaglio: le tre vie procedurali')}</summary>
         <div class="deep-dive-body">
-          <div class="instrument-grid" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.45rem;">
-            <div class="instrument-card" style="padding:0.6rem;border-left:3px solid var(--sbb-blue);">
-              <strong style="font-size:0.75rem;color:var(--sbb-blue);display:block;">${t(lang, 'Eisenbahnrecht (EBG / PGV)', 'Droit ferroviaire (LCdF / PAP)', 'Diritto ferroviario (Lferr / PAP)')}</strong>
-              <span style="font-size:0.75rem;">${t(lang, 'Bahnanlagen → Plangenehmigung durch das Bundesamt für Verkehr (BAV).', 'Installations ferroviaires → approbation des plans par l’OFT.', 'Impianti ferroviari → approvazione dei piani da parte dell’UFT.')}</span>
-            </div>
-            <div class="instrument-card" style="padding:0.6rem;border-left:3px solid var(--sbb-red);">
-              <strong style="font-size:0.75rem;color:var(--sbb-red);display:block;">${t(lang, 'Raumplanungs- & Baurecht (RPG)', 'Aménagement & construction (LAT)', 'Pianificazione ed edilizia (LPT)')}</strong>
-              <span style="font-size:0.75rem;">${t(lang, 'Wohnen, Büro & Gewerbe → Planung und Baubewilligung durch Kanton und Gemeinde.', 'Logements, bureaux & activités → planification et permis par canton et commune.', 'Abitazioni, uffici & attività → pianificazione e licenze da Cantone e Comune.')}</span>
-            </div>
-            <div class="instrument-card" style="padding:0.6rem;border-left:3px solid var(--sbb-charcoal);">
-              <strong style="font-size:0.75rem;color:var(--sbb-black);display:block;">${t(lang, 'Koordinierte Verfahren', 'Procédures coordonnées', 'Procedure coordinate')}</strong>
-              <span style="font-size:0.75rem;">${t(lang, 'Gemischte Vorhaben → je nach Bahnbezug im PGV des BAV oder ordentlich koordiniert mit Kanton und Gemeinde.', 'Projets mixtes → selon le lien ferroviaire, en PAP de l’OFT ou coordonnés en procédure ordinaire avec canton et commune.', 'Progetti misti → secondo il nesso ferroviario, in PAP dell’UFT o coordinati in via ordinaria con cantone e comune.')}</span>
-            </div>
-          </div>
+          <ul style="margin:0;padding-left:1.1rem;font-size:0.8125rem;display:grid;gap:0.4rem;">
+            <li><strong>${t(lang, 'Eisenbahnrecht (EBG / PGV):', 'Droit ferroviaire (LCdF / PAP) :', 'Diritto ferroviario (Lferr / PAP):')}</strong> ${t(lang, 'Bahnanlagen → Plangenehmigung durch das Bundesamt für Verkehr (BAV).', 'Installations ferroviaires → approbation des plans par l’OFT.', 'Impianti ferroviari → approvazione dei piani da parte dell’UFT.')}</li>
+            <li><strong>${t(lang, 'Raumplanungs- & Baurecht (RPG):', 'Aménagement & construction (LAT) :', 'Pianificazione ed edilizia (LPT):')}</strong> ${t(lang, 'Wohnen, Büro & Gewerbe → Planung und Baubewilligung durch Kanton und Gemeinde.', 'Logements, bureaux & activités → planification et permis par canton et commune.', 'Abitazioni, uffici & attività → pianificazione e licenze da Cantone e Comune.')}</li>
+            <li><strong>${t(lang, 'Koordinierte Verfahren:', 'Procédures coordonnées :', 'Procedure coordinate:')}</strong> ${t(lang, 'Gemischte Vorhaben → je nach Bahnbezug im PGV des BAV oder ordentlich koordiniert mit Kanton und Gemeinde.', 'Projets mixtes → selon le lien ferroviaire, en PAP de l’OFT ou coordonnés en procédure ordinaire avec canton et commune.', 'Progetti misti → secondo il nesso ferroviario, in PAP dell’UFT o coordinati in via ordinaria con cantone e comune.')}</li>
+          </ul>
         </div>
       </details>
     </div>
