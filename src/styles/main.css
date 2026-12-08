@@ -1053,7 +1053,10 @@ body {
   grid-area: visual;
   min-width: 0;
   position: sticky;
-  top: 6rem;
+  top: var(--sbb-erklaert-sticky-top, 5.75rem);
+  max-height: calc(100dvh - var(--sbb-erklaert-sticky-top, 5.75rem) - 1rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .dd-sub-heading {
@@ -1522,6 +1525,8 @@ body {
   }
   .module-open-grid > .module-visual {
     position: static;
+    max-height: none;
+    overflow-y: visible;
   }
   .glossary-grid,
   .time-axes-grid,
@@ -4334,7 +4339,7 @@ body {
 }
 
 .sbb-erklaert-root .module-open-grid > .module-visual {
-  top: var(--sbb-sticky-top, 6rem);
+  top: var(--sbb-erklaert-sticky-top, 5.75rem);
 }
 
 .sbb-erklaert-root .panorama-era-btn {

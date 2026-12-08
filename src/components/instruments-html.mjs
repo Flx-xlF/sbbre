@@ -626,6 +626,7 @@ function renderInstrument4Governance(lang, iconFn, openDeepDive) {
       </div>
 
       <div class="scene-stage">
+        ${renderScene('scene-9-governance-architecture', t(lang, 'Gewaltenteilung zwischen Bund und Parlament, Führung SBB AG und Division Immobilien, Behörden sowie unabhängiger Kontrolle', 'Séparation des rôles entre Confédération, CFF, autorités et contrôle indépendant', 'Separazione dei ruoli tra Confederazione, FFS, autorità e controllo indipendente'), lang)}
         <div class="live-inspector" data-gov-readout data-default-summary="${defaultReadout}">${defaultReadout}</div>
       </div>
 

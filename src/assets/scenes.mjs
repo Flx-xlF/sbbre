@@ -537,76 +537,90 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
       `);
 
     // =========================================================================
-    // SZENE 9: 4-Ebenen Steuerung & Kontrolle mit präzisen Pfeilen & Icons (Modul 07 / Kap. 02)
+    // SZENE 9: 4-Säulen-Gewaltenteilung (Bund 4 Rollen, Führung vs. Division, Raumplanung vs. Bau, Kontrolle)
     // =========================================================================
     case 'scene-9-governance-architecture':
-      return wrap('0 0 680 232', `
-        <rect width="680" height="232" fill="#FFFFFF"/>
+      return wrap('0 0 680 198', `
+        <rect width="680" height="198" fill="#FFFFFF"/>
 
-        <!-- 1. Bundesrat & Parlament -> 2. Organe der SBB -->
-        <path d="M54 78V128" stroke="#2D327D" stroke-width="2"/>
-        <polygon points="49,124 54,134 59,124" fill="#2D327D"/>
-        <text x="66" y="106" fill="#2D327D" font-family="${sans}" font-size="9.8" font-weight="700">${t('Strategische Leitplanken', 'Cadre stratégique', 'Linee guida strategiche')}</text>
+        <!-- Klarer Leitsatz oben -->
+        <rect x="10" y="6" width="660" height="19" rx="4" fill="#F6F6F6"/>
+        <text x="340" y="18.5" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.8" font-weight="700" letter-spacing="0.04em">${t('GEWALTENTEILUNG · NIEMAND ENTSCHEIDET ALLEIN', 'SÉPARATION DES RÔLES · NUL NE DÉCIDE SEUL', 'SEPARAZIONE DEI RUOLI · NESSUNO DECIDE DA SOLO')}</text>
 
-        <!-- 3. BAV / Kantone / Gemeinden -> 2. SBB (Planung & Bewilligung) -->
-        <path d="M388 68L304 130" stroke="#212121" stroke-width="1.9"/>
-        <polygon points="309,132 298,135 303,124" fill="#212121"/>
-        <text x="330" y="88" text-anchor="end" fill="#212121" font-family="${sans}" font-size="9.8" font-weight="700">${t('Planung & Bewilligung', 'Planification & permis', 'Pianificazione & licenze')}</text>
-        <text x="330" y="101" text-anchor="end" fill="#5A5A5A" font-family="${sans}" font-size="9.2">${t('(PGV / RPG)', '(PAP / LAT)', '(PAP / LPT)')}</text>
+        <!-- Verbindungspfeile 1 <-> 2 und 2 -> 3 -->
+        <path d="M160 88H173" stroke="#2D327D" stroke-width="1.8"/>
+        <polygon points="170,84 176,88 170,92" fill="#2D327D"/>
+        <path d="M176 112H163" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="3 2"/>
+        <polygon points="166,108 160,112 166,116" fill="#2D327D"/>
 
-        <!-- 4. Revision / EFK -> 2. SBB (Finanz- & Fachprüfung) -->
-        <path d="M386 168H298" stroke="#2D327D" stroke-width="1.8"/>
-        <polygon points="302,163 292,168 302,173" fill="#2D327D"/>
-        <text x="342" y="157" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.4" font-weight="700">${t('Revision & Prüfung', 'Audit & contrôle', 'Revisione & verifica')}</text>
+        <path d="M328 100H343" stroke="#212121" stroke-width="1.8"/>
+        <polygon points="340,96 346,100 340,104" fill="#212121"/>
 
-        <!-- 4. Gerichte -> 3. Behördenverfahren (Rechtskontrolle) -->
-        <path d="M522 132V78" stroke="#2D327D" stroke-width="1.8"/>
-        <polygon points="517,82 522,72 527,82" fill="#2D327D"/>
-        <text x="533" y="102" fill="#2D327D" font-family="${sans}" font-size="9.6" font-weight="700">${t('Rechtskontrolle', 'Contrôle judiciaire', 'Controllo giudiziario')}</text>
-        <text x="533" y="115" fill="#5A5A5A" font-family="${sans}" font-size="9">${t('(Gerichte / Beschwerden)', '(Tribunaux / recours)', '(Tribunali / ricorsi)')}</text>
+        <!-- Rückkopplungs-Klammer Kontrolle (4 -> 2 & 3) -->
+        <path d="M593 170V182H252V173" fill="none" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="4 3"/>
+        <polygon points="248,176 252,169 256,176" fill="#2D327D"/>
+        <path d="M422 182V173" fill="none" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="4 3"/>
+        <polygon points="418,176 422,169 426,176" fill="#2D327D"/>
+        <rect x="296" y="175" width="250" height="15" rx="3" fill="#FFFFFF"/>
+        <text x="421" y="185.5" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.4" font-weight="700">${t('Unabhängige Finanz-, Aufsichts- &amp; Rechtskontrolle', 'Contrôle financier, légal &amp; judiciaire indépendant', 'Controllo finanziario, legale &amp; giudiziario indipendente')}</text>
 
-        <!-- 1. Bundesrat & Parlament (2D-Bundeshaus-Aufriss) -->
-        <g class="scene-zone" data-gov="federal" tabindex="0" role="button" style="cursor:pointer;" transform="translate(16, 16)">
-          <rect x="14" y="28" width="12" height="18" fill="#F6F6F6" stroke="#2D327D" stroke-width="1.3"/>
-          <rect x="50" y="28" width="12" height="18" fill="#F6F6F6" stroke="#2D327D" stroke-width="1.3"/>
-          <rect x="26" y="23" width="24" height="23" fill="#FFFFFF" stroke="#2D327D" stroke-width="1.4"/>
-          <polygon points="24,23 38,16 52,23" fill="#EDF2FB" stroke="#2D327D" stroke-width="1.3"/>
-          <path d="M31 17C31 9 45 9 45 17" fill="#D5E5D8" stroke="#2D327D" stroke-width="1.3"/>
-          <line x1="38" y1="10.5" x2="38" y2="7" stroke="#2D327D" stroke-width="1.2"/>
-          <line x1="32" y1="27" x2="32" y2="46" stroke="#2D327D" stroke-width="1"/>
-          <line x1="38" y1="27" x2="38" y2="46" stroke="#2D327D" stroke-width="1"/>
-          <line x1="44" y1="27" x2="44" y2="46" stroke="#2D327D" stroke-width="1"/>
-          <line x1="11" y1="46" x2="65" y2="46" stroke="#2D327D" stroke-width="1.5"/>
-          <text x="74" y="24" fill="#2D327D" font-family="${sans}" font-size="11.2" font-weight="700">${t('1. Bundesrat & Parlament', '1. Conseil fédéral & Parlement', '1. Consiglio fed. & Parlamento')}</text>
-          <text x="74" y="42" fill="#444444" font-family="${sans}" font-size="10">${t('4-Jahres-Ziele · Gesetze · Oberaufsicht', 'Objectifs 4 ans · Lois · Haute surveillance', 'Obiettivi 4 anni · Leggi · Alta vigilanza')}</text>
+        <!-- 1. Bund & Parlament -->
+        <g class="scene-zone" data-gov="federal" tabindex="0" role="button" style="cursor:pointer;">
+          <rect x="10" y="32" width="150" height="136" rx="6" fill="#FFFFFF" stroke="#2D327D" stroke-width="1.4"/>
+          <rect x="10" y="32" width="150" height="24" rx="5" fill="#2D327D"/>
+          <rect x="10" y="50" width="150" height="6" fill="#2D327D"/>
+          <text x="85" y="47.5" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="9.8" font-weight="700">${t('1. Bund &amp; Parlament', '1. Conféd. &amp; Parlement', '1. Confed. &amp; Parlamento')}</text>
+          <text x="85" y="72" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.2" font-weight="700">${t('4 Rollen des Bundes:', '4 rôles fédéraux :', '4 ruoli federali:')}</text>
+          <text x="85" y="86" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="8.8">${t('Eigner · Besteller', 'Propriétaire · Command.', 'Proprietario · Committ.')}</text>
+          <text x="85" y="99" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="8.8">${t('Regulator · Aufsicht', 'Régulateur · Surveill.', 'Regolatore · Vigilanza')}</text>
+          <line x1="22" y1="108" x2="148" y2="108" stroke="#E2E8F0" stroke-width="1"/>
+          <text x="85" y="123" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="9" font-weight="700">${t('Eignerziele &amp; -bericht', 'Objectifs &amp; rapport', 'Obiettivi &amp; rapporto')}</text>
+          <text x="85" y="138" text-anchor="middle" fill="#4A5568" font-family="${sans}" font-size="8.8">${t('Parlament: SBBG &amp; Aufsicht', 'Parlement : LCFF &amp; surv.', 'Parlamento: LFFS &amp; vig.')}</text>
+          <text x="85" y="156" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.4" font-weight="700">${t('Strategischer Rahmen', 'Cadre stratégique', 'Quadro strategico')}</text>
         </g>
 
-        <!-- 3. Behörden -->
-        <g class="scene-zone" data-gov="authorities" tabindex="0" role="button" style="cursor:pointer;" transform="translate(384, 16)">
-          <circle cx="34" cy="30" r="18" fill="#F6F6F6" stroke="#212121" stroke-width="1.5"/>
-          <path d="M24 30L31 37L45 22" stroke="#EB0000" stroke-width="2.2"/>
-          <text x="62" y="24" fill="#212121" font-family="${sans}" font-size="11.2" font-weight="700">${t('3. BAV · Kantone · Gemeinden', '3. OFT · Cantons · Communes', '3. UFT · Cantoni · Comuni')}</text>
-          <text x="62" y="42" fill="#444444" font-family="${sans}" font-size="10">${t('Planung · Bewilligung (PGV / RPG)', 'Planification · Permis (PAP / LAT)', 'Pianificazione · Licenze (PAP / LPT)')}</text>
+        <!-- 2. Führung SBB AG (Organe klar getrennt von Division) -->
+        <g class="scene-zone" data-gov="sbb" tabindex="0" role="button" style="cursor:pointer;">
+          <rect x="176" y="32" width="152" height="136" rx="6" fill="#FFFFFF" stroke="#EB0000" stroke-width="1.4"/>
+          <rect x="176" y="32" width="152" height="24" rx="5" fill="#EB0000"/>
+          <rect x="176" y="50" width="152" height="6" fill="#EB0000"/>
+          <text x="252" y="47.5" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="9.8" font-weight="700">${t('2. Führung SBB AG', '2. Conduite CFF SA', '2. Conduzione FFS SA')}</text>
+          <text x="252" y="72" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="9.2" font-weight="700">${t('Organe: GV · VR · KL', 'Organes : AG · CA · DG', 'Organi: AG · CdA · DG')}</text>
+          <text x="252" y="87" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="8.8">${t('Strategie &amp; Leitung', 'Stratégie &amp; direction', 'Strategia &amp; direzione')}</text>
+          <rect x="186" y="101" width="132" height="56" rx="4" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3 2"/>
+          <text x="252" y="119" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="9.2" font-weight="700">${t('Division Immobilien', 'Division Immobilier', 'Divisione Immobili')}</text>
+          <text x="252" y="134" text-anchor="middle" fill="#4A5568" font-family="${sans}" font-size="8.6">${t('(kein Organ · operativ)', '(pas un organe · opér.)', '(non organo · operativa)')}</text>
+          <text x="252" y="148" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.4" font-weight="700">${t('Projekte &amp; Portfolio', 'Projets &amp; portefeuille', 'Progetti &amp; portafoglio')}</text>
         </g>
 
-        <!-- 2. SBB Organe -->
-        <g class="scene-zone" data-gov="sbb" tabindex="0" role="button" style="cursor:pointer;" transform="translate(16, 140)">
-          <rect x="15" y="10" width="46" height="34" rx="4" fill="#EB0000"/>
-          <text x="38" y="31" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="12" font-weight="800">SBB</text>
-          <text x="74" y="22" fill="#A20013" font-family="${sans}" font-size="11.2" font-weight="700">${t('2. Organe der SBB', '2. Organes des CFF', '2. Organi delle FFS')}</text>
-          <text x="74" y="40" fill="#212121" font-family="${sans}" font-size="9.8">${t('VR · Konzernleitung · SBB Immobilien', 'CA · Direction · CFF Immobilier', 'CdA · Direzione · FFS Immobili')}</text>
+        <!-- 3. Behörden (Raumplanung vs. Genehmigung/Bau sauber getrennt) -->
+        <g class="scene-zone" data-gov="authorities" tabindex="0" role="button" style="cursor:pointer;">
+          <rect x="346" y="32" width="152" height="136" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="1.4"/>
+          <rect x="346" y="32" width="152" height="24" rx="5" fill="#212121"/>
+          <rect x="346" y="50" width="152" height="6" fill="#212121"/>
+          <text x="422" y="47.5" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="9.8" font-weight="700">${t('3. Behörden', '3. Autorités', '3. Autorità')}</text>
+          <text x="422" y="71" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="9" font-weight="700">${t('BAV · Kantone · Gem.', 'OFT · Cantons · Comm.', 'UFT · Cantoni · Comuni')}</text>
+          <rect x="356" y="80" width="132" height="36" rx="4" fill="#F6F6F6" stroke="#CBD5E1" stroke-width="1"/>
+          <text x="422" y="95" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="9" font-weight="700">${t('Raumplanung (RPG)', 'Aménagement (LAT)', 'Pianificazione (LPT)')}</text>
+          <text x="422" y="108" text-anchor="middle" fill="#4A5568" font-family="${sans}" font-size="8.5">${t('Zonen &amp; Nutzung', 'Zones &amp; affectation', 'Zone &amp; utilizzazione')}</text>
+          <rect x="356" y="122" width="132" height="36" rx="4" fill="#F6F6F6" stroke="#CBD5E1" stroke-width="1"/>
+          <text x="422" y="137" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="9" font-weight="700">${t('Genehmigung &amp; Bau', 'Approbation &amp; permis', 'Approvazione &amp; licenze')}</text>
+          <text x="422" y="150" text-anchor="middle" fill="#4A5568" font-family="${sans}" font-size="8.5">${t('PGV (BAV) · Baubew.', 'PAP (OFT) · Permis', 'PAP (UFT) · Licenze')}</text>
         </g>
 
-        <!-- 4. Revision, EFK & Gerichte (echte Waage mit Waagschalen statt Kreuz!) -->
-        <g class="scene-zone" data-gov="control" tabindex="0" role="button" style="cursor:pointer;" transform="translate(384, 140)">
-          <path d="M22 44H46M34 11V44M16 17H52" stroke="#2D327D" stroke-width="1.6" stroke-linecap="round"/>
-          <circle cx="34" cy="17" r="2.2" fill="#2D327D"/>
-          <path d="M16 17L11 29M16 17L21 29" stroke="#2D327D" stroke-width="1.1"/>
-          <path d="M9.5 29Q16 34 22.5 29Z" fill="#EDF2FB" stroke="#2D327D" stroke-width="1.2"/>
-          <path d="M52 17L47 29M52 17L57 29" stroke="#2D327D" stroke-width="1.1"/>
-          <path d="M45.5 29Q52 34 58.5 29Z" fill="#EDF2FB" stroke="#2D327D" stroke-width="1.2"/>
-          <text x="66" y="22" fill="#2D327D" font-family="${sans}" font-size="11.2" font-weight="700">${t('4. Revision · EFK · Gerichte', '4. Révision · CDF · Tribunaux', '4. Revisione · CDF · Tribunali')}</text>
-          <text x="66" y="40" fill="#212121" font-family="${sans}" font-size="9.8">${t('Finanz-, Aufsichts- & Rechtskontrolle', 'Contrôle financier & judiciaire', 'Controllo finanziario & giudiziario')}</text>
+        <!-- 4. Kontrolle & Recht -->
+        <g class="scene-zone" data-gov="control" tabindex="0" role="button" style="cursor:pointer;">
+          <rect x="516" y="32" width="154" height="136" rx="6" fill="#FFFFFF" stroke="#2D327D" stroke-width="1.4"/>
+          <rect x="516" y="32" width="154" height="24" rx="5" fill="#4A5568"/>
+          <rect x="516" y="50" width="154" height="6" fill="#4A5568"/>
+          <text x="593" y="47.5" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="9.8" font-weight="700">${t('4. Kontrolle &amp; Recht', '4. Contrôle &amp; droit', '4. Controllo &amp; diritto')}</text>
+          <text x="593" y="74" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.1" font-weight="700">${t('Revisionsstelle (Organ)', 'Org. révision (organe)', 'Uff. revisione (organo)')}</text>
+          <text x="593" y="88" text-anchor="middle" fill="#4A5568" font-family="${sans}" font-size="8.6">${t('Finanzberichterstattung', 'Rapports financiers', 'Rendiconto finanziario')}</text>
+          <line x1="528" y1="98" x2="658" y2="98" stroke="#E2E8F0" stroke-width="1"/>
+          <text x="593" y="114" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="9.1" font-weight="700">${t('EFK: Prüfauftrag', 'CDF : audits légaux', 'CDF: verifiche legali')}</text>
+          <text x="593" y="129" text-anchor="middle" fill="#4A5568" font-family="${sans}" font-size="8.6">${t('Gesetzliche Prüfung', 'Contrôle légal', 'Verifica legale')}</text>
+          <line x1="528" y1="138" x2="658" y2="138" stroke="#E2E8F0" stroke-width="1"/>
+          <text x="593" y="154" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.1" font-weight="700">${t('Gerichte: Rechtsmittel', 'Tribunaux : recours', 'Tribunali: ricorsi')}</text>
         </g>
       `);
 
