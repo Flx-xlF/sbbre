@@ -431,12 +431,12 @@
       "icon": "station-small",
       "h1": "Wie werden Mobilitätsanforderungen und kommerzielle Angebote am Bahnhof aufeinander abgestimmt?",
       "shortTitle": "Bahnhöfe und kommerzielle Angebote",
-      "kurzantwort": "Sicherheit, Sauberkeit, guter Zugang und ein flüssiger Weg zum Zug prägen jeden Bahnhof. Ergänzend versorgen Läden, Gastronomie und Dienstleistungen die Reisenden sowie die umliegenden Quartiere von früh bis spät und beleben den Ort. Umfang und Mix des Angebots richten sich nach Grösse, Lage, Fahrgastaufkommen und Funktion der jeweiligen Station.",
+      "kurzantwort": "Sicherheit, Sauberkeit, guter Zugang und ein flüssiger Weg zum Zug prägen jeden Bahnhof. Ergänzend versorgen Läden, Gastronomie und Dienstleistungen die Reisenden sowie die umliegenden Quartiere von früh bis spät und beleben den Ort. Umfang und Mix des Angebots richten sich nach Grösse, Lage, Fahrgastaufkommen und Funktion des jeweiligen Bahnhofs.",
       "instrumentId": "inst1-station",
       "haeufigeFrage": {
         "question": "Welche Funktion erfüllen Läden, Gastronomie und Dienstleistungen in Bahnhöfen?",
-        "einordnung": "Sie steigern die Aufenthaltsqualität und können durch ihre belebende Wirkung das Sicherheitsempfinden stärken, etwa in Unterführungen oder zu Randzeiten.",
-        "entscheidenderPunkt": "Gleichzeitig erwirtschaften sie laufende Erträge für die SBB und das Bahnsystem; Sicherheit und ein flüssiger Weg zum Zug behalten dabei stets Vorrang."
+        "einordnung": "Sie machen den Bahnhof lebendiger und angenehmer zum Verweilen; gerade in Unterführungen oder zu Randzeiten stärkt das auch das Sicherheitsgefühl.",
+        "entscheidenderPunkt": "Gleichzeitig erwirtschaften sie laufende Erträge für die SBB und das Bahnsystem, wobei Sicherheit und ein flüssiger Weg zum Zug stets vorgehen."
       },
       "sourceIds": [
         "src_ebg",
@@ -459,19 +459,19 @@
       "sections": [
         {
           "heading": "Mobilität setzt den Rahmen",
-          "text": "An kleineren Bahnhöfen steht das direkte Ein- und Umsteigen im Vordergrund. Grosse Knotenbahnhöfe müssen dagegen deutlich grössere Personenströme lenken und entsprechend mehr Platz für Zugänge und Angebote schaffen. Nehmen die Fahrgastzahlen zu oder wächst eine Gemeinde rund um den Bahnhof stark, stimmt die SBB den Ausbau von Zugängen, Unterführungen oder Bahnhofshallen mit Stadt oder Gemeinde ab."
+          "text": "An kleineren Bahnhöfen steht das direkte Ein- und Umsteigen im Vordergrund. Grosse Knotenbahnhöfe nehmen dagegen deutlich mehr Reisende auf und brauchen entsprechend mehr Platz für Zugänge und Angebote. Nehmen die Fahrgastzahlen zu oder wächst eine Gemeinde rund um den Bahnhof stark, stimmt die SBB den Ausbau von Zugängen, Unterführungen oder Bahnhofshallen mit Stadt oder Gemeinde ab."
         },
         {
           "heading": "Angebote ergänzen den Standort",
-          "text": "SBB Immobilien gestaltet die vermietbaren Flächen, den Nutzungsmix und die Mietbedingungen; die Mietparteien verantworten Sortiment, Betrieb und Preise."
+          "text": "SBB Immobilien gestaltet die vermietbaren Flächen, den Branchenmix und die Mietverträge. Was verkauft wird, wie der Betrieb läuft und zu welchen Preisen, bestimmen die Mieterinnen und Mieter selbst."
         },
         {
           "heading": "Mietflächen werden standortbezogen bewirtschaftet",
-          "text": "Die Miete einer Laden- oder Gastronomiefläche richtet sich nach dem jeweiligen Markt und Standort. Ein viel besuchter Grossbahnhof bietet ein anderes Kundenpotenzial als ein kleinerer oder mittlerer Bahnhof. Entscheidend sind vor allem die Frequenz und die genaue Lage im Bahnhof, daneben auch Grösse, Nutzung und baulicher Ausbau. So entsteht an grossen wie an kleineren Bahnhöfen ein vielfältiges Angebot für verschiedene Bedürfnisse und Budgets."
+          "text": "Die Miete einer Laden- oder Gastronomiefläche richtet sich nach dem jeweiligen Markt und Standort. Ein viel besuchter Grossbahnhof bietet ein anderes Kundenpotenzial als ein kleinerer oder mittlerer Bahnhof. Entscheidend sind vor allem Frequenz und genaue Lage im Bahnhof sowie Grösse, Nutzung und Ausbau. So entsteht an grossen wie an kleineren Bahnhöfen ein vielfältiges Angebot für unterschiedliche Bedürfnisse und Budgets."
         },
         {
           "heading": "Wie Mietflächen im Bahnhof vergeben werden",
-          "text": "Bei auslaufenden Mietverträgen oder neuen Flächen schreibt SBB Immobilien Gewerbeflächen in der Regel öffentlich aus. Die konkreten Bewertungskriterien werden den Ausschreibungsteilnehmenden offengelegt; auf dieser Grundlage reichen interessierte Mietparteien Angebote ein, von deren wirtschaftlicher Tragfähigkeit sie überzeugt sind."
+          "text": "Läuft ein Mietvertrag aus oder entsteht eine neue Fläche, schreibt SBB Immobilien das Lokal in der Regel öffentlich aus. Alle Interessierten kennen die Bewertungskriterien im Voraus und reichen auf dieser Basis das Angebot ein, das für ihr Geschäft wirtschaftlich passt."
         }
       ],
       "sourceAttributions": [
