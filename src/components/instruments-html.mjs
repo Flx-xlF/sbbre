@@ -246,7 +246,7 @@ function renderInstrument2Process(lang, iconFn, openDeepDive) {
       trackLabel: t(lang, 'Raumplanung (Gemeinde / Kanton) nach Klärung des Bahnbedarfs', 'Aménagement du territoire (commune / canton) après examen des besoins du rail', 'Pianificazione del territorio (Comune / Cantone) dopo verifica del fabbisogno ferroviario'),
       title: t(lang, 'Areal mit veränderter Nutzung', 'Aire en mutation', 'Area con uso mutato'),
       scene: 'scene-4-workshop-transformation',
-      summary: t(lang, 'Ehemalige Betriebsflächen, die schrittweise für neue städtische Nutzungen geöffnet werden können.', 'Anciennes surfaces d’exploitation ouvrables par étapes à de nouveaux usages urbains.', 'Ex superfici d’esercizio apribili gradualmente a nuovi usi urbani.'),
+      summary: t(lang, 'Ehemalige Bahnareale, die schrittweise für neue städtische Nutzungen geöffnet werden können.', 'Anciennes aires ferroviaires ouvrables par étapes à de nouveaux usages urbains.', 'Ex aree ferroviarie apribili gradualmente a nuovi usi urbani.'),
       details: t(lang, 'Prüffragen: Etappierung, Erschliessung, Altlasten und Koordination von Eisenbahn- und Planungsrecht.', 'Points d’examen : phasage, desserte, dépollution et coordination droit ferroviaire/LAT.', 'Temi di verifica: fasi, accessi, bonifiche e coordinamento diritto ferroviario/LPT.')
     },
     {
@@ -587,7 +587,7 @@ function renderInstrument4Governance(lang, iconFn, openDeepDive) {
     {
       id: 'federal',
       label: t(lang, '1. Bundesrat & Parlament', '1. Conseil fédéral & Parlement', '1. Consiglio fed. & Parlamento'),
-      text: t(lang, '1. Bundesrat & Parlament: Legen die vierjährigen strategischen Eignerziele, die Gesetzgebung, die Infrastrukturfinanzierung und die parlamentarische Oberaufsicht fest (die operative Umsetzung liegt bei den Organen der SBB).', '1. Conseil fédéral & Parlement : fixent les objectifs stratégiques quadriennaux, la législation, le financement de l’infrastructure et la haute surveillance parlementaire (la mise en œuvre opérationnelle relevant des organes des CFF).', '1. Consiglio federale & Parlamento: definiscono obiettivi strategici quadriennali, legislazione, finanziamento dell’infrastruttura e alta vigilanza parlamentare (l’attuazione operativa spetta agli organi delle FFS).')
+      text: t(lang, '1. Bundesrat & Parlament: Der Bund wirkt in vier Rollen (Eigner, Besteller, Regulator, Aufsicht); der Bundesrat legt die vierjährigen strategischen Eignerziele fest und prüft deren Erfüllung im Eignerbericht, während das Parlament Gesetzgebung, Finanzierung und Oberaufsicht wahrnimmt.', '1. Conseil fédéral & Parlement : la Confédération agit selon quatre rôles (propriétaire, commanditaire, régulateur, surveillance) ; le Conseil fédéral fixe les objectifs stratégiques quadriennaux et en vérifie l’atteinte dans le rapport du propriétaire, tandis que le Parlement assure législation, financement et haute surveillance.', '1. Consiglio federale & Parlamento: la Confederazione agisce in quattro ruoli (proprietario, committente, regolatore, vigilanza); il Consiglio federale fissa gli obiettivi strategici quadriennali e ne verifica il raggiungimento nel rapporto del proprietario, mentre il Parlamento esercita legislazione, finanziamento e alta vigilanza.')
     },
     {
       id: 'sbb',

@@ -661,7 +661,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
           <text x="124" y="152" fill="#212121" font-family="${sans}" font-size="9.6" font-weight="700">${t('Strategie', 'Stratégie', 'Strategia')}</text>
           <circle cx="218" cy="164" r="5.5" fill="#212121"/><text x="218" y="182" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="9" font-weight="700">${t('2001 Strategie', '2001 Stratégie', '2001 Strategia')}</text>
           <circle cx="442" cy="164" r="5.5" fill="#212121"/><text x="438" y="182" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="9" font-weight="700">${t('2011 Eigeninvest.', '2011 Invest. propres', '2011 Invest. propri')}</text>
-          <circle cx="538" cy="164" r="6.5" fill="#EB0000"/><text x="538" y="182" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="9" font-weight="700">${t('2017/19 Halten', '2017/19 Détenir', '2017/19 Mantenere')}</text>
+          <circle cx="538" cy="164" r="6.5" fill="#EB0000"/><text x="538" y="182" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="9" font-weight="700">${t('2019 Halten', '2019 Détenir', '2019 Mantenere')}</text>
         </g>
       `);
 
@@ -1207,13 +1207,13 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <rect x="26" y="24" width="228" height="72" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
             <text x="38" y="47" fill="#2D327D" font-family="${sans}" font-size="13.2" font-weight="700">${t('1998/99 · PARLAMENT', '1998/99 · PARLEMENT', '1998/99 · PARLAMENTO')}</text>
             <text x="38" y="66" fill="#151515" font-family="${sans}" font-size="11.6" font-weight="700">${t('Spezialgesetzliche SBB AG', 'CFF SA de droit spécial', 'FFS SA di diritto speciale')}</text>
-            <text x="38" y="83" fill="#4A5568" font-family="${sans}" font-size="11.2">${t('100 % Bund · gesetzlicher Auftrag', '100 % Confédération · mandat légal', '100 % Confederazione · mandato')}</text>
+            <text x="38" y="83" fill="#4A5568" font-family="${sans}" font-size="11.2">${t('100 % Bund · Auftrag nach SBBG', '100 % Confédération · mandat LCFF', '100 % Confederazione · mandato LFFS')}</text>
 
             <!-- Federal Council (Right inside Header Banner) -->
             <rect x="426" y="24" width="228" height="72" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
             <text x="438" y="47" fill="#2D327D" font-family="${sans}" font-size="12" font-weight="700">${t('EIGNERSTEUERUNG · BUNDESRAT', 'PILOTAGE · CONSEIL FÉDÉRAL', 'REGIA · CONSIGLIO FEDERALE')}</text>
             <text x="438" y="66" fill="#151515" font-family="${sans}" font-size="12" font-weight="700">${t('Vierjährige strategische Ziele', 'Objectifs stratégiques (4 ans)', 'Obiettivi strategici (4 anni)')}</text>
-            <text x="438" y="83" fill="#4A5568" font-family="${sans}" font-size="11.2">${t('Entwicklung und Systembeiträge', 'Développement et apports au rail', 'Sviluppo e apporti al sistema')}</text>
+            <text x="438" y="83" fill="#4A5568" font-family="${sans}" font-size="11.2">${t('Bahnhöfe, Erträge & Ausgleich', 'Gares, produits & compensation', 'Stazioni, ricavi & compensazione')}</text>
 
             <!-- Anchored Callouts Linking Mandate Directly to On-Site Buildings & Ownership Perimeter -->
             <line x1="184" y1="185" x2="256" y2="216" stroke="#2D327D" stroke-width="1.6"/>

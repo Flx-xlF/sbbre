@@ -197,7 +197,7 @@
       "kurzantwort": "Quale proprietario, il Consiglio federale definisce il quadro strategico delle FFS e ne verifica regolarmente il raggiungimento. Consiglio di amministrazione e direzione del gruppo assumono la responsabilità aziendale secondo le proprie competenze. Per i progetti concreti valgono procedure di pianificazione, approvazione, autorizzazione e vigilanza diverse per funzione e sito. Revisione, vigilanza finanziaria, alta vigilanza parlamentare e controllo giudiziario seguono ciascuno il proprio mandato legale.",
       "soFunktioniertEs": {
         "paragraphs": [
-          "Gli obiettivi strategici del Consiglio federale coniugano aspettative di trasporto, territoriali ed economiche: stazioni attrattive, accesso alla ferrovia, coordinamento con le autorità, cultura della costruzione, sviluppo mirato del portafoglio, ricavi sostenibili e contributi definiti a infrastruttura e risanamento della Cassa pensioni. L’attuazione operativa spetta agli organi competenti delle FFS.",
+          "Gli obiettivi strategici del Consiglio federale coniugano aspettative di trasporto, territoriali ed economiche: stazioni attrattive, accesso alla ferrovia, coordinamento con le autorità, cultura della costruzione, sviluppo mirato del portafoglio, ricavi sostenibili e contributi definiti a infrastruttura e risanamento della Cassa pensioni. La Confederazione svolge quattro ruoli distinti (proprietario, committente, regolatore e vigilanza); il Consiglio federale riferisce regolarmente sul raggiungimento degli obiettivi nel rapporto del proprietario, mentre l’attuazione operativa spetta agli organi competenti delle FFS.",
           "Consiglio di amministrazione, direzione del gruppo e FFS Immobili svolgono i rispettivi compiti secondo legge, statuti e ordine interno delle competenze, in base a natura, entità e rischio dell’operazione.",
           "Per i progetti concreti Confederazione, Cantoni e Comuni esercitano i compiti di pianificazione, approvazione, autorizzazione o vigilanza assegnati dalla legge. L’Ufficio federale dei trasporti svolge compiti settoriali in ambito ferroviario, senza essere un’autorità generale di vigilanza immobiliare.",
           "L’ufficio di revisione esterno verifica i conti nel quadro del proprio mandato. Il Controllo federale delle finanze svolge verifiche secondo il proprio mandato legale. Le Camere federali esercitano l’alta vigilanza parlamentare e i tribunali decidono sui ricorsi."
@@ -248,7 +248,7 @@
           [
             "Indirizzo del proprietario",
             "Consiglio federale",
-            "Definire gli obiettivi strategici e verificarne il raggiungimento"
+            "Definire gli obiettivi strategici e verificarne il raggiungimento nel rapporto del proprietario (Confederazione nei ruoli di proprietario, committente, regolatore e vigilanza)"
           ],
           [
             "Legislazione e alta vigilanza",
@@ -694,7 +694,7 @@
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Come viene scelto lo strumento di attuazione?",
-        "einordnung": "Dal 2017 (confermato nel 2019) vale l’orientamento al mantenimento: tramite sviluppo proprio, partenariato o diritto di superficie secondo il CC, il suolo rimane di norma proprietà di FFS SA.",
+        "einordnung": "Sulla base dei programmi strategici del 2011 e 2017, dal 2019 vige un chiaro orientamento al mantenimento: tramite sviluppo proprio, partenariato o diritto di superficie secondo il CC, il suolo rimane di norma proprietà di FFS SA.",
         "entscheidenderPunkt": "Le vendite si limitano a rare eccezioni di rettifica del portafoglio quando non sussistono né fabbisogno ferroviario né importanza strategica del sito."
       },
       "sourceIds": [
@@ -993,8 +993,8 @@
           "label": "stazioni e ca. 3’500 edifici sull’intera rete ferroviaria svizzera"
         },
         {
-          "value": "ca. 80 %",
-          "label": "della superficie fondiaria totale delle FFS serve direttamente a binari ed esercizio"
+          "value": "ca. 87,5 %",
+          "label": "della superficie fondiaria totale delle FFS spetta all’infrastruttura ferroviaria e all’esercizio (ca. 12,5 % agli immobili)"
         },
         {
           "value": "quasi 50 %",
@@ -1011,7 +1011,7 @@
       "overline": "Quattro compiti nel sito ferroviario",
       "title": "Stazione, esercizio, locazione e riserva interagiscono sullo stesso sito",
       "paragraphs": [
-        "Attorno alla stazione divenuta nodo multimodale tra treno, tram, bus e bici, FFS Immobili assolve quattro compiti coordinati:"
+        "Attorno alla stazione divenuta nodo multimodale per diversi mezzi di trasporto come tram, bus, bici, auto o taxi, FFS Immobili assolve quattro compiti coordinati:"
       ],
       "functions": [
         {
@@ -1082,7 +1082,7 @@
       "overviewLabel": "PANORAMICA · INTERAZIONE IN STAZIONE",
       "overviewResetLabel": "↺ Tutti e 4 i compiti (panoramica)",
       "overviewTitle": "Perché questi compiti vanno di pari passo in stazione",
-      "overviewText": "Accessi ben strutturati ed edifici d’esercizio affidabili garantiscono un esercizio ferroviario regolare. Al contempo negozi e servizi rendono la stazione un luogo vivo e sicuro nella quotidianità, mentre sulle superfici d’esercizio non più necessarie sorgono nuove abitazioni, posti di lavoro e spazi aperti direttamente collegati ai trasporti pubblici.",
+      "overviewText": "Accessi ben strutturati ed edifici d’esercizio affidabili garantiscono un esercizio ferroviario regolare. Al contempo negozi e servizi rendono la stazione un luogo vivo e sicuro nella quotidianità, mentre sulle aree ferroviarie non più necessarie sorgono nuove abitazioni, posti di lavoro e spazi aperti direttamente collegati ai trasporti pubblici.",
       "faqRefs": [
         "F05"
       ],
@@ -1269,7 +1269,7 @@
       "overline": "Anni 1960–1990: mutamento di valore",
       "title": "La crescita urbana attorno alle stazioni ha accresciuto il valore dei siti",
       "paragraphs": [
-        "Nella seconda metà del Novecento città e comuni in crescita hanno racchiuso sempre più da vicino le aree ferroviarie. Al contempo orari più fitti e treni più lunghi hanno richiesto corridoi a più binari e impianti moderni ben posizionati nella rete. Sulle aree ferroviarie si sono così delineate tre diverse funzioni di superficie:"
+        "Nella seconda metà del Novecento città e comuni in crescita hanno racchiuso sempre più da vicino le aree ferroviarie. Al contempo orari più fitti e treni più lunghi hanno richiesto corridoi a più binari e impianti moderni ben posizionati nella rete. Sulle aree ferroviarie si sono così delineate tre diverse funzioni:"
       ],
       "roles": [
         {
@@ -1301,7 +1301,7 @@
       "overline": "1998–oggi: mandato politico",
       "title": "Parlamento e Consiglio federale definiscono mandato e obiettivi",
       "paragraphs": [
-        "Poiché molte ex superfici d’esercizio nel cuore di città in crescita erano divenute luoghi chiave sul piano urbanistico ed economico, a fine anni Novanta la politica ridefinì il quadro: con FFS SA Parlamento e Consiglio federale crearono una chiara base legale e imprenditoriale, da cui si è sviluppata passo dopo passo l’odierna strategia di sviluppo e mantenimento a lungo termine a favore della ferrovia."
+        "Poiché molte ex aree ferroviarie nel cuore di città in crescita erano divenute luoghi chiave sul piano urbanistico ed economico, a fine anni Novanta la politica ridefinì il quadro: con FFS SA Parlamento e Consiglio federale crearono una chiara base legale e imprenditoriale, da cui si è sviluppata passo dopo passo l’odierna strategia di sviluppo e mantenimento a lungo termine a favore della ferrovia."
       ],
       "milestones": [
         {
@@ -1322,12 +1322,12 @@
         {
           "period": "2011–2019",
           "title": "Investimenti & mantenimento",
-          "text": "Dal 2017 (confermato 2019) vige un chiaro orientamento al mantenimento rispetto alle vendite."
+          "text": "Programmi strategici e d’investimento (2011/2017); dal 2019 vige un chiaro orientamento al mantenimento (vendite solo in rari casi di rettifica)."
         },
         {
           "period": "Oggi",
           "title": "Obiettivi & controllo",
-          "text": "Il Consiglio federale fissa gli obiettivi; Parlamento, autorità, revisione, CDF e tribunali controllano."
+          "text": "Il Consiglio federale fissa gli obiettivi e ne verifica il raggiungimento (rapporto del proprietario); la Confederazione agisce quale proprietario, committente, regolatore e vigilanza, insieme a Parlamento, revisione, CDF e tribunali."
         }
       ],
       "sourceRefs": [
@@ -1404,7 +1404,7 @@
         "stageLabel": "3 · Mandato",
         "moduleId": "M05",
         "question": "Perché le FFS mantengono i loro terreni a lungo termine?",
-        "directAnswer": "Dal 2017/2019 vige per le aree di sviluppo un chiaro orientamento al mantenimento a lungo termine. Ciò tutela le riserve per futuri potenziamenti ferroviari, preserva il controllo sui nodi di traffico e garantisce ricavi ricorrenti per la ferrovia.",
+        "directAnswer": "Dal 2019 vige per le aree di sviluppo un chiaro orientamento al mantenimento a lungo termine. Ciò tutela le riserve per futuri potenziamenti ferroviari, preserva il controllo sui nodi di traffico e garantisce ricavi ricorrenti per la ferrovia.",
         "deepening": "Le FFS sviluppano nel proprio portafoglio o concedono diritti di superficie secondo il CC mantenendo la proprietà del suolo. Le vendite si limitano a rare eccezioni di ottimizzazione mirata del portafoglio.",
         "sourceIds": [
           "src_eignerziele",

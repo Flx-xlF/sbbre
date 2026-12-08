@@ -197,7 +197,7 @@
       "kurzantwort": "Der Bundesrat setzt als Eigner den strategischen Rahmen für die SBB und überprüft regelmässig dessen Erreichung. Verwaltungsrat und Konzernleitung tragen gemäss ihren Kompetenzen die unternehmerische Verantwortung. Für konkrete Vorhaben gelten je nach Funktion und Standort unterschiedliche Planungs-, Genehmigungs-, Bewilligungs- und Aufsichtsverfahren. Revision, Finanzaufsicht, parlamentarische Oberaufsicht und gerichtliche Kontrolle folgen jeweils eigenen gesetzlichen Aufträgen.",
       "soFunktioniertEs": {
         "paragraphs": [
-          "Die strategischen Ziele des Bundesrates verbinden verkehrliche, räumliche und wirtschaftliche Erwartungen. Dazu gehören attraktive Bahnhöfe und gute Zugänge zur Bahn, die Abstimmung mit den zuständigen Behörden, Baukultur, eine gezielte Portfolioentwicklung und nachhaltige Erträge. Hinzu kommen die definierten Beiträge an SBB Infrastruktur und im Zusammenhang mit der Pensionskassensanierung. Die konkrete operative Umsetzung liegt bei den zuständigen Organen der SBB.",
+          "Die strategischen Ziele des Bundesrates verbinden verkehrliche, räumliche und wirtschaftliche Erwartungen. Dazu gehören attraktive Bahnhöfe und gute Zugänge zur Bahn, die Abstimmung mit den zuständigen Behörden, Baukultur, eine gezielte Portfolioentwicklung und nachhaltige Erträge. Hinzu kommen die definierten Beiträge an SBB Infrastruktur und im Zusammenhang mit der Pensionskassensanierung. Der Bund wirkt dabei in vier getrennten Rollen (Eigner, Besteller, Regulator und Aufsicht); über die Zielerreichung gibt der Bundesrat regelmässig im Eignerbericht Rechenschaft ab, während die operative Umsetzung bei den zuständigen Organen der SBB liegt.",
           "Verwaltungsrat, Konzernleitung und SBB Immobilien nehmen ihre jeweiligen Aufgaben nach Gesetz, Statuten und interner Kompetenzordnung wahr. Wer einen konkreten Strategie-, Investitions- oder Projektentscheid trifft, hängt unter anderem von Art, Umfang und Risiko des Geschäfts ab.",
           "Für konkrete Vorhaben nehmen Bund, Kantone und Gemeinden die ihnen gesetzlich zugewiesenen Planungs-, Genehmigungs-, Bewilligungs- oder Aufsichtsaufgaben wahr. Das Bundesamt für Verkehr erfüllt sektorspezifische Aufgaben im Eisenbahnbereich, ist jedoch keine allgemeine Aufsichtsstelle für sämtliche Immobiliengeschäfte.",
           "Die externe Revisionsstelle prüft die Finanzberichterstattung im Rahmen ihres Mandats. Die Eidgenössische Finanzkontrolle führt Prüfungen innerhalb ihres gesetzlichen Auftrags durch. Die eidgenössischen Räte üben parlamentarische Oberaufsicht aus, während Gerichte angefochtene Entscheide im Rahmen der jeweiligen Rechtsmittelverfahren beurteilen."
@@ -248,7 +248,7 @@
           [
             "Eignersteuerung",
             "Bundesrat",
-            "Strategische Ziele festlegen und deren Erreichung überprüfen"
+            "Strategische Ziele festlegen und deren Erreichung im Eignerbericht prüfen (Bund in den Rollen Eigner, Besteller, Regulator und Aufsicht)"
           ],
           [
             "Gesetzgebung und Oberaufsicht",
@@ -694,7 +694,7 @@
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Wie wird das passende Umsetzungsinstrument gewählt?",
-        "einordnung": "Seit 2017 (2019 bestätigt) gilt die Halteorientierung als Leitlinie: Über Eigenentwicklung, Partnerschaft oder Baurecht nach ZGB bleibt der Boden grundsätzlich im Eigentum der SBB AG.",
+        "einordnung": "Aufbauend auf den Strategieprogrammen von 2011 und 2017 gilt seit 2019 die klare Halteorientierung als Leitlinie: Über Eigenentwicklung, Partnerschaft oder Baurecht nach ZGB bleibt der Boden grundsätzlich im Eigentum der SBB AG.",
         "entscheidenderPunkt": "Verkäufe beschränken sich auf seltene Ausnahmen zur Portfoliobereinigung, wenn weder Bahnbedarf noch strategische Standortbedeutung bestehen."
       },
       "sourceIds": [
@@ -993,8 +993,8 @@
           "label": "Bahnhöfe und rund 3’500 Gebäude im gesamten Schweizer Bahnnetz"
         },
         {
-          "value": "rund 80 %",
-          "label": "der gesamten Grundfläche der SBB dienen direkt Gleisen und Bahnbetrieb"
+          "value": "rund 87,5 %",
+          "label": "der gesamten Grundfläche der SBB entfallen auf Bahninfrastruktur und Betrieb (rund 12,5 % auf Immobilien)"
         },
         {
           "value": "knapp 50 %",
@@ -1011,7 +1011,7 @@
       "overline": "Vier Aufgaben am Bahnstandort",
       "title": "Bahnhof, Betrieb, Vermietung und Reserve greifen am Standort ineinander",
       "paragraphs": [
-        "Rund um den Bahnhof als multimodale Verkehrsdrehscheibe mit Tram, Bus und Velo erfüllt SBB Immobilien vier abgestimmte Aufgaben:"
+        "Rund um den Bahnhof als multimodale Verkehrsdrehscheibe für verschiedene Verkehrsmittel wie Tram, Bus, Velo, Auto oder Taxi erfüllt SBB Immobilien vier abgestimmte Aufgaben:"
       ],
       "functions": [
         {
@@ -1082,7 +1082,7 @@
       "overviewLabel": "ÜBERBLICK · ZUSAMMENSPIEL AM BAHNHOF",
       "overviewResetLabel": "↺ Alle 4 Aufgaben (Übersicht)",
       "overviewTitle": "Warum diese Aufgaben am Bahnhof zusammengehören",
-      "overviewText": "Gute Zugänge und verlässliche Betriebsbauten sorgen dafür, dass der Bahnbetrieb reibungslos funktioniert. Gleichzeitig machen Läden und Dienstleistungen den Bahnhof zu einem belebten, sicheren Ort im Alltag, während auf nicht mehr benötigten Betriebsflächen neue Wohnungen, Arbeitsplätze und Freiräume direkt am öffentlichen Verkehr entstehen.",
+      "overviewText": "Gute Zugänge und verlässliche Betriebsbauten sorgen dafür, dass der Bahnbetrieb reibungslos funktioniert. Gleichzeitig machen Läden und Dienstleistungen den Bahnhof zu einem belebten, sicheren Ort im Alltag, während auf nicht mehr benötigten Bahnarealen neue Wohnungen, Arbeitsplätze und Freiräume direkt am öffentlichen Verkehr entstehen.",
       "faqRefs": [
         "F05"
       ],
@@ -1269,7 +1269,7 @@
       "overline": "1960er–1990er: Wandel von Lage und Wert",
       "title": "Städte wuchsen an die Bahn heran und veränderten den Lagewert",
       "paragraphs": [
-        "In der zweiten Hälfte des 20. Jahrhunderts schlossen wachsende Städte und Gemeinden die Bahnareale immer dichter ein. Zugleich erforderten dichtere Fahrpläne und längere Züge mehrspurige Strecken sowie moderne Betriebsanlagen an geeigneten Stellen im Netz. Auf den Bahnarealen bildeten sich dadurch drei unterschiedliche Flächenrollen heraus:"
+        "In der zweiten Hälfte des 20. Jahrhunderts schlossen wachsende Städte und Gemeinden die Bahnareale immer dichter ein. Zugleich erforderten dichtere Fahrpläne und längere Züge mehrspurige Strecken sowie moderne Betriebsanlagen an geeigneten Stellen im Netz. Auf den Bahnarealen bildeten sich dadurch drei unterschiedliche Nutzungen heraus:"
       ],
       "roles": [
         {
@@ -1301,7 +1301,7 @@
       "overline": "1998–heute: Politischer Auftrag",
       "title": "Parlament und Bundesrat geben Auftrag, Ziele und Grenzen vor",
       "paragraphs": [
-        "Weil ehemalige Betriebsflächen inmitten wachsender Städte zu städtebaulich und wirtschaftlich bedeutenden Schlüsselorten geworden waren, stellte die Politik die Weichen Ende der 1990er-Jahre neu: Parlament und Bundesrat schufen mit der SBB AG einen klaren gesetzlichen und unternehmerischen Rahmen, aus dem sich schrittweise die heutige langfristige Entwicklungs- und Haltestrategie zugunsten des Bahnsystems entwickelte."
+        "Weil ehemalige Bahnareale inmitten wachsender Städte zu städtebaulich und wirtschaftlich bedeutenden Schlüsselorten geworden waren, stellte die Politik die Weichen Ende der 1990er-Jahre neu: Parlament und Bundesrat schufen mit der SBB AG einen klaren gesetzlichen und unternehmerischen Rahmen, aus dem sich schrittweise die heutige langfristige Entwicklungs- und Haltestrategie zugunsten des Bahnsystems entwickelte."
       ],
       "milestones": [
         {
@@ -1322,12 +1322,12 @@
         {
           "period": "2011–2019",
           "title": "Eigeninvestitionen & Halten",
-          "text": "Ab 2017 (2019 bestätigt) gilt eine klare Halteorientierung statt Verkäufen."
+          "text": "Strategie- und Investitionsprogramme (2011/2017); seit 2019 gilt eine klare Halteorientierung (Verkäufe nur noch ausnahmsweise zur Bereinigung)."
         },
         {
           "period": "Heute",
           "title": "Eignerziele & Kontrolle",
-          "text": "Bundesrat setzt Ziele; Parlament, Behörden, Revision, EFK und Gerichte kontrollieren."
+          "text": "Bundesrat setzt Ziele und prüft deren Erfüllung (Eignerbericht); der Bund wirkt als Eigner, Besteller, Regulator und Aufsicht, ergänzt durch Parlament, Revision, EFK und Gerichte."
         }
       ],
       "sourceRefs": [
@@ -1404,7 +1404,7 @@
         "stageLabel": "3 · Auftrag",
         "moduleId": "M05",
         "question": "Warum hält die SBB ihre Grundstücke langfristig im Eigentum?",
-        "directAnswer": "Seit 2017/2019 gilt für Entwicklungsareale eine klare langfristige Halteorientierung. So bleiben Flächenreserven für künftige Bahnausbauten, die Steuerung von Verkehrsknotenpunkten sowie wiederkehrende Erträge für das Bahnsystem erhalten.",
+        "directAnswer": "Seit 2019 gilt für Entwicklungsareale eine klare langfristige Halteorientierung. So bleiben Flächenreserven für künftige Bahnausbauten, die Steuerung von Verkehrsknotenpunkten sowie wiederkehrende Erträge für das Bahnsystem erhalten.",
         "deepening": "Die SBB entwickelt im eigenen Bestand oder vergibt Baurechte nach ZGB, bei denen der Boden grundsätzlich im Eigentum der SBB AG verbleibt. Verkäufe beschränken sich auf seltene Ausnahmen zur gezielten Portfoliobereinigung.",
         "sourceIds": [
           "src_eignerziele",

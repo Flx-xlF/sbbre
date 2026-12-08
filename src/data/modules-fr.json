@@ -197,7 +197,7 @@
       "kurzantwort": "En tant que propriétaire, le Conseil fédéral fixe le cadre stratégique des CFF et en vérifie régulièrement la réalisation. Le conseil d’administration et la direction du groupe assument la responsabilité entrepreneuriale selon leurs compétences. Pour les projets concrets, différentes procédures de planification, d’approbation, d’autorisation et de surveillance s’appliquent selon la fonction et le site. Révision, surveillance financière, haute surveillance parlementaire et contrôle judiciaire suivent chacun leur mandat légal.",
       "soFunktioniertEs": {
         "paragraphs": [
-          "Les objectifs stratégiques du Conseil fédéral associent attentes de transport, d’aménagement et économiques : gares attractives, accès au rail, coordination avec les autorités, culture du bâti, développement ciblé du portefeuille, revenus durables et contributions définies à l’infrastructure et à l’assainissement de la caisse de pensions. La mise en œuvre opérationnelle incombe aux organes compétents des CFF.",
+          "Les objectifs stratégiques du Conseil fédéral associent attentes de transport, d’aménagement et économiques : gares attractives, accès au rail, coordination avec les autorités, culture du bâti, développement ciblé du portefeuille, revenus durables et contributions définies à l’infrastructure et à l’assainissement de la caisse de pensions. La Confédération assume quatre rôles distincts (propriétaire, commanditaire, régulateur et autorité de surveillance) ; le Conseil fédéral rend régulièrement compte de l’atteinte des objectifs dans son rapport du propriétaire, tandis que la mise en œuvre opérationnelle incombe aux organes compétents des CFF.",
           "Le conseil d’administration, la direction du groupe et CFF Immobilier assument leurs tâches selon la loi, les statuts et l’ordre interne des compétences, en fonction de la nature, de l’ampleur et du risque de chaque opération.",
           "Pour les projets concrets, Confédération, cantons et communes exercent les tâches de planification, d’approbation, d’autorisation ou de surveillance prévues par la loi. L’Office fédéral des transports remplit des tâches sectorielles dans le domaine ferroviaire, sans être une autorité générale de surveillance immobilière.",
           "L’organe de révision externe vérifie les rapports financiers dans le cadre de son mandat. Le Contrôle fédéral des finances mène des audits selon son mandat légal. Les Chambres fédérales exercent la haute surveillance parlementaire et les tribunaux statuent sur les recours."
@@ -248,7 +248,7 @@
           [
             "Pilotage du propriétaire",
             "Conseil fédéral",
-            "Fixer les objectifs stratégiques et en vérifier l’atteinte"
+            "Fixer les objectifs stratégiques et en vérifier l’atteinte dans le rapport du propriétaire (Confédération dans ses rôles de propriétaire, commanditaire, régulateur et surveillance)"
           ],
           [
             "Législation et haute surveillance",
@@ -694,7 +694,7 @@
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Comment l’instrument de mise en œuvre est-il choisi ?",
-        "einordnung": "Depuis 2017 (confirmé en 2019), la détention à long terme sert de ligne directrice : par développement propre, partenariat ou droit de superficie selon le CC, le sol reste en principe propriété de CFF SA.",
+        "einordnung": "Dans le prolongement des programmes stratégiques de 2011 et 2017, la détention à long terme sert depuis 2019 de ligne directrice claire : par développement propre, partenariat ou droit de superficie selon le CC, le sol reste en principe propriété de CFF SA.",
         "entscheidenderPunkt": "Les ventes se limitent à de rares exceptions d’apurement du portefeuille lorsqu’il n’existe ni besoin ferroviaire ni importance stratégique du site."
       },
       "sourceIds": [
@@ -993,8 +993,8 @@
           "label": "gares et env. 3’500 bâtiments sur l’ensemble du réseau ferroviaire suisse"
         },
         {
-          "value": "env. 80 %",
-          "label": "de la surface foncière totale des CFF servent directement aux voies et à l’exploitation"
+          "value": "env. 87,5 %",
+          "label": "de la surface foncière totale des CFF relèvent de l’infrastructure ferroviaire et de l’exploitation (env. 12,5 % de l’immobilier)"
         },
         {
           "value": "près de 50 %",
@@ -1011,7 +1011,7 @@
       "overline": "Quatre missions sur le site",
       "title": "Gare, exploitation, location et réserve s’articulent sur un même site",
       "paragraphs": [
-        "Autour de la gare devenue plaque tournante multimodale reliant train, tram, bus et vélo, CFF Immobilier assume quatre missions coordonnées :"
+        "Autour de la gare devenue plaque tournante multimodale pour différents modes de transport tels que tram, bus, vélo, voiture ou taxi, CFF Immobilier assume quatre missions coordonnées :"
       ],
       "functions": [
         {
@@ -1082,7 +1082,7 @@
       "overviewLabel": "APERÇU · INTERACTION AUTOUR DE LA GARE",
       "overviewResetLabel": "↺ Les 4 missions (vue d’ensemble)",
       "overviewTitle": "Pourquoi ces missions vont de pair autour de la gare",
-      "overviewText": "Des accès fluides et des bâtiments d’exploitation fiables assurent le bon fonctionnement du trafic ferroviaire. Parallèlement, commerces et services font de la gare un lieu vivant et sûr au quotidien, tandis que les surfaces d’exploitation devenues inutiles accueillent de nouveaux logements, emplois et espaces ouverts directement reliés aux transports publics.",
+      "overviewText": "Des accès fluides et des bâtiments d’exploitation fiables assurent le bon fonctionnement du trafic ferroviaire. Parallèlement, commerces et services font de la gare un lieu vivant et sûr au quotidien, tandis que les aires ferroviaires devenues inutiles accueillent de nouveaux logements, emplois et espaces ouverts directement reliés aux transports publics.",
       "faqRefs": [
         "F05"
       ],
@@ -1269,7 +1269,7 @@
       "overline": "Années 1960–1990 : évolution de la valeur",
       "title": "L’essor urbain autour des gares a accru la valeur des sites",
       "paragraphs": [
-        "Dans la seconde moitié du XXe siècle, les villes et communes en expansion ont entouré de toujours plus près les emprises ferroviaires. Parallèlement, l’intensification de l’horaire et des trains plus longs ont exigé des corridors à plusieurs voies et des installations modernes bien placées dans le réseau. Sur les aires ferroviaires se sont ainsi dessinés trois rôles distincts :"
+        "Dans la seconde moitié du XXe siècle, les villes et communes en expansion ont entouré de toujours plus près les emprises ferroviaires. Parallèlement, l’intensification de l’horaire et des trains plus longs ont exigé des corridors à plusieurs voies et des installations modernes bien placées dans le réseau. Sur les aires ferroviaires se sont ainsi dessinés trois usages distincts :"
       ],
       "roles": [
         {
@@ -1301,7 +1301,7 @@
       "overline": "1998–aujourd’hui : mandat politique",
       "title": "Parlement et Conseil fédéral fixent le mandat et les objectifs",
       "paragraphs": [
-        "Alors que d’anciennes surfaces d’exploitation au cœur de villes en croissance étaient devenues des sites clés sur les plans urbain et économique, le monde politique a posé un nouveau cadre à la fin des années 1990 : avec CFF SA, le Parlement et le Conseil fédéral ont créé une base légale et entrepreneuriale claire, d’où a émergé étape par étape la stratégie actuelle de développement et de détention à long terme au profit du rail."
+        "Alors que d’anciennes aires ferroviaires au cœur de villes en croissance étaient devenues des sites clés sur les plans urbain et économique, le monde politique a posé un nouveau cadre à la fin des années 1990 : avec CFF SA, le Parlement et le Conseil fédéral ont créé une base légale et entrepreneuriale claire, d’où a émergé étape par étape la stratégie actuelle de développement et de détention à long terme au profit du rail."
       ],
       "milestones": [
         {
@@ -1322,12 +1322,12 @@
         {
           "period": "2011–2019",
           "title": "Investissements & détention",
-          "text": "Dès 2017 (confirmé en 2019), priorité claire à la conservation du sol."
+          "text": "Programmes stratégiques et d’investissement (2011/2017) ; depuis 2019 prévaut une claire priorité à la détention (ventes limitées à de rares exceptions d’apurement)."
         },
         {
           "period": "Aujourd’hui",
           "title": "Objectifs & contrôle",
-          "text": "Le Conseil fédéral fixe les objectifs ; Parlement, autorités, révision, CDF et tribunaux contrôlent."
+          "text": "Le Conseil fédéral fixe les objectifs et en vérifie l’atteinte (rapport du propriétaire) ; la Confédération agit comme propriétaire, commanditaire, régulateur et surveillance, avec le Parlement, la révision, le CDF et les tribunaux."
         }
       ],
       "sourceRefs": [
@@ -1404,7 +1404,7 @@
         "stageLabel": "3 · Mandat",
         "moduleId": "M05",
         "question": "Pourquoi les CFF conservent-ils leurs terrains à long terme ?",
-        "directAnswer": "Depuis 2017/2019 prévaut pour les aires de développement une orientation claire vers la détention à long terme. Cela préserve les réserves d’extension ferroviaire, la maîtrise des nœuds de transport et des revenus récurrents pour le système ferroviaire.",
+        "directAnswer": "Depuis 2019 prévaut pour les aires de développement une orientation claire vers la détention à long terme. Cela préserve les réserves d’extension ferroviaire, la maîtrise des nœuds de transport et des revenus récurrents pour le système ferroviaire.",
         "deepening": "Les CFF développent dans leur propre parc ou octroient des droits de superficie selon le CC en gardant la propriété du sol. Les ventes restent limitées à de rares exceptions d’apurement ciblé du portefeuille.",
         "sourceIds": [
           "src_eignerziele",
