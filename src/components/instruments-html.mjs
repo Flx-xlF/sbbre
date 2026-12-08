@@ -163,13 +163,6 @@ function renderInstrument1Station(lang, iconFn, openDeepDive) {
     }
   ];
 
-  const defaultReadout = t(
-    lang,
-    'Mobilität setzt den Rahmen; Läden ergänzen den Bahnhof, wobei SBB Mietflächen vergibt und Mietparteien Sortiment und Preise bestimmen.',
-    'La mobilité fixe le cadre ; les commerces complètent la gare, CFF attribuant les surfaces et les locataires fixant offre et prix.',
-    'La mobilità fissa il quadro; i negozi completano la stazione, con FFS per gli spazi e i locatari per offerta e prezzi.'
-  );
-
   return `
     <div class="instrument-stage" data-instrument="inst1-station">
       <div class="instrument-header-row">
@@ -184,7 +177,7 @@ function renderInstrument1Station(lang, iconFn, openDeepDive) {
 
       <div class="scene-stage">
         ${renderScene('scene-2-city-mobility', t(lang, 'Bahnhofplatz mit Anbindung an Zug, Bus, Bahnhofzugang und Ladenflächen', 'Place de la gare avec connexion train, bus et commerces', 'Piazza della stazione con collegamento treno, bus e negozi'), lang)}
-        <div class="live-inspector" data-layer-readout data-default-summary="${defaultReadout}">${defaultReadout}</div>
+        <div class="live-inspector" data-layer-readout data-default-summary=""></div>
       </div>
 
       <details class="deep-dive-drawer" data-deep-dive ${openAttr(openDeepDive)}>
