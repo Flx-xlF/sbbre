@@ -1169,18 +1169,18 @@
       "levels": [
         {
           "nr": "1",
-          "title": "Compte de résultat : produits et charges courants",
-          "text": "Loyers de tiers, produits internes et rentes de superficie couvrent dans le résultat courant exploitation, entretien, amortissements et coûts de financement. Le résultat de division intègre le résultat du groupe et contribue à la stabilité financière ainsi qu’au désendettement des CFF."
+          "title": "Compte de résultat : recettes et coûts courants",
+          "text": "Grâce aux loyers, aux rentes de superficie et aux prestations internes au groupe, CFF Immobilier couvre l’exploitation courante, l’entretien, les amortissements et les intérêts. L’excédent rejoint le résultat global des CFF et aide à maintenir la stabilité financière et à réduire la dette."
         },
         {
           "nr": "2",
           "title": "Compte d’investissement et financement du groupe",
-          "text": "Constructions neuves, rénovations et développements d’aires passent par le compte d’investissement : ils ne sont pas financés séparément, mais couverts par des fonds propres et le financement central du groupe CFF, puis se répercutent sur le compte de résultat via les amortissements et les intérêts."
+          "text": "Constructions neuves, rénovations et développements d’aires passent par le compte d’investissement. Ils sont couverts par des fonds propres et le financement central du groupe CFF, puis se répercutent au fil des ans sur le compte de résultat via les amortissements et les intérêts."
         },
         {
           "nr": "3",
-          "title": "Contributions à l’infrastructure et à la caisse de pensions réglées séparément",
-          "text": "Selon les objectifs stratégiques du Conseil fédéral pour CFF SA, CFF Immobilier verse des contributions annuelles à CFF Infrastructure ainsi que des apports limités dans le temps à l’assainissement de la caisse de pensions CFF, en équilibre avec la marge d’investissement des CFF."
+          "title": "Contributions à l’infrastructure et à la caisse de pensions",
+          "text": "Selon les objectifs stratégiques du Conseil fédéral, CFF Immobilier verse chaque année une contribution compensatoire à CFF Infrastructure ainsi que des apports limités dans le temps à l’assainissement de la caisse de pensions, en équilibre avec la marge d’investissement."
         }
       ],
       "sourceRefs": [

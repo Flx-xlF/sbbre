@@ -1169,18 +1169,18 @@
       "levels": [
         {
           "nr": "1",
-          "title": "Conto economico: ricavi e oneri correnti",
-          "text": "Affitti di terzi, ricavi interni e canoni di superficie coprono nel risultato corrente esercizio, manutenzione, ammortamenti e costi di finanziamento. Il risultato di divisione confluisce nel risultato del Gruppo e contribuisce alla stabilità finanziaria e alla riduzione del debito delle FFS."
+          "title": "Conto economico: entrate e costi correnti",
+          "text": "Con gli introiti da affitti, canoni di superficie e prestazioni interne al Gruppo, FFS Immobili copre esercizio corrente, manutenzione, ammortamenti e interessi. L’eccedenza confluisce nel risultato complessivo delle FFS e contribuisce a mantenere la stabilità finanziaria e a ridurre il debito."
         },
         {
           "nr": "2",
           "title": "Conto degli investimenti e finanziamento di Gruppo",
-          "text": "Nuove costruzioni, risanamenti e sviluppi d’area passano dal conto degli investimenti: non sono finanziati separatamente, ma coperti da mezzi propri e dal finanziamento centrale del Gruppo FFS, incidendo poi sul conto economico tramite ammortamenti e interessi."
+          "text": "Nuove costruzioni, risanamenti e sviluppi d’area passano dal conto degli investimenti. Sono coperti da mezzi propri e dal finanziamento centrale del Gruppo FFS e si riflettono negli anni sul conto economico tramite ammortamenti e interessi."
         },
         {
           "nr": "3",
-          "title": "Contributi a infrastruttura e Cassa pensioni regolati separatamente",
-          "text": "Secondo gli obiettivi strategici del Consiglio federale per FFS SA, FFS Immobili versa contributi annuali a FFS Infrastruttura e apporti definiti nel tempo al risanamento della Cassa pensioni FFS, in equilibrio con il margine d’investimento delle FFS."
+          "title": "Contributi a infrastruttura e Cassa pensioni",
+          "text": "Secondo gli obiettivi strategici del Consiglio federale, FFS Immobili versa ogni anno un contributo compensativo a FFS Infrastruttura e apporti a tempo determinato al risanamento della Cassa pensioni, in equilibrio con il margine per i propri investimenti."
         }
       ],
       "sourceRefs": [

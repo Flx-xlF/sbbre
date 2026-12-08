@@ -1169,18 +1169,18 @@
       "levels": [
         {
           "nr": "1",
-          "title": "Erfolgsrechnung: Erträge und laufender Aufwand",
-          "text": "Mieterträge Dritter, konzerninterne Erträge und Baurechtszinsen decken im laufenden Ergebnis Betrieb, Unterhalt, Abschreibungen und Finanzierungskosten. Das Divisionsergebnis fliesst in das Konzernergebnis ein und trägt zur finanziellen Stabilität sowie zum Schuldenabbau der SBB bei."
+          "title": "Erfolgsrechnung: Einnahmen und laufende Kosten",
+          "text": "Mit den Einnahmen aus Mieten, Baurechtszinsen und konzerninternen Leistungen deckt SBB Immobilien den laufenden Betrieb, den Unterhalt, die Abschreibungen und die Zinsen. Der Überschuss fliesst ins Gesamtergebnis der SBB ein und hilft mit, das Unternehmen finanziell stabil zu halten und Schulden abzubauen."
         },
         {
           "nr": "2",
           "title": "Investitionsrechnung und Konzernfinanzierung",
-          "text": "Neubauten, Sanierungen und Arealentwicklungen laufen über die Investitionsrechnung. Sie werden nicht separat finanziert, sondern über eigene Mittel sowie die zentrale Konzernfinanzierung der SBB gedeckt; über Abschreibungen und Zinsen wirken sie anschliessend auf die Erfolgsrechnung."
+          "text": "Neubauten, Sanierungen und Arealentwicklungen laufen über die Investitionsrechnung. Sie werden aus eigenen Mitteln und über die zentrale Konzernfinanzierung der SBB gedeckt und wirken über die Jahre über Abschreibungen und Zinsen in der Erfolgsrechnung."
         },
         {
           "nr": "3",
-          "title": "Beiträge an Infrastruktur und Pensionskasse getrennt geregelt",
-          "text": "Gemäss den strategischen Zielen des Bundesrates für die SBB AG leistet SBB Immobilien jährliche Beiträge an SBB Infrastruktur sowie zeitlich definierte Beiträge an die Sanierung der Pensionskasse SBB, im Gleichgewicht mit dem Investitionsspielraum der SBB."
+          "title": "Beiträge an Infrastruktur und Pensionskasse",
+          "text": "Gemäss den strategischen Zielen des Bundesrates leistet SBB Immobilien jedes Jahr einen Ausgleichsbeitrag an SBB Infrastruktur sowie befristete Beiträge an die Sanierung der Pensionskasse. So bleiben diese Leistungen im Gleichgewicht mit dem Spielraum für eigene Investitionen."
         }
       ],
       "sourceRefs": [
