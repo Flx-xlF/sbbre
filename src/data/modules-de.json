@@ -626,11 +626,11 @@
       "icon": "building-tree-small",
       "h1": "Wie wird Wohnen auf Arealen der SBB geplant und geregelt?",
       "shortTitle": "Nutzungsmix, Wohnen und Mietzinse",
-      "kurzantwort": "Auf ehemaligen Bahnarealen ohne langfristigen Bahnbedarf entstehen Wohnungen und Geschäftsräume, sofern Lage und Planung dies erlauben. Was genau gebaut wird, etwa Büros, Gewerbe, Wohnungen oder öffentliche Plätze, richtet sich nach dem Standort, der Sicherheit vor Ort, der Planung mit Gemeinde und Kanton sowie der langfristigen Wirtschaftlichkeit. Über das gesamte Wohnportfolio hinweg strebt die SBB an, knapp die Hälfte preisgünstig bereitzustellen: sowohl mit eigenen Wohnungen als auch mit Wohnungen, die durch Baurechtsvergaben ermöglicht wurden.",
+      "kurzantwort": "Auf ehemaligen Bahnarealen ohne langfristigen Bahnbedarf können Wohnungen und Geschäftsräume entstehen, sofern Lage und Planung dies erlauben. Was genau gebaut wird, etwa Büros, Gewerbe, Wohnungen oder öffentliche Plätze, richtet sich jeweils nach den Möglichkeiten vor Ort, der langfristigen Wirtschaftlichkeit sowie allfälligen Planungen der öffentlichen Hand. Über das gesamte Wohnportfolio hinweg strebt die SBB an, knapp die Hälfte der Wohnungen preisgünstig anzubieten: entweder über eigene Wohnungen oder über Wohnungen, die mit Baurechtsvergaben ermöglicht werden.",
       "instrumentId": "inst2-housing",
       "haeufigeFrage": {
         "question": "Wie setzt SBB Immobilien den angestrebten Anteil preisgünstiger Wohnungen um?",
-        "einordnung": "Die Umsetzung stützt sich auf zwei Säulen: eigene preisgünstige Wohnungen der SBB im Bestand und in Entwicklungen sowie Baurechtsvergaben an gemeinnützige Wohnbauträger respektive Wohnbaugenossenschaften.",
+        "einordnung": "Die Umsetzung stützt sich auf zwei Säulen: eigene preisgünstige Wohnungen der SBB sowie Wohnungen, die mittels Baurechtsvergaben an gemeinnützige Wohnbauträger respektive Wohnbaugenossenschaften ermöglicht wurden.",
         "entscheidenderPunkt": "Weil Lage, Nachfrage und kommunale Vorgaben von Ort zu Ort variieren, unterscheidet sich der Mix je Areal; entscheidend ist das Gesamtergebnis über das ganze Portfolio."
       },
       "sourceIds": [
@@ -658,15 +658,15 @@
       "sections": [
         {
           "heading": "Wie der Nutzungsmix aus Arbeiten, Gewerbe und Wohnen entsteht",
-          "text": "Welcher Nutzungsmix auf einem Areal entsteht, erarbeiten die SBB, die Gemeinde und der Kanton für jeden Standort gemeinsam. Ausgangspunkt sind die Lage im Quartier, das Planungsrecht und die Nachfrage vor Ort. Entlang von Bahnstrecken entstehen heute zahlreiche Wohnungen, weil geschickte Gebäudeformen, ruhige Grundrisse und gute Dämmung für hohen Wohnkomfort sorgen. Direkt am Gleis oder über Bahnhofseinfahrten eignen sich Büros, Dienstleistungen und Läden besonders gut: Sie beleben den Ort tagsüber, bringen Arbeitsplätze direkt zum Zug und schaffen dahinter eine ruhige Lage für Wohnungen und Grünflächen. So verbinden sich attraktive Quartiere mit einer langfristig tragfähigen Wirtschaftlichkeit."
+          "text": "Welcher Nutzungsmix auf einem Areal entsteht, erarbeiten die SBB sowie die Städte und Gemeinden für jeden Standort partnerschaftlich. Ausgangspunkt sind die Lage im Quartier, das Planungsrecht und die Nachfrage vor Ort. Entlang von Bahnstrecken entstehen heute zahlreiche Wohnungen, weil geschickte Gebäudeformen, ruhige Grundrisse und gute Dämmung für hohen Wohnkomfort sorgen. Direkt am Gleis oder über Bahnhofseinfahrten eignen sich Büros, Dienstleistungen und Läden besonders gut: Sie beleben den Ort tagsüber, bringen Arbeitsplätze in die unmittelbare Nähe des öffentlichen Verkehrs und schaffen dahinter eine ruhige Lage für Wohnungen und Grünflächen."
         },
         {
           "heading": "Welche Wohn- und Mietmodelle auf Arealen der SBB entstehen",
-          "text": "Je nach Standort, Projekt und Vereinbarung mit Stadt oder Gemeinde kommen drei Wohnmodelle einzeln oder kombiniert vor. Für Baurechte unterstützt dabei ein Rahmenvertrag mit dem Bundesamt für Wohnungswesen und Wohnbaugenossenschaften Schweiz:",
+          "text": "Je nach Standort, Projekt und Vereinbarung mit Stadt oder Gemeinde kommen drei Wohnmodelle einzeln oder kombiniert vor:",
           "items": [
-            "Übrige Wohnungen SBB: Auch diese Wohnungen werden mit Blick auf ein moderates Mietniveau positioniert; mindestens ein Drittel der vergleichbaren, angebotenen Wohnungen im näheren Umfeld ist teurer.",
             "Preisgünstige Wohnungen von SBB Immobilien: Eigene Wohnungen der SBB im Bestand und in Neubauentwicklungen, die günstiger als die Hälfte der umliegenden Wohnungen angeboten werden.",
-            "Gemeinnütziger Wohnungsbau im Baurecht: SBB Immobilien stellt den Boden langfristig im Baurecht bereit; gemeinnützige Wohnbauträger respektive Wohnbaugenossenschaften bauen und vermieten nach eigenen Statuten, oft in Kostenmiete."
+            "Übrige Wohnungen SBB: Auch diese Wohnungen werden mit Blick auf ein moderates Mietniveau positioniert; mindestens ein Drittel der vergleichbaren, angebotenen Wohnungen im näheren Umfeld ist teurer.",
+            "Gemeinnütziger Wohnungsbau im Baurecht: SBB Immobilien stellt den Boden langfristig im Baurecht bereit; gemeinnützige Wohnbauträger respektive Wohnbaugenossenschaften bauen und vermieten nach eigenen Statuten, oft in Kostenmiete. Ein Rahmenvertrag mit dem Bundesamt für Wohnungswesen und Wohnbaugenossenschaften Schweiz erleichtert dabei die Umsetzung."
           ]
         }
       ],

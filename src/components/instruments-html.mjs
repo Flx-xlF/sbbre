@@ -284,14 +284,14 @@ function renderInstrument2Process(lang, iconFn, openDeepDive) {
 function renderInstrument2Housing(lang, iconFn, openDeepDive) {
   const models = [
     {
-      id: 'free',
-      label: t(lang, 'Übrige Wohnungen (SBB)', 'Autres logements (CFF)', 'Altre abitazioni (FFS)'),
-      desc: t(lang, 'Übrige Wohnungen SBB: Auch diese Wohnungen werden mit Blick auf ein moderates Mietniveau positioniert; mindestens ein Drittel der vergleichbaren, angebotenen Wohnungen im näheren Umfeld ist teurer.', 'Autres logements CFF : ces logements sont également positionnés dans l’optique d’un niveau de loyer modéré ; au moins un tiers des logements comparables proposés dans les environs immédiats est plus cher.', 'Altre abitazioni FFS: anche queste abitazioni sono posizionate nell’ottica di un livello di pigione moderato; almeno un terzo delle abitazioni comparabili offerte nelle immediate vicinanze è più caro.')
-    },
-    {
       id: 'sbb-model',
       label: t(lang, 'Preisgünstig (SBB)', 'Loyer modéré (CFF)', 'Pigione moderata (FFS)'),
       desc: t(lang, 'Preisgünstige Wohnungen von SBB Immobilien: Eigene Wohnungen der SBB im Bestand und in Neubauentwicklungen, die günstiger als die Hälfte der umliegenden Wohnungen angeboten werden.', 'Logements à loyer modéré de CFF Immobilier : propres logements des CFF (dans le parc existant et dans les nouveaux développements) proposés à un prix inférieur à la moitié des logements environnants.', 'Abitazioni a pigione moderata di FFS Immobili: proprie abitazioni delle FFS (nel parco esistente e nei nuovi sviluppi) offerte a un prezzo inferiore rispetto alla metà delle abitazioni circostanti.')
+    },
+    {
+      id: 'free',
+      label: t(lang, 'Übrige Wohnungen (SBB)', 'Autres logements (CFF)', 'Altre abitazioni (FFS)'),
+      desc: t(lang, 'Übrige Wohnungen SBB: Auch diese Wohnungen werden mit Blick auf ein moderates Mietniveau positioniert; mindestens ein Drittel der vergleichbaren, angebotenen Wohnungen im näheren Umfeld ist teurer.', 'Autres logements CFF : ces logements sont également positionnés dans l’optique d’un niveau de loyer modéré ; au moins un tiers des logements comparables proposés dans les environs immédiats est plus cher.', 'Altre abitazioni FFS: anche queste abitazioni sono posizionate nell’ottica di un livello di pigione moderato; almeno un terzo delle abitazioni comparabili offerte nelle immediate vicinanze è più caro.')
     },
     {
       id: 'coop',
