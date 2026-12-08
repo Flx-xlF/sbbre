@@ -503,6 +503,10 @@ body {
 }
 
 .casual-zone-readout,
+.live-inspector:empty {
+  display: none;
+}
+
 .live-inspector {
   background: var(--sbb-milk);
   border-left: 3px solid var(--sbb-blue);

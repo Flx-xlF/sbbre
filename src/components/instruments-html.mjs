@@ -517,13 +517,6 @@ function renderInstrument3Finance(lang, iconFn, openDeepDive) {
     }
   ];
 
-  const defaultReadout = t(
-    lang,
-    'Oben das ausgeglichene ER-Konto (Aufwand + Ergebnis = Ertrag) mit Entlastung der öffentlichen Hand, darunter Investitionsrechnung (IR) und Trennung zum BIF.',
-    'En haut le compte CR équilibré (charges + résultat = produits) avec allègement public, en bas le compte d’investissements (CI) et la séparation d’avec le FIF.',
-    'Sopra il conto CE in equilibrio (costi + risultato = ricavi) con sgravio pubblico, sotto il conto investimenti (CI) e la separazione dal FIF.'
-  );
-
   return `
     <div class="instrument-stage" data-instrument="inst3-finance">
       <div class="instrument-header-row">
@@ -538,7 +531,7 @@ function renderInstrument3Finance(lang, iconFn, openDeepDive) {
 
       <div class="scene-stage">
         ${renderScene('scene-8-finance-circuit', t(lang, 'Schematischer Finanzkreislauf von Mieterträgen über Aufwand zum Divisionsergebnis, getrennt von BIF-Mitteln', 'Circuit financier schématique séparé du FIF', 'Circuito finanziario schematico separato dal FIF'), lang)}
-        <div class="live-inspector" data-fin-readout data-default-summary="${defaultReadout}">${defaultReadout}</div>
+        <div class="live-inspector" data-fin-readout data-default-summary=""></div>
       </div>
 
       <details class="deep-dive-drawer" data-deep-dive ${openAttr(openDeepDive)}>
