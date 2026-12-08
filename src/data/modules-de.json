@@ -626,12 +626,12 @@
       "icon": "building-tree-small",
       "h1": "Wie wird Wohnen auf Arealen der SBB geplant und geregelt?",
       "shortTitle": "Nutzungsmix, Wohnen und Mietzinse",
-      "kurzantwort": "Auf ehemaligen Bahnarealen ohne langfristigen Bahnbedarf entsteht Wohn- und Geschäftsraum, wenn Standort und kommunale Planung dies zulassen. Der Nutzungsmix aus Büros, Gewerbe, öffentlichem Raum und Wohnen ergibt sich standortspezifisch aus Lage, Lärm- und Sicherheitsvorgaben, städtebaulicher Einbettung mit den Behörden sowie langfristiger Wirtschaftlichkeit. Über das gesamte Wohnportfolio hinweg strebt die SBB an, knapp die Hälfte preisgünstig bereitzustellen: sowohl mit eigenen Wohnungen als auch mit Wohnungen, die durch Baurechtsvergaben ermöglicht wurden.",
+      "kurzantwort": "Auf ehemaligen Bahnarealen ohne langfristigen Bahnbedarf entstehen Wohnungen und Geschäftsräume, sofern Lage und Planung dies erlauben. Was genau gebaut wird, etwa Büros, Gewerbe, Wohnungen oder öffentliche Plätze, richtet sich nach dem Standort, der Sicherheit vor Ort, der Planung mit Gemeinde und Kanton sowie der langfristigen Wirtschaftlichkeit. Über das gesamte Wohnportfolio hinweg strebt die SBB an, knapp die Hälfte preisgünstig bereitzustellen: sowohl mit eigenen Wohnungen als auch mit Wohnungen, die durch Baurechtsvergaben ermöglicht wurden.",
       "instrumentId": "inst2-housing",
       "haeufigeFrage": {
         "question": "Wie setzt SBB Immobilien den angestrebten Anteil preisgünstiger Wohnungen um?",
-        "einordnung": "Die Umsetzung stützt sich auf zwei Säulen: eigene preisgünstige Wohnungen der SBB (im Bestand wie in Entwicklungen) sowie Baurechtsvergaben an gemeinnützige Wohnbauträger respektive Wohnbaugenossenschaften.",
-        "entscheidenderPunkt": "Weil Lage, Nachfrage und kommunale Vorgaben von Ort zu Ort variieren, unterscheidet sich der Mix je Areal; massgebend ist das Gesamtergebnis über das Portfolio."
+        "einordnung": "Die Umsetzung stützt sich auf zwei Säulen: eigene preisgünstige Wohnungen der SBB im Bestand und in Entwicklungen sowie Baurechtsvergaben an gemeinnützige Wohnbauträger respektive Wohnbaugenossenschaften.",
+        "entscheidenderPunkt": "Weil Lage, Nachfrage und kommunale Vorgaben von Ort zu Ort variieren, unterscheidet sich der Mix je Areal; entscheidend ist das Gesamtergebnis über das ganze Portfolio."
       },
       "sourceIds": [
         "src_rpg",
@@ -658,11 +658,11 @@
       "sections": [
         {
           "heading": "Wie der Nutzungsmix aus Arbeiten, Gewerbe und Wohnen entsteht",
-          "text": "Welcher Mix auf einem Areal entsteht, wird für jeden Standort gemeinsam mit Gemeinde und Kanton entwickelt. Ausgangspunkt sind der Wegfall des Bahnbedarfs, die Lage im Quartier, das kommunale Planungsrecht und die Nachfrage vor Ort. Entlang von Bahnstrecken entstehen heute zahlreiche Wohnungen: Mit geeigneter Gebäudeanordnung, zur ruhigen Seite orientierten Grundrissen sowie baulichem Schall- und Erschütterungsschutz lässt sich attraktives Wohnen oft auch nahe am Gleis realisieren. Direkt an stark befahrenen Gleiskanten oder über Bahnhofseinfahrten eignen sich Büros, Dienstleistungen und Erdgeschossgewerbe besonders gut, weil sie tagsüber genutzt werden, lärmunempfindlicher sind als Schlafräume, Arbeitsplätze direkt an den öffentlichen Verkehr bringen und zugleich den dahinterliegenden Wohn- und Freiraum vor Lärm schützen. Die langfristige Wirtschaftlichkeit sichert Bau, Unterhalt und Erneuerung über Jahrzehnte im Zusammenspiel mit den städtebaulichen Zielen."
+          "text": "Welcher Nutzungsmix auf einem Areal entsteht, erarbeiten die SBB, die Gemeinde und der Kanton für jeden Standort gemeinsam. Ausgangspunkt sind die Lage im Quartier, das Planungsrecht und die Nachfrage vor Ort. Entlang von Bahnstrecken entstehen heute zahlreiche Wohnungen, weil geschickte Gebäudeformen, ruhige Grundrisse und gute Dämmung für hohen Wohnkomfort sorgen. Direkt am Gleis oder über Bahnhofseinfahrten eignen sich Büros, Dienstleistungen und Läden besonders gut: Sie beleben den Ort tagsüber, bringen Arbeitsplätze direkt zum Zug und schaffen dahinter eine ruhige Lage für Wohnungen und Grünflächen. So verbinden sich attraktive Quartiere mit einer langfristig tragfähigen Wirtschaftlichkeit."
         },
         {
           "heading": "Welche Wohn- und Mietmodelle auf Arealen der SBB entstehen",
-          "text": "Je nach Standort, Projekt und Vereinbarung mit Stadt oder Gemeinde kommen drei zentrale Wohnmodelle einzeln oder kombiniert vor (unterstützt durch einen Rahmenvertrag mit dem Bundesamt für Wohnungswesen BWO und Wohnbaugenossenschaften Schweiz für Baurechte):",
+          "text": "Je nach Standort, Projekt und Vereinbarung mit Stadt oder Gemeinde kommen drei Wohnmodelle einzeln oder kombiniert vor. Für Baurechte unterstützt dabei ein Rahmenvertrag mit dem Bundesamt für Wohnungswesen und Wohnbaugenossenschaften Schweiz:",
           "items": [
             "Übrige Wohnungen SBB: Auch diese Wohnungen werden mit Blick auf ein moderates Mietniveau positioniert; mindestens ein Drittel der vergleichbaren, angebotenen Wohnungen im näheren Umfeld ist teurer.",
             "Preisgünstige Wohnungen von SBB Immobilien: Eigene Wohnungen der SBB im Bestand und in Neubauentwicklungen, die günstiger als die Hälfte der umliegenden Wohnungen angeboten werden.",

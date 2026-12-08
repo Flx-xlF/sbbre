@@ -626,12 +626,12 @@
       "icon": "building-tree-small",
       "h1": "Comment le logement sur les aires CFF est-il planifié et réglé ?",
       "shortTitle": "Mixité d’affectation, logement et loyers",
-      "kurzantwort": "Sur d’anciennes aires ferroviaires sans besoin ferroviaire à long terme, des logements et des surfaces d’activités voient le jour lorsque le site et la planification communale le permettent. La mixité entre bureaux, commerces, espace public et habitat résulte, pour chaque site, de la situation, des exigences de bruit et de sécurité, de la coordination avec les autorités et de la viabilité économique durable. Sur l’ensemble du portefeuille résidentiel, les CFF visent près de la moitié de logements abordables, réunissant leurs propres logements et ceux rendus possibles par l’octroi de droits de superficie.",
+      "kurzantwort": "Sur d’anciennes aires ferroviaires sans besoin ferroviaire à long terme naissent des logements et des surfaces d’activités, lorsque le site et la planification le permettent. Ce qui se construit concrètement, comme des bureaux, commerces, logements ou places publiques, dépend du site, de la sécurité, de la planification avec la commune et le canton ainsi que de la viabilité durable. Sur l’ensemble du portefeuille résidentiel, les CFF visent près de la moitié de logements abordables, réunissant leurs propres logements et ceux rendus possibles par l’octroi de droits de superficie.",
       "instrumentId": "inst2-housing",
       "haeufigeFrage": {
         "question": "Comment CFF Immobilier met-il en œuvre la part visée de logements abordables ?",
-        "einordnung": "La mise en œuvre repose sur deux piliers : les propres logements à loyer modéré des CFF (dans le parc existant comme dans les nouveaux développements) et l’octroi de droits de superficie à des maîtres d’ouvrage d’utilité publique, respectivement des coopératives d’habitation.",
-        "entscheidenderPunkt": "Comme la situation, la demande et les règles communales varient d’un lieu à l’autre, la répartition diffère selon les sites ; la référence reste l’équilibre sur l’ensemble du portefeuille."
+        "einordnung": "La mise en œuvre repose sur deux piliers : les propres logements à loyer modéré des CFF dans le parc existant et les nouveaux développements, ainsi que l’octroi de droits de superficie à des maîtres d’ouvrage d’utilité publique, respectivement des coopératives d’habitation.",
+        "entscheidenderPunkt": "Comme la situation, la demande et les règles communales varient d’un lieu à l’autre, la répartition diffère selon les sites ; l’essentiel reste le résultat sur l’ensemble du portefeuille."
       },
       "sourceIds": [
         "src_rpg",
@@ -658,11 +658,11 @@
       "sections": [
         {
           "heading": "Comment s’élabore la mixité entre emplois, commerces et logements",
-          "text": "La répartition des usages s’élabore pour chaque site en concertation avec la commune et le canton, à partir de la fin du besoin ferroviaire, de l’insertion urbaine, du droit de l’aménagement et de la demande locale. De nombreux logements voient aujourd’hui le jour le long des voies : l’implantation des volumes, des plans orientés vers le côté calme ainsi que des mesures contre le bruit et les vibrations permettent souvent d’habiter à proximité du rail. En bordure immédiate des voies les plus circulées, bureaux, services et commerces de rez-de-chaussée se prêtent particulièrement bien : utilisés de jour et moins sensibles au bruit que des chambres à coucher, ils concentrent des emplois aux nœuds de transports publics tout en protégeant du bruit les logements et espaces libres voisins. La viabilité économique à long terme assure le financement, l’entretien et le renouvellement sur plusieurs décennies en accord avec les objectifs urbanistiques."
+          "text": "La répartition des usages s’élabore pour chaque site avec la commune et le canton, à partir de la situation dans le quartier, du droit de l’aménagement et de la demande locale. De nombreux logements naissent aujourd’hui le long des voies, grâce à une implantation soignée, des plans orientés vers le calme et une bonne isolation offrant un réel confort d’habitat. En bordure directe des voies, bureaux, services et commerces animent le lieu en journée, placent des emplois au pied des trains et préservent à l’arrière un cadre calme pour logements et espaces verts. Ainsi se conjuguent quartiers attractifs et viabilité économique durable."
         },
         {
           "heading": "Quels modèles de logement et de loyer naissent sur les aires CFF",
-          "text": "Selon le site et la convention avec la ville ou la commune, trois modèles s’appliquent seuls ou combinés (appuyés pour les droits de superficie par le contrat-cadre avec l’OFL et Coopératives d’habitation Suisse) :",
+          "text": "Selon le site et l’accord avec la ville ou la commune, trois modèles s’appliquent seuls ou combinés. Pour les droits de superficie, un contrat-cadre avec l’Office fédéral du logement et Coopératives d’habitation Suisse facilite la mise en œuvre :",
           "items": [
             "Autres logements CFF : ces logements sont également positionnés dans l’optique d’un niveau de loyer modéré ; au moins un tiers des logements comparables proposés dans les environs immédiats est plus cher.",
             "Logements à loyer modéré de CFF Immobilier : propres logements des CFF (dans le parc existant et dans les nouveaux développements) proposés à un prix inférieur à la moitié des logements environnants.",

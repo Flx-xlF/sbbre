@@ -626,12 +626,12 @@
       "icon": "building-tree-small",
       "h1": "Come viene pianificato e regolato l’abitare sulle aree FFS?",
       "shortTitle": "Mix di utilizzazioni, abitare e pigioni",
-      "kurzantwort": "Su ex aree ferroviarie prive di fabbisogno ferroviario a lungo termine sorgono spazi abitativi e lavorativi quando il sito e la pianificazione comunale lo consentono. Il mix tra uffici, commerci, spazio pubblico e abitazioni deriva, per ogni sito, da ubicazione, requisiti fonici e di sicurezza, intesa urbanistica con le autorità e sostenibilità economica nel tempo. Sull’intero portafoglio abitativo le FFS mirano a circa metà di alloggi accessibili, sommando abitazioni proprie e abitazioni rese possibili tramite diritti di superficie.",
+      "kurzantwort": "Su ex aree ferroviarie prive di fabbisogno ferroviario a lungo termine nascono abitazioni e spazi commerciali, quando ubicazione e pianificazione lo consentono. Ciò che viene realizzato, come uffici, attività commerciali, abitazioni o piazze pubbliche, dipende dal luogo, dalla sicurezza sul posto, dalla pianificazione con Comune e Cantone nonché dalla sostenibilità economica. Sull’intero portafoglio abitativo le FFS mirano a circa metà di alloggi accessibili, sommando abitazioni proprie e abitazioni rese possibili tramite diritti di superficie.",
       "instrumentId": "inst2-housing",
       "haeufigeFrage": {
         "question": "Come attua FFS Immobili la quota perseguita di alloggi accessibili?",
-        "einordnung": "L’attuazione poggia su due pilastri: proprie abitazioni a pigione moderata delle FFS (nel parco esistente come nei nuovi sviluppi) e concessioni di diritti di superficie a enti di utilità pubblica, rispettivamente cooperative d’abitazione.",
-        "entscheidenderPunkt": "Poiché ubicazione, domanda e prescrizioni comunali variano da un luogo all’altro, la composizione cambia a seconda dell’area; determinante resta il risultato sull’insieme del portafoglio."
+        "einordnung": "L’attuazione poggia su due pilastri: proprie abitazioni a pigione moderata delle FFS nel parco esistente e nei nuovi sviluppi nonché concessioni di diritti di superficie a enti di utilità pubblica, rispettivamente cooperative d’abitazione.",
+        "entscheidenderPunkt": "Poiché ubicazione, domanda e prescrizioni comunali variano da un luogo all’altro, la composizione cambia a seconda dell’area; decisivo è il risultato sull’insieme del portafoglio."
       },
       "sourceIds": [
         "src_rpg",
@@ -658,11 +658,11 @@
       "sections": [
         {
           "heading": "Come nasce il mix tra lavoro, commercio e abitazioni",
-          "text": "La combinazione di destinazioni viene sviluppata per ogni singolo sito d’intesa con Comune e Cantone, partendo dal venir meno del fabbisogno ferroviario, dal contesto urbano, dal diritto pianificatorio e dalla domanda locale. Lungo le linee ferroviarie sorgono oggi numerose abitazioni: una disposizione mirata dei volumi, piante orientate verso il lato silenzioso e protezioni contro rumore e vibrazioni consentono spesso di abitare anche vicino ai binari. Direttamente sul margine dei binari più trafficati uffici, servizi e commerci al piano terra risultano particolarmente adatti poiché sono vissuti di giorno, meno sensibili al rumore rispetto alle camere da letto, portano posti di lavoro direttamente sul trasporto pubblico e schermano al contempo abitazioni e spazi verdi retrostanti. La sostenibilità economica a lungo termine garantisce costruzione, manutenzione e rinnovo nei decenni in equilibrio con gli obiettivi urbanistici."
+          "text": "Il mix di destinazioni nasce per ogni sito insieme a Comune e Cantone, partendo dalla posizione nel quartiere, dal diritto pianificatorio e dalla domanda locale. Lungo le linee ferroviarie sorgono oggi molte abitazioni, perché edifici ben studiati, piante orientate verso il lato calmo e un buon isolamento offrono elevato comfort abitativo. Direttamente lungo i binari uffici, servizi e negozi animano il luogo di giorno, portano posti di lavoro vicino al treno e garantiscono dietro un contesto tranquillo per abitazioni e aree verdi. Così quartieri attrattivi si uniscono a una sostenibilità economica duratura."
         },
         {
           "heading": "Quali modelli abitativi e di pigione nascono sulle aree FFS",
-          "text": "Secondo il sito e l’intesa con città o comune ricorrono tre modelli, soli o combinati (supportati per i diritti di superficie dal contratto quadro con UFAB e Cooperative d’abitazione Svizzera):",
+          "text": "Secondo il sito e l’intesa con città o comune ricorrono tre modelli, soli o combinati. Per i diritti di superficie un contratto quadro con l’Ufficio federale delle abitazioni e Cooperative d’abitazione Svizzera ne agevola l’attuazione:",
           "items": [
             "Altre abitazioni FFS: anche queste abitazioni sono posizionate nell’ottica di un livello di pigione moderato; almeno un terzo delle abitazioni comparabili offerte nelle immediate vicinanze è più caro.",
             "Abitazioni a pigione moderata di FFS Immobili: proprie abitazioni delle FFS (nel parco esistente e nei nuovi sviluppi) offerte a un prezzo inferiore rispetto alla metà delle abitazioni circostanti.",
