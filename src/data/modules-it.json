@@ -103,11 +103,6 @@
     "relatedFaqTitle": "Domande correlate nella panoramica",
     "allChaptersTitle": "Approfondire i singoli temi nel dettaglio",
     "chapterListLabel": "Capitoli di approfondimento",
-    "dossierStructureLabel": "Struttura del dossier",
-    "dossierStagesLabel": "6 tappe in sintesi",
-    "dossierChaptersLabel": "8 capitoli tematici",
-    "dossierFaqsLabel": "12 domande frequenti",
-    "dossierGlossaryLabel": "Glossario & fonti",
     "fullReadExpandLabel": "Espandi tutti i dettagli",
     "fullReadCollapseLabel": "Comprimi i dettagli",
     "allChaptersOverline": "Parte 2 · Otto capitoli di approfondimento",
@@ -123,17 +118,8 @@
     "returnTopOverviewLabel": "Torna alla panoramica",
     "returnTopChaptersLabel": "Vai agli 8 capitoli",
     "returnTopFaqsLabel": "Vai alle 12 domande",
-    "arc1Kicker": "1 · Racconto principale in 6 tappe",
-    "arc1Title": "La panoramica lungo un sito ferroviario",
-    "arc1Lead": "Mostra passo dopo passo in questa pagina come si collegano origine, mandato, esercizio, sviluppo delle aree e finanze.",
-    "arc1Cta": "Iniziare dalla tappa 1 ↓",
-    "arc2Kicker": "2 · 8 capitoli tematici",
-    "arc2Title": "Approfondire i singoli temi nel dettaglio",
-    "arc2Lead": "Otto capitoli autonomi approfondiscono storia, portafoglio, stazioni, procedure di pianificazione, abitazioni, finanze e governance.",
-    "arc2Cta": "Vai agli 8 capitoli ↓",
     "stageCounterLabel": "Tappa {n} di 6",
-    "panoramaOverline": "Parte 1 · Panoramica in 6 tappe",
-    "arcReferenceNote": "In fondo alla pagina: 12 domande frequenti, 12 voci di glossario e tutte le 18 fonti."
+    "panoramaOverline": "Parte 1 · Panoramica in 6 tappe"
   },
   "modules": [
     {

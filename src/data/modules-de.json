@@ -103,11 +103,6 @@
     "relatedFaqTitle": "Verwandte Fragen in der Übersicht",
     "allChaptersTitle": "Einzelne Themen gezielt vertiefen",
     "chapterListLabel": "Vertiefungskapitel",
-    "dossierStructureLabel": "Aufbau dieser Übersicht",
-    "dossierStagesLabel": "6 Etappen im Überblick",
-    "dossierChaptersLabel": "8 Vertiefungskapitel",
-    "dossierFaqsLabel": "12 Häufige Fragen",
-    "dossierGlossaryLabel": "Glossar & Quellen",
     "fullReadExpandLabel": "Alle Details ausklappen",
     "fullReadCollapseLabel": "Details einklappen",
     "allChaptersOverline": "Teil 2 · Acht Vertiefungskapitel",
@@ -123,17 +118,8 @@
     "returnTopOverviewLabel": "Zum Überblick",
     "returnTopChaptersLabel": "Zu den 8 Vertiefungskapiteln",
     "returnTopFaqsLabel": "Zu den 12 Fragen",
-    "arc1Kicker": "1 · Haupterzählung in 6 Etappen",
-    "arc1Title": "Der Gesamtüberblick entlang eines Bahnstandorts",
-    "arc1Lead": "Zeigt Schritt für Schritt auf dieser Seite, wie Herkunft, Auftrag, Betrieb, Arealentwicklung und Finanzen zusammenhängen.",
-    "arc1Cta": "Mit Etappe 1 starten ↓",
-    "arc2Kicker": "2 · 8 Vertiefungskapitel",
-    "arc2Title": "Einzelne Themen im Detail nachschlagen",
-    "arc2Lead": "Acht eigenständige Kapitel vertiefen Geschichte, Portfolio, Bahnhöfe, Planungsverfahren, Wohnen, Finanzen und Steuerung.",
-    "arc2Cta": "Zu den 8 Kapiteln ↓",
     "stageCounterLabel": "Etappe {n} von 6",
-    "panoramaOverline": "Teil 1 · Gesamtüberblick in 6 Etappen",
-    "arcReferenceNote": "Ergänzend am Seitenende: 12 häufige Fragen, 12 Glossarbegriffe und alle 18 Quellen."
+    "panoramaOverline": "Teil 1 · Gesamtüberblick in 6 Etappen"
   },
   "modules": [
     {

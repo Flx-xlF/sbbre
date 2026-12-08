@@ -103,11 +103,6 @@
     "relatedFaqTitle": "Questions liées dans la vue d’ensemble",
     "allChaptersTitle": "Approfondir chaque thème en détail",
     "chapterListLabel": "Chapitres d’approfondissement",
-    "dossierStructureLabel": "Structure de ce dossier",
-    "dossierStagesLabel": "6 étapes en un coup d’œil",
-    "dossierChaptersLabel": "8 chapitres thématiques",
-    "dossierFaqsLabel": "12 questions fréquentes",
-    "dossierGlossaryLabel": "Glossaire & sources",
     "fullReadExpandLabel": "Tout déployer",
     "fullReadCollapseLabel": "Replier les détails",
     "allChaptersOverline": "Partie 2 · Huit chapitres d’approfondissement",
@@ -123,17 +118,8 @@
     "returnTopOverviewLabel": "Haut de la vue d’ensemble",
     "returnTopChaptersLabel": "Vers les 8 chapitres",
     "returnTopFaqsLabel": "Vers les 12 questions",
-    "arc1Kicker": "1 · Récit principal en 6 étapes",
-    "arc1Title": "La vue d’ensemble le long d’un site ferroviaire",
-    "arc1Lead": "Montre étape par étape sur cette page comment origine, mandat, exploitation, développement de sites et finances s’articulent.",
-    "arc1Cta": "Commencer par l’étape 1 ↓",
-    "arc2Kicker": "2 · 8 chapitres thématiques",
-    "arc2Title": "Approfondir chaque sujet en détail",
-    "arc2Lead": "Huit chapitres autonomes approfondissent histoire, portefeuille, gares, procédures de planification, logement, finances et pilotage.",
-    "arc2Cta": "Voir les 8 chapitres ↓",
     "stageCounterLabel": "Étape {n} sur 6",
-    "panoramaOverline": "Partie 1 · Vue d’ensemble en 6 étapes",
-    "arcReferenceNote": "En complément en bas de page : 12 questions fréquentes, 12 termes du glossaire et les 18 sources."
+    "panoramaOverline": "Partie 1 · Vue d’ensemble en 6 étapes"
   },
   "modules": [
     {

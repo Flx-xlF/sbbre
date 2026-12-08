@@ -98,34 +98,6 @@ export function renderCasualStory(data, lang, getIcon, renderModuleInnerFn, sour
             .replace(/(Geschäftsberichten der SBB AG|rapports de gestion de CFF SA|rapporti di gestione di FFS SA)/, '<a href="https://company.sbb.ch/de/unternehmen/ueber-uns/geschaeftsbericht/downloads.html" target="_blank" rel="noopener">$1 ↗</a>')
             .replace('reporting.sbb.ch', `<a href="https://reporting.sbb.ch${lang === 'de' ? '/' : `/${lang}`}" target="_blank" rel="noopener">reporting.sbb.ch ↗</a>`)}</p>` : ''}
         ` : ''}
-        ${ui.arc1Title && ui.arc2Title ? `
-          <div class="dossier-guide" aria-label="${esc(ui.dossierStructureLabel || 'Aufbau dieser Übersicht')}">
-            <div class="dossier-guide-label">${esc(ui.dossierStructureLabel || 'Aufbau dieser Übersicht')}</div>
-            <div class="dossier-guide-grid">
-              <div class="dossier-guide-col">
-                <div class="dossier-guide-kicker">${esc(ui.arc1Kicker || '')}</div>
-                <h2 class="dossier-guide-title">${esc(ui.arc1Title)}</h2>
-                <p class="dossier-guide-lead">${esc(ui.arc1Lead || '')}</p>
-                <a class="dossier-guide-cta" href="#panorama">${esc(ui.arc1Cta || 'Mit Etappe 1 starten ↓')}</a>
-              </div>
-              <div class="dossier-guide-col">
-                <div class="dossier-guide-kicker">${esc(ui.arc2Kicker || '')}</div>
-                <h2 class="dossier-guide-title">${esc(ui.arc2Title)}</h2>
-                <p class="dossier-guide-lead">${esc(ui.arc2Lead || '')}</p>
-                <a class="dossier-guide-cta" href="#vertiefungen">${esc(ui.arc2Cta || 'Zu den 8 Kapiteln ↓')}</a>
-              </div>
-            </div>
-            ${ui.arcReferenceNote ? `
-              <p class="dossier-guide-ref">
-                ${esc(ui.arcReferenceNote)}
-                <span class="dossier-guide-ref-links">
-                  <a href="#fragen">${esc(ui.dossierFaqsLabel || '12 Häufige Fragen')} ↓</a>
-                  <a href="#glossary">${esc(ui.dossierGlossaryLabel || 'Glossar & Quellen')} ↓</a>
-                </span>
-              </p>
-            ` : ''}
-          </div>
-        ` : ''}
       </div>
     </section>
   `;
