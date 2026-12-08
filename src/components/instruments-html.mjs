@@ -131,27 +131,17 @@ function renderInstrument1Portfolio(lang, iconFn, openDeepDive) {
       <details class="deep-dive-drawer" data-deep-dive ${openAttr(openDeepDive)}>
         <summary>${t(lang, 'Vollständige Übersicht: 5 Aufgaben & Portfolios', 'Vue complète : 5 missions & portefeuilles', 'Panoramica completa: 5 compiti & portafogli')}</summary>
         <div class="deep-dive-body">
-          <div class="sbb-table-wrap">
-            <table class="sbb-table">
-              <thead>
-                <tr>
-                  <th>${t(lang, 'Aufgabe', 'Mission', 'Compito')}</th>
-                  <th>${t(lang, 'Beispiele vor Ort', 'Exemples sur place', 'Esempi sul posto')}</th>
-                  <th>${t(lang, 'Portfolio / Zuständigkeit', 'Portefeuille / compétence', 'Portafoglio / competenza')}</th>
-                  <th>${t(lang, 'Beitrag zum Bahnsystem', 'Contribution au système ferroviaire', 'Contributo al sistema ferroviario')}</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${rows.map(r => `
-                  <tr>
-                    <td><strong>${r.task}</strong></td>
-                    <td>${r.example}</td>
-                    <td>${r.category}</td>
-                    <td>${r.outsideIn.replace(/^[^:]+:\s*/, '')}</td>
-                  </tr>
-                `).join('')}
-              </tbody>
-            </table>
+          <div style="display:grid;gap:0.65rem;margin-top:0.25rem;">
+            ${rows.map(r => `
+              <div class="finance-node">
+                <div class="finance-node-head" style="justify-content:space-between;flex-wrap:wrap;gap:0.35rem;">
+                  <span>${r.task}</span>
+                  <span class="track-pill">${r.category}</span>
+                </div>
+                <p style="margin:0 0 0.25rem;font-size:0.8125rem;"><strong>${t(lang, 'Beispiele:', 'Exemples :', 'Esempi:')}</strong> ${r.example}</p>
+                <p style="margin:0;font-size:0.8125rem;color:var(--sbb-anthracite);">${r.outsideIn.replace(/^[^:]+:\s*/, '')}</p>
+              </div>
+            `).join('')}
           </div>
           <p class="table-footnote">${t(lang, 'Aufgabe vor Ort und Portfoliozuordnung beschreiben unterschiedliche Ebenen: Jedes Objekt gehört genau einem der drei Portfolios (Bahnhöfe, Betriebsobjekte, Anlageobjekte) an, kann aber mehrere Aufgaben erfüllen.', 'La mission sur place et l’attribution à un portefeuille décrivent des niveaux distincts : chaque objet appartient à un seul des trois portefeuilles (Gares, Objets d’exploitation, Immeubles de placement), mais peut remplir plusieurs missions.', 'Il compito sul posto e l’attribuzione al portafoglio descrivono livelli diversi: ogni oggetto appartiene a un solo dei tre portafogli (Stazioni, Oggetti d’esercizio, Immobili d’investimento), ma può svolgere più compiti.')}</p>
           <p class="table-footnote"><strong>${zonesById.infra.label}:</strong> ${zonesById.infra.outsideIn.replace(/^[^:]+:\s*/, '')}</p>

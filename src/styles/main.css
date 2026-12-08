@@ -1147,9 +1147,9 @@ body {
 
 .instrument-stage .sbb-table th,
 .instrument-stage .sbb-table td {
-  padding: 0.45rem 0.45rem;
-  hyphens: auto;
-  -webkit-hyphens: auto;
+  padding: 0.45rem 0.5rem;
+  hyphens: none;
+  -webkit-hyphens: none;
   overflow-wrap: break-word;
   vertical-align: top;
 }
