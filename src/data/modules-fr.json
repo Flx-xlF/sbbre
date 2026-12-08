@@ -707,7 +707,7 @@
       "icon": "leasehold-layers-small",
       "h1": "Comment les CFF choisissent-ils entre détention, droit de superficie et vente ?",
       "shortTitle": "Détenir, droit de superficie et vente",
-      "kurzantwort": "En principe, les CFF conservent la propriété de leurs terrains : ils développent et louent eux-mêmes des secteurs ou cèdent le sol en droit de superficie. Le choix entre développement propre et droit de superficie dépend de la proximité de l’exploitation ferroviaire, des règles communales et cantonales et de la viabilité économique. Partenariats avec des tiers et ventes restent de rares exceptions, par exemple lorsqu’un projet touche des parcelles voisines ou pour des surfaces résiduelles inadaptées au rail et au développement.",
+      "kurzantwort": "En principe, les CFF conservent la propriété de leurs terrains : ils développent et louent eux-mêmes des secteurs ou cèdent le sol à long terme en droit de superficie. Le choix entre développement propre et droit de superficie dépend de la proximité de l’exploitation ferroviaire, des règles communales et cantonales et de la viabilité économique. Partenariats sur des aires partagées et ventes ponctuelles d’apurement du portefeuille complètent l’éventail dans des situations particulières.",
       "instrumentId": "inst2-instruments",
       "haeufigeFrage": {
         "question": "Comment l’instrument de mise en œuvre est-il choisi ?",
@@ -743,12 +743,12 @@
       ],
       "sections": [
         {
-          "heading": "Détention et droit de superficie comme règle, exceptions limitées",
-          "text": "Lorsque les CFF développent et conservent un site eux-mêmes, ils investissent leurs propres fonds et assument les risques de construction et de marché ; ils ne mènent donc des projets propres que là où des rendements récurrents sont viables à long terme. En droit de superficie, le terrain reste en principe propriété de CFF SA, tandis que le superficiaire construit pour son compte contre une rente de superficie contractuelle. Les CFF évitent les partenariats autant que possible et n’y recourent par contrat que s’ils ne sont pas seuls propriétaires du sol. Enfin, lors d’une vente exceptionnelle, propriété, opportunités et risques passent à l’acquéreur contre un produit unique."
+          "heading": "Détention et droit de superficie comme règle, exceptions ciblées",
+          "text": "Lorsque les CFF développent et conservent un site eux-mêmes, ils investissent leurs propres fonds et assument les risques de construction et de marché ; ils ne mènent donc des projets propres que là où des rendements récurrents sont viables à long terme. En droit de superficie, le terrain reste en principe aux CFF, tandis que le superficiaire construit pour son compte contre une rente de superficie contractuelle. Sur des aires englobant plusieurs parcelles, les CFF peuvent exceptionnellement collaborer avec d’autres propriétaires et régler les compétences en commun. Lors d’une rare vente, propriété et responsabilité passent à l’acquéreur contre un produit unique."
         },
         {
           "heading": "Ce qui fait pencher la balance au cas par cas",
-          "text": "Aux grands nœuds ferroviaires présentant d’étroites interfaces d’exploitation, les CFF développent et conservent en règle générale eux-mêmes pour piloter accès, exploitation et aménagement d’un seul tenant. Le droit de superficie selon le CC permet à des maîtres d’ouvrage d’utilité publique, respectivement des coopératives d’habitation ou d’autres porteurs de projets, de construire sans céder la propriété foncière. Les CFF ne nouent pas de partenariat pour des motifs financiers, mais uniquement lorsqu’un projet inclut des terrains tiers qu’ils ne possèdent pas seuls. Les ventes servent uniquement à épurer le portefeuille de parcelles marginales impropres au rail et au développement."
+          "text": "Aux grands nœuds ferroviaires présentant d’étroites interfaces d’exploitation, les CFF développent et conservent en règle générale eux-mêmes pour piloter accès, exploitation et aménagement d’un seul tenant. Le droit de superficie selon le CC sert notamment à l’octroi de droits de superficie à des maîtres d’ouvrage d’utilité publique. Les CFF ne recourent aux partenariats qu’à titre exceptionnel lorsqu’un projet englobe des parcelles voisines développées en commun. Les ventes restent de rares exceptions visant à apurer le portefeuille de quelques surfaces marginales."
         }
       ],
       "matrix": {
