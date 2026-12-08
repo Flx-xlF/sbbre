@@ -194,10 +194,10 @@
       "icon": "governance-layers-small",
       "h1": "Wie werden Auftrag, Verantwortung und Kontrolle verteilt?",
       "shortTitle": "Steuerung und Kontrolle",
-      "kurzantwort": "Der Bundesrat setzt als Eigner den strategischen Rahmen für die SBB und überprüft regelmässig dessen Erreichung. Verwaltungsrat und Konzernleitung tragen gemäss ihren Kompetenzen die unternehmerische Verantwortung. Für konkrete Vorhaben gelten je nach Funktion und Standort unterschiedliche Planungs-, Genehmigungs-, Bewilligungs- und Aufsichtsverfahren. Revision, Finanzaufsicht, parlamentarische Oberaufsicht und gerichtliche Kontrolle folgen jeweils eigenen gesetzlichen Aufträgen.",
+      "kurzantwort": "Der Bundesrat setzt für den Bund als Eigner den strategischen Rahmen und prüft dessen Erreichung (Eignerbericht). Verwaltungsrat und Konzernleitung tragen die unternehmerische Verantwortung. Bei konkreten Vorhaben nehmen der Bund (unter anderem als Regulator, Besteller sowie über das BAV als Aufsichtsbehörde im Eisenbahnbereich), Kantone und Gemeinden Planungs-, Genehmigungs- und Bewilligungsaufgaben wahr. Revisionsstelle, EFK, parlamentarische Oberaufsicht und Gerichte folgen eigenen gesetzlichen Aufträgen.",
       "soFunktioniertEs": {
         "paragraphs": [
-          "Die strategischen Ziele des Bundesrates verbinden verkehrliche, räumliche und wirtschaftliche Erwartungen. Dazu gehören attraktive Bahnhöfe und gute Zugänge zur Bahn, die Abstimmung mit den zuständigen Behörden, Baukultur, eine gezielte Portfolioentwicklung und nachhaltige Erträge. Hinzu kommen die definierten Beiträge an SBB Infrastruktur und im Zusammenhang mit der Pensionskassensanierung. Der Bund wirkt dabei in vier getrennten Rollen (Eigner, Besteller, Regulator und Aufsicht); über die Zielerreichung gibt der Bundesrat regelmässig im Eignerbericht Rechenschaft ab, während die operative Umsetzung bei den zuständigen Organen der SBB liegt.",
+          "Die strategischen Ziele des Bundesrates verbinden verkehrliche, räumliche und wirtschaftliche Erwartungen. Dazu gehören attraktive Bahnhöfe und gute Zugänge zur Bahn, die Abstimmung mit den zuständigen Behörden, Baukultur, eine gezielte Portfolioentwicklung und nachhaltige Erträge. Hinzu kommen die definierten Beiträge an SBB Infrastruktur und im Zusammenhang mit der Pensionskassensanierung. Der Bund wirkt dabei in vier getrennten Rollen (Eigner, Besteller, Regulator und Aufsicht); über die Zielerreichung gibt der Bundesrat regelmässig im Eignerbericht Rechenschaft ab, während die operative Umsetzung bei den zuständigen Führungsorganen und Fachbereichen der SBB liegt.",
           "Verwaltungsrat, Konzernleitung und SBB Immobilien nehmen ihre jeweiligen Aufgaben nach Gesetz, Statuten und interner Kompetenzordnung wahr. Wer einen konkreten Strategie-, Investitions- oder Projektentscheid trifft, hängt unter anderem von Art, Umfang und Risiko des Geschäfts ab.",
           "Für konkrete Vorhaben nehmen Bund, Kantone und Gemeinden die ihnen gesetzlich zugewiesenen Planungs-, Genehmigungs-, Bewilligungs- oder Aufsichtsaufgaben wahr. Das Bundesamt für Verkehr erfüllt sektorspezifische Aufgaben im Eisenbahnbereich, ist jedoch keine allgemeine Aufsichtsstelle für sämtliche Immobiliengeschäfte.",
           "Die externe Revisionsstelle prüft die Finanzberichterstattung im Rahmen ihres Mandats. Die Eidgenössische Finanzkontrolle führt Prüfungen innerhalb ihres gesetzlichen Auftrags durch. Die eidgenössischen Räte üben parlamentarische Oberaufsicht aus, während Gerichte angefochtene Entscheide im Rahmen der jeweiligen Rechtsmittelverfahren beurteilen."
@@ -206,8 +206,8 @@
       "instrumentId": "inst4-governance",
       "haeufigeFrage": {
         "question": "Wie greifen Aufsicht, Prüfung und Rechtskontrolle bei SBB Immobilien ineinander?",
-        "einordnung": "Strategische Vorgaben des Bundes, unternehmerische Entscheide der SBB, behördliche Bewilligungen und unabhängige Prüf- oder Rechtsmittelinstanzen sind bewusst voneinander getrennt.",
-        "entscheidenderPunkt": "Welche Stelle zuständig ist, richtet sich nach der konkreten Frage und dem anwendbaren Verfahren."
+        "einordnung": "Sie greifen arbeitsteilig entlang fester Ebenen ineinander: Der Bundesrat setzt als Eigner strategische Ziele und prüft deren Erreichung im Eignerbericht; die Organe der SBB und SBB Immobilien führen und entwickeln innerhalb dieses Rahmens; Bund (BAV), Kantone und Gemeinden entscheiden über konkrete Planungen und Bewilligungen.",
+        "entscheidenderPunkt": "Unabhängig davon prüfen Revisionsstelle, EFK, Parlament und Gerichte Finanzen, Geschäftsführung und Rechtmässigkeit, jeweils nach eigenem gesetzlichem Auftrag und ohne Doppelspurigkeit."
       },
       "sourceIds": [
         "src_sbbg",

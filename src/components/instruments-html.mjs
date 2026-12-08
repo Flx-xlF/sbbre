@@ -591,13 +591,13 @@ function renderInstrument4Governance(lang, iconFn, openDeepDive) {
     },
     {
       id: 'sbb',
-      label: t(lang, '2. Organe der SBB', '2. Organes CFF', '2. Organi FFS'),
-      text: t(lang, '2. Organe der SBB: Verwaltungsrat, Konzernleitung und SBB Immobilien verantworten Unternehmens- und Immobilienstrategie, Projektentwicklung und Portfoliosteuerung innerhalb der gesetzlichen Leitplanken.', '2. Organes des CFF : conseil d’administration, direction du groupe et CFF Immobilier assument stratégie immobilière, projets et gestion du portefeuille dans le cadre légal.', '2. Organi delle FFS: consiglio d’amministrazione, direzione del Gruppo e FFS Immobili curano strategia immobiliare, progetti e gestione del portafoglio entro il quadro legale.')
+      label: t(lang, '2. Führung SBB AG', '2. Conduite CFF SA', '2. Conduzione FFS SA'),
+      text: t(lang, '2. Führung der SBB AG: Generalversammlung (Bund), Verwaltungsrat und Konzernleitung verantworten als Gesellschaftsorgane die Unternehmensführung (mit der Revisionsstelle als Kontrollorgan); die Division SBB Immobilien setzt Projektentwicklung und Portfoliosteuerung operativ um.', '2. Conduite de CFF SA : assemblée générale (Confédération), conseil d’administration et direction du groupe assurent la direction en tant qu’organes (avec l’organe de révision pour le contrôle) ; la division CFF Immobilier met en œuvre projets et portefeuille.', '2. Conduzione di FFS SA: assemblea generale (Confederazione), consiglio di amministrazione e direzione del Gruppo guidano l’azienda quali organi (con l’ufficio di revisione per il controllo); la divisione FFS Immobili attua progetti e portafoglio.')
     },
     {
       id: 'authorities',
       label: t(lang, '3. BAV, Kantone, Gemeinden', '3. OFT, cantons, communes', '3. UFT, Cantoni, Comuni'),
-      text: t(lang, '3. Behörden: BAV, Kantone und Gemeinden verantworten Planung, Genehmigung und Baubewilligung je nach Verfahren (eisenbahnrechtliche Plangenehmigung bzw. kantonale und kommunale Raumplanung).', '3. Autorités : l’OFT, les cantons et les communes assurent planification, approbation des plans et permis de construire selon la procédure (approbation ferroviaire ou aménagement cantonal et communal).', '3. Autorità: UFT, Cantoni e Comuni curano pianificazione, approvazione dei piani e licenze edilizie secondo la procedura (approvazione ferroviaria o pianificazione cantonale e comunale).')
+      text: t(lang, '3. Behörden: BAV, Kantone und Gemeinden erfüllen je nach Vorhaben getrennte Aufgaben: einerseits in der Raum- und Nutzungsplanung (Kantone und Gemeinden nach RPG), andererseits bei der konkreten Projektgenehmigung bzw. Baubewilligung (eisenbahnrechtliche Plangenehmigung durch das BAV oder ordentliche Baubewilligung).', '3. Autorités : l’OFT, les cantons et les communes exercent des tâches distinctes : d’une part l’aménagement du territoire et les zones (cantons et communes selon la LAT), d’autre part l’approbation des plans ferroviaires (OFT) ou les permis de construire ordinaires.', '3. Autorità: UFT, Cantoni e Comuni svolgono compiti distinti: da un lato la pianificazione territoriale e delle zone (Cantoni e Comuni secondo la LPT), dall’altro l’approvazione dei piani ferroviari (UFT) o le licenze edilizie ordinarie.')
     },
     {
       id: 'control',
@@ -626,7 +626,6 @@ function renderInstrument4Governance(lang, iconFn, openDeepDive) {
       </div>
 
       <div class="scene-stage">
-        ${renderScene('scene-9-governance-architecture', t(lang, 'Zusammenspiel zwischen Bundesrat, Parlament, Organen der SBB, Behörden sowie Revision, EFK und Gerichten', 'Interaction entre Confédération, CFF, autorités et contrôle', 'Interazione tra Confederazione, FFS, autorità e controllo'), lang)}
         <div class="live-inspector" data-gov-readout data-default-summary="${defaultReadout}">${defaultReadout}</div>
       </div>
 
