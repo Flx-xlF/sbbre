@@ -201,30 +201,30 @@
       "icon": "governance-layers-small",
       "h1": "Comment mandat, responsabilité et contrôle sont-ils répartis ?",
       "shortTitle": "Pilotage et contrôle",
-      "kurzantwort": "En tant que propriétaire, le Conseil fédéral fixe le cadre stratégique des CFF et en vérifie la réalisation. Le conseil d’administration et la direction du groupe assument la responsabilité entrepreneuriale. Pour les projets concrets, la Confédération, les cantons et les communes exercent les tâches de planification, d’approbation et d’autorisation. Organe de révision, CDF, haute surveillance parlementaire et tribunaux suivent chacun leur mandat légal.",
+      "kurzantwort": "En tant que propriétaire, le Conseil fédéral fixe le cadre stratégique et vérifie si les CFF atteignent leurs objectifs. Le conseil d’administration et la direction du groupe assument la responsabilité entrepreneuriale. Confédération, cantons et communes statuent sur les projets concrets selon leurs compétences. Indépendamment, organe de révision, Contrôle fédéral des finances, Parlement et tribunaux exercent leur mandat légal.",
       "sections": [
         {
           "heading": "Pilotage du propriétaire et quatre rôles de la Confédération",
-          "text": "Les objectifs stratégiques du Conseil fédéral associent attentes de transport, d’aménagement et économiques : gares attractives, accès au rail, coordination avec les autorités, culture du bâti, développement ciblé du portefeuille, revenus durables et contributions définies à l’infrastructure et à l’assainissement de la caisse de pensions. La Confédération assume quatre rôles distincts (propriétaire, commanditaire, régulateur et autorité de surveillance) ; le Conseil fédéral rend régulièrement compte de l’atteinte des objectifs dans son rapport du propriétaire, tandis que la mise en œuvre opérationnelle incombe aux organes dirigeants et services compétents des CFF."
+          "text": "Dans ses objectifs stratégiques, le Conseil fédéral associe attentes de transport, d’aménagement et d’économie : gares accessibles et attractives, culture du bâti soignée, coordination étroite avec les autorités, revenus durables et contributions à CFF Infrastructure et à la caisse de pensions. La Confédération intervient selon quatre rôles distincts : propriétaire, commanditaire, régulateur et autorité de surveillance. Le Conseil fédéral rend régulièrement compte de l’atteinte des objectifs dans son rapport du propriétaire ; la mise en œuvre opérationnelle revient aux CFF."
         },
         {
           "heading": "Conduite de l’entreprise et ordre interne des compétences",
-          "text": "Le conseil d’administration, la direction du groupe et CFF Immobilier assument leurs tâches selon la loi, les statuts et l’ordre interne des compétences, en fonction de la nature, de l’ampleur et du risque de chaque opération."
+          "text": "Le conseil d’administration, la direction du groupe et CFF Immobilier travaillent selon la loi, les statuts et l’ordre interne des compétences. Le niveau qui valide un projet ou un investissement dépend de son importance, de son ampleur et de son risque."
         },
         {
           "heading": "Procédures publiques de planification et d’autorisation",
-          "text": "Pour les projets concrets, Confédération, cantons et communes exercent les tâches de planification, d’approbation, d’autorisation ou de surveillance prévues par la loi. L’Office fédéral des transports remplit des tâches sectorielles dans le domaine ferroviaire, sans être une autorité générale de surveillance immobilière."
+          "text": "Confédération, cantons et communes statuent sur les projets de construction et d’aménagement dans leurs procédures respectives. L’Office fédéral des transports est spécialisé dans le droit ferroviaire, tandis que cantons et communes décident de l’aménagement ordinaire du territoire et des permis de construire."
         },
         {
           "heading": "Audit indépendant, haute surveillance et protection juridique",
-          "text": "L’organe de révision externe vérifie les rapports financiers dans le cadre de son mandat. Le Contrôle fédéral des finances mène des audits selon son mandat légal. Les Chambres fédérales exercent la haute surveillance parlementaire et les tribunaux statuent sur les recours."
+          "text": "L’organe de révision externe contrôle les comptes annuels et le Contrôle fédéral des finances examine des thèmes ciblés selon son mandat légal. En outre, le Parlement exerce la haute surveillance et les tribunaux statuent sur les recours."
         }
       ],
       "instrumentId": "inst4-governance",
       "haeufigeFrage": {
         "question": "Comment s’articulent surveillance, révision et contrôle juridique chez CFF Immobilier ?",
-        "einordnung": "Ils s’articulent par niveaux complémentaires : le Conseil fédéral fixe les objectifs stratégiques et en vérifie l’atteinte dans le rapport du propriétaire ; les organes des CFF et CFF Immobilier dirigent et développent dans ce cadre ; Confédération (OFT), cantons et communes statuent sur les planifications et autorisations.",
-        "entscheidenderPunkt": "Indépendamment, organe de révision, CDF, Parlement et tribunaux contrôlent finances, gestion et légalité, chacun selon son mandat légal et sans doublon."
+        "einordnung": "Les tâches s’articulent à des niveaux clairs : le Conseil fédéral fixe les objectifs stratégiques et les vérifie dans le rapport du propriétaire ; les organes des CFF et CFF Immobilier assurent la mise en œuvre ; l’Office fédéral des transports, les cantons et les communes décident des projets concrets.",
+        "entscheidenderPunkt": "Indépendamment, organe de révision, Contrôle fédéral des finances, Parlement et tribunaux assurent le contrôle financier, politique et juridique selon leurs mandats légaux."
       },
       "sourceIds": [
         "src_sbbg",

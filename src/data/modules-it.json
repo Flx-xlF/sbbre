@@ -201,30 +201,30 @@
       "icon": "governance-layers-small",
       "h1": "Come sono distribuiti mandato, responsabilità e controllo?",
       "shortTitle": "Guida e controllo",
-      "kurzantwort": "Quale proprietario, il Consiglio federale definisce il quadro strategico delle FFS e ne verifica il raggiungimento. Consiglio di amministrazione e direzione del gruppo assumono la responsabilità aziendale. Per i progetti concreti Confederazione, Cantoni e Comuni svolgono i compiti di pianificazione, approvazione e autorizzazione. Ufficio di revisione, CDF, alta vigilanza parlamentare e tribunali seguono ciascuno il proprio mandato legale.",
+      "kurzantwort": "Quale proprietario, il Consiglio federale definisce il quadro strategico e verifica se le FFS raggiungono gli obiettivi. Consiglio di amministrazione e direzione del gruppo assumono la responsabilità aziendale. Sui progetti concreti decidono Confederazione, Cantoni e Comuni secondo le rispettive competenze. In modo indipendente, ufficio di revisione, Controllo federale delle finanze, Parlamento e tribunali operano secondo il proprio mandato legale.",
       "sections": [
         {
           "heading": "Indirizzo del proprietario e quattro ruoli della Confederazione",
-          "text": "Gli obiettivi strategici del Consiglio federale coniugano aspettative di trasporto, territoriali ed economiche: stazioni attrattive, accesso alla ferrovia, coordinamento con le autorità, cultura della costruzione, sviluppo mirato del portafoglio, ricavi sostenibili e contributi definiti a infrastruttura e risanamento della Cassa pensioni. La Confederazione svolge quattro ruoli distinti (proprietario, committente, regolatore e vigilanza); il Consiglio federale riferisce regolarmente sul raggiungimento degli obiettivi nel rapporto del proprietario, mentre l’attuazione operativa spetta agli organi direttivi e ai servizi competenti delle FFS."
+          "text": "Nei propri obiettivi strategici il Consiglio federale coniuga aspettative su traffico, territorio ed economia: stazioni accessibili e attrattive, cura della cultura edilizia, stretto coordinamento con le autorità, ricavi duraturi nonché contributi a FFS Infrastruttura e Cassa pensioni. La Confederazione svolge quattro ruoli distinti: proprietario, committente, regolatore e vigilanza. Il Consiglio federale riferisce regolarmente sul raggiungimento degli obiettivi nel rapporto del proprietario; l’attuazione operativa spetta alle FFS."
         },
         {
           "heading": "Conduzione aziendale e competenze interne delle FFS",
-          "text": "Consiglio di amministrazione, direzione del gruppo e FFS Immobili svolgono i rispettivi compiti secondo legge, statuti e ordine interno delle competenze, in base a natura, entità e rischio dell’operazione."
+          "text": "Consiglio di amministrazione, direzione del gruppo e FFS Immobili operano secondo legge, statuti e ordine interno delle competenze. Il livello che approva un singolo progetto o investimento dipende da rilevanza, entità e rischio dell’operazione."
         },
         {
           "heading": "Procedure pubbliche di pianificazione e autorizzazione",
-          "text": "Per i progetti concreti Confederazione, Cantoni e Comuni esercitano i compiti di pianificazione, approvazione, autorizzazione o vigilanza assegnati dalla legge. L’Ufficio federale dei trasporti svolge compiti settoriali in ambito ferroviario, senza essere un’autorità generale di vigilanza immobiliare."
+          "text": "Sui progetti edilizi e d’area decidono Confederazione, Cantoni e Comuni nelle rispettive procedure pianificatorie e autorizzative. L’Ufficio federale dei trasporti è specializzato nel diritto ferroviario, mentre Cantoni e Comuni decidono su pianificazione territoriale ordinaria e licenze edilizie."
         },
         {
           "heading": "Revisione indipendente, alta vigilanza e tutela giuridica",
-          "text": "L’ufficio di revisione esterno verifica i conti nel quadro del proprio mandato. Il Controllo federale delle finanze svolge verifiche secondo il proprio mandato legale. Le Camere federali esercitano l’alta vigilanza parlamentare e i tribunali decidono sui ricorsi."
+          "text": "L’ufficio di revisione esterno verifica il conto annuale e il Controllo federale delle finanze esamina ambiti mirati secondo il proprio mandato legale. Inoltre il Parlamento esercita l’alta vigilanza, mentre i tribunali decidono su ricorsi e opposizioni."
         }
       ],
       "instrumentId": "inst4-governance",
       "haeufigeFrage": {
         "question": "Come si articolano vigilanza, revisione e controllo giuridico presso FFS Immobili?",
-        "einordnung": "Si integrano per livelli complementari: il Consiglio federale fissa gli obiettivi strategici e ne verifica il raggiungimento nel rapporto del proprietario; gli organi delle FFS e FFS Immobili gestiscono e sviluppano entro tale quadro; Confederazione (UFT), Cantoni e Comuni decidono su pianificazioni e autorizzazioni.",
-        "entscheidenderPunkt": "In modo indipendente, ufficio di revisione, CDF, Parlamento e tribunali controllano finanze, gestione e legittimità, ciascuno secondo il proprio mandato legale e senza doppioni."
+        "einordnung": "I compiti si integrano su livelli chiari: il Consiglio federale fissa gli obiettivi strategici e li verifica nel rapporto del proprietario; gli organi delle FFS e FFS Immobili li attuano operativamente; sui progetti concreti decidono l’Ufficio federale dei trasporti, i Cantoni e i Comuni.",
+        "entscheidenderPunkt": "In modo indipendente, ufficio di revisione, Controllo federale delle finanze, Parlamento e tribunali garantiscono il controllo finanziario, politico e giuridico lungo i rispettivi mandati legali."
       },
       "sourceIds": [
         "src_sbbg",
