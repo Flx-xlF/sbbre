@@ -346,7 +346,7 @@
       "instrumentId": "inst1-portfolio",
       "haeufigeFrage": {
         "question": "Comment se compose le portefeuille immobilier des CFF ?",
-        "einordnung": "CFF Immobilier structure son parc en trois portefeuilles : Gares, Objets d’exploitation et Immeubles de placement. Il n’existe pas de catégorie distincte « objets de développement » à côté des immeubles de placement ; chaque portefeuille comprend des objets existants et des objets ou projets en développement.",
+        "einordnung": "CFF Immobilier structure son parc en trois portefeuilles : Gares, Objets d’exploitation et Immeubles de placement. Immeubles existants et nouveaux projets de développement se retrouvent dans chacun de ces trois volets.",
         "entscheidenderPunkt": "Chaque bâtiment appartient toujours à un seul portefeuille : une gare reste toujours dans le portefeuille Gares, même si elle réunit accès aux trains, commerces et locaux techniques. CFF SA demeure l’unique propriétaire juridique."
       },
       "sourceIds": [
@@ -382,7 +382,7 @@
         },
         {
           "heading": "Immeubles de placement, objets existants et développements",
-          "text": "Ce noyau est complété par les immeubles de placement : bureaux, logements et surfaces commerciales hors gare, loués à long terme à des tiers. Ils animent les quartiers bien desservis et génèrent des revenus courants qui restent intégralement dans le système ferroviaire. Les projets de développement font partie de chacun des trois portefeuilles."
+          "text": "Ce noyau est complété par les immeubles de placement : bureaux, logements et surfaces commerciales hors gare, loués à long terme à des tiers. Ils animent les quartiers bien desservis et génèrent des revenus courants qui restent intégralement dans le système ferroviaire. Dans chacun des trois portefeuilles coexistent des biens existants et des projets de développement."
         },
         {
           "heading": "Lorsqu’un même bâtiment remplit plusieurs fonctions",

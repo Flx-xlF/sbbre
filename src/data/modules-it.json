@@ -346,7 +346,7 @@
       "instrumentId": "inst1-portfolio",
       "haeufigeFrage": {
         "question": "Come si compone il portafoglio immobiliare delle FFS?",
-        "einordnung": "FFS Immobili suddivide il proprio patrimonio nei tre portafogli Stazioni, Oggetti d’esercizio e Immobili d’investimento. Non esiste una categoria a sé stante «oggetti di sviluppo» accanto agli immobili d’investimento; in ogni portafoglio vi sono oggetti esistenti e oggetti o progetti di sviluppo.",
+        "einordnung": "FFS Immobili suddivide il proprio patrimonio nei tre portafogli Stazioni, Oggetti d’esercizio e Immobili d’investimento. Immobili esistenti e nuovi progetti di sviluppo rientrano in tutti e tre gli ambiti.",
         "entscheidenderPunkt": "Ogni edificio appartiene sempre a un solo portafoglio: una stazione resta sempre nel portafoglio Stazioni, anche se oltre all’accesso ai treni ospita negozi o locali tecnici. Proprietaria giuridica rimane in tutti i casi FFS SA."
       },
       "sourceIds": [
@@ -382,7 +382,7 @@
         },
         {
           "heading": "Immobili d’investimento, oggetti esistenti e sviluppi",
-          "text": "Completano questo nucleo gli immobili d’investimento: uffici, abitazioni e superfici commerciali fuori stazione, locati a lungo termine a terzi. Animano quartieri centrali ben serviti dal trasporto pubblico e generano ricavi correnti che restano integralmente nel sistema ferroviario. I progetti di sviluppo si inseriscono in tutti e tre i portafogli."
+          "text": "Completano questo nucleo gli immobili d’investimento: uffici, abitazioni e superfici commerciali fuori stazione, locati a lungo termine a terzi. Animano quartieri centrali ben serviti dal trasporto pubblico e generano ricavi correnti che restano integralmente nel sistema ferroviario. In tutti e tre i portafogli convivono immobili esistenti e progetti di sviluppo."
         },
         {
           "heading": "Quando un edificio svolge più compiti insieme",
