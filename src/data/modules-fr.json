@@ -213,18 +213,18 @@
         },
         {
           "heading": "Procédures publiques de planification et d’autorisation",
-          "text": "Confédération, cantons et communes statuent sur les projets de construction et d’aménagement dans leurs procédures respectives. L’Office fédéral des transports est spécialisé dans le droit ferroviaire, tandis que cantons et communes décident de l’aménagement ordinaire du territoire et des permis de construire."
+          "text": "Les autorités compétentes de la Confédération, des cantons et des communes statuent sur les projets de construction et d’aménagement. L’Office fédéral des transports examine et approuve les projets relevant du droit ferroviaire, tandis que cantons et communes se prononcent sur les zones et permis de construire dans l’aménagement ordinaire du territoire."
         },
         {
-          "heading": "Audit indépendant, haute surveillance et protection juridique",
+          "heading": "Audit indépendant, haute surveillance et tribunaux",
           "text": "L’organe de révision externe contrôle les comptes annuels et le Contrôle fédéral des finances examine des thèmes ciblés selon son mandat légal. En outre, le Parlement exerce la haute surveillance et les tribunaux statuent sur les recours."
         }
       ],
       "instrumentId": "inst4-governance",
       "haeufigeFrage": {
         "question": "Comment s’articulent surveillance, révision et contrôle juridique chez CFF Immobilier ?",
-        "einordnung": "Les tâches s’articulent à des niveaux clairs : le Conseil fédéral fixe les objectifs stratégiques et les vérifie dans le rapport du propriétaire ; les organes des CFF et CFF Immobilier assurent la mise en œuvre ; l’Office fédéral des transports, les cantons et les communes décident des projets concrets.",
-        "entscheidenderPunkt": "Indépendamment, organe de révision, Contrôle fédéral des finances, Parlement et tribunaux assurent le contrôle financier, politique et juridique selon leurs mandats légaux."
+        "einordnung": "Les tâches s’articulent à des niveaux clairs : le Conseil fédéral fixe les objectifs stratégiques et les vérifie dans le rapport du propriétaire ; les CFF et CFF Immobilier assurent la mise en œuvre opérationnelle ; l’Office fédéral des transports, les cantons et les communes décident des projets concrets.",
+        "entscheidenderPunkt": "Indépendamment, organe de révision, Contrôle fédéral des finances, Parlement et tribunaux assurent le contrôle financier, politique et juridique selon leur mandat légal respectif."
       },
       "sourceIds": [
         "src_sbbg",

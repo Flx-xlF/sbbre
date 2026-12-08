@@ -213,18 +213,18 @@
         },
         {
           "heading": "Planungs-, Genehmigungs- und Bewilligungsverfahren der Behörden",
-          "text": "Über konkrete Bau- und Arealvorhaben entscheiden Bund, Kantone und Gemeinden in ihren jeweils zuständigen Planungs- und Bewilligungsverfahren. Das Bundesamt für Verkehr ist dabei auf das Eisenbahnrecht spezialisiert, während Kantone und Gemeinden über die ordentliche Raumplanung und Baubewilligungen entscheiden."
+          "text": "Über konkrete Bau- und Arealvorhaben entscheiden die zuständigen Behörden von Bund, Kantonen und Gemeinden. Das Bundesamt für Verkehr prüft und genehmigt Projekte nach Eisenbahnrecht, während Kantone und Gemeinden in der ordentlichen Raumplanung über Zonen und Baubewilligungen befinden."
         },
         {
-          "heading": "Unabhängige Prüfung, Oberaufsicht und Rechtsschutz",
+          "heading": "Unabhängige Prüfung, Oberaufsicht und Gerichte",
           "text": "Die externe Revisionsstelle kontrolliert die Jahresrechnung, und die Eidgenössische Finanzkontrolle prüft ausgewählte Themen gemäss ihrem gesetzlichen Auftrag. Darüber hinaus übt das Parlament die Oberaufsicht aus, während Gerichte bei Beschwerden und Einsprachen entscheiden."
         }
       ],
       "instrumentId": "inst4-governance",
       "haeufigeFrage": {
         "question": "Wie greifen Aufsicht, Prüfung und Rechtskontrolle bei SBB Immobilien ineinander?",
-        "einordnung": "Die Aufgaben greifen auf klaren Ebenen ineinander: Der Bundesrat setzt als Eigner die strategischen Ziele und prüft sie im Eignerbericht; die Organe der SBB und SBB Immobilien setzen sie operativ um; über konkrete Projekte entscheiden das Bundesamt für Verkehr, die Kantone und die Gemeinden.",
-        "entscheidenderPunkt": "Unabhängig davon sorgen Revisionsstelle, Eidgenössische Finanzkontrolle, Parlament und Gerichte entlang ihrer jeweiligen gesetzlichen Aufträge für finanzielle, politische und rechtliche Kontrolle."
+        "einordnung": "Die Aufgaben greifen auf klaren Ebenen ineinander: Der Bundesrat setzt als Eigner die strategischen Ziele und prüft sie im Eignerbericht; die SBB und SBB Immobilien setzen sie operativ um; über konkrete Projekte entscheiden das Bundesamt für Verkehr, die Kantone und die Gemeinden.",
+        "entscheidenderPunkt": "Unabhängig davon sorgen Revisionsstelle, Eidgenössische Finanzkontrolle, Parlament und Gerichte nach ihrem jeweiligen gesetzlichen Auftrag für finanzielle, politische und rechtliche Kontrolle."
       },
       "sourceIds": [
         "src_sbbg",
