@@ -630,7 +630,7 @@
       "instrumentId": "inst2-housing",
       "haeufigeFrage": {
         "question": "Wie setzt SBB Immobilien den angestrebten Anteil preisgünstiger Wohnungen um?",
-        "einordnung": "Die Umsetzung stützt sich auf zwei Säulen: eigene preisgünstige Wohnungen der SBB (im Bestand wie in Entwicklungen) sowie Baurechtsvergaben an Wohnbaugenossenschaften, gemeinnützige Stiftungen und weitere gemeinnützige Träger.",
+        "einordnung": "Die Umsetzung stützt sich auf zwei Säulen: eigene preisgünstige Wohnungen der SBB (im Bestand wie in Entwicklungen) sowie Baurechtsvergaben an gemeinnützige Wohnbauträger respektive Wohnbaugenossenschaften.",
         "entscheidenderPunkt": "Weil Lage, Nachfrage und kommunale Vorgaben von Ort zu Ort variieren, unterscheidet sich der Mix je Areal; massgebend ist das Gesamtergebnis über das Portfolio."
       },
       "sourceIds": [
@@ -664,9 +664,9 @@
           "heading": "Welche Wohn- und Mietmodelle auf Arealen der SBB entstehen",
           "text": "Je nach Standort, Projekt und Vereinbarung mit Stadt oder Gemeinde kommen drei zentrale Wohnmodelle einzeln oder kombiniert vor (unterstützt durch einen Rahmenvertrag mit dem Bundesamt für Wohnungswesen BWO und Wohnbaugenossenschaften Schweiz für Baurechte):",
           "items": [
-            "Übrige Wohnungen SBB: Frei vermietete Wohnungen im Portfolio der SBB zu moderaten, markt- und standortüblichen Mietzinsen.",
-            "Preisgünstige Wohnungen von SBB Immobilien: Eigene Wohnungen der SBB im Bestand und in Neubauentwicklungen, die gezielt unter dem marktüblichen Mietniveau angeboten werden.",
-            "Gemeinnütziger Wohnungsbau im Baurecht: SBB Immobilien stellt den Boden langfristig im Baurecht bereit; Wohnbaugenossenschaften, gemeinnützige Stiftungen oder andere gemeinnützige Träger bauen und vermieten nach eigenen Statuten, oft in Kostenmiete."
+            "Übrige Wohnungen SBB: Auch diese Wohnungen werden mit Blick auf ein moderates Mietniveau positioniert; mindestens ein Drittel der vergleichbaren, angebotenen Wohnungen im näheren Umfeld ist teurer.",
+            "Preisgünstige Wohnungen von SBB Immobilien: Eigene Wohnungen der SBB im Bestand und in Neubauentwicklungen, die günstiger als die Hälfte der umliegenden Wohnungen angeboten werden.",
+            "Gemeinnütziger Wohnungsbau im Baurecht: SBB Immobilien stellt den Boden langfristig im Baurecht bereit; gemeinnützige Wohnbauträger respektive Wohnbaugenossenschaften bauen und vermieten nach eigenen Statuten, oft in Kostenmiete."
           ]
         }
       ],
@@ -1503,8 +1503,8 @@
         "stageLabel": "5 · Entscheide",
         "moduleId": "M04",
         "question": "Welche Wohnungen entstehen auf Arealen der SBB, und was heisst «preisgünstig»?",
-        "directAnswer": "Über ihr gesamtes Wohnportfolio strebt die SBB an, knapp die Hälfte der Wohnungen preisgünstig bereitzustellen: sowohl über eigene Wohnungen als auch über Wohnungen, die durch Baurechtsvergaben ermöglicht wurden. «Preisgünstig» bedeutet bei SBB Immobilien ein Mietzins gezielt unter dem marktüblichen Niveau.",
-        "deepening": "Die übrigen eigenen Wohnungen vermietet die SBB zu moderaten, markt- und standortüblichen Mietzinsen. Für Baurechte an Wohnbaugenossenschaften, gemeinnützige Stiftungen und weitere gemeinnützige Träger besteht ein Rahmenvertrag mit dem Bundesamt für Wohnungswesen und Wohnbaugenossenschaften Schweiz; das eigene Modell «preisgünstig» unterscheidet sich dabei von Kostenmiete und Subventionierung.",
+        "directAnswer": "Über ihr gesamtes Wohnportfolio strebt die SBB an, knapp die Hälfte der Wohnungen preisgünstig bereitzustellen: sowohl über eigene Wohnungen als auch über Wohnungen, die durch Baurechtsvergaben ermöglicht wurden. «Preisgünstig» bedeutet bei SBB Immobilien, dass die eigenen Wohnungen im Bestand und in Neubauentwicklungen günstiger als die Hälfte der umliegenden Wohnungen angeboten werden.",
+        "deepening": "Auch die übrigen eigenen Wohnungen positioniert die SBB moderat (mindestens ein Drittel vergleichbarer lokaler Angebote ist teurer). Für Baurechte an gemeinnützige Wohnbauträger respektive Wohnbaugenossenschaften besteht ein Rahmenvertrag mit dem Bundesamt für Wohnungswesen und Wohnbaugenossenschaften Schweiz; das eigene Modell «preisgünstig» unterscheidet sich dabei von Kostenmiete und Subventionierung.",
         "sourceIds": [
           "src_story_innenentwicklung",
           "src_zgb_baurecht"
