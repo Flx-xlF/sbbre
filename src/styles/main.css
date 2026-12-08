@@ -863,10 +863,13 @@ body {
   transform: rotate(180deg);
 }
 
-.deep-dive-module-body,
-.deep-dive-body {
+.deep-dive-module-body {
   padding: 0 1.25rem 1.35rem;
   border-top: 1px solid var(--sbb-cloud);
+}
+
+.deep-dive-body {
+  padding: 0 1.25rem 1.35rem;
 }
 
 .dd-toolbar {
