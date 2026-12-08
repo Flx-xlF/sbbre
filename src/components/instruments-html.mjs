@@ -618,19 +618,16 @@ function renderInstrument4Governance(lang, iconFn, openDeepDive) {
       <div class="instrument-header-row">
         <h2 class="instrument-title">${iconFn('governance-layers-small')} ${t(lang, 'Zusammenspiel der vier Steuerungsebenen', 'Interaction des quatre niveaux de pilotage', 'Interazione dei quattro livelli di guida')}</h2>
         <div class="interactive-pills" role="group">
-          ${focusLabel(lang)}
+          <span class="pills-focus-label">${t(lang, 'Ebene wählen:', 'Choisir un niveau :', 'Scegliere un livello:')}</span>
           ${actors.map((a) => `
             <button type="button" class="sbb-pill-btn" data-gov-btn="${a.id}" data-gov-summary="${a.text}" aria-pressed="false">${a.label}</button>
           `).join('')}
         </div>
       </div>
 
-      <div class="scene-stage">
-        ${renderScene('scene-9-governance-architecture', t(lang, 'Gewaltenteilung zwischen Bund und Parlament, Führung SBB AG und Division Immobilien, Behörden sowie unabhängiger Kontrolle', 'Séparation des rôles entre Confédération, CFF, autorités et contrôle indépendant', 'Separazione dei ruoli tra Confederazione, FFS, autorità e controllo indipendente'), lang)}
-        <div class="live-inspector" data-gov-readout data-default-summary="${defaultReadout}">${defaultReadout}</div>
-      </div>
+      <div class="live-inspector" style="margin-bottom:1rem;" data-gov-readout data-default-summary="${defaultReadout}">${defaultReadout}</div>
 
-      <details class="deep-dive-drawer" data-deep-dive ${openAttr(openDeepDive)}>
+      <details class="deep-dive-drawer" data-deep-dive>
         <summary>${t(lang, 'Detailübersicht: Die 4 Ebenen und ihre Kontrollfunktionen', 'Détail : les 4 niveaux et leurs fonctions de contrôle', 'Dettaglio: i 4 livelli e le funzioni di controllo')}</summary>
         <div class="deep-dive-body">
           <div class="instrument-grid">
