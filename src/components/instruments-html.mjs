@@ -87,7 +87,6 @@ function renderTimelineHistory(lang, iconFn) {
       <div class="pre1998-anchor">
         <strong>${t(lang, 'Vor 1998/1999 (Ausgangspunkt):', 'Avant 1998/1999 (point de départ) :', 'Prima del 1998/1999 (punto di partenza):')}</strong>
         <span>${t(lang, 'Historisch gewachsener Bodenbestand aus den Anforderungen des Eisenbahnsystems', 'Patrimoine foncier historique issu des exigences du système ferroviaire', 'Patrimonio fondiario storico nato dalle esigenze del sistema ferroviario')}</span>
-        <a href="../#herkunft">${t(lang, '→ Vorgeschichte: Herkunft des Bodens', '→ Voir : origine du foncier', '→ Vedi: origine del patrimonio fondiario')}</a>
       </div>
       <figure class="scene-stage">
         ${renderScene('scene-10-evolution-arc', caption, lang)}
