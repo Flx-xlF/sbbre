@@ -211,7 +211,7 @@
         },
         {
           "heading": "Procedure pubbliche di pianificazione e autorizzazione",
-          "text": "Le autorità competenti di Confederazione, Cantoni e Comuni decidono sui progetti edilizi e d’area. L’Ufficio federale dei trasporti esamina e approva i progetti secondo il diritto ferroviario, mentre Cantoni e Comuni si pronunciano su zone e licenze edilizie nella pianificazione territoriale ordinaria."
+          "text": "L’Ufficio federale dei trasporti esamina e approva gli impianti ferroviari secondo il diritto ferroviario, mentre Cantoni e Comuni si pronunciano su zone e licenze edilizie dei progetti d’area nella pianificazione territoriale ordinaria."
         },
         {
           "heading": "Revisione indipendente, alta vigilanza e tribunali",
@@ -561,7 +561,7 @@
       "sections": [
         {
           "heading": "Come nasce il mix tra lavoro, commercio e abitazioni",
-          "text": "Il mix di destinazioni nasce per ogni sito in partenariato tra le FFS, le città e i comuni, partendo dalla posizione nel quartiere, dal diritto pianificatorio e dalla domanda locale. Lungo le linee ferroviarie sorgono oggi molte abitazioni, perché edifici ben studiati, piante orientate verso il lato calmo e un buon isolamento offrono elevato comfort abitativo. Direttamente lungo i binari uffici, servizi e negozi animano il luogo di giorno, portano posti di lavoro nelle immediate vicinanze del trasporto pubblico e garantiscono dietro un contesto tranquillo per abitazioni e aree verdi."
+          "text": "Il mix di destinazioni nasce per ogni sito in partenariato tra le FFS, le città e i comuni. Lungo le linee ferroviarie sorgono oggi molte abitazioni, perché edifici ben studiati, piante orientate verso il lato calmo e un buon isolamento offrono elevato comfort abitativo. Direttamente lungo i binari uffici, servizi e negozi animano il luogo di giorno, portano posti di lavoro nelle immediate vicinanze del trasporto pubblico e garantiscono dietro un contesto tranquillo per abitazioni e aree verdi."
         },
         {
           "heading": "Quali modelli abitativi e di pigione nascono sulle aree FFS",
@@ -645,11 +645,11 @@
       "sections": [
         {
           "heading": "Mantenimento e diritto di superficie come regola, eccezioni mirate",
-          "text": "Quando sviluppano e mantengono un’area in proprio, le FFS investono capitale proprio assumendosi i rischi edilizi e di mercato; perciò realizzano progetti dove offrono un contributo duraturo al sito e alla ferrovia risultando sostenibili nel tempo. Nel diritto di superficie il terreno rimane di regola alle FFS, mentre chi costruisce edifica per conto proprio versando un canone pattuito. Se un progetto coinvolge anche parcelle vicine, le FFS possono eccezionalmente collaborare in partenariato con gli altri proprietari regolando insieme le competenze. Se le FFS vendono eccezionalmente una parcella, proprietà e responsabilità passano all’acquirente contro un ricavo unico."
+          "text": "Quando sviluppano e mantengono un’area in proprio, le FFS investono capitale proprio assumendosi i rischi edilizi e di mercato; perciò realizzano progetti dove offrono un contributo duraturo al sito e alla ferrovia risultando sostenibili nel tempo. Nel diritto di superficie il terreno rimane di regola alle FFS, mentre chi costruisce edifica per conto proprio versando un canone pattuito. Se un progetto coinvolge anche parcelle vicine, le FFS possono eccezionalmente collaborare in partenariato con gli altri proprietari regolando insieme le competenze. Se le FFS vendono eccezionalmente singole aree marginali, proprietà e responsabilità passano all’acquirente contro un ricavo unico."
         },
         {
           "heading": "Cosa risulta determinante nei singoli casi",
-          "text": "Nei nodi ferroviari centrali vicini all’esercizio, le FFS sviluppano e mantengono di norma in proprio per gestire accessi, servizio e sviluppo da un’unica regia. Concedono i diritti di superficie secondo il CC soprattutto a enti di utilità pubblica, contribuendo così nel tempo ad abitazioni accessibili e quartieri vari. Le FFS ricorrono eccezionalmente ai partenariati per sviluppi congiunti su più parcelle, mentre singole vendite servono a rettificare in modo mirato il portafoglio su aree marginali."
+          "text": "Nei nodi ferroviari centrali vicini all’esercizio, le FFS sviluppano e mantengono di norma in proprio per gestire accessi, servizio e sviluppo da un’unica regia. Concedono i diritti di superficie secondo il CC soprattutto a enti di utilità pubblica, contribuendo così nel tempo ad abitazioni accessibili e quartieri vari."
         }
       ],
       "sourceAttributions": [
@@ -698,7 +698,7 @@
       "icon": "finance-lanes-small",
       "h1": "Come funzionano finanziamento, risultato e meccanismi di pagamento presso FFS Immobili?",
       "shortTitle": "Finanziamento, risultato e meccanismi di pagamento",
-      "kurzantwort": "FFS Immobili si autofinanzia all’interno di FFS SA tramite ricavi propri e finanziamento di Gruppo. Nel conto economico corrente affitti di terzi, addebiti interni e canoni di superficie coprono esercizio, manutenzione, ammortamenti e interessi; l’eccedenza confluisce nel risultato complessivo di FFS SA. I grandi progetti passano dal conto degli investimenti e incidono sul conto economico tramite futuri ammortamenti e interessi, mentre compensazione e contributi alla Cassa pensioni si basano sulle direttive federali.",
+      "kurzantwort": "FFS Immobili opera in autofinanziamento all’interno di FFS SA tramite ricavi propri e prestiti interni remunerati del Gruppo. Tutte le eccedenze del conto economico confluiscono nel risultato complessivo delle FFS e rimangono al 100 per cento nel sistema ferroviario. I progetti edilizi passano dal conto degli investimenti; inoltre la divisione versa secondo le direttive del Consiglio federale contributi a FFS Infrastruttura e alla Cassa pensioni.",
       "instrumentId": "inst3-finance",
       "sourceIds": [
         "src_sbb_gb",
@@ -733,12 +733,12 @@
       ],
       "sections": [
         {
-          "heading": "Conto economico e conto degli investimenti in breve",
-          "text": "Nel conto economico i ricavi correnti fronteggiano i costi per esercizio, manutenzione, ammortamenti e interessi; l’eccedenza confluisce quale risultato di divisione nel risultato complessivo delle FFS. Nuove costruzioni, risanamenti e sviluppi d’area passano invece dal conto degli investimenti: coperti da mezzi propri e dal finanziamento centrale del Gruppo FFS, incidono negli anni sul conto economico tramite ammortamenti e interessi."
+          "heading": "Conto economico, conto degli investimenti e contributi",
+          "text": "Nel conto economico affitti di terzi, addebiti interni e canoni di superficie fronteggiano i costi per esercizio, manutenzione, ammortamenti e interessi; l’eccedenza costituisce il risultato della divisione. Nuove costruzioni, risanamenti e sviluppi d’area passano invece dal conto degli investimenti e incidono negli anni tramite ammortamenti e interessi. Indipendentemente dai singoli contratti di locazione, FFS Immobili versa dal proprio risultato complessivo il pagamento compensativo annuo a FFS Infrastruttura e i contributi legati alla Cassa pensioni."
         },
         {
-          "heading": "Proprietà federale, fondi pubblici e attività autofinanziata",
-          "text": "Le azioni di FFS SA appartengono interamente alla Confederazione. Per l’infrastruttura ferroviaria e il traffico ordinato sono previsti appositi fondi federali; FFS Immobili opera in autofinanziamento tramite ricavi propri e prestiti interni remunerati del Gruppo. A livello di Gruppo, FFS SA ricorre tra l’altro a prestiti remunerati della Tesoreria federale. Dopo la copertura di esercizio, manutenzione e finanziamento, tutte le eccedenze di FFS Immobili restano nella ferrovia e rafforzano l’azienda."
+          "heading": "Proprietà federale e distinzione rispetto ai fondi pubblici",
+          "text": "Le azioni di FFS SA appartengono interamente alla Confederazione. Per l’infrastruttura ferroviaria e il traffico ordinato sono previsti appositi fondi federali vincolati, mentre a livello di Gruppo FFS SA ricorre tra l’altro a prestiti remunerati della Tesoreria federale per il rifinanziamento."
         }
       ],
       "sourceAttributions": [
@@ -787,7 +787,7 @@
       "h1": "Perché le FFS hanno bisogno di immobili?",
       "subtitle": "Stazioni, officine, edifici d’esercizio e aree lungo i binari costituiscono la base spaziale del sistema ferroviario svizzero.",
       "paragraphs": [
-        "Per un esercizio ferroviario affidabile occorrono, oltre ai binari, stazioni, accessi, officine di manutenzione, edifici tecnici e riserve di superficie. All’interno di FFS SA, di proprietà della Confederazione, la divisione FFS Immobili gestisce e sviluppa questo portafoglio."
+        "Senza questi edifici, accessi e riserve di superficie non è possibile un esercizio ferroviario affidabile. All’interno di FFS SA, di proprietà della Confederazione, la divisione FFS Immobili gestisce e sviluppa l’intero portafoglio."
       ],
       "introEyebrow": "INTRODUZIONE · PANORAMICA",
       "keyPointsTitle": "L’essenziale in breve",
@@ -875,7 +875,7 @@
           "title": "Sviluppo e riserva",
           "sub": "Sviluppo centripeto su aree già edificate",
           "text": "Dove non sussiste più fabbisogno ferroviario durevole, FFS Immobili utilizza suolo già edificato per abitazioni, spazi commerciali e aree verdi. Grazie a questo sviluppo centripeto previsto dalla legge sulla pianificazione del territorio, i nuovi spazi sorgono nell’abitato esistente anziché su superfici verdi o agricole esterne.",
-          "boundary": "Priorità: l’esercizio ferroviario e le relative riserve hanno sempre la precedenza. FFS Immobili sviluppa singole aree solo quando cessa ogni fabbisogno operativo.",
+          "boundary": "Priorità: l’esercizio ferroviario e le relative riserve hanno sempre la precedenza.",
           "deepDiveId": "M04",
           "icon": "building-tree-small"
         }
@@ -890,7 +890,7 @@
       "overline": "Decisioni sulle aree liberate",
       "title": "Sulle superfici liberate: prima il fabbisogno ferroviario, poi la pianificazione pubblica",
       "paragraphs": [
-        "Quando una parte di area non è più necessaria all’esercizio ferroviario, si verifica anzitutto se e per quale utilizzo il sito sia idoneo. Se uno sviluppo entra in linea di conto, segue cinque passi vincolanti insieme ad autorità e popolazione:"
+        "Quando per una superficie senza fabbisogno ferroviario durevole entra in considerazione un nuovo utilizzo, FFS, autorità e popolazione esaminano e sviluppano il progetto passo dopo passo."
       ],
       "decisionPathTitle": "Come si svolge un progetto d’area",
       "decisionPath": [
@@ -928,7 +928,7 @@
       "overline": "Economicità e meccanismi",
       "title": "Tutti i ricavi immobiliari rimangono nel sistema ferroviario",
       "paragraphs": [
-        "Mentre il Fondo per l’infrastruttura ferroviaria finanzia la rete ferrata, FFS Immobili opera in autofinanziamento all’interno di FFS SA. Il finanziamento avviene tramite ricavi propri e prestiti interni remunerati del Gruppo, che ricorre tra l’altro a prestiti remunerati della Tesoreria federale. Conto economico, conto degli investimenti e contributi a infrastruttura o Cassa pensioni si collegano come segue:"
+        "Mentre il Fondo per l’infrastruttura ferroviaria finanzia la rete ferrata, FFS Immobili opera in autofinanziamento all’interno di FFS SA. Il finanziamento avviene tramite ricavi propri e prestiti interni remunerati del Gruppo, che ricorre tra l’altro a prestiti remunerati della Tesoreria federale."
       ],
       "levelsTitle": "Come si collegano finanze e contributi",
       "levels": [
@@ -964,8 +964,8 @@
       ],
       "highlights": [
         {
-          "title": "Modalità d’acquisto documentate",
-          "text": "Gli acquisti a trattativa privata avvenivano ai prezzi pattuiti e le permute contro terreni equivalenti; anche in caso di espropriazione fu versata una piena compensazione finanziaria al valore di mercato, come attestano gli atti di Neugasse (2017)."
+          "title": "Atti d’acquisto documentati",
+          "text": "Studi d’archivio come quello sull’area Neugasse (2017) documentano nel dettaglio i prezzi d’acquisto, le permute e gli indennizzi dell’epoca."
         },
         {
           "title": "Valore all’epoca di costruzione, valore urbano successivo",

@@ -211,7 +211,7 @@
         },
         {
           "heading": "Procédures publiques de planification et d’autorisation",
-          "text": "Les autorités compétentes de la Confédération, des cantons et des communes statuent sur les projets de construction et d’aménagement. L’Office fédéral des transports examine et approuve les projets relevant du droit ferroviaire, tandis que cantons et communes se prononcent sur les zones et permis de construire dans l’aménagement ordinaire du territoire."
+          "text": "L’Office fédéral des transports examine et approuve les installations ferroviaires selon le droit ferroviaire, tandis que cantons et communes se prononcent sur les zones et permis de construire des projets d’aire dans l’aménagement ordinaire du territoire."
         },
         {
           "heading": "Audit indépendant, haute surveillance et tribunaux",
@@ -561,7 +561,7 @@
       "sections": [
         {
           "heading": "Comment s’élabore la mixité entre emplois, commerces et logements",
-          "text": "La répartition des usages s’élabore pour chaque site en partenariat entre les CFF, les villes et les communes, à partir de la situation dans le quartier, du droit de l’aménagement et de la demande locale. De nombreux logements naissent aujourd’hui le long des voies, grâce à une implantation soignée, des plans orientés vers le calme et une bonne isolation offrant un réel confort d’habitat. En bordure directe des voies, bureaux, services et commerces animent le lieu en journée, placent des emplois à proximité immédiate des transports publics et préservent à l’arrière un cadre calme pour logements et espaces verts."
+          "text": "La répartition des usages s’élabore pour chaque site en partenariat entre les CFF, les villes et les communes. De nombreux logements naissent aujourd’hui le long des voies, grâce à une implantation soignée, des plans orientés vers le calme et une bonne isolation offrant un réel confort d’habitat. En bordure directe des voies, bureaux, services et commerces animent le lieu en journée, placent des emplois à proximité immédiate des transports publics et préservent à l’arrière un cadre calme pour logements et espaces verts."
         },
         {
           "heading": "Quels modèles de logement et de loyer naissent sur les aires CFF",
@@ -645,11 +645,11 @@
       "sections": [
         {
           "heading": "Détention et droit de superficie comme règle, exceptions ciblées",
-          "text": "Lorsque les CFF développent et conservent un site eux-mêmes, ils investissent leurs propres fonds et assument les risques de construction et de marché ; ils mènent donc leurs projets là où ils apportent une contribution durable au site et au rail tout en restant viables à long terme. En droit de superficie, le terrain reste en principe aux CFF, tandis que le maître d’ouvrage construit pour son compte contre une rente de superficie contractuelle. Lorsqu’un projet inclut aussi des parcelles voisines, les CFF peuvent exceptionnellement collaborer avec les autres propriétaires et régler les compétences en commun. Si les CFF vendent exceptionnellement une parcelle, propriété et responsabilité passent à l’acquéreur contre un produit unique."
+          "text": "Lorsque les CFF développent et conservent un site eux-mêmes, ils investissent leurs propres fonds et assument les risques de construction et de marché ; ils mènent donc leurs projets là où ils apportent une contribution durable au site et au rail tout en restant viables à long terme. En droit de superficie, le terrain reste en principe aux CFF, tandis que le maître d’ouvrage construit pour son compte contre une rente de superficie contractuelle. Lorsqu’un projet inclut aussi des parcelles voisines, les CFF peuvent exceptionnellement collaborer avec les autres propriétaires et régler les compétences en commun. Si les CFF vendent exceptionnellement des surfaces marginales, propriété et responsabilité passent à l’acquéreur contre un produit unique."
         },
         {
           "heading": "Ce qui fait pencher la balance au cas par cas",
-          "text": "Aux grands nœuds ferroviaires proches de l’exploitation, les CFF développent et conservent en règle générale eux-mêmes pour piloter accès, exploitation et aménagement d’un seul tenant. Ils accordent les droits de superficie selon le CC avant tout à des maîtres d’ouvrage d’utilité publique, contribuant ainsi durablement à des logements abordables et à des quartiers mixtes. Les CFF recourent exceptionnellement aux partenariats pour des développements conjoints sur plusieurs parcelles, et des ventes ponctuelles servent à apurer le portefeuille de surfaces marginales."
+          "text": "Aux grands nœuds ferroviaires proches de l’exploitation, les CFF développent et conservent en règle générale eux-mêmes pour piloter accès, exploitation et aménagement d’un seul tenant. Ils accordent les droits de superficie selon le CC avant tout à des maîtres d’ouvrage d’utilité publique, contribuant ainsi durablement à des logements abordables et à des quartiers mixtes."
         }
       ],
       "sourceAttributions": [
@@ -698,7 +698,7 @@
       "icon": "finance-lanes-small",
       "h1": "Comment fonctionnent le financement, le résultat et les mécanismes de paiement chez CFF Immobilier ?",
       "shortTitle": "Financement, résultat et mécanismes de paiement",
-      "kurzantwort": "CFF Immobilier s’autofinance au sein de CFF SA via ses propres produits et le financement du groupe. Dans le compte de résultat courant, les loyers de tiers, imputations internes et rentes de superficie couvrent exploitation, entretien, amortissements et intérêts ; l’excédent rejoint le résultat global de CFF SA. Les grands projets passent par le compte d’investissement et agissent sur le compte de résultat via les amortissements et intérêts futurs, tandis que compensation et apports à la caisse de pensions suivent les directives fédérales.",
+      "kurzantwort": "CFF Immobilier agit de manière autofinancée au sein de CFF SA grâce à ses propres produits et à des prêts internes rémunérés du groupe. Tous les excédents du compte de résultat rejoignent le résultat global des CFF et restent à 100 pour cent dans le système ferroviaire. Les projets de construction passent par le compte d’investissement, et la division verse selon les directives du Conseil fédéral des contributions à CFF Infrastructure et à la caisse de pensions.",
       "instrumentId": "inst3-finance",
       "sourceIds": [
         "src_sbb_gb",
@@ -733,12 +733,12 @@
       ],
       "sections": [
         {
-          "heading": "Compte de résultat et compte d’investissement en bref",
-          "text": "Dans le compte de résultat, les produits courants font face aux charges d’exploitation, d’entretien, aux amortissements et aux intérêts ; l’excédent rejoint le résultat global des CFF. Constructions neuves, rénovations et développements d’aires passent en revanche par le compte d’investissement : couverts par des fonds propres et le financement central du groupe CFF, ils se répercutent au fil des ans sur le compte de résultat via les amortissements et les intérêts."
+          "heading": "Compte de résultat, compte d’investissement et contributions",
+          "text": "Dans le compte de résultat, les loyers de tiers, imputations internes et rentes de superficie font face aux charges d’exploitation, d’entretien, aux amortissements et aux intérêts ; l’excédent forme le résultat de la division. Constructions neuves, rénovations et développements d’aires passent en revanche par le compte d’investissement et se répercutent sur plusieurs années via les amortissements et les intérêts. Indépendamment des baux individuels, CFF Immobilier verse sur son résultat global la contribution annuelle à CFF Infrastructure ainsi que les apports liés à la caisse de pensions."
         },
         {
-          "heading": "Propriété fédérale, fonds publics et activité autofinancée",
-          "text": "Les actions de CFF SA appartiennent intégralement à la Confédération. L’infrastructure ferroviaire et le trafic commandé disposent de fonds fédéraux dédiés ; CFF Immobilier fonctionne de manière autofinancée grâce à ses propres produits et à des prêts internes rémunérés du groupe. Au niveau du groupe, CFF SA recourt notamment à des prêts rémunérés de la Trésorerie fédérale. Après couverture de l’exploitation, de l’entretien et du financement, tous les excédents de CFF Immobilier restent dans le rail et renforcent l’ensemble de l’entreprise."
+          "heading": "Propriété fédérale et délimitation face aux fonds publics",
+          "text": "Les actions de CFF SA appartiennent intégralement à la Confédération. L’infrastructure ferroviaire et le trafic commandé disposent de fonds fédéraux dédiés, tandis qu’au niveau du groupe, CFF SA recourt notamment à des prêts rémunérés de la Trésorerie fédérale pour son refinancement."
         }
       ],
       "sourceAttributions": [
@@ -787,7 +787,7 @@
       "h1": "Pourquoi les CFF ont-ils besoin de biens immobiliers ?",
       "subtitle": "Gares, ateliers, bâtiments d’exploitation et aires le long des voies forment l’assise spatiale du système ferroviaire suisse.",
       "paragraphs": [
-        "Pour assurer une exploitation fiable, le rail a besoin, outre des voies, de gares, d’accès, d’ateliers de maintenance, de locaux techniques et de réserves foncières. Au sein de CFF SA, détenue par la Confédération, la division CFF Immobilier gère et développe ce parc."
+        "Sans ces ouvrages, accès et réserves foncières, aucune exploitation ferroviaire fiable n’est possible. Au sein de CFF SA, détenue par la Confédération, la division CFF Immobilier gère et développe l’ensemble de ce parc."
       ],
       "introEyebrow": "INTRODUCTION · APERÇU",
       "keyPointsTitle": "L’essentiel en bref",
@@ -875,7 +875,7 @@
           "title": "Développement et réserve",
           "sub": "Développement vers l’intérieur sur terrains déjà bâtis",
           "text": "Là où aucun besoin ferroviaire durable ne subsiste, CFF Immobilier valorise des terrains déjà bâtis pour des logements, des activités et des espaces verts. Par ce développement vers l’intérieur ancré dans la loi sur l’aménagement du territoire, de nouveaux espaces voient le jour en zone déjà bâtie plutôt que sur des surfaces vertes ou agricoles à l’extérieur.",
-          "boundary": "Priorité : l’exploitation ferroviaire et ses réserves priment toujours. CFF Immobilier ne développe une parcelle que lorsqu’aucun besoin ferroviaire ne subsiste.",
+          "boundary": "Priorité : l’exploitation ferroviaire et ses réserves priment toujours.",
           "deepDiveId": "M04",
           "icon": "building-tree-small"
         }
@@ -890,7 +890,7 @@
       "overline": "Décisions concernant les aires libérées",
       "title": "Sur les surfaces libérées : priorité au rail, puis planification publique",
       "paragraphs": [
-        "Lorsqu’une surface partielle n’est plus nécessaire à l’exploitation ferroviaire, on examine d’abord si le site se prête à un nouvel usage et lequel. Si un développement entre en ligne de compte, il suit cinq étapes contraignantes avec les autorités et la population :"
+        "Lorsqu’un nouvel usage entre en ligne de compte sur une surface sans besoin ferroviaire durable, les CFF, les autorités et la population examinent et développent le projet étape par étape."
       ],
       "decisionPathTitle": "Comment se déroule un projet d’aire",
       "decisionPath": [
@@ -928,7 +928,7 @@
       "overline": "Rentabilité et mécanismes",
       "title": "Tous les produits immobiliers restent dans le système ferroviaire",
       "paragraphs": [
-        "Tandis que le fonds d’infrastructure ferroviaire finance le réseau ferré, CFF Immobilier agit de manière autofinancée au sein de CFF SA. Le financement repose sur ses propres produits et des prêts internes rémunérés du groupe, lequel recourt notamment à des prêts rémunérés de la Trésorerie fédérale. Compte de résultat, compte d’investissement et contributions à l’infrastructure ou à la caisse de pensions s’articulent comme suit :"
+        "Tandis que le fonds d’infrastructure ferroviaire finance le réseau ferré, CFF Immobilier agit de manière autofinancée au sein de CFF SA. Le financement repose sur ses propres produits et des prêts internes rémunérés du groupe, lequel recourt notamment à des prêts rémunérés de la Trésorerie fédérale."
       ],
       "levelsTitle": "Comment s’articulent finances et contributions",
       "levels": [
@@ -964,8 +964,8 @@
       ],
       "highlights": [
         {
-          "title": "Modes d’acquisition documentés",
-          "text": "Les achats de gré à gré se faisaient aux prix convenus et les échanges contre des terrains équivalents ; même en cas d’expropriation, une pleine compensation financière à la valeur de marché a été versée, comme le documentent les archives de Neugasse (2017)."
+          "title": "Archives d’acquisition documentées",
+          "text": "Des études d’archives comme celle consacrée à l’aire de Neugasse (2017) documentent dans le détail les prix d’achat, échanges et indemnités de l’époque."
         },
         {
           "title": "Valeur à la construction, valeur urbaine ultérieure",
