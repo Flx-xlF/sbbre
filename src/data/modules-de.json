@@ -334,7 +334,7 @@
         },
         {
           "heading": "Unterschiedliche Flächenanforderungen von Bahnbetrieb und Arealentwicklung",
-          "text": "Je nach Lage und Form eignet sich ein Grundstück für unterschiedliche Aufgaben. Moderne Unterhalts- und Abstellanlagen für lange Züge brauchen grosse, ebene Flächen mit passender Gleisgeometrie, guter Anbindung ans Netz und kurzen Zufahrtswegen, damit der Fahrplan stabil bleibt. Kleine, schmale oder verwinkelte Parzellen mitten im Stadtgebiet eignen sich dagegen oft besser für Wohnungen, Büros und Quartiernutzungen als für neue Zugsanlagen. Deshalb kann es sein, dass die SBB an einem Ort gezielt geeignete neue Betriebsflächen sucht, während sie an einem anderen Ort ehemalige Bahnareale gemeinsam mit Städten und Gemeinden entwickelt. Vor jeder Entwicklung wird stets sehr sorgfältig geprüft, ob ein heutiger oder langfristiger Bahnbedarf besteht."
+          "text": "Je nach Lage und Form eignet sich ein Grundstück für unterschiedliche Aufgaben. Moderne Unterhalts- und Abstellanlagen für lange Züge brauchen grosse, ebene Flächen mit passender Gleisgeometrie, guter Anbindung ans Netz und kurzen Zufahrtswegen, damit der Fahrplan stabil bleibt. Kleinere, schmale oder verwinkelte Parzellen eignen sich dagegen oft besser für Wohnungen, Büros und Quartiernutzungen als für neue Zuganlagen. Deshalb kann es sein, dass die SBB an einem Ort gezielt geeignete neue Betriebsflächen sucht, während sie anderswo ehemalige Bahnareale gemeinsam mit Städten und Gemeinden entwickelt."
         }
       ],
       "sourceAttributions": [
@@ -377,7 +377,7 @@
       "icon": "station-small",
       "h1": "Wie werden Mobilitätsanforderungen und kommerzielle Angebote am Bahnhof aufeinander abgestimmt?",
       "shortTitle": "Bahnhöfe und kommerzielle Angebote",
-      "kurzantwort": "Sicherheit, Sauberkeit, guter Zugang und ein flüssiger Weg zum Zug sind zentral für jeden Bahnhof. Ergänzend versorgen Läden, Gastronomie und Dienstleistungen die Reisenden von früh bis spät und beleben den Ort. Umfang und Mix des Angebots richten sich nach Grösse, Lage, Fahrgastaufkommen und Funktion des jeweiligen Bahnhofs.",
+      "kurzantwort": "Sicherheit, Sauberkeit und ein guter Bahnzugang sind zentral für jeden Bahnhof. Ergänzend versorgen Läden, Gastronomie und Dienstleistungen die Reisenden von früh bis spät und beleben den Ort. Umfang und Mix des Angebots richten sich nach Grösse, Lage, Fahrgastaufkommen und Funktion des jeweiligen Bahnhofs. SBB Immobilien vergibt die Flächen in der Regel öffentlich, während die Mietparteien Sortiment und Preise selbst bestimmen.",
       "instrumentId": null,
       "sourceIds": [
         "src_ebg",
@@ -400,7 +400,7 @@
       "sections": [
         {
           "heading": "Mobilität setzt den Rahmen",
-          "text": "An kleineren Bahnhöfen steht das direkte Ein- und Umsteigen im Vordergrund. Grosse Knotenbahnhöfe nehmen dagegen deutlich mehr Reisende auf und brauchen entsprechend mehr Platz für Zugänge und Angebote. Nehmen die Fahrgastzahlen zu oder wächst eine Gemeinde rund um den Bahnhof stark, stimmt die SBB den Ausbau von Zugängen, Unterführungen oder Bahnhofshallen mit Stadt oder Gemeinde ab."
+          "text": "Die Bahnfunktion steht an jedem Bahnhof an erster Stelle. An kleineren Bahnhöfen liegt der Fokus auf dem direkten Ein- und Umsteigen. Grosse Knotenbahnhöfe hingegen bewältigen hohe Fahrgastströme und bieten neben sicheren Zugängen auch Platz für Läden, Gastronomie und Dienstleistungen."
         },
         {
           "heading": "Angebote ergänzen den Standort",

@@ -334,7 +334,7 @@
         },
         {
           "heading": "Requisiti spaziali diversi tra esercizio ferroviario e sviluppo d’area",
-          "text": "A seconda della posizione e della forma, un terreno si presta a compiti diversi. I moderni impianti di manutenzione e ricovero per treni lunghi richiedono ampie superfici piane, geometria dei binari adeguata, buon collegamento alla rete e accessi brevi per mantenere stabile l’orario. Piccole particelle urbane, strette o articolate si prestano spesso meglio ad abitazioni, uffici e usi di quartiere. Perciò può accadere che le FFS cerchino in un luogo nuove superfici operative idonee, mentre altrove sviluppano ex aree ferroviarie insieme a città e Comuni. Prima di ogni sviluppo viene sempre verificato con grande attenzione se sussista un fabbisogno ferroviario attuale o a lungo termine."
+          "text": "A seconda della posizione e della forma, un terreno si presta a compiti diversi. I moderni impianti di manutenzione e ricovero per treni lunghi richiedono ampie superfici piane, geometria dei binari adeguata, buon collegamento alla rete e accessi brevi per mantenere stabile l’orario. Particelle più piccole, strette o articolate si prestano spesso meglio ad abitazioni, uffici e usi di quartiere rispetto a nuovi impianti ferroviari. Perciò può accadere che le FFS cerchino in un luogo nuove superfici operative idonee, mentre altrove sviluppano ex aree ferroviarie insieme a città e Comuni."
         }
       ],
       "sourceAttributions": [
@@ -377,7 +377,7 @@
       "icon": "station-small",
       "h1": "Come vengono coordinate le esigenze di mobilità e le offerte commerciali in stazione?",
       "shortTitle": "Stazioni e offerte commerciali",
-      "kurzantwort": "Sicurezza, pulizia, buona accessibilità e percorsi fluidi verso i treni sono centrali per ogni stazione. A complemento, negozi, ristorazione e servizi riforniscono i viaggiatori dal mattino alla sera, animando gli spazi. Ampiezza e mix dell’offerta dipendono da dimensioni, ubicazione, affluenza e funzione della singola stazione.",
+      "kurzantwort": "Sicurezza, pulizia e un buon accesso ai treni sono centrali per ogni stazione. A complemento, negozi, ristorazione e servizi riforniscono i viaggiatori dal mattino alla sera, animando gli spazi. Ampiezza e mix dell’offerta dipendono da dimensioni, ubicazione, affluenza e funzione della singola stazione. FFS Immobili assegna di norma gli spazi tramite concorso pubblico, mentre i locatari stabiliscono in autonomia assortimento e prezzi.",
       "instrumentId": null,
       "sourceIds": [
         "src_ebg",
@@ -400,7 +400,7 @@
       "sections": [
         {
           "heading": "La mobilità definisce il quadro",
-          "text": "Nelle stazioni più piccole è prioritario l’accesso diretto ai treni e alle coincidenze. I grandi nodi accolgono invece molti più viaggiatori e necessitano di maggiore spazio per accessi e servizi. Quando l’affluenza cresce o un Comune si sviluppa fortemente attorno alla stazione, le FFS coordinano con la città o il Comune l’ampliamento di accessi, sottopassaggi o atri di stazione."
+          "text": "La funzione ferroviaria viene prima di tutto in ogni stazione. Nelle stazioni più piccole l’attenzione è rivolta all’accesso diretto ai treni e alle coincidenze. I grandi nodi gestiscono flussi elevati di viaggiatori e offrono, oltre ad accessi sicuri, spazio per negozi, ristorazione e servizi."
         },
         {
           "heading": "Le offerte completano il sito",

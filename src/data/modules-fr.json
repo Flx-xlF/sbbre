@@ -334,7 +334,7 @@
         },
         {
           "heading": "Exigences spatiales distinctes entre exploitation ferroviaire et développement d’aires",
-          "text": "Selon sa situation et sa forme, un terrain se prête à différentes missions. Les installations modernes de maintenance et de garage pour longs trains exigent de grandes surfaces planes, une géométrie de voies adaptée, un bon raccordement au réseau et des accès courts pour stabiliser l’horaire. Des parcelles urbaines petites, étroites ou morcelées se prêtent souvent mieux aux logements, bureaux et services de quartier. C’est pourquoi les CFF peuvent rechercher de manière ciblée de nouvelles surfaces d’exploitation adaptées à un endroit, tout en développant ailleurs d’anciennes aires ferroviaires avec les villes et les communes. Avant chaque développement, les besoins ferroviaires actuels et à long terme sont toujours examinés très attentivement."
+          "text": "Selon sa situation et sa forme, un terrain se prête à différentes missions. Les installations modernes de maintenance et de garage pour longs trains exigent de grandes surfaces planes, une géométrie de voies adaptée, un bon raccordement au réseau et des accès courts pour stabiliser l’horaire. Des parcelles plus petites, étroites ou morcelées se prêtent souvent mieux aux logements, bureaux et services de quartier qu’à de nouvelles installations ferroviaires. C’est pourquoi les CFF peuvent rechercher à un endroit de nouvelles surfaces d’exploitation adaptées, tout en développant ailleurs d’anciennes aires ferroviaires avec les villes et les communes."
         }
       ],
       "sourceAttributions": [
@@ -377,7 +377,7 @@
       "icon": "station-small",
       "h1": "Comment les besoins de mobilité et les offres commerciales en gare sont-ils coordonnés ?",
       "shortTitle": "Gares et offres commerciales",
-      "kurzantwort": "La sécurité, la propreté, la qualité des accès et la fluidité des parcours vers les trains sont essentielles pour chaque gare. En complément, commerces, restauration et services approvisionnent les voyageurs du matin au soir et animent les lieux. L’ampleur et le mix de l’offre dépendent de la taille, de la situation, de la fréquentation et de la fonction de chaque gare.",
+      "kurzantwort": "La sécurité, la propreté et un bon accès aux trains sont essentiels pour chaque gare. En complément, commerces, restauration et services approvisionnent les voyageurs du matin au soir et animent les lieux. L’ampleur et le mix de l’offre dépendent de la taille, de la situation, de la fréquentation et de la fonction de chaque gare.",
       "instrumentId": null,
       "sourceIds": [
         "src_ebg",
@@ -400,7 +400,7 @@
       "sections": [
         {
           "heading": "La mobilité fixe le cadre",
-          "text": "Dans les petites gares, la priorité reste l’accès direct aux trains et les correspondances. Les grands nœuds accueillent en revanche beaucoup plus de voyageurs et ont besoin de plus d’espace pour les accès et les services. Lorsque la fréquentation augmente ou qu’une commune se développe fortement autour de la gare, les CFF coordonnent l’adaptation des accès, passages inférieurs ou halls de gare avec la ville ou la commune."
+          "text": "La fonction ferroviaire prime dans chaque gare. Dans les petites gares, l’accent porte sur l’accès direct aux trains et les correspondances. Les grands nœuds gèrent d’importants flux de voyageurs et offrent, outre des accès sûrs, de la place pour des commerces, la restauration et des services."
         },
         {
           "heading": "Les offres complètent le site",
