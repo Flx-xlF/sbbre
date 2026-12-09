@@ -377,7 +377,7 @@
       "icon": "station-small",
       "h1": "Wie werden Mobilitätsanforderungen und kommerzielle Angebote am Bahnhof aufeinander abgestimmt?",
       "shortTitle": "Bahnhöfe und kommerzielle Angebote",
-      "kurzantwort": "Sicherheit, Sauberkeit und ein guter Bahnzugang sind zentral für jeden Bahnhof. Ergänzend versorgen Läden, Gastronomie und Dienstleistungen die Reisenden von früh bis spät und beleben den Ort. Umfang und Mix des Angebots richten sich nach Grösse, Lage, Fahrgastaufkommen und Funktion des jeweiligen Bahnhofs. SBB Immobilien vergibt die Flächen in der Regel öffentlich, während die Mietparteien Sortiment und Preise selbst bestimmen.",
+      "kurzantwort": "Sicherheit, Sauberkeit und ein guter Bahnzugang sind zentral für jeden Bahnhof. Ergänzend versorgen Läden, Gastronomie und Dienstleistungen die Reisenden von früh bis spät und beleben den Ort. Umfang und Mix des Angebots richten sich nach Grösse, Lage, Fahrgastaufkommen und Funktion des jeweiligen Bahnhofs. Die Mietflächen werden in der Regel ausgeschrieben.",
       "instrumentId": null,
       "sourceIds": [
         "src_ebg",
@@ -400,15 +400,11 @@
       "sections": [
         {
           "heading": "Mobilität setzt den Rahmen",
-          "text": "Die Bahnfunktion steht an jedem Bahnhof an erster Stelle. An kleineren Bahnhöfen liegt der Fokus auf dem direkten Ein- und Umsteigen. Grosse Knotenbahnhöfe hingegen bewältigen hohe Fahrgastströme und bieten neben sicheren Zugängen auch Platz für Läden, Gastronomie und Dienstleistungen."
+          "text": "Die Bahnfunktion steht an jedem Bahnhof an erster Stelle. An kleineren Bahnhöfen liegt der Fokus auf dem direkten Ein- und Umsteigen mit einem dazu passenden Angebot an Lokalen und Geschäften. Grosse Knotenbahnhöfe bieten mehr Platz und damit auch Raum für Angebote, die zu einem längeren Verweilen einladen."
         },
         {
-          "heading": "Angebote ergänzen den Standort",
-          "text": "SBB Immobilien gestaltet die vermietbaren Flächen, steuert den passenden Branchenmix und vereinbart Rahmenbedingungen wie Mindestöffnungszeiten. Die Mieterinnen und Mieter führen den Betrieb und bestimmen ihr konkretes Sortiment sowie die Preise."
-        },
-        {
-          "heading": "Mietflächen werden standortbezogen bewirtschaftet",
-          "text": "Die Miete einer Laden- oder Gastronomiefläche richtet sich nach dem jeweiligen Standort. Ein viel besuchter Grossbahnhof bietet ein anderes Kundenpotenzial als ein kleinerer oder mittlerer Bahnhof. Entscheidend sind vor allem Frequenz und genaue Lage im Bahnhof sowie Grösse, Nutzung und Ausbau. So entsteht an grossen wie an kleineren Bahnhöfen ein vielfältiges Angebot für unterschiedliche Bedürfnisse und Budgets."
+          "heading": "Vielfältige Angebote für jeden Standort",
+          "text": "SBB Immobilien gestaltet die vermietbaren Flächen, steuert den passenden Branchenmix und vereinbart Rahmenbedingungen wie Mindestöffnungszeiten. Die Mieterinnen und Mieter führen den Betrieb und bestimmen ihr konkretes Sortiment sowie die Preise. Die Miete einer Laden- oder Gastronomiefläche richtet sich nach dem jeweiligen Standort, vor allem nach Frequenz, Lage im Bahnhof, Grösse und Ausbau. So entsteht an grossen wie an kleineren Bahnhöfen ein vielfältiges Angebot für unterschiedliche Bedürfnisse und Budgets."
         },
         {
           "heading": "Wie Mietflächen im Bahnhof vergeben werden",

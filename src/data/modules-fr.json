@@ -377,7 +377,7 @@
       "icon": "station-small",
       "h1": "Comment les besoins de mobilité et les offres commerciales en gare sont-ils coordonnés ?",
       "shortTitle": "Gares et offres commerciales",
-      "kurzantwort": "La sécurité, la propreté et un bon accès aux trains sont essentiels pour chaque gare. En complément, commerces, restauration et services approvisionnent les voyageurs du matin au soir et animent les lieux. L’ampleur et le mix de l’offre dépendent de la taille, de la situation, de la fréquentation et de la fonction de chaque gare.",
+      "kurzantwort": "La sécurité, la propreté et un bon accès aux trains sont essentiels pour chaque gare. En complément, commerces, restauration et services approvisionnent les voyageurs du matin au soir et animent les lieux. L’ampleur et le mix de l’offre dépendent de la taille, de la situation, de la fréquentation et de la fonction de chaque gare. Les surfaces locatives sont en règle générale mises au concours.",
       "instrumentId": null,
       "sourceIds": [
         "src_ebg",
@@ -400,15 +400,11 @@
       "sections": [
         {
           "heading": "La mobilité fixe le cadre",
-          "text": "La fonction ferroviaire prime dans chaque gare. Dans les petites gares, l’accent porte sur l’accès direct aux trains et les correspondances. Les grands nœuds gèrent d’importants flux de voyageurs et offrent, outre des accès sûrs, de la place pour des commerces, la restauration et des services."
+          "text": "La fonction ferroviaire prime dans chaque gare. Dans les petites gares, l’accent porte sur l’accès direct aux trains et les correspondances, avec une offre adaptée de locaux et de commerces. Les grands nœuds offrent davantage de place et donc aussi de l’espace pour des offres qui invitent à s’attarder."
         },
         {
-          "heading": "Les offres complètent le site",
-          "text": "CFF Immobilier conçoit les surfaces locatives, pilote le mix de branches et fixe les conditions cadres telles que les heures d’ouverture minimales. Les locataires gèrent l’exploitation et déterminent leur assortiment concret ainsi que les prix."
-        },
-        {
-          "heading": "Les surfaces commerciales sont gérées selon le site",
-          "text": "Le loyer d’une surface commerciale ou de restauration dépend du site concerné. Une grande gare très fréquentée offre un autre potentiel de clientèle qu’une petite ou moyenne gare. La fréquentation et l’emplacement exact dans la gare sont déterminants, ainsi que la surface, l’affectation et l’aménagement. Il en résulte, dans les grandes comme dans les plus petites gares, une offre variée pour différents besoins et budgets."
+          "heading": "Des offres variées pour chaque site",
+          "text": "CFF Immobilier conçoit les surfaces locatives, pilote le mix de branches et fixe les conditions cadres telles que les heures d’ouverture minimales. Les locataires gèrent l’exploitation et déterminent leur assortiment concret ainsi que les prix. Le loyer d’une surface commerciale ou de restauration dépend du site concerné, notamment de la fréquentation, de l’emplacement dans la gare, de la surface et de l’aménagement. Il en résulte, dans les grandes comme dans les plus petites gares, une offre variée pour différents besoins et budgets."
         },
         {
           "heading": "Comment les surfaces commerciales en gare sont attribuées",
