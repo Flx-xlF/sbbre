@@ -1049,11 +1049,17 @@ body {
 
 .module-open-grid.is-single-column {
   display: block;
-  max-width: 52rem;
+  max-width: 100%;
+}
+
+.module-open-grid.is-single-column .kurzantwort-lead,
+.module-open-grid.is-single-column .dd-sub-section {
+  max-width: 64rem;
 }
 
 .module-visual.is-inline {
-  margin: 1.5rem 0;
+  margin: 1.75rem 0;
+  max-width: 100%;
 }
 
 .module-open-grid > .kurzantwort-lead {
