@@ -66,7 +66,6 @@ function renderStaticInstrument(id, iconHtml, title, sceneId, caption, lang) {
       </div>
       <figure class="scene-stage">
         ${renderScene(sceneId, caption, lang)}
-        <figcaption class="scene-caption">ⓘ ${caption}</figcaption>
       </figure>
     </div>
   `;
