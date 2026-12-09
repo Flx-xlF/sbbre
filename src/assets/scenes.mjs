@@ -121,7 +121,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
           <polygon points="526,214.5 534,218 526,221.5" fill="#EB0000"/>
           <circle cx="364" cy="218" r="2" fill="#EB0000"/>
           <circle cx="450" cy="218" r="2" fill="#EB0000"/>
-          <text x="407" y="236" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.5" font-weight="700">${t('Personenunterführung: Gleise, Perron & Bahnhof', 'Passage inférieur : voies, quai & gare', 'Sottopassaggio: binari, marciapiede & stazione')}</text>
+          <text x="407" y="236" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.5" font-weight="700">${t('Personenunterführung & Bahnhofzugang', 'Passage inférieur & accès à la gare', 'Sottopassaggio & accesso alla stazione')}</text>
           ${badge(406, 18, '', t('Mobilität', 'Mobilité', 'Mobilità'), '#2D327D')}
         </g>
 
@@ -295,12 +295,12 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
         <g class="scene-zone" data-housing="sbb-model" tabindex="0" role="button" style="cursor:pointer;">
           <rect x="222" y="180" width="196" height="46" rx="8" fill="#EDF2FB" stroke="#2D327D" stroke-width="1.3"/>
           <text x="320" y="199" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.8" font-weight="700">${t('Preisgünstig (SBB)', 'Loyer modéré (CFF)', 'Pigione moderata (FFS)')}</text>
-          <text x="320" y="214" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.6">${t('Eigene Wohnungen · unter Marktniveau', 'Parc et projets CFF · sous le marché', 'Parco e progetti FFS · sotto mercato')}</text>
+          <text x="320" y="214" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.6">${t('Günstiger als 50 % im Umfeld', 'Moins chers que 50 % des environs', 'Meno cari del 50 % nei dintorni')}</text>
         </g>
         <g class="scene-zone" data-housing="coop" tabindex="0" role="button" style="cursor:pointer;">
           <rect x="428" y="180" width="196" height="46" rx="8" fill="#FFF8F8" stroke="#EB0000" stroke-width="1.2"/>
           <text x="526" y="199" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="9.8" font-weight="700">${t('Gemeinnützig (Baurecht)', 'Utilité publique (superficie)', 'Utilità pubblica (superficie)')}</text>
-          <text x="526" y="214" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="8.6">${t('Genossenschaften · oft Kostenmiete', 'Coopératives · souvent loyer coûtant', 'Cooperative · spesso pigione ai costi')}</text>
+          <text x="526" y="214" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="8.6">${t('Im Baurecht · eigene Statuten', 'Droit de superficie · statuts propres', 'Diritto di superficie · statuti propri')}</text>
         </g>
       `);
 
@@ -452,7 +452,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
           <text x="51" y="99" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.6" font-weight="700">${t('SBB', 'CFF', 'FFS')}</text>
           <text x="101" y="99" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="8.6" font-weight="700">${t('Partner', 'Part.', 'Partner')}</text>
           <rect x="14" y="114" width="124" height="26" fill="#5A5A5A"/>
-          <text x="76" y="131" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="9.2" font-weight="700">${t('Geteiltes Eigentum', 'Propriété partagée', 'Proprietà condivisa')}</text>
+          <text x="76" y="131" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="9.2" font-weight="700">${t('Vertragliche Partnerschaft', 'Partenariat contractuel', 'Partenariato contrattuale')}</text>
           <text x="76" y="166" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="10.2" font-weight="700">${t('→ Anteilige Erträge', '→ Revenus partagés', '→ Ricavi ripartiti')}</text>
         </g>
 
@@ -508,14 +508,14 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
           <text x="534" y="184" text-anchor="middle" fill="#555555" font-family="${sans}" font-size="8.2">${t('Baurechtszinsen & Übrige', 'Rentes de superficie & autres', 'Canoni di superficie & altri')}</text>
         </g>
 
-        <!-- 3. Systembeiträge / Entlastung öffentliche Hand -->
+        <!-- 3. Systembeiträge -->
         <g class="scene-zone" data-fin="result" tabindex="0" role="button" style="cursor:pointer;">
           <rect x="134" y="109" width="260" height="34" fill="#E6E6E6"/>
-          <text x="264" y="123" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="9.2" font-weight="700">${t('Ausgleichszahlungen', 'Paiements compensatoires', 'Pagamenti compensativi')}</text>
-          <text x="264" y="136" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="8.2">${t('Infrastruktur / Konzernbereiche (inkl. PK)', 'Infrastructure / groupe (incl. CP)', 'Infrastruttura / Gruppo (incl. CP)')}</text>
+          <text x="264" y="123" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="9.2" font-weight="700">${t('Ausgleichszahlung & PK-Beiträge', 'Paiement compensatoire & CP', 'Pagamento compensativo & CP')}</text>
+          <text x="264" y="136" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="8.2">${t('Gemäss Vorgaben des Bundesrates', 'Selon directives du Conseil fédéral', 'Secondo direttive del Consiglio federale')}</text>
           <path d="M129 110H125C123 110 123 112 123 116V122C123 125 121 126 118 126C121 126 123 127 123 130V136C123 140 123 142 125 142H129" fill="none" stroke="#EB0000" stroke-width="1.5" stroke-linecap="round"/>
-          <text x="64" y="122" text-anchor="middle" fill="#EB0000" font-family="${sans}" font-size="9.2" font-weight="700">${t('Entlastung', 'Allègement', 'Sgravio')}</text>
-          <text x="64" y="134" text-anchor="middle" fill="#EB0000" font-family="${sans}" font-size="9.2" font-weight="700">${t('öffentliche Hand', 'collectivités', 'ente pubblico')}</text>
+          <text x="64" y="122" text-anchor="middle" fill="#EB0000" font-family="${sans}" font-size="9.2" font-weight="700">${t('100 %', '100 %', '100 %')}</text>
+          <text x="64" y="134" text-anchor="middle" fill="#EB0000" font-family="${sans}" font-size="9.2" font-weight="700">${t('im Bahnsystem', 'dans le rail', 'nella ferrovia')}</text>
         </g>
 
         <!-- Trennlinie & Reihe 2: Investitionsrechnung (IR) + BIF -->
@@ -531,7 +531,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
 
         <g class="scene-zone" data-fin="bif" tabindex="0" role="button" style="cursor:pointer;">
           <rect x="466" y="208" width="198" height="44" rx="6" fill="#FFF8F8" stroke="#EB0000" stroke-width="1.2" stroke-dasharray="4 3"/>
-          <text x="565" y="224" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="9" font-weight="700">${t('Keine BIF-Mittel bei Immobilien', 'Aucun fonds FIF pour l’immobilier', 'Nessun fondo FIF per gli immobili')}</text>
+          <text x="565" y="224" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="9" font-weight="700">${t('Getrennt vom BIF', 'Séparé du FIF', 'Separato dal FIF')}</text>
           <text x="565" y="240" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="8.1">${t('Schienennetz läuft über Bund & BIF', 'Réseau ferré via Confédération & FIF', 'Rete ferroviaria via Confederazione & FIF')}</text>
         </g>
       `);
@@ -556,7 +556,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
         <text x="243" y="19.5" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.6" font-weight="700">${t('1998–2006 · Aufbau, Bündelung & Bereinigung', '1998–2006 · Création, regroupement & apurement', '1998–2006 · Avvio, accorpamento & rettifica')}</text>
         <line x1="372" y1="10" x2="372" y2="190" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="3 3"/>
         <rect x="378" y="6" width="200" height="20" rx="4" fill="#FFF8F8"/>
-        <text x="478" y="19.5" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="8.6" font-weight="700">${t('Ab 2007 · PK, Fix-Infra & Halten', 'Dès 2007 · CP, Infra fixe & détention', 'Dal 2007 · CP, Infra fissa & mantenimento')}</text>
+        <text x="478" y="19.5" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="8.6" font-weight="700">${t('Ab 2007 · PK, Fix-Infra & Division', 'Dès 2007 · CP, Infra fixe & division', 'Dal 2007 · CP, Infra fissa & divisione')}</text>
 
         <!-- Rechter Zielpunkt: Heute -->
         <rect x="586" y="34" width="82" height="154" rx="8" fill="#EDF2FB" stroke="#2D327D" stroke-width="1.4"/>
@@ -587,7 +587,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
           <path d="M114 164H586" stroke="#212121" stroke-width="3"/>
           <text x="124" y="152" fill="#212121" font-family="${sans}" font-size="9.6" font-weight="700">${t('Strategie', 'Stratégie', 'Strategia')}</text>
           <circle cx="218" cy="164" r="5.5" fill="#212121"/><text x="218" y="182" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="9" font-weight="700">${t('2001 Strategie', '2001 Stratégie', '2001 Strategia')}</text>
-          <circle cx="442" cy="164" r="5.5" fill="#212121"/><text x="438" y="182" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="9" font-weight="700">${t('2011 Eigeninvest.', '2011 Invest. propres', '2011 Invest. propri')}</text>
+          <circle cx="442" cy="164" r="5.5" fill="#212121"/><text x="438" y="182" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="9" font-weight="700">${t('Eigeninvestitionen', 'Invest. propres', 'Invest. propri')}</text>
           <circle cx="538" cy="164" r="6.5" fill="#EB0000"/><text x="538" y="182" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="9" font-weight="700">${t('2019 Halten', '2019 Détenir', '2019 Mantenere')}</text>
         </g>
       `);
@@ -1139,7 +1139,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <!-- Federal Council (Right inside Header Banner) -->
             <rect x="426" y="24" width="228" height="72" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
             <text x="438" y="47" fill="#2D327D" font-family="${sans}" font-size="12" font-weight="700">${t('EIGNERSTEUERUNG · BUNDESRAT', 'PILOTAGE · CONSEIL FÉDÉRAL', 'REGIA · CONSIGLIO FEDERALE')}</text>
-            <text x="438" y="66" fill="#151515" font-family="${sans}" font-size="12" font-weight="700">${t('Vierjährige strategische Ziele', 'Objectifs stratégiques (4 ans)', 'Obiettivi strategici (4 anni)')}</text>
+            <text x="438" y="66" fill="#151515" font-family="${sans}" font-size="12" font-weight="700">${t('Strategische Ziele des Bundesrates', 'Objectifs stratégiques du Conseil fédéral', 'Obiettivi strategici del Consiglio federale')}</text>
             <text x="438" y="83" fill="#4A5568" font-family="${sans}" font-size="11.2">${t('Bahnhöfe, Erträge & Ausgleich', 'Gares, produits & compensation', 'Stazioni, ricavi & compensazione')}</text>
 
             <!-- Anchored Callouts Linking Mandate Directly to On-Site Buildings & Ownership Perimeter -->
@@ -1147,7 +1147,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <circle cx="256" cy="216" r="3.5" fill="#2D327D"/>
             <line x1="110" y1="185" x2="110" y2="448" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="4 3"/>
             <circle cx="110" cy="448" r="3.5" fill="#2D327D"/>
-            ${mapBadge(14, 162, 'building', t('Ab 2001 · SBB Immobilien', 'Dès 2001 · CFF Immobilier', 'Dal 2001 · FFS Immobili'), t('Eigene Einheit innerhalb der SBB AG', 'Unité propre au sein de CFF SA', 'Unità propria all’interno di FFS SA'), { accent: '#2D327D', align: 'left' })}
+            ${mapBadge(14, 162, 'building', t('2001–2009 · SBB Immobilien', '2001–2009 · CFF Immobilier', '2001–2009 · FFS Immobili'), t('Eigene Einheit innerhalb der SBB AG', 'Unité propre au sein de CFF SA', 'Unità propria all’interno di FFS SA'), { accent: '#2D327D', align: 'left' })}
 
             <line x1="478" y1="185" x2="444" y2="204" stroke="#2D327D" stroke-width="1.6"/>
             <circle cx="444" cy="204" r="3.5" fill="#2D327D"/>

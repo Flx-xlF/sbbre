@@ -224,7 +224,7 @@ export function renderCasualStory(data, lang, getIcon, renderModuleInnerFn, sour
 
   // Stage 4: Operative Rolle heute (Vier Aufgaben am selben Standort)
   const beat4Html = `
-    <article class="panorama-beat" id="aufgaben" data-pano-beat="4" data-stage-caption="${esc(s4a.stageCaption || s4a.overviewLabel || s4a.overline)}">
+    <article class="panorama-beat" id="aufgaben" data-pano-beat="4" data-stage-caption="${esc(s4a.stageCaption || s4a.overline)}">
       <div class="step-header">
         <div class="beat-meta-row">
           <div class="block-overline">${esc(s4a.overline)}</div>
@@ -233,10 +233,9 @@ export function renderCasualStory(data, lang, getIcon, renderModuleInnerFn, sour
         <h2>${esc(s4a.title)}</h2>
         ${(s4a.paragraphs || []).map(p => `<p class="step-lead">${esc(p)}</p>`).join('')}
       </div>
-      ${renderMobileInlineStage(4, s4a.stageCaption || s4a.overviewLabel || s4a.overline)}
+      ${renderMobileInlineStage(4, s4a.stageCaption || s4a.overline)}
 
       <div class="step2-open-wrap">
-        ${s4a.overviewText ? `<p class="step2-overview-lead">${esc(s4a.overviewText)}</p>` : ''}
         <div class="step2-open-list">
           ${s4a.functions.map(fn => `
               <article class="step2-open-card">

@@ -1047,6 +1047,15 @@ body {
   align-items: start;
 }
 
+.module-open-grid.is-single-column {
+  display: block;
+  max-width: 52rem;
+}
+
+.module-visual.is-inline {
+  margin: 1.5rem 0;
+}
+
 .module-open-grid > .kurzantwort-lead {
   grid-area: lead;
   margin-bottom: 0;

@@ -145,11 +145,6 @@
         }
       ],
       "instrumentId": "timeline-history",
-      "haeufigeFrage": {
-        "question": "Quel rôle la caisse de pensions a-t-elle joué dans la création de CFF Immobilier ?",
-        "einordnung": "CFF Immobilier est né entre 2001 et 2003 directement dans le prolongement de la réforme ferroviaire de 1998/1999 et de la nouvelle structure de CFF SA.",
-        "entscheidenderPunkt": "L’assainissement de la caisse de pensions n’a été décidé qu’en 2006 ; les contributions correspondantes s’y sont ajoutées ultérieurement dès 2007."
-      },
       "sourceIds": [
         "src_sbbg",
         "src_sbb_geschichte",
@@ -191,7 +186,10 @@
         "term_sbb_ag",
         "term_sbb_immo"
       ],
-      "relatedFaqIds": [],
+      "relatedFaqIds": [
+        "F03",
+        "F01"
+      ],
       "bridgeSummary": "Chronologie de la réforme ferroviaire de 1998/1999 au regroupement et à la détention durable."
     },
     {
@@ -220,12 +218,7 @@
           "text": "L’organe de révision externe contrôle les comptes annuels et le Contrôle fédéral des finances examine des thèmes ciblés selon son mandat légal. En outre, le Parlement exerce la haute surveillance et les tribunaux statuent sur les recours."
         }
       ],
-      "instrumentId": "inst4-governance",
-      "haeufigeFrage": {
-        "question": "Comment s’articulent surveillance, révision et contrôle juridique chez CFF Immobilier ?",
-        "einordnung": "Les tâches s’articulent à des niveaux clairs : le Conseil fédéral fixe les objectifs stratégiques et les vérifie dans le rapport du propriétaire ; les CFF et CFF Immobilier assurent la mise en œuvre opérationnelle ; l’Office fédéral des transports, les cantons et les communes décident des projets concrets.",
-        "entscheidenderPunkt": "Indépendamment, organe de révision, Contrôle fédéral des finances, Parlement et tribunaux assurent le contrôle financier, politique et juridique selon leur mandat légal respectif."
-      },
+      "instrumentId": null,
       "sourceIds": [
         "src_sbbg",
         "src_eignerziele",
@@ -253,52 +246,6 @@
           "label": "08 Compensation"
         }
       ],
-      "matrix": {
-        "caption": "Vue d’ensemble des rôles (ni séquence linéaire, ni hiérarchie)",
-        "headers": [
-          "Niveau",
-          "Acteur",
-          "Tâche"
-        ],
-        "groupBreakAt": 4,
-        "rows": [
-          [
-            "Pilotage du propriétaire",
-            "Conseil fédéral",
-            "Fixer les objectifs stratégiques et en vérifier l’atteinte dans le rapport du propriétaire (Confédération dans ses rôles de propriétaire, commanditaire, régulateur et surveillance)"
-          ],
-          [
-            "Législation et haute surveillance",
-            "Chambres fédérales",
-            "Législation, financement et haute surveillance parlementaire"
-          ],
-          [
-            "Direction d’entreprise",
-            "Conseil d’administration et direction du groupe",
-            "Stratégie, conduite et décisions selon l’ordre des compétences"
-          ],
-          [
-            "Mise en œuvre",
-            "CFF Immobilier",
-            "Tâches immobilières dans le cadre du groupe"
-          ],
-          [
-            "Planification et autorisation",
-            "Confédération, cantons et communes",
-            "Tâches selon le projet et la procédure applicable"
-          ],
-          [
-            "Révision et surveillance financière",
-            "Organe de révision et CDF",
-            "Contrôles distincts selon le mandat respectif"
-          ],
-          [
-            "Contrôle juridique",
-            "Tribunaux et instances de recours",
-            "Examen des décisions contestées"
-          ]
-        ]
-      },
       "sourceAttributions": [
         {
           "sourceId": "src_sbbg",
@@ -331,8 +278,10 @@
         "term_sbb_immo",
         "term_pgv_rpg"
       ],
-      "hideClosingBoxInAccordion": true,
-      "relatedFaqIds": [],
+      "relatedFaqIds": [
+        "F08",
+        "F12"
+      ],
       "bridgeSummary": "Pilotage par les objectifs fédéraux, haute surveillance parlementaire, révision et CDF."
     },
     {
@@ -344,11 +293,6 @@
       "shortTitle": "Aperçu du portefeuille immobilier",
       "kurzantwort": "Un chemin de fer fiable nécessite bien plus que des voies : des gares pour les voyageurs, des ateliers et bâtiments techniques pour l’exploitation, ainsi que des bureaux, logements et aires. Division de CFF SA, CFF Immobilier entretient, gère et développe tout ce parc. Il s’organise en trois volets : Gares, Objets d’exploitation et Immeubles de placement.",
       "instrumentId": "inst1-portfolio",
-      "haeufigeFrage": {
-        "question": "Comment se compose le portefeuille immobilier des CFF ?",
-        "einordnung": "CFF Immobilier structure son parc en trois portefeuilles : Gares, Objets d’exploitation et Immeubles de placement. Immeubles existants et nouveaux projets de développement se retrouvent dans chacun de ces trois volets.",
-        "entscheidenderPunkt": "Chaque bâtiment appartient toujours à un seul portefeuille : une gare reste toujours dans le portefeuille Gares, même si elle réunit accès aux trains, commerces et locaux techniques. CFF SA demeure l’unique propriétaire juridique."
-      },
       "sourceIds": [
         "src_sbbg",
         "src_eignerziele",
@@ -421,7 +365,9 @@
         "term_anlageobjekt",
         "term_entwicklungsareal"
       ],
-      "relatedFaqIds": [],
+      "relatedFaqIds": [
+        "F06"
+      ],
       "bridgeSummary": "Articulation entre gares, bâtiments d’exploitation, immeubles de placement et aires au sein de CFF SA."
     },
     {
@@ -432,12 +378,7 @@
       "h1": "Comment les besoins de mobilité et les offres commerciales en gare sont-ils coordonnés ?",
       "shortTitle": "Gares et offres commerciales",
       "kurzantwort": "La sécurité, la propreté, la qualité des accès et la fluidité des parcours vers les trains sont essentielles pour chaque gare. En complément, commerces, restauration et services approvisionnent les voyageurs du matin au soir et animent les lieux. L’ampleur et le mix de l’offre dépendent de la taille, de la situation, de la fréquentation et de la fonction de chaque gare.",
-      "instrumentId": "inst1-station",
-      "haeufigeFrage": {
-        "question": "Quelle fonction remplissent les commerces, la restauration et les services dans les gares ?",
-        "einordnung": "Ils rendent la gare plus vivante et agréable ; dans les passages inférieurs ou aux heures creuses en particulier, cela renforce aussi le sentiment de sécurité.",
-        "entscheidenderPunkt": "En parallèle, ils génèrent des revenus courants pour les CFF et le système ferroviaire, la sécurité et la fluidité d’accès aux trains gardant toujours la priorité."
-      },
+      "instrumentId": null,
       "sourceIds": [
         "src_ebg",
         "src_sbb_gb",
@@ -501,7 +442,9 @@
         "term_betriebsobjekt",
         "term_ausschreibung_bahnhof"
       ],
-      "relatedFaqIds": [],
+      "relatedFaqIds": [
+        "F05"
+      ],
       "bridgeSummary": "Coordination des flux de voyageurs, de la sécurité, du mix commercial et des appels d’offres en gare."
     },
     {
@@ -513,11 +456,6 @@
       "shortTitle": "Procédures et participation",
       "kurzantwort": "Pour les aires ferroviaires, CFF SA clarifie d’abord les besoins actuels et futurs du rail ainsi que les intérêts d’exploitation et stratégiques. En tant que propriétaire, elle examine les affectations possibles et décide dans son champ de compétences de la suite du projet. Les autorités compétentes et les possibilités de participation dépendent du fait qu’il s’agisse d’installations ferroviaires ou d’une nouvelle affectation du site.",
       "instrumentId": "inst2-process",
-      "haeufigeFrage": {
-        "question": "Quand une surface ferroviaire sort-elle du droit ferroviaire et qu’est-ce que cela change ?",
-        "einordnung": "La condition préalable est la preuve qu’aucun besoin d’exploitation à long terme ne subsiste ; la surface n’est formellement libérée du droit ferroviaire qu’ensuite.",
-        "entscheidenderPunkt": "Les installations servant principalement à l’exploitation ferroviaire passent, quelle que soit la zone, par la procédure fédérale d’approbation des plans. Un développement immobilier purement non ferroviaire exige en revanche une adaptation du zonage et un permis de construire ordinaire de la commune et du canton."
-      },
       "sourceIds": [
         "src_sbbg",
         "src_ebg",
@@ -551,39 +489,6 @@
           "text": "Les grands développements avancent étape par étape en partenariat étroit avec la ville ou la commune, des premières études aux plans d’affectation et concours d’architecture jusqu’à la construction. CFF et communes invitent souvent très tôt à des séances d’information, ateliers participatifs ou mandats d’étude parallèles. Dès qu’un projet concret existe suivent la participation légale et l’enquête publique. Les personnes touchées peuvent former opposition et contester les décisions en justice."
         }
       ],
-      "matrix": {
-        "caption": "Rôles en un coup d’œil (pas de séquence universelle)",
-        "headers": [
-          "Niveau",
-          "Rôle"
-        ],
-        "rows": [
-          [
-            "CFF SA",
-            "Décisions de propriétaire et de projet dans ses compétences"
-          ],
-          [
-            "Unités internes CFF",
-            "Besoins du rail, exploitation et développement de projet"
-          ],
-          [
-            "Confédération",
-            "Tâches relevant du droit ferroviaire ou fédéral"
-          ],
-          [
-            "Canton / Commune",
-            "Planification directrice, d’affectation et permis de construire"
-          ],
-          [
-            "Public / Personnes touchées",
-            "Participation, oppositions et recours selon la procédure"
-          ],
-          [
-            "Tribunaux",
-            "Contrôle juridique en cas de recours"
-          ]
-        ]
-      },
       "sourceAttributions": [
         {
           "sourceId": "src_sbbg",
@@ -616,7 +521,10 @@
         "term_bahnbedarf_reserve",
         "term_sbb_ag"
       ],
-      "relatedFaqIds": [],
+      "relatedFaqIds": [
+        "F02",
+        "F08"
+      ],
       "bridgeSummary": "Répartition des rôles entre propriétaire, commune, canton, Confédération et population."
     },
     {
@@ -628,11 +536,6 @@
       "shortTitle": "Mixité d’affectation, logement et loyers",
       "kurzantwort": "Sur d’anciennes aires ferroviaires sans besoin ferroviaire à long terme, des logements et des surfaces d’activités peuvent voir le jour si le site et la planification le permettent. Ce qui est construit, comme des bureaux, commerces, logements ou places publiques, dépend des possibilités locales, de la viabilité durable ainsi que d’éventuelles planifications publiques. Sur l’ensemble du portefeuille résidentiel, les CFF visent près de la moitié de logements abordables : soit avec leurs propres logements, soit via des logements rendus possibles au moyen de droits de superficie.",
       "instrumentId": "inst2-housing",
-      "haeufigeFrage": {
-        "question": "Comment CFF Immobilier met-il en œuvre la part visée de logements abordables ?",
-        "einordnung": "La mise en œuvre repose sur deux piliers : les propres logements à loyer modéré des CFF ainsi que des logements rendus possibles par l’octroi de droits de superficie à des maîtres d’ouvrage d’utilité publique, respectivement des coopératives d’habitation.",
-        "entscheidenderPunkt": "Comme la situation, la demande et les règles communales varient d’un lieu à l’autre, la répartition diffère selon les sites ; l’essentiel reste le résultat sur l’ensemble du portefeuille."
-      },
       "sourceIds": [
         "src_rpg",
         "src_zgb_baurecht",
@@ -697,7 +600,10 @@
         "term_baurecht_zgb",
         "term_entwicklungsareal"
       ],
-      "relatedFaqIds": [],
+      "relatedFaqIds": [
+        "F09",
+        "F10"
+      ],
       "bridgeSummary": "Articulation entre emplois, commerces et habitat près des voies ainsi que modèles de logement."
     },
     {
@@ -709,11 +615,6 @@
       "shortTitle": "Détenir, droit de superficie et vente",
       "kurzantwort": "En principe, les CFF conservent la propriété de leurs terrains : ils développent et louent eux-mêmes des secteurs ou cèdent le sol à long terme en droit de superficie. Le choix entre développement propre et droit de superficie dépend de la proximité de l’exploitation ferroviaire, d’éventuelles prescriptions de la commune et du canton et de la viabilité économique. À titre exceptionnel, ils concluent aussi des partenariats, par exemple lorsqu’un projet inclut des parcelles voisines, ou vendent quelques terrains pour apurer le portefeuille.",
       "instrumentId": "inst2-instruments",
-      "haeufigeFrage": {
-        "question": "Comment l’instrument de mise en œuvre est-il choisi ?",
-        "einordnung": "Depuis 2019, la détention à long terme sert de ligne directrice claire : par développement propre ou droit de superficie selon le CC, le sol reste en principe propriété de CFF SA.",
-        "entscheidenderPunkt": "Les ventes se limitent à de rares exceptions d’apurement du portefeuille pour quelques surfaces marginales. Les CFF n’envisagent également un partenariat qu’à titre exceptionnel, lorsqu’un projet inclut des parcelles voisines."
-      },
       "sourceIds": [
         "src_sbbg",
         "src_zgb_baurecht",
@@ -751,46 +652,6 @@
           "text": "Aux grands nœuds ferroviaires proches de l’exploitation, les CFF développent et conservent en règle générale eux-mêmes pour piloter accès, exploitation et aménagement d’un seul tenant. Ils accordent les droits de superficie selon le CC avant tout à des maîtres d’ouvrage d’utilité publique, contribuant ainsi durablement à des logements abordables et à des quartiers mixtes. Les CFF recourent exceptionnellement aux partenariats pour des développements conjoints sur plusieurs parcelles, et des ventes ponctuelles servent à apurer le portefeuille de surfaces marginales."
         }
       ],
-      "matrix": {
-        "caption": "Comparaison des quatre formes (règle générale et exceptions)",
-        "headers": [
-          "Forme",
-          "Propriété / Influence",
-          "Capital",
-          "Risques",
-          "Revenus"
-        ],
-        "rows": [
-          [
-            "Détention / Dév. propre",
-            "à long terme chez CFF",
-            "CFF",
-            "chez CFF",
-            "loyers récurrents"
-          ],
-          [
-            "Droit de superficie",
-            "sol en principe chez CFF",
-            "tiers / CFF selon modèle",
-            "réglés par contrat",
-            "rente de superficie"
-          ],
-          [
-            "Partenariat (exception)",
-            "contrat (propriété partagée)",
-            "selon le projet",
-            "réglés par contrat",
-            "selon le projet"
-          ],
-          [
-            "Vente (exception)",
-            "aucune propriété ni influence directe à long terme des CFF",
-            "aucun lien CFF ultérieur",
-            "transférés",
-            "produit unique"
-          ]
-        ]
-      },
       "sourceAttributions": [
         {
           "sourceId": "src_sbbg",
@@ -824,7 +685,10 @@
         "term_sbb_ag",
         "term_entwicklungsareal"
       ],
-      "relatedFaqIds": [],
+      "relatedFaqIds": [
+        "F04",
+        "F07"
+      ],
       "bridgeSummary": "Comparaison entre détention, droit de superficie et cas d’exception (partenariat et vente)."
     },
     {
@@ -836,10 +700,6 @@
       "shortTitle": "Financement, résultat et mécanismes de paiement",
       "kurzantwort": "CFF Immobilier s’autofinance au sein de CFF SA via ses propres produits et le financement du groupe. Dans le compte de résultat courant, les loyers de tiers, imputations internes et rentes de superficie couvrent exploitation, entretien, amortissements et intérêts ; l’excédent rejoint le résultat global de CFF SA. Les grands projets passent par le compte d’investissement et agissent sur le compte de résultat via les amortissements et intérêts futurs, tandis que compensation et apports à la caisse de pensions suivent les directives fédérales.",
       "instrumentId": "inst3-finance",
-      "haeufigeFrage": {
-        "question": "Comment loyers, résultat de division et autres contributions sont-ils liés ?",
-        "einordnung": "Tous les loyers des commerces, bureaux et logements rejoignent avec les coûts courants le compte de résultat pour former le résultat de division dans le résultat global de CFF SA. Indépendamment des baux individuels, CFF Immobilier verse aussi le paiement compensatoire annuel à CFF Infrastructure et des contributions liées à la caisse de pensions selon les directives du Conseil fédéral."
-      },
       "sourceIds": [
         "src_sbb_gb",
         "src_sbb_geschichte",
@@ -871,49 +731,6 @@
           "label": "02 Contrôle annuel"
         }
       ],
-      "financeSchema": {
-        "tierALabel": "A. Compte de résultat : formation du résultat de division",
-        "ertraege": {
-          "title": "Produits",
-          "items": [
-            "Loyers de tiers",
-            "Produits internes et imputations",
-            "Rentes de superficie",
-            "Autres produits immobiliers",
-            "Selon la période, résultats de cession"
-          ]
-        },
-        "aufwendungen": {
-          "title": "Charges",
-          "items": [
-            "Exploitation et gérance",
-            "Entretien",
-            "Amortissements",
-            "Coûts de financement",
-            "Autres charges d’exploitation"
-          ]
-        },
-        "ergebnis": {
-          "title": "Résultat de division",
-          "sub": "Partie du résultat du groupe CFF (utile à la stabilité financière et au désendettement)"
-        },
-        "tierBLabel": "B. À distinguer · Aucune répartition directe de loyers individuels",
-        "mechanisms": [
-          {
-            "title": "Investissements dans le portefeuille",
-            "text": "CFF Immobilier investit avant tout dans les gares et objets d’exploitation ainsi que dans le développement d’aires ; ces projets passent par le compte d’investissement et sont couverts par des fonds propres et le financement central du groupe CFF."
-          },
-          {
-            "title": "Paiement compensatoire à CFF Infrastructure",
-            "text": "Les objectifs stratégiques du Conseil fédéral prévoient un paiement compensatoire annuel à CFF Infrastructure pour soutenir le maintien de la substance."
-          },
-          {
-            "title": "Contributions liées à la CP",
-            "text": "Engagements liés à l’assainissement, à la stabilisation et aux accords de prêt de la caisse de pensions selon les directives du Conseil fédéral."
-          }
-        ],
-        "footerNote": "Le paiement compensatoire annuel et les contributions à la caisse de pensions reposent sur les objectifs stratégiques du Conseil fédéral, et non sur des loyers individuels."
-      },
       "sections": [
         {
           "heading": "Compte de résultat et compte d’investissement en bref",
@@ -958,8 +775,10 @@
         "term_anlageobjekt",
         "term_betriebsobjekt"
       ],
-      "hideClosingBoxInAccordion": true,
-      "relatedFaqIds": [],
+      "relatedFaqIds": [
+        "F11",
+        "F12"
+      ],
       "bridgeSummary": "Séparation entre compte de résultat, investissements, paiement compensatoire et fonds publics."
     }
   ],
@@ -1029,12 +848,7 @@
           "text": "Gares et passages mènent les voyageurs aux quais et relient les quartiers. Là où le trafic croît, les CFF étendent les accès en alliant performance, bonne culture du bâti, îlots de fraîcheur et espaces accueillants.",
           "boundary": "Compétence : CFF Infrastructure assure voies et quais ; CFF Immobilier gère en principe bâtiments de gare et accès.",
           "deepDiveId": "M02",
-          "deepDiveLabel": "Approfondissement : Gares et offres commerciales",
-          "icon": "train-station-small",
-          "sourceLink": {
-            "href": "#src_story_drehscheibe",
-            "label": "Source : Plaques tournantes (CFF Immobilier)"
-          }
+          "icon": "train-station-small"
         },
         {
           "nr": "2",
@@ -1044,7 +858,6 @@
           "text": "Outre les voies, le rail requiert ateliers de maintenance, postes d’enclenchement, bâtiments techniques et locaux opérationnels, répartis entre halles modernes et édifices ferroviaires historiques.",
           "boundary": "Délimitation : CFF Immobilier gère les bâtiments ; les divisions Voyageurs, Infrastructure et Trafic marchandises assurent l’exploitation ferroviaire.",
           "deepDiveId": "M01",
-          "deepDiveLabel": "Approfondissement : Portefeuille immobilier en bref",
           "icon": "workshop-tracks-small"
         },
         {
@@ -1054,7 +867,6 @@
           "sub": "Commerces, bureaux et logements",
           "text": "Commerces, restauration et services animent la gare et renforcent le confort ainsi que le sentiment de sécurité, la priorité revenant toujours à des flux de voyageurs sûrs. Avec les bureaux et logements voisins, ils génèrent des revenus courants.",
           "deepDiveId": "M02",
-          "deepDiveLabel": "Approfondissement : Gares et offres commerciales",
           "icon": "city-small"
         },
         {
@@ -1065,33 +877,8 @@
           "text": "Là où aucun besoin ferroviaire durable ne subsiste, CFF Immobilier valorise des terrains déjà bâtis pour des logements, des activités et des espaces verts. Par ce développement vers l’intérieur ancré dans la loi sur l’aménagement du territoire, de nouveaux espaces voient le jour en zone déjà bâtie plutôt que sur des surfaces vertes ou agricoles à l’extérieur.",
           "boundary": "Priorité : l’exploitation ferroviaire et ses réserves priment toujours. CFF Immobilier ne développe une parcelle que lorsqu’aucun besoin ferroviaire ne subsiste.",
           "deepDiveId": "M04",
-          "deepDiveLabel": "Approfondissement : Mixité, logement et loyers",
           "icon": "building-tree-small"
         }
-      ],
-      "deepDives": [
-        {
-          "type": "module",
-          "id": "M01",
-          "label": "Approfondissement : Aperçu du portefeuille immobilier des CFF"
-        },
-        {
-          "type": "module",
-          "id": "M02",
-          "label": "Approfondissement : Gares et offres commerciales"
-        },
-        {
-          "type": "module",
-          "id": "M04",
-          "label": "Approfondissement : mixité, logement et loyers"
-        }
-      ],
-      "overviewLabel": "APERÇU · INTERACTION AUTOUR DE LA GARE",
-      "overviewResetLabel": "↺ Les 4 missions (vue d’ensemble)",
-      "overviewTitle": "Pourquoi ces missions vont de pair autour de la gare",
-      "overviewText": "Des accès fluides et des bâtiments d’exploitation fiables assurent le bon fonctionnement du trafic ferroviaire. Parallèlement, commerces et services font de la gare un lieu vivant et sûr au quotidien, tandis que les aires ferroviaires devenues inutiles accueillent de nouveaux logements, emplois et espaces ouverts directement reliés aux transports publics.",
-      "faqRefs": [
-        "F05"
       ],
       "sourceRefs": [
         "src_story_drehscheibe"
@@ -1133,29 +920,7 @@
           "text": "Développer et conserver, droit de superficie ou exceptionnellement partenariat et vente"
         }
       ],
-      "criteriaNote": "L’Office fédéral des transports est compétent pour les installations ferroviaires. Ce qui voit le jour sur les aires libérées, soit l’affectation, les gabarits, la part de logements et les espaces ouverts, est fixé par la commune, le canton et, selon le projet, le parlement ou la population votante dans le cadre des procédures ordinaires d’aménagement.",
-      "deepDives": [
-        {
-          "type": "module",
-          "id": "M03",
-          "label": "Comprendre procédures, autorités et participation"
-        },
-        {
-          "type": "module",
-          "id": "M04",
-          "label": "Distinguer modèles de logement et de loyer"
-        },
-        {
-          "type": "module",
-          "id": "M05",
-          "label": "Comparer les formes de réalisation"
-        }
-      ],
-      "faqRefs": [
-        "F08",
-        "F09",
-        "F10"
-      ]
+      "criteriaNote": "L’Office fédéral des transports est compétent pour les installations ferroviaires. Ce qui voit le jour sur les aires libérées, soit l’affectation, les gabarits, la part de logements et les espaces ouverts, est fixé par la commune, le canton et, selon le projet, le parlement ou la population votante dans le cadre des procédures ordinaires d’aménagement."
     },
     "step4": {
       "nr": "4",
@@ -1187,53 +952,10 @@
         "src_sbb_gb",
         "src_eignerziele",
         "src_efk_2012"
-      ],
-      "deepDives": [
-        {
-          "type": "module",
-          "id": "M06",
-          "label": "Produits, résultat et mécanismes de paiement en détail"
-        }
-      ],
-      "faqRefs": [
-        "F11",
-        "F12"
       ]
     },
     "panoramaTitle": "Un même site ferroviaire au fil du temps",
     "panoramaLegend": "Représentation schématique : un même site ferroviaire illustre des étapes 1 à 6 comment origine, croissance urbaine, mandat politique ainsi que missions et finances actuelles s’articulent.",
-    "panoramaScrubber": [
-      {
-        "stage": "1",
-        "target": "#herkunft",
-        "label": "Origine"
-      },
-      {
-        "stage": "2",
-        "target": "#wertwandel",
-        "label": "Valeur"
-      },
-      {
-        "stage": "3",
-        "target": "#entwicklung",
-        "label": "Mandat"
-      },
-      {
-        "stage": "4",
-        "target": "#aufgaben",
-        "label": "Missions"
-      },
-      {
-        "stage": "5",
-        "target": "#entscheide",
-        "label": "Aires"
-      },
-      {
-        "stage": "6",
-        "target": "#finanzen",
-        "label": "Finances"
-      }
-    ],
     "herkunft": {
       "overline": "Années 1850–1950 : origine du sol",
       "title": "Le sol a été acquis ou échangé",
@@ -1254,22 +976,6 @@
         "src_sbbg",
         "src_entg",
         "src_neugasse_gutachten"
-      ],
-      "deepDives": [
-        {
-          "type": "module",
-          "id": "M08",
-          "label": "Approfondissement : genèse de CFF Immobilier"
-        },
-        {
-          "type": "module",
-          "id": "M03",
-          "label": "Approfondissement : procédures et participation"
-        }
-      ],
-      "faqRefs": [
-        "F01",
-        "F02"
       ]
     },
     "wertwandel": {
@@ -1291,17 +997,6 @@
           "title": "Surfaces plus nécessaires au rail",
           "text": "Ce n’est qu’en l’absence de besoin ferroviaire à long terme que d’autres usages deviennent possibles."
         }
-      ],
-      "deepDives": [
-        {
-          "type": "module",
-          "id": "M01",
-          "label": "Approfondissement : vue d’ensemble du portefeuille"
-        }
-      ],
-      "faqRefs": [
-        "F06",
-        "F07"
       ]
     },
     "entwicklung": {
@@ -1341,22 +1036,6 @@
         "src_sbbg",
         "src_eignerziele",
         "src_sbb_geschichte"
-      ],
-      "deepDives": [
-        {
-          "type": "module",
-          "id": "M08",
-          "label": "Approfondissement : Genèse et évolution depuis 1998/1999"
-        },
-        {
-          "type": "module",
-          "id": "M07",
-          "label": "Approfondissement : Mandat, pilotage et contrôle en détail"
-        }
-      ],
-      "faqRefs": [
-        "F03",
-        "F04"
       ]
     }
   },

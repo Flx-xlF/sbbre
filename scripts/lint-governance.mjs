@@ -279,17 +279,11 @@ for (const lang of LANGUAGES) {
     if (mod.id === 'M08' && mod.timelinePhases) fail(`[${lang}/M08] Dead 'timelinePhases' must stay removed`);
     if (mod.id === 'M08' && mod.factBox) fail(`[${lang}/M08] Dead 'factBox' must stay removed`);
 
-    if (!mod.haeufigeFrage?.question || !mod.haeufigeFrage?.einordnung) {
-      fail(`[${lang}/${mod.id}] Incomplete haeufigeFrage (missing question or einordnung)`);
-    } else {
-      if (!mod.haeufigeFrage.question.trim().endsWith('?')) {
-        fail(`[${lang}/${mod.id}] haeufigeFrage.question must end with '?': "${mod.haeufigeFrage.question}"`);
-      }
-      moduleQuestionSet.add(mod.haeufigeFrage.question.trim().toLowerCase());
-      const val = (mod.haeufigeFrage.einordnung || '').trim();
-      if (/^(Nein|Non|No)\./.test(val)) {
-        fail(`[${lang}/${mod.id}] haeufigeFrage.einordnung must not start with a flat denial ('Nein./Non./No.')`);
-      }
+    if ('haeufigeFrage' in mod) {
+      fail(`[${lang}/${mod.id}] Dead 'haeufigeFrage' must stay removed (use relatedFaqIds)`);
+    }
+    if (!Array.isArray(mod.relatedFaqIds) || !mod.relatedFaqIds.length) {
+      fail(`[${lang}/${mod.id}] Expected non-empty relatedFaqIds`);
     }
 
     if (!Array.isArray(mod.sourceIds) || mod.sourceIds.length < 2 || mod.sourceIds.length > 5) {
@@ -300,9 +294,6 @@ for (const lang of LANGUAGES) {
       }
     }
 
-    if (mod.id === 'M02' && mod.instrumentId !== 'inst1-station') {
-      fail(`[${lang}/${mod.id}] Expected inst1-station`);
-    }
     if (mod.id === 'M03' && mod.instrumentId !== 'inst2-process') {
       fail(`[${lang}/${mod.id}] Expected inst2-process`);
     }
@@ -376,22 +367,12 @@ for (const lang of LANGUAGES) {
       if (Array.isArray(stage.questionsAnswered) && stage.questionsAnswered.length) {
         fail(`[${lang}] casualStory.${stageKey}.questionsAnswered must be empty/removed`);
       }
-      for (const fid of (stage.faqRefs || [])) {
-        if (!seenIds.has(fid)) fail(`[${lang}] casualStory.${stageKey}.faqRefs references unknown id: ${fid}`);
-      }
-      for (const dd of (stage.deepDives || [])) {
-        if ('preview' in dd) fail(`[${lang}] Dead 'deepDives[].preview' must stay removed in ${stageKey}`);
-        if (dd.id) linkedDeepDives.add(dd.id);
-      }
     }
     for (let idx = 0; idx < data.modules.length; idx++) {
       const mod = data.modules[idx];
       const expectedNr = String(idx + 1).padStart(2, '0');
       if (mod.number !== expectedNr) {
         fail(`[${lang}] Module ${mod.id} has number "${mod.number}", expected sequential "${expectedNr}"`);
-      }
-      if (!linkedDeepDives.has(mod.id)) {
-        fail(`[${lang}] Module ${mod.id} is not linked via any casualStory.*.deepDives`);
       }
     }
 

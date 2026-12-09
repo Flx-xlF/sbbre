@@ -457,6 +457,8 @@ function initFaqFilter() {
     if (targetCard && targetCard.hasAttribute('hidden')) {
       applyFilter('all');
     }
+    const det = targetCard?.querySelector('.faq-deep-details');
+    if (det && !det.open) det.open = true;
   };
 
   if (window.location.hash) ensureHashVisible(window.location.hash);

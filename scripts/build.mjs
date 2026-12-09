@@ -452,19 +452,15 @@ function renderModuleBlock(mod, lang, isSinglePage, opts = {}) {
           ${depsHtml}
         </div>
 
-        <div class="module-open-grid">
+        <div class="module-open-grid is-single-column">
           <section class="kurzantwort-lead" id="kurzantwort" aria-label="${esc(ui.kurzantwortLabel)}">
             <p>${esc(mod.kurzantwort)}</p>
           </section>
 
-          <div class="module-visual">
-            ${renderInstrument(mod.instrumentId, lang, getIcon, true)}
-          </div>
-
           <div class="module-editorial-body">
             ${mod.sections && mod.sections.length
               ? `<div class="dd-sections-stack" aria-label="${esc(ui.soFunktioniertEsLabel)}">
-                  ${mod.sections.map(sec => `
+                  ${mod.sections.map((sec, secIdx) => `
                     <section class="dd-sub-section">
                       <h2 class="dd-sub-heading">${esc(sec.heading)}</h2>
                       <p>${esc(sec.text)}</p>
@@ -474,22 +470,23 @@ function renderModuleBlock(mod, lang, isSinglePage, opts = {}) {
                         </ul>
                       ` : ''}
                     </section>
+                    ${secIdx === 0 && mod.instrumentId ? `
+                      <div class="module-visual is-inline">
+                        ${renderInstrument(mod.instrumentId, lang, getIcon, true)}
+                      </div>
+                    ` : ''}
                   `).join('')}
                 </div>`
               : `<section class="narrative-prose" aria-label="${esc(ui.soFunktioniertEsLabel)}">
                   ${(mod.soFunktioniertEs?.paragraphs || []).map(p => `<p>${esc(p)}</p>`).join('')}
-                </section>`}
+                </section>
+                ${mod.instrumentId ? `
+                  <div class="module-visual is-inline">
+                    ${renderInstrument(mod.instrumentId, lang, getIcon, true)}
+                  </div>
+                ` : ''}`}
 
             ${epistemicHtml}
-
-            <section class="haeufige-frage-box" id="orientierungsfrage" aria-label="${esc(ui.haeufigeFrageLabel)}">
-              <div class="orientation-overline">${esc(ui.haeufigeFrageLabel)}</div>
-              <h2>${esc(mod.haeufigeFrage.question)}</h2>
-              ${mod.haeufigeFrage.entscheidenderPunkt ? `
-                <p><strong>${esc(ui.einordnungLabel)}:</strong> ${esc(mod.haeufigeFrage.einordnung)}</p>
-                <p><strong>${esc(ui.entscheidenderPunktLabel)}:</strong> ${esc(mod.haeufigeFrage.entscheidenderPunkt)}</p>
-              ` : `<p>${esc(mod.haeufigeFrage.einordnung)}</p>`}
-            </section>
 
             ${relatedFaqsHtml}
             ${attrSourcesHtml}
@@ -860,7 +857,7 @@ for (const lang of ['de', 'fr', 'it']) {
           isPartOf: { '@id': `${baseUrl}#webpage` },
           speakable: {
             '@type': 'SpeakableSpecification',
-            cssSelector: ['.kurzantwort-lead', '.haeufige-frage-box']
+            cssSelector: ['.kurzantwort-lead']
           },
           ...(modCitations.length ? { citation: modCitations } : {}),
           ...(modRelatedFaqUrls.length ? { relatedLink: modRelatedFaqUrls } : {})
