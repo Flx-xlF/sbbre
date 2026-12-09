@@ -91,7 +91,6 @@ function renderTimelineHistory(lang, iconFn) {
       </div>
       <figure class="scene-stage">
         ${renderScene('scene-10-evolution-arc', caption, lang)}
-        <figcaption class="scene-caption">ⓘ ${caption}</figcaption>
       </figure>
     </div>
   `;

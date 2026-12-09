@@ -399,17 +399,6 @@ function renderModuleBlock(mod, lang, isSinglePage, opts = {}) {
       </div>`
     : '';
 
-  const relatedFaqItems = (isSinglePage && Array.isArray(mod.relatedFaqIds) && mod.relatedFaqIds.length && data.faqHub?.items)
-    ? mod.relatedFaqIds.map(fid => data.faqHub.items.find(it => it.id === fid)).filter(Boolean)
-    : [];
-  const relatedFaqsHtml = relatedFaqItems.length
-    ? `<div class="related-faqs-strip">
-        <strong>${esc(ui.relatedFaqTitle || 'Verwandte Fragen in der Übersicht')}:</strong>
-        <ul>
-          ${relatedFaqItems.map(it => `<li><a href="${esc(homeHref)}#${esc(it.anchor)}">${esc(it.question)} →</a></li>`).join('')}
-        </ul>
-      </div>`
-    : '';
 
   return `
     <article class="band module-section ${bandClass}" id="${mod.id}">
@@ -488,7 +477,6 @@ function renderModuleBlock(mod, lang, isSinglePage, opts = {}) {
 
             ${epistemicHtml}
 
-            ${relatedFaqsHtml}
             ${attrSourcesHtml}
             ${glossaryLinksHtml}
           </div>
