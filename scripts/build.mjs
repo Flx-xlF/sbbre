@@ -378,15 +378,6 @@ function renderModuleBlock(mod, lang, isSinglePage, opts = {}) {
       </div>`
     : `<div class="sources-compact"><ul class="sources-pills">${sourcesHtml}</ul></div>`;
 
-  const glossaryLinksHtml = isSinglePage && mod.glossaryKeys && mod.glossaryKeys.length
-    ? `<div class="glossary-backlinks">
-        <strong>${esc(ui.glossaryLinksLabel || ui.glossaryTitle)}:</strong>
-        ${mod.glossaryKeys.map(k => {
-          const termObj = terminology[k]?.[lang];
-          return termObj ? `<a href="${esc(homeHref)}#${esc(k)}">${esc(termObj.term)}</a>` : '';
-        }).filter(Boolean).join(' · ')}
-      </div>`
-    : '';
 
   const epistemicHtml = isSinglePage && mod.epistemicNotes && mod.epistemicNotes.length
     ? `<div class="epistemic-notes-grid">
@@ -478,7 +469,6 @@ function renderModuleBlock(mod, lang, isSinglePage, opts = {}) {
             ${epistemicHtml}
 
             ${attrSourcesHtml}
-            ${glossaryLinksHtml}
           </div>
         </div>
         ${isSinglePage ? renderChapterPager(lang, mod.id, { modHref: modHrefFn, overviewHref: `${homeHref}#vertiefungen` }) : ''}
