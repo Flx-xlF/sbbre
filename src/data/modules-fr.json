@@ -199,23 +199,19 @@
       "icon": "governance-layers-small",
       "h1": "Comment mandat, responsabilité et contrôle sont-ils répartis ?",
       "shortTitle": "Pilotage et contrôle",
-      "kurzantwort": "En tant que propriétaire, le Conseil fédéral fixe le cadre stratégique et vérifie si les CFF atteignent leurs objectifs. Le conseil d’administration et la direction du groupe assument la responsabilité entrepreneuriale. Confédération, cantons et communes statuent sur les projets concrets selon leurs compétences. Indépendamment, organe de révision, Contrôle fédéral des finances, Parlement et tribunaux exercent leur mandat légal.",
+      "kurzantwort": "En tant que propriétaire, le Conseil fédéral fixe le cadre stratégique et vérifie si les CFF atteignent les objectifs fixés. Le conseil d’administration et la direction du groupe assument la responsabilité entrepreneuriale. Confédération, cantons et communes statuent sur les projets concrets selon leurs compétences. Indépendamment, organe de révision, Contrôle fédéral des finances, Parlement et tribunaux exercent leur mandat légal.",
       "sections": [
         {
           "heading": "Pilotage du propriétaire et quatre rôles de la Confédération",
           "text": "Dans ses objectifs stratégiques, le Conseil fédéral associe attentes de transport, d’aménagement et d’économie : gares accessibles et attractives, culture du bâti soignée, coordination étroite avec les autorités, revenus durables et contributions à CFF Infrastructure et à la caisse de pensions. La Confédération intervient selon quatre rôles distincts : propriétaire, commanditaire, régulateur et autorité de surveillance. Chaque année, le Conseil fédéral vérifie l’atteinte de ces objectifs dans son rapport au Parlement ; la mise en œuvre opérationnelle revient aux CFF."
         },
         {
-          "heading": "Conduite de l’entreprise et ordre interne des compétences",
-          "text": "Le conseil d’administration, la direction du groupe et CFF Immobilier travaillent selon la loi, les statuts et l’ordre interne des compétences. Le niveau qui valide un projet ou un investissement dépend de sa nature, de sa portée et de son montant financier."
+          "heading": "Conduite de l’entreprise au sein des CFF",
+          "text": "Au sein des CFF, le conseil d’administration, la direction du groupe et CFF Immobilier définissent ensemble la mise en œuvre des directives. L’instance qui valide un projet ou un investissement dépend de sa taille et de sa portée."
         },
         {
-          "heading": "Procédures publiques de planification et d’autorisation",
-          "text": "L’Office fédéral des transports examine et approuve les installations ferroviaires selon le droit ferroviaire, tandis que cantons et communes se prononcent sur les zones et permis de construire des projets d’aire dans l’aménagement ordinaire du territoire."
-        },
-        {
-          "heading": "Audit indépendant, haute surveillance et tribunaux",
-          "text": "L’organe de révision externe contrôle les comptes annuels et le Contrôle fédéral des finances examine des thèmes ciblés selon son mandat légal. En outre, le Parlement exerce la haute surveillance et les tribunaux statuent sur les recours."
+          "heading": "Autorisations publiques et contrôle indépendant",
+          "text": "Les compétences sont clairement réparties : l’Office fédéral des transports approuve les installations ferroviaires, tandis que cantons et communes décident de l’affectation et des permis de construire pour les aires. Indépendamment, l’organe de révision externe contrôle les comptes annuels et le Contrôle fédéral des finances examine des domaines ciblés. Le Parlement exerce la haute surveillance et les tribunaux statuent sur les recours."
         }
       ],
       "instrumentId": null,

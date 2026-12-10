@@ -199,23 +199,19 @@
       "icon": "governance-layers-small",
       "h1": "Come sono distribuiti mandato, responsabilità e controllo?",
       "shortTitle": "Guida e controllo",
-      "kurzantwort": "Quale proprietario, il Consiglio federale definisce il quadro strategico e verifica se le FFS raggiungono gli obiettivi. Consiglio di amministrazione e direzione del gruppo assumono la responsabilità aziendale. Sui progetti concreti decidono Confederazione, Cantoni e Comuni secondo le rispettive competenze. In modo indipendente, ufficio di revisione, Controllo federale delle finanze, Parlamento e tribunali operano secondo il proprio mandato legale.",
+      "kurzantwort": "Quale proprietario, il Consiglio federale definisce il quadro strategico e verifica se le FFS raggiungono gli obiettivi fissati. Consiglio di amministrazione e direzione del gruppo assumono la responsabilità aziendale. Sui progetti concreti decidono Confederazione, Cantoni e Comuni secondo le rispettive competenze. In modo indipendente, ufficio di revisione, Controllo federale delle finanze, Parlamento e tribunali operano secondo il proprio mandato legale.",
       "sections": [
         {
           "heading": "Indirizzo del proprietario e quattro ruoli della Confederazione",
           "text": "Nei propri obiettivi strategici il Consiglio federale coniuga aspettative su traffico, territorio ed economia: stazioni accessibili e attrattive, cura della cultura edilizia, stretto coordinamento con le autorità, ricavi duraturi nonché contributi a FFS Infrastruttura e Cassa pensioni. La Confederazione svolge quattro ruoli distinti: proprietario, committente, regolatore e vigilanza. Ogni anno il Consiglio federale verifica il raggiungimento degli obiettivi nel proprio rapporto al Parlamento; l’attuazione operativa spetta alle FFS."
         },
         {
-          "heading": "Conduzione aziendale e competenze interne delle FFS",
-          "text": "Consiglio di amministrazione, direzione del gruppo e FFS Immobili operano secondo legge, statuti e ordine interno delle competenze. Il livello che approva un singolo progetto o investimento dipende da natura, portata e ammontare finanziario dell’operazione."
+          "heading": "Conduzione aziendale all’interno delle FFS",
+          "text": "All’interno delle FFS, Consiglio di amministrazione, direzione del gruppo e FFS Immobili definiscono insieme l’attuazione delle direttive. L’istanza che approva un singolo progetto o investimento dipende dalla sua dimensione e portata."
         },
         {
-          "heading": "Procedure pubbliche di pianificazione e autorizzazione",
-          "text": "L’Ufficio federale dei trasporti esamina e approva gli impianti ferroviari secondo il diritto ferroviario, mentre Cantoni e Comuni si pronunciano su zone e licenze edilizie dei progetti d’area nella pianificazione territoriale ordinaria."
-        },
-        {
-          "heading": "Revisione indipendente, alta vigilanza e tribunali",
-          "text": "L’ufficio di revisione esterno verifica il conto annuale e il Controllo federale delle finanze esamina ambiti mirati secondo il proprio mandato legale. Inoltre il Parlamento esercita l’alta vigilanza, mentre i tribunali decidono su ricorsi e opposizioni."
+          "heading": "Autorizzazioni pubbliche e controllo indipendente",
+          "text": "Per i progetti edilizi valgono competenze chiare: l’Ufficio federale dei trasporti approva gli impianti ferroviari, mentre Cantoni e Comuni decidono su destinazione d’uso e licenze edilizie per le aree. In modo indipendente, l’ufficio di revisione esterno verifica il conto annuale e il Controllo federale delle finanze esamina ambiti mirati. Il Parlamento esercita l’alta vigilanza e i tribunali decidono sui ricorsi."
         }
       ],
       "instrumentId": null,

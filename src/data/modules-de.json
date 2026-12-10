@@ -199,23 +199,19 @@
       "icon": "governance-layers-small",
       "h1": "Wie werden Auftrag, Verantwortung und Kontrolle verteilt?",
       "shortTitle": "Steuerung und Kontrolle",
-      "kurzantwort": "Als Eigner gibt der Bundesrat den strategischen Rahmen vor und prüft, ob die SBB seine Ziele erreicht. Verwaltungsrat und Konzernleitung tragen die unternehmerische Verantwortung. Über konkrete Bauvorhaben entscheiden je nach Zuständigkeit Bund, Kantone und Gemeinden. Unabhängig davon prüfen externe Revisionsstelle, Eidgenössische Finanzkontrolle, Parlament und Gerichte nach ihrem gesetzlichen Auftrag.",
+      "kurzantwort": "Als Eigner gibt der Bundesrat den strategischen Rahmen vor und prüft, ob die SBB die gesetzten Ziele erreicht. Verwaltungsrat und Konzernleitung tragen die unternehmerische Verantwortung. Über konkrete Bauvorhaben entscheiden je nach Zuständigkeit Bund, Kantone und Gemeinden. Unabhängig davon prüfen externe Revisionsstelle, Eidgenössische Finanzkontrolle, Parlament und Gerichte nach ihrem gesetzlichen Auftrag.",
       "sections": [
         {
           "heading": "Eignersteuerung durch den Bundesrat und vier Rollen des Bundes",
           "text": "In seinen strategischen Zielen verbindet der Bundesrat Erwartungen an Verkehr, Raum und Wirtschaft. Dazu gehören gut zugängliche und attraktive Bahnhöfe, sorgfältige Baukultur, eine enge Abstimmung mit Behörden sowie nachhaltige Erträge und die Beiträge an SBB Infrastruktur und Pensionskasse. Der Bund nimmt dabei vier getrennte Rollen wahr: als Eigner, Besteller, Regulator und Aufsicht. Jährlich prüft der Bundesrat im Eignerbericht an das Parlament, wie gut diese Ziele erreicht wurden; die operative Umsetzung liegt bei der SBB."
         },
         {
-          "heading": "Unternehmensführung und interne Kompetenzordnung der SBB",
-          "text": "Verwaltungsrat, Konzernleitung und SBB Immobilien arbeiten nach Gesetz, Statuten und interner Kompetenzordnung. Welche Ebene ein konkretes Projekt oder eine Investition freigibt, richtet sich nach Art, Tragweite und finanziellem Umfang des Vorhabens."
+          "heading": "Unternehmensführung innerhalb der SBB",
+          "text": "Innerhalb der SBB legen Verwaltungsrat, Konzernleitung und SBB Immobilien gemeinsam fest, wie die Vorgaben umgesetzt werden. Wer ein konkretes Projekt oder eine Investition freigibt, richtet sich nach dessen Grösse und Bedeutung."
         },
         {
-          "heading": "Planungs-, Genehmigungs- und Bewilligungsverfahren der Behörden",
-          "text": "Das Bundesamt für Verkehr prüft und genehmigt Bahnanlagen nach Eisenbahnrecht, während Kantone und Gemeinden in der ordentlichen Raumplanung über Zonen und Baubewilligungen für Arealvorhaben befinden."
-        },
-        {
-          "heading": "Unabhängige Prüfung, Oberaufsicht und Gerichte",
-          "text": "Die externe Revisionsstelle kontrolliert die Jahresrechnung, und die Eidgenössische Finanzkontrolle prüft ausgewählte Themen gemäss ihrem gesetzlichen Auftrag. Darüber hinaus übt das Parlament die Oberaufsicht aus, während Gerichte bei Beschwerden und Einsprachen entscheiden."
+          "heading": "Behördliche Bewilligungen und unabhängige Kontrolle",
+          "text": "Für Bauvorhaben gelten klare Zuständigkeiten: Das Bundesamt für Verkehr genehmigt Bahnanlagen, während Kantone und Gemeinden über die Nutzung und Baubewilligung von Arealen entscheiden. Unabhängig davon prüfen die externe Revisionsstelle die Jahresrechnung und die Eidgenössische Finanzkontrolle ausgewählte Bereiche. Das Parlament führt die Oberaufsicht, und bei Beschwerden entscheiden die Gerichte."
         }
       ],
       "instrumentId": null,
