@@ -446,7 +446,7 @@
       "icon": "city-small",
       "h1": "Wer entscheidet über die Entwicklung von Bahnarealen?",
       "shortTitle": "Verfahren und Mitwirkung",
-      "kurzantwort": "Bei Bahnarealen klärt die SBB zuerst den heutigen und langfristigen Bahnbedarf sowie betriebliche und strategische Interessen. Als Eigentümerin prüft sie mögliche Nutzungen und entscheidet in ihrem Zuständigkeitsbereich über das weitere Vorgehen. Welche Behörden entscheiden und wie die Öffentlichkeit mitwirken kann, hängt davon ab, ob es um Bahnanlagen oder um eine neue Arealnutzung geht.",
+      "kurzantwort": "Bei Bahnarealen klärt die SBB zuerst den heutigen und langfristigen Bahnbedarf. Flächen, die nicht mehr für den Betrieb benötigt werden, bieten Chancen für neue Nutzungen. Welche Wege dabei gemeinsam mit den Gemeinden eingeschlagen werden und wie die Öffentlichkeit mitwirkt, hängt vom rechtlichen Rahmen ab. Für Bahnanlagen ist das Bundesamt für Verkehr zuständig, während bei Arealentwicklungen Kantone, Gemeinden und Stimmbevölkerung mitentscheiden.",
       "instrumentId": "inst2-process",
       "sourceIds": [
         "src_sbbg",
@@ -478,7 +478,7 @@
         },
         {
           "heading": "Dialog und Mitwirkung",
-          "text": "Grössere Arealentwicklungen entstehen Schritt für Schritt in enger Partnerschaft mit Stadt oder Gemeinde: von ersten Studien über Nutzungsplanung und Architekturwettbewerbe bis zum Bau. Häufig laden SBB und Gemeinde schon früh zu Informationsanlässen, Workshops oder Testplanungen ein. Liegt ein konkretes Projekt vor, folgen die gesetzliche Mitwirkung und die öffentliche Auflage. Bei Zonenänderungen entscheiden je nach Gemeindeordnung zudem Parlament oder Stimmbevölkerung; wer betroffen ist, kann Einsprache erheben und Entscheide gerichtlich anfechten."
+          "text": "Grössere Arealentwicklungen entstehen Schritt für Schritt in enger Partnerschaft mit Stadt oder Gemeinde: von ersten Studien über Nutzungsplanung und Architekturwettbewerbe bis zum Bau. Häufig laden SBB und Gemeinde schon früh zu Informationsanlässen, Workshops oder Testplanungen ein. Liegt ein konkretes Projekt vor, folgen die gesetzliche Mitwirkung und die öffentliche Auflage. Bei Zonenänderungen entscheiden je nach Gemeindeordnung zudem Parlament oder Stimmbevölkerung; wer betroffen ist, kann im Rahmen des Verfahrens Einsprache erheben."
         }
       ],
       "sourceAttributions": [
