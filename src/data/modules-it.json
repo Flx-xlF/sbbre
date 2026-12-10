@@ -287,7 +287,7 @@
       "icon": "train-station-small",
       "h1": "Quali compiti svolgono gli immobili per le FFS?",
       "shortTitle": "Panoramica del portafoglio immobiliare",
-      "kurzantwort": "Per una ferrovia affidabile servono non solo binari, ma anche stazioni per i viaggiatori, officine ed edifici tecnici per l’esercizio, oltre a uffici, abitazioni e aree. Quale divisione delle FFS, FFS Immobili cura, gestisce e sviluppa l’intero patrimonio in tre ambiti: Stazioni, Oggetti d’esercizio e Immobili d’investimento. Insieme garantiscono l’accoglienza dei viaggiatori, la regolarità dei treni e quartieri vivaci vicino al trasporto pubblico.",
+      "kurzantwort": "Per una ferrovia affidabile servono oltre ai binari anche stazioni per i viaggiatori nonché officine ed edifici tecnici per l’esercizio. Inoltre, FFS Immobili gestisce e sviluppa uffici, abitazioni e aree di sviluppo i cui ricavi confluiscono nel sistema ferroviario e consentono nuovi investimenti. Il portafoglio si articola in tre ambiti: Stazioni, Oggetti d’esercizio e Immobili d’investimento, unendo esercizio affidabile e quartieri vivaci.",
       "instrumentId": "inst1-portfolio",
       "sourceIds": [
         "src_sbbg",
@@ -318,15 +318,15 @@
       "sections": [
         {
           "heading": "Stazioni e oggetti d’esercizio come nucleo di mobilità ed esercizio",
-          "text": "Le stazioni e gli oggetti d’esercizio formano il cuore del patrimonio. Alle stazioni appartengono i fabbricati viaggiatori e gli accessi ai treni insieme a negozi, ristorazione e servizi sul posto. Gli oggetti d’esercizio comprendono edifici specializzati per l’esercizio come officine, apparati centrali ed edifici tecnici per energia e segnali, inclusi molti edifici storici e tutelati curati con attenzione da FFS Immobili."
+          "text": "Al centro vi sono le stazioni e gli oggetti d’esercizio. Alle stazioni appartengono gli edifici di stazione veri e propri e gli accessi ai treni insieme a negozi, ristorazione e servizi sul posto. Gli oggetti d’esercizio comprendono edifici specializzati per l’esercizio come officine, apparati centrali ed edifici tecnici per energia nonché gli edifici per uffici necessari all’esercizio, inclusi molti edifici storici e tutelati curati con attenzione da FFS Immobili."
         },
         {
           "heading": "Immobili d’investimento, oggetti esistenti e sviluppi",
-          "text": "Completano questo nucleo gli immobili d’investimento: uffici, abitazioni e superfici commerciali fuori stazione, locati a lungo termine a terzi. Animano quartieri centrali ben serviti dal trasporto pubblico e generano ricavi correnti che restano integralmente nel sistema ferroviario. In tutti e tre i portafogli convivono immobili esistenti e progetti di sviluppo, ossia interventi in cui gli edifici vengono trasformati, rinnovati o le aree edificate a nuovo."
+          "text": "Completano questo nucleo gli immobili d’investimento: uffici, abitazioni e superfici commerciali fuori stazione, locati a lungo termine a terzi. Animano quartieri centrali ben serviti dal trasporto pubblico e generano ricavi correnti che restano integralmente nel sistema ferroviario. In tutti e tre i portafogli convivono immobili esistenti e progetti di sviluppo, ossia interventi in cui gli edifici vengono trasformati o le aree edificate a nuovo."
         },
         {
           "heading": "Quando un edificio svolge più compiti insieme",
-          "text": "Nella vita quotidiana diversi usi si intrecciano spesso nello stesso edificio. Ogni edificio è assegnato chiaramente a un solo portafoglio: una stazione principale rientra sempre nell’ambito Stazioni, anche se garantisce l’accesso ai treni, ospita locali tecnici e offre spazi commerciali. L’essenziale è che i viaggiatori raggiungano comodamente il treno, l’esercizio ferroviario funzioni senza intoppi e la stazione resti un luogo piacevole."
+          "text": "Nella vita quotidiana diversi usi si intrecciano spesso nello stesso edificio. Ogni edificio è assegnato chiaramente a un solo portafoglio: una stazione principale rientra sempre nell’ambito Stazioni, anche se garantisce l’accesso ai treni, ospita locali tecnici e offre spazi commerciali."
         },
         {
           "heading": "Requisiti spaziali diversi tra esercizio ferroviario e sviluppo d’area",

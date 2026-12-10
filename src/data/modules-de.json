@@ -287,7 +287,7 @@
       "icon": "train-station-small",
       "h1": "Welche Aufgaben erfüllen Immobilien für die SBB?",
       "shortTitle": "Das Immobilienportfolio im Überblick",
-      "kurzantwort": "Für eine zuverlässige Bahn braucht es neben Gleisen auch Bahnhöfe für Reisende, Werkstätten und Technikbauten für den Betrieb sowie Büros, Wohnungen und Areale. Als Konzerndivision der SBB pflegt, bewirtschaftet und entwickelt SBB Immobilien diesen gesamten Bestand in drei Bereichen: Bahnhöfe, Betriebsobjekte und Anlageobjekte. Zusammen sorgen sie dafür, dass Reisende gut ankommen, Züge verlässlich fahren und lebendige Quartiere direkt am öffentlichen Verkehr entstehen.",
+      "kurzantwort": "Für eine zuverlässige Bahn braucht es neben den Gleisen auch Bahnhöfe für Reisende sowie Werkstätten und Technikbauten für den Betrieb. Ergänzend bewirtschaftet und entwickelt SBB Immobilien Büros, Wohnungen und Entwicklungsareale, deren Erträge laufend in das Bahnsystem und neue Investitionen fliessen. Das Portfolio gliedert sich in die drei Bereiche Bahnhöfe, Betriebsobjekte und Anlageobjekte. So verbindet die Division einen verlässlichen Bahnverkehr mit lebendigen Quartieren direkt am öffentlichen Verkehr.",
       "instrumentId": "inst1-portfolio",
       "sourceIds": [
         "src_sbbg",
@@ -318,15 +318,15 @@
       "sections": [
         {
           "heading": "Bahnhöfe und Betriebsobjekte als Kern für Mobilität und Betrieb",
-          "text": "Den Kern des Bestands bilden die Bahnhöfe und die Betriebsobjekte. Zu den Bahnhöfen gehören die Aufnahmegebäude und Zugänge zu den Zügen samt Läden, Gastronomie und Dienstleistungen vor Ort. Die Betriebsobjekte umfassen spezialisierte Bauten für den Zugbetrieb wie Werkstätten, Stellwerke und Technikgebäude für Strom und Signale. Darunter sind auch viele historische und denkmalgeschützte Gebäude, welche SBB Immobilien sorgfältig pflegt."
+          "text": "Im Zentrum stehen die Bahnhöfe und die Betriebsobjekte. Zu den Bahnhöfen gehören die eigentlichen Bahnhofsgebäude und Zugänge zu den Zügen samt Läden, Gastronomie und Dienstleistungen vor Ort. Die Betriebsobjekte umfassen spezialisierte Bauten für den Zugbetrieb wie Werkstätten, Stellwerke und Technikgebäude für Strom sowie die betriebsnotwendigen Bürogebäude. Darunter sind auch viele historische und denkmalgeschützte Gebäude, welche SBB Immobilien sorgfältig pflegt."
         },
         {
           "heading": "Anlageobjekte sowie Bestandes- und Entwicklungsobjekte",
-          "text": "Ergänzt wird dieser Kern durch die Anlageobjekte: Büros, Wohnungen und Gewerbeflächen ausserhalb des Bahnhofs, die langfristig an Dritte vermietet werden. Sie beleben zentrale Quartiere am öffentlichen Verkehr und erwirtschaften laufende Erträge, die vollständig im Bahnsystem bleiben. In allen drei Portfolios gibt es neben bestehenden Liegenschaften auch laufende Entwicklungsprojekte, also Vorhaben, bei denen Gebäude umgebaut, erneuert oder Areale neu bebaut werden."
+          "text": "Ergänzt wird dieser Kern durch die Anlageobjekte: Büros, Wohnungen und Gewerbeflächen ausserhalb des Bahnhofs, die langfristig an Dritte vermietet werden. Sie beleben zentrale Quartiere am öffentlichen Verkehr und erwirtschaften laufende Erträge, die vollständig im Bahnsystem bleiben. In allen drei Portfolios gibt es neben bestehenden Liegenschaften auch laufende Entwicklungsprojekte, also Vorhaben, bei denen Gebäude umgebaut oder Areale neu bebaut werden."
         },
         {
           "heading": "Wenn ein Gebäude mehrere Aufgaben gleichzeitig erfüllt",
-          "text": "Im Alltag greifen verschiedene Nutzungen oft im selben Gebäude ineinander. Jedes Gebäude wird dabei eindeutig genau einem Portfolio zugeordnet: Ein grösserer Bahnhof zählt immer zum Bereich Bahnhöfe, auch wenn er Reisenden den Zugang zum Zug ermöglicht, technische Räume für den Betrieb beherbergt und Platz für Läden bietet. Wichtig ist, dass Reisende gut zum Zug kommen, der Bahnbetrieb rund läuft und der Bahnhof ein angenehmer Ort bleibt."
+          "text": "Im Alltag greifen verschiedene Nutzungen oft im selben Gebäude ineinander. Jedes Gebäude wird dabei eindeutig genau einem Portfolio zugeordnet: Ein grösserer Bahnhof zählt immer zum Bereich Bahnhöfe, auch wenn er Reisenden den Zugang zum Zug ermöglicht, technische Räume für den Betrieb beherbergt und Platz für Läden bietet."
         },
         {
           "heading": "Unterschiedliche Flächenanforderungen von Bahnbetrieb und Arealentwicklung",

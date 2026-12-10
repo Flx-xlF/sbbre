@@ -156,7 +156,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
         <path d="M500 252V260H698V252" stroke="#EB0000" stroke-width="1.4"/>
         <rect x="500" y="266" width="198" height="38" rx="6" fill="#F6F6F6"/>
         <text x="599" y="282" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="10" font-weight="700">${t('Wirtschaftlicher Beitrag', 'Contribution économique', 'Contributo economico')}</text>
-        <text x="599" y="296" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="9.5">${t('Versorgt Reisende, belebt & stärkt Ergebnis', 'Services en gare, animation & résultat', 'Servizi, animazione & contributo al risultato')}</text>
+        <text x="599" y="296" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="8.8">${t('Versorgt, belebt & stärkt Ergebnis', 'Services, animation & résultat', 'Servizi, animazione & risultato')}</text>
 
         <path d="M726 252V260H926V252" stroke="#444444" stroke-width="1.4"/>
         <rect x="726" y="266" width="200" height="38" rx="6" fill="#F6F6F6"/>

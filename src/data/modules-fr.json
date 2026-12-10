@@ -287,7 +287,7 @@
       "icon": "train-station-small",
       "h1": "Quelles tâches les biens immobiliers remplissent-ils pour les CFF ?",
       "shortTitle": "Aperçu du portefeuille immobilier",
-      "kurzantwort": "Pour un chemin de fer fiable, il faut non seulement des voies, mais aussi des gares pour les voyageurs, des ateliers et bâtiments techniques pour l’exploitation, ainsi que des bureaux, des logements et des aires. Division des CFF, CFF Immobilier entretient, gère et développe tout ce parc dans trois domaines : Gares, Objets d’exploitation et Immeubles de placement. Ensemble, ils assurent l’accueil des voyageurs, la fiabilité du trafic et des quartiers vivants près des transports publics.",
+      "kurzantwort": "Pour un chemin de fer fiable, il faut outre les voies des gares pour les voyageurs ainsi que des ateliers et bâtiments techniques pour l’exploitation. En complément, CFF Immobilier gère et développe des bureaux, logements et aires de développement dont les produits retournent dans le système ferroviaire et permettent de nouveaux investissements. Le portefeuille comprend trois domaines : Gares, Objets d’exploitation et Immeubles de placement.",
       "instrumentId": "inst1-portfolio",
       "sourceIds": [
         "src_sbbg",
@@ -318,15 +318,15 @@
       "sections": [
         {
           "heading": "Gares et objets d’exploitation comme noyau de mobilité et d’exploitation",
-          "text": "Les gares et les objets d’exploitation forment le cœur du parc. Les gares regroupent les bâtiments voyageurs et accès aux trains ainsi que les commerces, la restauration et les services sur place. Les objets d’exploitation comprennent les bâtiments spécialisés pour le trafic ferroviaire comme les ateliers, postes d’enclenchement et installations techniques pour l’énergie et les signaux, dont de nombreux édifices historiques et classés entretenus avec soin par CFF Immobilier."
+          "text": "Au centre figurent les gares et les objets d’exploitation. Les gares regroupent les bâtiments de gare proprement dits et les accès aux trains ainsi que les commerces, la restauration et les services sur place. Les objets d’exploitation comprennent les bâtiments spécialisés pour le trafic ferroviaire comme les ateliers, postes d’enclenchement et installations techniques pour l’énergie ainsi que les immeubles de bureaux nécessaires à l’exploitation, dont de nombreux édifices historiques et classés entretenus avec soin par CFF Immobilier."
         },
         {
           "heading": "Immeubles de placement, objets existants et développements",
-          "text": "Ce noyau est complété par les immeubles de placement : bureaux, logements et surfaces commerciales hors gare, loués à long terme à des tiers. Ils animent les quartiers bien desservis et génèrent des revenus courants qui restent intégralement dans le système ferroviaire. Dans chacun des trois portefeuilles coexistent des biens existants et des projets de développement, c’est-à-dire des projets de transformation, de rénovation ou de nouvelle construction sur des aires."
+          "text": "Ce noyau est complété par les immeubles de placement : bureaux, logements et surfaces commerciales hors gare, loués à long terme à des tiers. Ils animent les quartiers bien desservis et génèrent des revenus courants qui restent intégralement dans le système ferroviaire. Dans chacun des trois portefeuilles coexistent des biens existants et des projets de développement, c’est-à-dire des projets de transformation ou de nouvelle construction sur des aires."
         },
         {
           "heading": "Lorsqu’un même bâtiment remplit plusieurs fonctions",
-          "text": "Au quotidien, différentes affectations se côtoient souvent dans un même bâtiment. Chaque bâtiment est attribué clairement à un seul portefeuille : une grande gare relève toujours des Gares, même si elle assure l’accès aux trains, abrite des locaux techniques et accueille des commerces. L’essentiel est que les voyageurs accèdent facilement au train, que l’exploitation ferroviaire reste fluide et que la gare demeure un lieu agréable."
+          "text": "Au quotidien, différentes affectations se côtoient souvent dans un même bâtiment. Chaque bâtiment est attribué clairement à un seul portefeuille : une grande gare relève toujours des Gares, même si elle assure l’accès aux trains, abrite des locaux techniques et accueille des commerces."
         },
         {
           "heading": "Exigences spatiales distinctes entre exploitation ferroviaire et développement d’aires",
