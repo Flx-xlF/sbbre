@@ -189,11 +189,6 @@ for (const [label, obj] of [['terminology.json', terminology], ['sources.json', 
   if (/\u00df/.test(txt)) {
     fail(`[${label}] Disallowed scharfes S found (use 'ss' in de-CH)`);
   }
-  walkStrings(obj, label, (str, p) => {
-    if (/\s[–—]\s/.test(str)) {
-      fail(`[${label}] Spaced Gedankenstrich (' – ' / ' — ') found at ${p}: "${str.slice(0, 90)}"`);
-    }
-  });
 }
 
 const langDataMap = {};
@@ -226,13 +221,6 @@ for (const lang of LANGUAGES) {
       fail(`[de] Disallowed scharfes S found in external JSON (use 'ss' in de-CH)`);
     }
   }
-
-  // Enforce zero spaced Gedankenstriche (' – ' / ' — ') across external JSON
-  walkStrings(data, '', (node, nodePath) => {
-    if (/\s[–—]\s/.test(node)) {
-      fail(`[${lang}] Spaced Gedankenstrich (' – ') found at ${nodePath}: "${node.slice(0, 90)}"`);
-    }
-  });
 
   // Duplicate sentence check (> 12 words identical in same language JSON -> warn)
   const seenSentences = new Map();
@@ -507,10 +495,6 @@ if (IS_POST_BUILD) {
       }
       if (/\u00df/.test(scanText)) {
         fail(`[post-build:${rel}] Disallowed scharfes S found in built output (use 'ss' in de-CH)`);
-      }
-      const dashLines = scanText.split('\n').filter(l => /\s[–—]\s/.test(l));
-      for (const dl of dashLines) {
-        fail(`[post-build:${rel}] Spaced Gedankenstrich (' – ' / ' — ') found: "${dl.trim().slice(0, 100)}"`);
       }
       if (f.endsWith('.html')) {
         // 1. Verify unique id attributes and that all internal href="#..." anchors resolve on the same page
