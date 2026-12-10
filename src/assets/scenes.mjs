@@ -496,7 +496,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
 
           <!-- Ergebnis -->
           <rect x="134" y="168" width="260" height="22" fill="#C2C7D6"/>
-          <text x="264" y="182.5" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="9.2" font-weight="700">${t('Ergebnis (bleibt im Bahnsystem)', 'Résultat (reste dans le rail)', 'Risultato (resta nella ferrovia)')}</text>
+          <text x="264" y="182.5" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="9.2" font-weight="700">${t('Ergebnis', 'Résultat', 'Risultato')}</text>
           <text x="60" y="176" text-anchor="middle" fill="#EB0000" font-family="${sans}" font-size="9.2" font-weight="700">${t('100 %', '100 %', '100 %')}</text>
           <text x="60" y="188" text-anchor="middle" fill="#EB0000" font-family="${sans}" font-size="9.2" font-weight="700">${t('im Bahnsystem', 'dans le rail', 'nella ferrovia')}</text>
           <path d="M108 179H129M125 175.5L129.5 179L125 182.5" fill="none" stroke="#EB0000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
