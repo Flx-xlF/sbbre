@@ -597,7 +597,7 @@
       "icon": "leasehold-layers-small",
       "h1": "Come scelgono le FFS tra mantenimento, diritto di superficie e vendita?",
       "shortTitle": "Mantenimento, diritto di superficie e vendita",
-      "kurzantwort": "In linea di principio le FFS mantengono la proprietà dei propri fondi: sviluppano aree in proprio oppure concedono il suolo in diritto di superficie. Se un sito venga sviluppato in autonomia o in partenariato, e quando si applichino rare eccezioni come una vendita, dipende da fattori operativi, pianificatori ed economici. I diritti di superficie vanno soprattutto a enti di utilità pubblica, mentre i nodi ferroviari restano di norma in gestione propria.",
+      "kurzantwort": "In linea di principio le FFS mantengono la proprietà dei propri fondi: sviluppano aree in proprio oppure concedono il suolo in diritto di superficie. Se un sito venga sviluppato in autonomia o in partenariato, e quando si applichino rare eccezioni come una vendita, dipende da fattori operativi, pianificatori ed economici.",
       "instrumentId": "inst2-instruments",
       "sourceIds": [
         "src_sbbg",
@@ -829,7 +829,7 @@
           "id": "fn-mobility",
           "title": "Accesso al treno",
           "sub": "Stazione, accessi e collegamenti di quartiere",
-          "text": "Stazioni e sottopassi conducono ai binari e collegano i quartieri. Dove cresce il numero di viaggiatori, le FFS potenziano gli accessi coniugando capacità, buona cultura edilizia, mitigazione del calore e spazi accoglienti.",
+          "text": "Stazioni e sottopassi conducono ai binari e collegano i quartieri. Dove cresce il numero di viaggiatori, le FFS potenziano gli accessi coniugando capacità, buona cultura edilizia nonché spazi aperti adatti al clima e accoglienti.",
           "boundary": "Competenza: FFS Infrastruttura cura binari e marciapiedi; FFS Immobili gestisce di principio edifici di stazione e accessi.",
           "deepDiveId": "M02",
           "icon": "train-station-small"
@@ -849,7 +849,7 @@
           "id": "fn-portfolio",
           "title": "Gestione e ricavi",
           "sub": "Negozi, uffici e abitazioni",
-          "text": "Negozi, ristorazione e servizi animano la stazione e rafforzano comfort e senso di sicurezza, dando sempre priorità a flussi di persone sicuri. Insieme a uffici e abitazioni nei dintorni, generano ricavi correnti.",
+          "text": "Negozi, ristorazione e servizi animano la stazione e rafforzano comfort e senso di sicurezza, dando sempre priorità a flussi di persone sicuri. Un mix variegato di offerte per tutte le tasche insieme a uffici e abitazioni complementari genera ricavi correnti.",
           "deepDiveId": "M02",
           "icon": "city-small"
         },
@@ -912,7 +912,7 @@
       "overline": "Economicità e meccanismi",
       "title": "Tutti i ricavi immobiliari rimangono nel sistema ferroviario",
       "paragraphs": [
-        "Mentre il Fondo per l’infrastruttura ferroviaria finanzia la rete ferrata, FFS Immobili opera in autofinanziamento all’interno di FFS SA. Il finanziamento avviene tramite ricavi propri e prestiti interni remunerati del Gruppo."
+        "Mentre il Fondo per l’infrastruttura ferroviaria finanzia la rete ferrata, FFS Immobili opera in autofinanziamento all’interno di FFS SA. Il finanziamento avviene tramite ricavi propri e prestiti interni remunerati del Gruppo a condizioni di mercato e sotto la vigilanza della Confederazione."
       ],
       "levelsTitle": "Come si collegano finanze e contributi",
       "levels": [
@@ -949,11 +949,11 @@
       "highlights": [
         {
           "title": "Atti d’acquisto documentati",
-          "text": "Studi d’archivio come quello sull’area Neugasse (2017) documentano nel dettaglio i prezzi d’acquisto, le permute e gli indennizzi dell’epoca."
+          "text": "Analisi di atti storici d’acquisto provenienti da tutta la Svizzera documentano nel dettaglio i prezzi d’acquisto, le permute e gli indennizzi dell’epoca."
         },
         {
           "title": "Valore all’epoca di costruzione, valore urbano successivo",
-          "text": "Fu corrisposto il valore dell’epoca di costruzione nel XIX e XX secolo. I valori fondiari odierni derivano da oltre un secolo di accessibilità ferroviaria, crescita urbana e pianificazione comunale."
+          "text": "Fu corrisposto il valore dell’epoca di costruzione nel XIX e XX secolo. I valori fondiari odierni derivano da oltre un secolo di accessibilità ferroviaria, crescita urbana e pianificazione comunale. FFS Immobili riversa integralmente i ricavi e gli incrementi di valore che ne derivano nel sistema ferroviario pubblico."
         }
       ],
       "sourceRefs": [
@@ -979,7 +979,7 @@
         },
         {
           "title": "Superfici non più necessarie",
-          "text": "Solo dove non sussiste più fabbisogno ferroviario a lungo termine diventano possibili altri utilizzi."
+          "text": "Dove non sussiste più fabbisogno ferroviario a lungo termine, la riconversione di superfici già urbanizzate crea nuovo spazio nell’abitato esistente, contrastando la dispersione degli insediamenti."
         }
       ]
     },

@@ -597,7 +597,7 @@
       "icon": "leasehold-layers-small",
       "h1": "Comment les CFF choisissent-ils entre détention, droit de superficie et vente ?",
       "shortTitle": "Détenir, droit de superficie et vente",
-      "kurzantwort": "En principe, les CFF conservent la propriété de leurs terrains : ils développent des aires eux-mêmes ou cèdent le sol en droit de superficie. Le choix d’un développement autonome ou en partenariat, et les rares exceptions telles qu’une vente, dépendent de facteurs opérationnels, urbanistiques et économiques. Les droits de superficie sont accordés avant tout à des maîtres d’ouvrage d’utilité publique, tandis que les nœuds ferroviaires restent le plus souvent en gestion propre.",
+      "kurzantwort": "En principe, les CFF conservent la propriété de leurs terrains : ils développent des aires eux-mêmes ou cèdent le sol en droit de superficie. Le choix d’un développement autonome ou en partenariat, et les rares exceptions telles qu’une vente, dépendent de facteurs opérationnels, urbanistiques et économiques.",
       "instrumentId": "inst2-instruments",
       "sourceIds": [
         "src_sbbg",
@@ -829,7 +829,7 @@
           "id": "fn-mobility",
           "title": "Accès au train",
           "sub": "Gare, accès et liaisons de quartier",
-          "text": "Gares et passages mènent les voyageurs aux quais et relient les quartiers. Là où le nombre de voyageurs augmente, les CFF étendent les accès en alliant performance, bonne culture du bâti, îlots de fraîcheur et espaces accueillants.",
+          "text": "Gares et passages mènent les voyageurs aux quais et relient les quartiers. Là où le nombre de voyageurs augmente, les CFF étendent les accès en alliant performance, bonne culture du bâti ainsi que des espaces ouverts adaptés au climat et accueillants.",
           "boundary": "Compétence : CFF Infrastructure assure voies et quais ; CFF Immobilier gère en principe bâtiments de gare et accès.",
           "deepDiveId": "M02",
           "icon": "train-station-small"
@@ -849,7 +849,7 @@
           "id": "fn-portfolio",
           "title": "Gestion et revenus",
           "sub": "Commerces, bureaux et logements",
-          "text": "Commerces, restauration et services animent la gare et renforcent le confort ainsi que le sentiment de sécurité, la priorité revenant toujours à des flux de voyageurs sûrs. Avec les bureaux et logements voisins, ils génèrent des revenus courants.",
+          "text": "Commerces, restauration et services animent la gare et renforcent le confort ainsi que le sentiment de sécurité, la priorité revenant toujours à des flux de voyageurs sûrs. Un mix d’offres diversifié pour tous les budgets ainsi que des bureaux et logements complémentaires génèrent des revenus courants.",
           "deepDiveId": "M02",
           "icon": "city-small"
         },
@@ -912,7 +912,7 @@
       "overline": "Rentabilité et mécanismes",
       "title": "Tous les produits immobiliers restent dans le système ferroviaire",
       "paragraphs": [
-        "Tandis que le fonds d’infrastructure ferroviaire finance le réseau ferré, CFF Immobilier agit de manière autofinancée au sein de CFF SA. Le financement repose sur ses propres produits et des prêts internes rémunérés du groupe."
+        "Tandis que le fonds d’infrastructure ferroviaire finance le réseau ferré, CFF Immobilier agit de manière autofinancée au sein de CFF SA. Le financement repose sur ses propres produits et des prêts internes rémunérés du groupe, aux conditions du marché et sous surveillance de la Confédération."
       ],
       "levelsTitle": "Comment s’articulent finances et contributions",
       "levels": [
@@ -949,11 +949,11 @@
       "highlights": [
         {
           "title": "Archives d’acquisition documentées",
-          "text": "Des études d’archives comme celle consacrée à l’aire de Neugasse (2017) documentent dans le détail les prix d’achat, échanges et indemnités de l’époque."
+          "text": "Des analyses d’archives historiques d’acquisition de toute la Suisse documentent dans le détail les prix d’achat, échanges et indemnités de l’époque."
         },
         {
           "title": "Valeur à la construction, valeur urbaine ultérieure",
-          "text": "La valeur payée correspondait à l’époque de construction aux XIXe et XXe siècles. Les valeurs foncières d’aujourd’hui découlent de plus d’un siècle de desserte ferroviaire, de croissance urbaine et d’urbanisme communal."
+          "text": "La valeur payée correspondait à l’époque de construction aux XIXe et XXe siècles. Les valeurs foncières d’aujourd’hui découlent de plus d’un siècle de desserte ferroviaire, de croissance urbaine et d’urbanisme communal. CFF Immobilier reverse intégralement les produits et plus-values qui en résultent dans le système ferroviaire public."
         }
       ],
       "sourceRefs": [
@@ -979,7 +979,7 @@
         },
         {
           "title": "Surfaces plus nécessaires au rail",
-          "text": "Ce n’est qu’en l’absence de besoin ferroviaire à long terme que d’autres usages deviennent possibles."
+          "text": "Là où aucun besoin ferroviaire à long terme ne subsiste, la réaffectation de terrains déjà équipés crée de nouveaux espaces en zone déjà bâtie, ce qui freine le mitage du territoire."
         }
       ]
     },

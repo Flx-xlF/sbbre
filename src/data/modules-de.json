@@ -597,7 +597,7 @@
       "icon": "leasehold-layers-small",
       "h1": "Wie entscheidet die SBB zwischen Halten, Baurecht und Verkauf?",
       "shortTitle": "Halten, Baurecht und Verkauf",
-      "kurzantwort": "Grundsätzlich behält die SBB ihre Grundstücke im Eigentum: Sie entwickelt Areale selbst oder gibt den Boden im Baurecht ab. Ob ein Standort eigenständig oder partnerschaftlich entwickelt wird, und wann seltene Ausnahmen wie ein Verkauf greifen, hängt von betrieblichen, planerischen und wirtschaftlichen Faktoren ab. Baurechte vergibt sie dabei vor allem an gemeinnützige Wohnbauträger, während sie bahnnahe Knotenpunkte meist selbst hält.",
+      "kurzantwort": "Grundsätzlich behält die SBB ihre Grundstücke im Eigentum: Sie entwickelt Areale selbst oder gibt den Boden im Baurecht ab. Ob ein Standort eigenständig oder partnerschaftlich entwickelt wird, und wann seltene Ausnahmen wie ein Verkauf greifen, hängt von betrieblichen, planerischen und wirtschaftlichen Faktoren ab.",
       "instrumentId": "inst2-instruments",
       "sourceIds": [
         "src_sbbg",
@@ -829,7 +829,7 @@
           "id": "fn-mobility",
           "title": "Zugang zur Bahn",
           "sub": "Bahnhof, Zugänge und Quartierverbindungen",
-          "text": "Bahnhöfe und Durchgänge führen Reisende sicher zum Zug und verbinden Quartiere. Wo die Zahl der Reisenden zunimmt, baut die SBB die Zugänge aus und verbindet Leistungsfähigkeit mit guter Baukultur, Hitzeschutz und einladenden Freiräumen.",
+          "text": "Bahnhöfe und Durchgänge führen Reisende sicher zum Zug und verbinden Quartiere. Wo die Zahl der Reisenden zunimmt, baut die SBB die Zugänge aus und verbindet Leistungsfähigkeit mit guter Baukultur sowie klimaangepassten, einladenden Freiräumen.",
           "boundary": "Zuständigkeit: Gleise und Perrons betreut SBB Infrastruktur, Bahnhofsgebäude und Zugänge grundsätzlich SBB Immobilien.",
           "deepDiveId": "M02",
           "icon": "train-station-small"
@@ -849,7 +849,7 @@
           "id": "fn-portfolio",
           "title": "Bewirtschaftung und Erträge",
           "sub": "Läden, Büros und Wohnungen",
-          "text": "Läden, Gastronomie und Dienstleistungen beleben Bahnhöfe und stärken Aufenthaltsqualität und Sicherheitsgefühl, wobei sichere Personenflüsse stets vorgehen. Zusammen mit ergänzenden Büros und Wohnungen erwirtschaften sie laufende Erträge.",
+          "text": "Läden, Gastronomie und Dienstleistungen beleben Bahnhöfe und stärken Aufenthaltsqualität und Sicherheitsgefühl, wobei sichere Personenflüsse stets vorgehen. Ein vielfältiger Angebotsmix für alle Budgets sowie ergänzende Büros und Wohnungen erwirtschaften laufende Erträge.",
           "deepDiveId": "M02",
           "icon": "city-small"
         },
@@ -912,7 +912,7 @@
       "overline": "Wirtschaftlichkeit und Mechanismen",
       "title": "Alle Immobilienerträge bleiben im Bahnsystem",
       "paragraphs": [
-        "Während der Bahninfrastrukturfonds die Schieneninfrastruktur finanziert, arbeitet SBB Immobilien innerhalb der SBB AG eigenwirtschaftlich. Die Finanzierung erfolgt über eigene Erträge sowie verzinsliche konzerninterne Darlehen."
+        "Während der Bahninfrastrukturfonds die Schieneninfrastruktur finanziert, arbeitet SBB Immobilien innerhalb der SBB AG eigenwirtschaftlich. Die Finanzierung erfolgt über eigene Erträge sowie verzinsliche konzerninterne Darlehen zu marktüblichen Konditionen und unter Aufsicht des Bundes."
       ],
       "levelsTitle": "Wie Finanzen und Beiträge zusammenspielen",
       "levels": [
@@ -949,11 +949,11 @@
       "highlights": [
         {
           "title": "Historisch belegte Erwerbsakten",
-          "text": "Historische Aktenstudien wie zum Areal Neugasse (2017) belegen die damaligen Kaufpreise, Tauschgeschäfte und Entschädigungen im Detail."
+          "text": "Auswertungen historischer Erwerbsakten aus der ganzen Schweiz belegen die damaligen Kaufpreise, Tauschgeschäfte und Entschädigungen im Detail."
         },
         {
           "title": "Bauzeitlicher Wert, späterer Lagewert",
-          "text": "Gezahlt wurde der Wert zur jeweiligen Bauzeit im 19. und 20. Jahrhundert. Heutige Bodenwerte entstanden erst durch über hundert Jahre Bahnerschliessung, Stadtwachstum und kommunale Planung."
+          "text": "Gezahlt wurde der Wert zur jeweiligen Bauzeit im 19. und 20. Jahrhundert. Heutige Bodenwerte entstanden erst durch über hundert Jahre Bahnerschliessung, Stadtwachstum und kommunale Planung. SBB Immobilien führt die daraus entstehenden Erträge und Wertzuwächse vollständig in das öffentliche Bahnsystem zurück."
         }
       ],
       "sourceRefs": [
@@ -979,7 +979,7 @@
         },
         {
           "title": "Nicht mehr benötigte Flächen",
-          "text": "Nur wo langfristig kein Bahnbedarf mehr besteht, werden andere Nutzungen möglich."
+          "text": "Wo langfristig kein Bahnbedarf mehr besteht, schafft die Umnutzung bereits erschlossener Flächen neuen Raum im bestehenden Siedlungsgebiet, was der Zersiedelung entgegenwirkt."
         }
       ]
     },
