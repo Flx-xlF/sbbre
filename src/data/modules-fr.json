@@ -373,7 +373,7 @@
       "icon": "station-small",
       "h1": "Comment les besoins de mobilité et les offres commerciales en gare sont-ils coordonnés ?",
       "shortTitle": "Gares et offres commerciales",
-      "kurzantwort": "La sécurité, la propreté et un bon accès aux trains sont essentiels pour chaque gare. En complément, commerces, restauration et services approvisionnent les voyageurs du matin au soir et animent les lieux. L’ampleur et le mix de l’offre dépendent de la taille, de la situation, de la fréquentation et de la fonction de chaque gare. Les surfaces locatives sont attribuées par voie de concurrence.",
+      "kurzantwort": "La sécurité, la propreté et un bon accès aux trains sont essentiels pour chaque gare. En complément, commerces, restauration et services approvisionnent les voyageurs du matin au soir et animent les lieux. L’ampleur et le mix de l’offre dépendent de la fréquentation, de l’importance régionale et de la fonction de chaque gare. Les surfaces locatives sont attribuées par voie de concurrence.",
       "instrumentId": null,
       "sourceIds": [
         "src_ebg",
@@ -404,7 +404,7 @@
         },
         {
           "heading": "Comment les surfaces commerciales en gare sont attribuées",
-          "text": "Lorsqu’un bail arrive à échéance ou qu’une nouvelle surface est créée, CFF Immobilier met en général le local au concours public. Tous les intéressés connaissent à l’avance les critères d’évaluation et soumettent sur cette base des offres qu’ils jugent économiquement viables."
+          "text": "Lorsqu’un bail arrive à échéance ou qu’une nouvelle surface est créée, CFF Immobilier met en général le local au concours public. Tous les intéressés connaissent à l’avance les critères d’évaluation et soumettent sur cette base leurs concepts d’exploitation et leurs offres financières."
         }
       ],
       "sourceAttributions": [
