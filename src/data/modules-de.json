@@ -127,7 +127,7 @@
       "number": "01",
       "slug": "entstehung-und-entwicklung",
       "icon": "merge-small",
-      "h1": "Wie ist die heutige Division SBB Immobilien entstanden?",
+      "h1": "Wie ist SBB Immobilien entstanden?",
       "shortTitle": "Entstehung von SBB Immobilien",
       "kurzantwort": "Die heutige Rolle von SBB Immobilien entstand Schritt für Schritt: Nach der Gründung der SBB AG bündelte das Unternehmen ab 2001 seine Immobilienkompetenzen und löste sie 2003 organisatorisch aus dem Bereich Infrastruktur heraus. Seit 2009 arbeitet SBB Immobilien als eigene Konzerndivision. Heute setzt sie auf langfristige Entwicklung, eigene Investitionen und wiederkehrende Erträge.",
       "sections": [
@@ -137,11 +137,11 @@
         },
         {
           "heading": "Ausgleichszahlungen, Pensionskasse und Divisionsstatus",
-          "text": "Bereits ab 2003 leistete SBB Immobilien je nach Jahr unterschiedlich hohe Ausgleichszahlungen an SBB Infrastruktur; seit 2007 beträgt die Zahlung 150 Mio. CHF pro Jahr. Als 2006 das Sanierungskonzept für die Pensionskasse SBB beschlossen wurde, kamen ab 2007 die entsprechenden Sanierungsbeiträge hinzu. 2009 erhielt SBB Immobilien schliesslich den Status einer Konzerndivision."
+          "text": "SBB Immobilien übernahm schrittweise feste Aufgaben im Konzern: Bereits ab 2003 zahlte der Bereich jährliche Ausgleichsbeiträge an SBB Infrastruktur, die seit 2007 auf 150 Mio. CHF fixiert sind. Ebenfalls ab 2007 kamen Beiträge an die 2006 beschlossene Sanierung der Pensionskasse SBB hinzu. 2009 folgte der Status als eigene Konzerndivision."
         },
         {
-          "heading": "Von anfänglichen Verkäufen zur Halteorientierung",
-          "text": "In den ersten Jahren nach der Gründung spielte neben der Entwicklung auch der Verkauf von Liegenschaften eine wichtige Rolle. Mit der Zeit rückten eigene Investitionen und langfristige Mieteinnahmen stärker in den Vordergrund. Seit 2019 gilt eine klare Halteorientierung, bei der nur noch einzelne Flächen zur Bereinigung des Portfolios verkauft werden."
+          "heading": "Von Verkäufen zur Halteorientierung",
+          "text": "In den ersten Jahren verkaufte SBB Immobilien noch regelmässig Liegenschaften. Mit steigenden Mieteinnahmen und eigenen Investitionen verlagerte sich der Fokus jedoch auf das langfristige Halten. Seit 2019 werden Grundstücke nur noch im Ausnahmefall zur Portfoliobereinigung verkauft."
         }
       ],
       "instrumentId": "timeline-history",

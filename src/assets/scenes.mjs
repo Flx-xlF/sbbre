@@ -556,7 +556,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
         <text x="243" y="19.5" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="8.6" font-weight="700">${t('1998–2006 · Aufbau, Bündelung & Bereinigung', '1998–2006 · Création, regroupement & apurement', '1998–2006 · Avvio, accorpamento & rettifica')}</text>
         <line x1="372" y1="10" x2="372" y2="190" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="3 3"/>
         <rect x="378" y="6" width="200" height="20" rx="4" fill="#FFF8F8"/>
-        <text x="478" y="19.5" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="8.6" font-weight="700">${t('Ab 2007 · PK, Fix-Infra & Division', 'Dès 2007 · CP, Infra fixe & division', 'Dal 2007 · CP, Infra fissa & divisione')}</text>
+        <text x="478" y="19.5" text-anchor="middle" fill="#A20013" font-family="${sans}" font-size="8.6" font-weight="700">${t('Ab 2007 · Fixbeitrag, PK & Division', 'Dès 2007 · Montant fixe, CP & division', 'Dal 2007 · Contributo fisso, CP & divisione')}</text>
 
         <!-- Rechter Zielpunkt: Heute -->
         <rect x="586" y="34" width="82" height="154" rx="8" fill="#EDF2FB" stroke="#2D327D" stroke-width="1.4"/>
