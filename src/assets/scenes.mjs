@@ -497,6 +497,9 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
           <!-- Ergebnis -->
           <rect x="134" y="168" width="260" height="22" fill="#C2C7D6"/>
           <text x="264" y="182.5" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="9.2" font-weight="700">${t('Ergebnis (bleibt im Bahnsystem)', 'Résultat (reste dans le rail)', 'Risultato (resta nella ferrovia)')}</text>
+          <text x="60" y="176" text-anchor="middle" fill="#EB0000" font-family="${sans}" font-size="9.2" font-weight="700">${t('100 %', '100 %', '100 %')}</text>
+          <text x="60" y="188" text-anchor="middle" fill="#EB0000" font-family="${sans}" font-size="9.2" font-weight="700">${t('im Bahnsystem', 'dans le rail', 'nella ferrovia')}</text>
+          <path d="M108 179H129M125 175.5L129.5 179L125 182.5" fill="none" stroke="#EB0000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 
           <!-- Ertrag: Mieterträge + Nebenerträge -->
           <rect x="404" y="38" width="260" height="118" fill="#E6E6E6"/>
@@ -513,9 +516,6 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
           <rect x="134" y="109" width="260" height="34" fill="#E6E6E6"/>
           <text x="264" y="123" text-anchor="middle" fill="#212121" font-family="${sans}" font-size="9.2" font-weight="700">${t('Ausgleichszahlung & PK-Beiträge', 'Paiement compensatoire & CP', 'Pagamento compensativo & CP')}</text>
           <text x="264" y="136" text-anchor="middle" fill="#444444" font-family="${sans}" font-size="8.2">${t('Gemäss Vorgaben des Bundesrates', 'Selon directives du Conseil fédéral', 'Secondo direttive del Consiglio federale')}</text>
-          <path d="M129 110H125C123 110 123 112 123 116V122C123 125 121 126 118 126C121 126 123 127 123 130V136C123 140 123 142 125 142H129" fill="none" stroke="#EB0000" stroke-width="1.5" stroke-linecap="round"/>
-          <text x="64" y="122" text-anchor="middle" fill="#EB0000" font-family="${sans}" font-size="9.2" font-weight="700">${t('100 %', '100 %', '100 %')}</text>
-          <text x="64" y="134" text-anchor="middle" fill="#EB0000" font-family="${sans}" font-size="9.2" font-weight="700">${t('im Bahnsystem', 'dans le rail', 'nella ferrovia')}</text>
         </g>
 
         <!-- Trennlinie & Reihe 2: Investitionsrechnung (IR) + BIF -->
