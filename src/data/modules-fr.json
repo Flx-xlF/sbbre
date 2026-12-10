@@ -690,7 +690,7 @@
       "icon": "finance-lanes-small",
       "h1": "Comment fonctionnent le financement, le résultat et les mécanismes de paiement chez CFF Immobilier ?",
       "shortTitle": "Financement, résultat et mécanismes de paiement",
-      "kurzantwort": "CFF Immobilier agit de manière autofinancée au sein de CFF SA grâce à ses propres produits et à des prêts internes rémunérés du groupe. Tous les excédents du compte de résultat rejoignent le résultat global des CFF et restent à 100 pour cent dans le système ferroviaire. Les projets de construction passent par le compte d’investissement, et la division verse selon les directives du Conseil fédéral des contributions à CFF Infrastructure et à la caisse de pensions.",
+      "kurzantwort": "CFF Immobilier agit de manière autofinancée au sein de CFF SA grâce à ses propres produits et à des prêts internes rémunérés du groupe. Tous les excédents du compte de résultat rejoignent le résultat global des CFF et restent à 100 pour cent dans le système ferroviaire. Les projets de construction sont financés séparément via le compte d’investissement. En outre, la division verse selon les directives du Conseil fédéral d’importantes contributions à CFF Infrastructure et à la caisse de pensions.",
       "instrumentId": "inst3-finance",
       "sourceIds": [
         "src_sbb_gb",
@@ -726,7 +726,7 @@
       "sections": [
         {
           "heading": "Compte de résultat, compte d’investissement et contributions",
-          "text": "Dans le compte de résultat, les loyers de tiers, imputations internes et rentes de superficie font face aux charges d’exploitation, d’entretien, aux amortissements et aux intérêts ; l’excédent forme le résultat de la division. Constructions neuves, rénovations et développements d’aires passent en revanche par le compte d’investissement et se répercutent sur plusieurs années via les amortissements et les intérêts. Indépendamment des baux individuels, CFF Immobilier verse sur son résultat global la contribution annuelle à CFF Infrastructure ainsi que les apports liés à la caisse de pensions."
+          "text": "Dans le compte de résultat, les loyers de tiers, imputations internes et rentes de superficie font face aux charges d’exploitation, d’entretien, aux amortissements et aux intérêts ; l’excédent forme le résultat de la division. Constructions neuves, rénovations et développements d’aires passent en revanche par le compte d’investissement et se répercutent sur plusieurs années via les amortissements et les intérêts. La contribution compensatoire annuelle à CFF Infrastructure ainsi que les apports à la caisse de pensions proviennent exclusivement du résultat de la division. Les loyers individuels ne sont pas utilisés pour couvrir des engagements envers la caisse de pensions."
         },
         {
           "heading": "Propriété fédérale et délimitation face aux fonds publics",

@@ -690,7 +690,7 @@
       "icon": "finance-lanes-small",
       "h1": "Wie funktionieren Finanzierung, Ergebnis und Zahlungsmechanismen bei SBB Immobilien?",
       "shortTitle": "Finanzierung, Ergebnis und Zahlungsmechanismen",
-      "kurzantwort": "SBB Immobilien arbeitet innerhalb der SBB AG eigenwirtschaftlich über eigene Erträge und verzinsliche konzerninterne Darlehen. Sämtliche Überschüsse der laufenden Erfolgsrechnung fliessen ins Gesamtergebnis der SBB und bleiben zu 100 Prozent im Bahnsystem. Bauvorhaben laufen über die Investitionsrechnung; zudem leistet die Division gemäss den Vorgaben des Bundesrates Beiträge an SBB Infrastruktur und die Pensionskasse.",
+      "kurzantwort": "SBB Immobilien arbeitet innerhalb der SBB AG eigenwirtschaftlich über eigene Erträge und verzinsliche konzerninterne Darlehen. Sämtliche Überschüsse der laufenden Erfolgsrechnung fliessen ins Gesamtergebnis der SBB und bleiben zu 100 Prozent im Bahnsystem. Bauvorhaben werden separat über die Investitionsrechnung finanziert. Zudem leistet die Division gemäss den Vorgaben des Bundesrates wichtige Beiträge an SBB Infrastruktur und die Pensionskasse.",
       "instrumentId": "inst3-finance",
       "sourceIds": [
         "src_sbb_gb",
@@ -726,7 +726,7 @@
       "sections": [
         {
           "heading": "Erfolgsrechnung, Investitionsrechnung und Beiträge",
-          "text": "In der Erfolgsrechnung stehen Mieterträgen, konzerninternen Verrechnungen und Baurechtszinsen die Kosten für Betrieb, Unterhalt, Abschreibungen und Zinsen gegenüber; der Überschuss bildet das Divisionsergebnis. Neubauten, Sanierungen und Arealentwicklungen laufen dagegen über die Investitionsrechnung und wirken über mehrjährige Abschreibungen und Zinsen auf die Erfolgsrechnung. Unabhängig von einzelnen Mietverträgen leistet SBB Immobilien aus dem Gesamtergebnis die jährliche Ausgleichszahlung an SBB Infrastruktur sowie Beiträge an die Pensionskasse."
+          "text": "In der Erfolgsrechnung stehen Mieterträgen, konzerninternen Verrechnungen und Baurechtszinsen die Kosten für Betrieb, Unterhalt, Abschreibungen und Zinsen gegenüber; der Überschuss bildet das Divisionsergebnis. Neubauten, Sanierungen und Arealentwicklungen laufen dagegen über die Investitionsrechnung und wirken über mehrjährige Abschreibungen und Zinsen auf die Erfolgsrechnung. Die jährliche Ausgleichszahlung an SBB Infrastruktur sowie die Beiträge an die Pensionskasse stammen ausschliesslich aus dem Divisionsergebnis. Einzelne Mietzinse werden nicht herangezogen, um Pensionskassenverpflichtungen zu decken."
         },
         {
           "heading": "Bundeseigentum und Abgrenzung zu öffentlichen Mitteln",

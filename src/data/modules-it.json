@@ -690,7 +690,7 @@
       "icon": "finance-lanes-small",
       "h1": "Come funzionano finanziamento, risultato e meccanismi di pagamento presso FFS Immobili?",
       "shortTitle": "Finanziamento, risultato e meccanismi di pagamento",
-      "kurzantwort": "FFS Immobili opera in autofinanziamento all’interno di FFS SA tramite ricavi propri e prestiti interni remunerati del Gruppo. Tutte le eccedenze del conto economico confluiscono nel risultato complessivo delle FFS e rimangono al 100 per cento nel sistema ferroviario. I progetti edilizi passano dal conto degli investimenti; inoltre la divisione versa secondo le direttive del Consiglio federale contributi a FFS Infrastruttura e alla Cassa pensioni.",
+      "kurzantwort": "FFS Immobili opera in autofinanziamento all’interno di FFS SA tramite ricavi propri e prestiti interni remunerati del Gruppo. Tutte le eccedenze del conto economico confluiscono nel risultato complessivo delle FFS e rimangono al 100 per cento nel sistema ferroviario. I progetti edilizi sono finanziati separatamente tramite il conto degli investimenti. Inoltre la divisione versa secondo le direttive del Consiglio federale importanti contributi a FFS Infrastruttura e alla Cassa pensioni.",
       "instrumentId": "inst3-finance",
       "sourceIds": [
         "src_sbb_gb",
@@ -726,7 +726,7 @@
       "sections": [
         {
           "heading": "Conto economico, conto degli investimenti e contributi",
-          "text": "Nel conto economico affitti di terzi, addebiti interni e canoni di superficie fronteggiano i costi per esercizio, manutenzione, ammortamenti e interessi; l’eccedenza costituisce il risultato della divisione. Nuove costruzioni, risanamenti e sviluppi d’area passano invece dal conto degli investimenti e incidono negli anni tramite ammortamenti e interessi. Indipendentemente dai singoli contratti di locazione, FFS Immobili versa dal proprio risultato complessivo il pagamento compensativo annuo a FFS Infrastruttura e i contributi legati alla Cassa pensioni."
+          "text": "Nel conto economico affitti di terzi, addebiti interni e canoni di superficie fronteggiano i costi per esercizio, manutenzione, ammortamenti e interessi; l’eccedenza costituisce il risultato della divisione. Nuove costruzioni, risanamenti e sviluppi d’area passano invece dal conto degli investimenti e incidono negli anni tramite ammortamenti e interessi. Il pagamento compensativo annuo a FFS Infrastruttura e i contributi alla Cassa pensioni provengono esclusivamente dal risultato della divisione. I singoli canoni di locazione non vengono utilizzati per coprire impegni verso la Cassa pensioni."
         },
         {
           "heading": "Proprietà federale e distinzione rispetto ai fondi pubblici",
