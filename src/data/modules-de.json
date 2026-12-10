@@ -783,7 +783,7 @@
       "h1": "Warum braucht die SBB Immobilien?",
       "subtitle": "Bahnhöfe, Werkstätten, Betriebsgebäude und Areale entlang der Gleise bilden das räumliche Rückgrat des Schweizer Bahnsystems.",
       "paragraphs": [
-        "Ohne diese Bauten, Zugänge und Flächenreserven ist kein zuverlässiger Zugbetrieb möglich. Innerhalb der bundeseigenen SBB AG bewirtschaftet und entwickelt die Division SBB Immobilien diesen gesamten Bestand."
+        "Ohne diese Bauten, Zugänge und Flächenreserven ist kein zuverlässiger Zugbetrieb möglich. Innerhalb der bundeseigenen SBB AG bewirtschaftet und entwickelt SBB Immobilien diesen gesamten Bestand."
       ],
       "introEyebrow": "EINLEITUNG · ÜBERBLICK",
       "keyPointsTitle": "Das Wichtigste in Kürze",
@@ -833,7 +833,7 @@
       "overline": "Vier Aufgaben am Bahnstandort",
       "title": "Bahnhof, Betrieb, Vermietung und Reserve greifen ineinander",
       "paragraphs": [
-        "Rund um den Bahnhof treffen Zug, Tram, Bus, Velo, Auto und Taxi aufeinander. Hier erfüllt SBB Immobilien vier Aufgaben, die eng aufeinander abgestimmt sind:"
+        "Rund um den Bahnhof als Verkehrsdrehscheibe treffen Zug, Tram, Bus, Velo, Auto und Taxi aufeinander. Hier erfüllt SBB Immobilien vier Aufgaben, die eng aufeinander abgestimmt sind:"
       ],
       "functions": [
         {
@@ -841,7 +841,7 @@
           "id": "fn-mobility",
           "title": "Zugang zur Bahn",
           "sub": "Bahnhof, Zugänge und Quartierverbindungen",
-          "text": "Bahnhöfe und Durchgänge führen Reisende sicher zum Zug und verbinden Quartiere. Wo Frequenzen steigen, baut die SBB die Zugänge aus und verbindet Leistungsfähigkeit mit guter Baukultur, Hitzeschutz und einladenden Freiräumen.",
+          "text": "Bahnhöfe und Durchgänge führen Reisende sicher zum Zug und verbinden Quartiere. Wo die Zahl der Reisenden zunimmt, baut die SBB die Zugänge aus und verbindet Leistungsfähigkeit mit guter Baukultur, Hitzeschutz und einladenden Freiräumen.",
           "boundary": "Zuständigkeit: Gleise und Perrons betreut SBB Infrastruktur, Bahnhofsgebäude und Zugänge grundsätzlich SBB Immobilien.",
           "deepDiveId": "M02",
           "icon": "train-station-small"
@@ -851,7 +851,7 @@
           "id": "fn-rail",
           "title": "Räume für betriebliche Aufgaben",
           "sub": "Werkstätten, Technik- und Betriebsgebäude",
-          "text": "Neben den Gleisen braucht der Bahnbetrieb Unterhaltswerke, Stellwerke, Technikbauten und Arbeitsräume. Diese Funktionen verteilen sich auf moderne Werkhallen und erhaltene historische Bahnbauten.",
+          "text": "Neben den Gleisen braucht der Bahnbetrieb Werkstätten, Unterhaltsgebäude, Technikbauten und Büroräumlichkeiten. Diese Funktionen verteilen sich auf moderne Werkhallen und historische Bahnbauten.",
           "boundary": "Abgrenzung: SBB Immobilien stellt und unterhält die Bauten; den Bahnbetrieb führen die Divisionen Personenverkehr, Infrastruktur und Güterverkehr.",
           "deepDiveId": "M01",
           "icon": "workshop-tracks-small"
@@ -870,7 +870,7 @@
           "id": "fn-development",
           "title": "Entwicklung und Reserve",
           "sub": "Innenentwicklung auf bereits bebauten Arealen",
-          "text": "Wo langfristig kein Bahnbedarf mehr besteht, nutzt SBB Immobilien bereits bebautes Land für Wohn- und Geschäftsraum sowie begrünte Freiräume. Durch diese im Raumplanungsgesetz verankerte Siedlungsentwicklung nach innen entsteht neuer Raum im bestehenden Siedlungsgebiet statt auf Grün- und Landwirtschaftsflächen ausserhalb.",
+          "text": "SBB Immobilien entwickelt jene Flächen, auf denen langfristig kein Bahnbedarf mehr besteht. Durch diese im Raumplanungsgesetz verankerte Siedlungsentwicklung nach innen entsteht neuer Wohn- und Geschäftsraum im bestehenden Siedlungsgebiet statt auf Grün- und Landwirtschaftsflächen ausserhalb.",
           "boundary": "Vorrangprinzip: Der Bahnbetrieb und seine Reserven haben stets Priorität.",
           "deepDiveId": "M04",
           "icon": "building-tree-small"
@@ -924,7 +924,7 @@
       "overline": "Wirtschaftlichkeit und Mechanismen",
       "title": "Alle Immobilienerträge bleiben im Bahnsystem",
       "paragraphs": [
-        "Während der Bahninfrastrukturfonds die Schieneninfrastruktur finanziert, arbeitet SBB Immobilien innerhalb der SBB AG eigenwirtschaftlich. Die Finanzierung erfolgt über eigene Erträge sowie verzinsliche konzerninterne Darlehen, für die der Konzern unter anderem auf verzinsliche Darlehen der Bundestresorerie zurückgreift."
+        "Während der Bahninfrastrukturfonds die Schieneninfrastruktur finanziert, arbeitet SBB Immobilien innerhalb der SBB AG eigenwirtschaftlich. Die Finanzierung erfolgt über eigene Erträge sowie verzinsliche konzerninterne Darlehen."
       ],
       "levelsTitle": "Wie Finanzen und Beiträge zusammenspielen",
       "levels": [
@@ -941,7 +941,7 @@
         {
           "nr": "3",
           "title": "Beiträge an Infrastruktur und Pensionskasse",
-          "text": "Gemäss den strategischen Zielen des Bundesrates leistet SBB Immobilien jedes Jahr einen Ausgleichsbeitrag an SBB Infrastruktur sowie befristete Beiträge an die Sanierung der Pensionskasse. So bleiben diese Leistungen im Gleichgewicht mit dem Spielraum für eigene Investitionen."
+          "text": "Gemäss den strategischen Zielen des Bundesrates leistet SBB Immobilien jedes Jahr einen Ausgleichsbeitrag an SBB Infrastruktur sowie befristete Beiträge an die Sanierung der Pensionskasse."
         }
       ],
       "sourceRefs": [
@@ -999,28 +999,28 @@
       "overline": "1998–heute: Politischer Auftrag",
       "title": "Parlament und Bundesrat geben Auftrag, Ziele und Grenzen vor",
       "paragraphs": [
-        "Weil ehemalige Bahnareale inmitten wachsender Städte zu städtebaulich und wirtschaftlich bedeutenden Schlüsselorten geworden waren, stellte die Politik die Weichen Ende der 1990er-Jahre neu: Parlament und Bundesrat schufen mit der SBB AG einen klaren gesetzlichen und unternehmerischen Rahmen, aus dem sich schrittweise die heutige langfristige Entwicklungs- und Haltestrategie zugunsten des Bahnsystems entwickelte."
+        "Weil ehemalige Bahnareale inmitten wachsender Städte und Gemeinden zu strategisch und städtebaulich bedeutenden Schlüsselorten geworden waren, stellte die Politik die Weichen Ende der 1990er-Jahre neu: Parlament und Bundesrat schufen mit der SBB AG einen klaren gesetzlichen und unternehmerischen Rahmen, aus dem sich schrittweise die heutige langfristige Entwicklungs- und Haltestrategie zugunsten des Bahnsystems entwickelte."
       ],
       "milestones": [
         {
           "period": "1998/1999",
           "title": "Gesetzlicher Rahmen (SBBG)",
-          "text": "Bahnreform und Gründung der SBB AG (100 % Bund) mit betriebswirtschaftlichem Auftrag."
+          "text": "Bahnreform und Gründung der SBB AG (100 % der Aktien beim Bund) mit betriebswirtschaftlichem Auftrag."
         },
         {
           "period": "2001–2006",
           "title": "Bündelung & Anlagenbereinigung",
-          "text": "Immobilienkompetenz gebündelt (2001), von Infrastruktur getrennt und erste variierende Infrastrukturbeiträge (ab 2003), Bestände geordnet."
+          "text": "Immobilienkompetenz gebündelt (2001), von Infrastruktur getrennt und erste variierende Infrastrukturbeiträge (ab 2003); Bestände geordnet (betriebsnotwendige Flächen bei Infrastruktur, übrige Flächen bei Immobilien)."
         },
         {
           "period": "2006–2009",
           "title": "Systempflichten & Division",
-          "text": "Sanierung der Pensionskasse (2006), Pensionskassenbeiträge sowie Infrastrukturbeitrag von 150 Mio. CHF pro Jahr (ab 2007) und Divisionsstatus (2009)."
+          "text": "Sanierung der Pensionskasse (2006), Pensionskassenbeiträge sowie Infrastrukturbeitrag von 150 Mio. CHF pro Jahr (ab 2007) und Divisionsstatus für SBB Immobilien (2009)."
         },
         {
           "period": "2011–2019",
           "title": "Eigeninvestitionen & Halten",
-          "text": "Wandel von anfänglichen Verkäufen zu Eigeninvestitionen; seit 2019 gilt eine klare Halteorientierung (Verkäufe nur noch ausnahmsweise zur Bereinigung)."
+          "text": "Wandel von anfänglichen Verkäufen zu Eigeninvestitionen; seit 2019 gilt eine klare Halteorientierung (Verkäufe nur noch ausnahmsweise zur Portfoliobereinigung)."
         },
         {
           "period": "Heute",

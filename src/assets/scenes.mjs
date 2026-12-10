@@ -1028,7 +1028,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <g class="pano-layer pano-callouts-s2">
               <line x1="137" y1="127" x2="137" y2="152" stroke="#475569" stroke-width="1.4" stroke-dasharray="3 2"/>
               <circle cx="137" cy="152" r="3.2" fill="#475569"/>
-              ${mapBadge(14, 104, 'village', t('Die Stadt wächst an die Bahn', 'La ville rejoint la gare', 'La città raggiunge la ferrovia'), t('Zentrale Lagen gewinnen an Wert', 'Les sites centraux gagnent en valeur', 'Le posizioni centrali acquistano valore'), { accent: '#475569', align: 'left' })}
+              ${mapBadge(14, 104, 'village', t('Die Stadt wächst an die Bahn', 'La ville rejoint la gare', 'La città raggiunge la ferrovia'), t('Zentrale Lagen gewinnen an Bedeutung', 'Les sites centraux gagnent en importance', 'Le posizioni centrali acquistano importanza'), { accent: '#475569', align: 'left' })}
               <line x1="350" y1="108" x2="342" y2="152" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="3 2"/>
               <circle cx="342" cy="152" r="3.4" fill="#2D327D"/>
               ${mapBadge(350, 104, 'train', t('Für den Bahnbetrieb benötigt', 'Surfaces nécessaires au rail', 'Superfici necessarie ai treni'), t('Gleise, Bahnhof und Unterhaltsanlagen', 'Voies, gare et installations d’entretien', 'Binari, stazione e impianti tecnici'), { accent: '#2D327D', align: 'left' })}
@@ -1047,7 +1047,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
               ${mapBadge(14, 96, 'train', t('Zugang zur Bahn', 'Accès au train', 'Accesso alla ferrovia'), t('Bahnhof, Durchgänge und öffentlicher Raum', 'Gare, passages et espace public', 'Stazione, sottopassi e spazio pubblico'), { accent: '#2D327D', align: 'left', zone: 'fn-mobility' })}
               ${mapBadge(204, 182, 'bike', t('Velostation', 'Vélostation', 'Velostazione'), '', { accent: '#EB0000', align: 'right', zone: 'fn-mobility' })}
               ${mapBadge(204, 258, 'tram', t('Tram', 'Tram', 'Tram'), '', { accent: '#EB0000', align: 'right', zone: 'fn-mobility' })}
-              ${mapBadge(204, 360, 'bus', t('Bushof', 'Gare routière', 'Autostazione'), '', { accent: '#2D327D', align: 'right', zone: 'fn-mobility' })}
+              ${mapBadge(204, 360, 'bus', t('Bushof', 'Gare routière', 'Autostazione'), '', { accent: '#EB0000', align: 'right', zone: 'fn-mobility' })}
               ${mapBadge(14, 574, 'layers', t('Betriebliche Gebäude', 'Bâtiments d’exploitation', 'Edifici d’esercizio'), t('Werkstätten, Stellwerke und Technikräume', 'Ateliers, enclenchements et locaux techniques', 'Officine, apparati centrali e tecnica'), { accent: '#2D327D', align: 'left', zone: 'fn-rail' })}
               <line x1="430" y1="187" x2="430" y2="198" stroke="#334155" stroke-width="1.4" stroke-dasharray="3 2"/>
               <circle cx="430" cy="198" r="3.2" fill="#334155"/>
@@ -1137,16 +1137,14 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <text x="38" y="83" fill="#4A5568" font-family="${sans}" font-size="11.2">${t('100 % Bund · Auftrag nach SBBG', '100 % Confédération · mandat LCFF', '100 % Confederazione · mandato LFFS')}</text>
 
             <!-- Federal Council (Right inside Header Banner) -->
-            <rect x="426" y="24" width="228" height="72" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-            <text x="438" y="47" fill="#2D327D" font-family="${sans}" font-size="12" font-weight="700">${t('EIGNERSTEUERUNG · BUNDESRAT', 'PILOTAGE · CONSEIL FÉDÉRAL', 'REGIA · CONSIGLIO FEDERALE')}</text>
-            <text x="438" y="66" fill="#151515" font-family="${sans}" font-size="12" font-weight="700">${t('Strategische Ziele des Bundesrates', 'Objectifs stratégiques du Conseil fédéral', 'Obiettivi strategici del Consiglio federale')}</text>
-            <text x="438" y="83" fill="#4A5568" font-family="${sans}" font-size="11.2">${t('Bahnhöfe, Erträge & Ausgleich', 'Gares, produits & compensation', 'Stazioni, ricavi & compensazione')}</text>
+            <rect x="414" y="24" width="248" height="72" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+            <text x="424" y="47" fill="#2D327D" font-family="${sans}" font-size="11" font-weight="700">${t('EIGNERSTEUERUNG · BUNDESRAT', 'PILOTAGE · CONSEIL FÉDÉRAL', 'REGIA · CONSIGLIO FEDERALE')}</text>
+            <text x="424" y="66" fill="#151515" font-family="${sans}" font-size="10.2" font-weight="700">${t('Strategische Ziele des Bundesrates', 'Objectifs stratégiques du Conseil fédéral', 'Obiettivi strategici del Consiglio federale')}</text>
+            <text x="424" y="83" fill="#4A5568" font-family="${sans}" font-size="10.8">${t('Bahnhöfe, Erträge & Ausgleich', 'Gares, produits & compensation', 'Stazioni, ricavi & compensazione')}</text>
 
             <!-- Anchored Callouts Linking Mandate Directly to On-Site Buildings & Ownership Perimeter -->
             <line x1="184" y1="185" x2="256" y2="216" stroke="#2D327D" stroke-width="1.6"/>
             <circle cx="256" cy="216" r="3.5" fill="#2D327D"/>
-            <line x1="110" y1="185" x2="110" y2="448" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="4 3"/>
-            <circle cx="110" cy="448" r="3.5" fill="#2D327D"/>
             ${mapBadge(14, 162, 'building', t('2001–2009 · SBB Immobilien', '2001–2009 · CFF Immobilier', '2001–2009 · FFS Immobili'), t('Eigene Einheit innerhalb der SBB AG', 'Unité propre au sein de CFF SA', 'Unità propria all’interno di FFS SA'), { accent: '#2D327D', align: 'left' })}
 
             <line x1="478" y1="185" x2="444" y2="204" stroke="#2D327D" stroke-width="1.6"/>
