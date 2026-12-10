@@ -526,7 +526,7 @@
       "icon": "building-tree-small",
       "h1": "Wie wird Wohnen auf Arealen der SBB geplant und geregelt?",
       "shortTitle": "Nutzungsmix, Wohnen und Mietzinse",
-      "kurzantwort": "Auf ehemaligen Bahnarealen ohne langfristigen Bahnbedarf können Wohnungen und Geschäftsräume entstehen, sofern Lage und Planung dies erlauben. Was genau gebaut wird – etwa Büros, Gewerbe, Wohnungen oder öffentliche Plätze – richtet sich jeweils nach den Möglichkeiten vor Ort, der langfristigen Wirtschaftlichkeit sowie allfälligen Planungen der öffentlichen Hand. Über das gesamte Wohnportfolio hinweg strebt die SBB an, knapp die Hälfte der Wohnungen preisgünstig anzubieten, entweder über eigene Wohnungen oder über Wohnungen, die mittels Baurechtsvergaben ermöglicht werden.",
+      "kurzantwort": "Auf ehemaligen Bahnarealen ohne langfristigen Bahnbedarf können neue Quartiere entstehen. Was genau gebaut wird, richtet sich nach den lokalen Gegebenheiten, der Wirtschaftlichkeit und der kommunalen Planung. Über das gesamte Portfolio hinweg strebt die SBB an, knapp die Hälfte der Wohnungen preisgünstig anzubieten, entweder direkt oder über Baurechtsvergaben an Genossenschaften.",
       "instrumentId": "inst2-housing",
       "sourceIds": [
         "src_rpg",
@@ -560,7 +560,7 @@
           "text": "Je nach Standort, Projekt und Vereinbarung mit Stadt oder Gemeinde kommen drei Wohnmodelle einzeln oder kombiniert vor:",
           "items": [
             "Preisgünstige Wohnungen der SBB: Wohnungen, die günstiger als die Hälfte der umliegenden Wohnungen angeboten werden.",
-            "Übrige Wohnungen SBB: Wohnungen, die mit Blick auf ein moderates Mietniveau positioniert werden; mindestens ein Drittel der vergleichbaren, angebotenen Wohnungen im näheren Umfeld ist teurer.",
+            "Übrige Wohnungen SBB: Wohnungen, die bewusst moderat kalkuliert sind und preislich günstiger bleiben als das obere Drittel vergleichbarer Angebote im Umfeld.",
             "Gemeinnütziger Wohnungsbau im Baurecht: SBB Immobilien stellt den Boden langfristig im Baurecht bereit; gemeinnützige Wohnbauträger respektive Wohnbaugenossenschaften bauen und vermieten nach eigenen Statuten. Ein Rahmenvertrag mit dem Bundesamt für Wohnungswesen und Wohnbaugenossenschaften Schweiz erleichtert dabei die Umsetzung."
           ]
         }
@@ -1165,7 +1165,7 @@
         "moduleId": "M04",
         "question": "Welche Wohnungen entstehen auf Arealen der SBB, und was heisst «preisgünstig»?",
         "directAnswer": "Über ihr gesamtes Wohnportfolio strebt die SBB an, knapp die Hälfte der Wohnungen preisgünstig bereitzustellen: sowohl über eigene Wohnungen als auch über Wohnungen, die durch Baurechtsvergaben ermöglicht wurden. «Preisgünstig» bedeutet bei der SBB, dass diese Wohnungen günstiger angeboten werden als die Hälfte der vergleichbaren Wohnungen in der Umgebung.",
-        "deepening": "Auch die übrigen eigenen Wohnungen positioniert die SBB moderat (mindestens ein Drittel vergleichbarer lokaler Angebote ist teurer). Für Baurechte an gemeinnützige Wohnbauträger respektive Wohnbaugenossenschaften besteht ein Rahmenvertrag mit dem Bundesamt für Wohnungswesen und Wohnbaugenossenschaften Schweiz; das eigene Modell «preisgünstig» unterscheidet sich dabei von Kostenmiete und Subventionierung.",
+        "deepening": "Auch die übrigen eigenen Wohnungen der SBB sind bewusst moderat kalkuliert und bleiben preislich günstiger als das obere Drittel vergleichbarer lokaler Angebote. Für Baurechte an gemeinnützige Wohnbauträger respektive Wohnbaugenossenschaften besteht ein Rahmenvertrag mit dem Bundesamt für Wohnungswesen und Wohnbaugenossenschaften Schweiz; das eigene Modell «preisgünstig» unterscheidet sich dabei von Kostenmiete und Subventionierung.",
         "sourceIds": [
           "src_story_innenentwicklung",
           "src_zgb_baurecht"

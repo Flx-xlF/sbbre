@@ -526,7 +526,7 @@
       "icon": "building-tree-small",
       "h1": "Come viene pianificato e regolato l’abitare sulle aree FFS?",
       "shortTitle": "Mix di utilizzazioni, abitare e pigioni",
-      "kurzantwort": "Su ex aree ferroviarie prive di fabbisogno ferroviario a lungo termine possono sorgere abitazioni e spazi commerciali, se ubicazione e pianificazione lo consentono. Ciò che viene realizzato, come uffici, attività commerciali, abitazioni o piazze pubbliche, dipende dalle possibilità locali, dalla sostenibilità economica a lungo termine e da eventuali pianificazioni pubbliche. Sull’intero portafoglio abitativo le FFS mirano a offrire quasi metà degli alloggi a pigione moderata: sia tramite abitazioni proprie sia tramite abitazioni rese possibili mediante diritti di superficie.",
+      "kurzantwort": "Su ex aree ferroviarie prive di fabbisogno ferroviario a lungo termine possono sorgere nuovi quartieri. Ciò che viene realizzato dipende dalle condizioni locali, dalla redditività e dalla pianificazione comunale. Sull’intero portafoglio le FFS mirano a offrire quasi metà degli alloggi a pigione moderata, direttamente o tramite diritti di superficie concessi a cooperative.",
       "instrumentId": "inst2-housing",
       "sourceIds": [
         "src_rpg",
@@ -560,7 +560,7 @@
           "text": "Secondo il sito e l’intesa con città o comune ricorrono tre modelli, soli o combinati:",
           "items": [
             "Abitazioni a pigione moderata delle FFS: abitazioni offerte a un prezzo inferiore rispetto alla metà delle abitazioni circostanti.",
-            "Altre abitazioni FFS: abitazioni posizionate nell’ottica di un livello di pigione moderato; almeno un terzo delle abitazioni comparabili offerte nelle immediate vicinanze è più caro.",
+            "Altre abitazioni FFS: abitazioni calcolate in modo consapevolmente moderato e che restano più convenienti rispetto al terzo superiore delle offerte comparabili nei dintorni.",
             "Edilizia di utilità pubblica in diritto di superficie: FFS Immobili mette a disposizione il suolo a lungo termine; enti di utilità pubblica, rispettivamente cooperative d’abitazione, costruiscono e affittano secondo i propri statuti. Un contratto quadro con l’Ufficio federale delle abitazioni e Cooperative d’abitazione Svizzera ne agevola l’attuazione."
           ]
         }
@@ -1165,7 +1165,7 @@
         "moduleId": "M04",
         "question": "Quali abitazioni sorgono sulle aree FFS, e cosa significa «a pigione moderata»?",
         "directAnswer": "Sull’intero portafoglio abitativo le FFS perseguono di offrire quasi metà degli alloggi a pigione moderata: sia tramite proprie abitazioni sia tramite abitazioni rese possibili mediante diritti di superficie. «A pigione moderata» significa alle FFS che queste abitazioni sono offerte a un prezzo inferiore rispetto alla metà delle abitazioni comparabili nella zona.",
-        "deepening": "Anche le altre abitazioni proprie delle FFS sono posizionate a un livello moderato (almeno un terzo delle offerte locali comparabili è più caro). Un contratto quadro con l’Ufficio federale delle abitazioni e le cooperative agevola i diritti di superficie per enti di utilità pubblica, rispettivamente cooperative d’abitazione; il modello FFS si distingue da pigione ai costi e sussidi.",
+        "deepening": "Anche le altre abitazioni proprie delle FFS sono calcolate in modo consapevolmente moderato e restano più convenienti rispetto al terzo superiore delle offerte locali comparabili. Un contratto quadro con l’Ufficio federale delle abitazioni e le cooperative agevola i diritti di superficie per enti di utilità pubblica, rispettivamente cooperative d’abitazione; il modello FFS si distingue da pigione ai costi e sussidi.",
         "sourceIds": [
           "src_story_innenentwicklung",
           "src_zgb_baurecht"
