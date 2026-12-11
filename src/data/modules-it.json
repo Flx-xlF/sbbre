@@ -165,17 +165,17 @@
         {
           "sourceId": "src_sbbg",
           "role": "Quadro legale 1998/1999",
-          "note": "Attesta forma giuridica, posizione di proprietaria e mandato aziendale di FFS SA."
+          "note": "Forma giuridica, posizione di proprietaria e mandato aziendale di FFS SA"
         },
         {
           "sourceId": "src_sbb_geschichte",
           "role": "Sviluppo & compensazione",
-          "note": "Attesta pagamento compensativo annuale, risultati settoriali e tappe storiche."
+          "note": "Pagamento compensativo annuale, risultati settoriali e tappe storiche"
         },
         {
           "sourceId": "src_eignerziele",
           "role": "Mandato attuale",
-          "note": "Attesta gli obiettivi strategici del Consiglio federale, compensazione e CP."
+          "note": "Gli obiettivi strategici del Consiglio federale, compensazione e CP"
         }
       ],
       "glossaryKeys": [
@@ -242,27 +242,27 @@
         {
           "sourceId": "src_sbbg",
           "role": "Quadro legale",
-          "note": "Attesta forma giuridica e quadro generale di FFS SA."
+          "note": "Forma giuridica e quadro generale di FFS SA"
         },
         {
           "sourceId": "src_eignerziele",
           "role": "Indirizzo del proprietario",
-          "note": "Attesta gli obiettivi strategici del Consiglio federale e la relativa verifica."
+          "note": "Gli obiettivi strategici del Consiglio federale e la relativa verifica"
         },
         {
           "sourceId": "src_sbb_gb",
           "role": "Corporate Governance",
-          "note": "Attesta i dati su consiglio di amministrazione, direzione e revisione."
+          "note": "I dati su consiglio di amministrazione, direzione e revisione"
         },
         {
           "sourceId": "src_ebg",
           "role": "Diritto ferroviario",
-          "note": "Attesta le competenze settoriali in ambito ferroviario."
+          "note": "Le competenze settoriali in ambito ferroviario"
         },
         {
           "sourceId": "src_rpg",
           "role": "Pianificazione territoriale",
-          "note": "Attesta le competenze cantonali e comunali."
+          "note": "Le competenze cantonali e comunali"
         }
       ],
       "glossaryKeys": [
@@ -329,22 +329,22 @@
         {
           "sourceId": "src_sbbg",
           "role": "Quadro giuridico",
-          "note": "Attesta forma giuridica di FFS SA e posizione di proprietaria."
+          "note": "Forma giuridica di FFS SA e posizione di proprietaria"
         },
         {
           "sourceId": "src_eignerziele",
           "role": "Mandato strategico",
-          "note": "Attesta il mandato complessivo secondo gli obiettivi strategici del Consiglio federale."
+          "note": "Il mandato complessivo secondo gli obiettivi strategici del Consiglio federale"
         },
         {
           "sourceId": "src_sbb_gb",
           "role": "Inquadramento economico",
-          "note": "Attesta la rendicontazione settoriale e i risultati del portafoglio."
+          "note": "La rendicontazione settoriale e i risultati del portafoglio"
         },
         {
           "sourceId": "src_story_innenentwicklung",
           "role": "Ruolo nel sistema ferroviario",
-          "note": "Attesta l’appartenenza alla ferrovia integrata e la permanenza dei ricavi."
+          "note": "L’appartenenza alla ferrovia integrata e la permanenza dei ricavi"
         }
       ],
       "glossaryKeys": [
@@ -403,22 +403,22 @@
         {
           "sourceId": "src_ebg",
           "role": "Base di diritto ferroviario",
-          "note": "Attesta l’approvazione dei piani e le aziende accessorie in stazione."
+          "note": "L’approvazione dei piani e le aziende accessorie in stazione"
         },
         {
           "sourceId": "src_sbb_gb",
           "role": "Inquadramento economico",
-          "note": "Attesta i ricavi settoriali e l’inquadramento economico."
+          "note": "I ricavi settoriali e l’inquadramento economico"
         },
         {
           "sourceId": "src_story_einkauf",
           "role": "Assegnazione & concorsi",
-          "note": "Attesta la messa a concorso alla scadenza dei contratti e per nuove superfici."
+          "note": "La messa a concorso alla scadenza dei contratti e per nuove superfici"
         },
         {
           "sourceId": "src_story_aufenthalt",
           "role": "Bisogni dei viaggiatori & mix",
-          "note": "Attesta qualità di sosta, animazione e percezione di sicurezza in stazione."
+          "note": "Qualità di sosta, animazione e percezione di sicurezza in stazione"
         }
       ],
       "glossaryKeys": [
@@ -477,12 +477,12 @@
         {
           "sourceId": "src_sbbg",
           "role": "Forma giuridica",
-          "note": "Attesta forma giuridica e posizione di proprietaria di FFS SA."
+          "note": "Forma giuridica e posizione di proprietaria di FFS SA"
         },
         {
           "sourceId": "src_ebg",
           "role": "Diritto ferroviario",
-          "note": "Attesta l’approvazione federale dei piani per impianti ferroviari."
+          "note": "L’approvazione federale dei piani per impianti ferroviari"
         },
         {
           "sourceId": "src_vpve",
@@ -492,12 +492,12 @@
         {
           "sourceId": "src_rpg",
           "role": "Pianificazione territoriale",
-          "note": "Attesta la pianificazione cantonale/comunale e i cambi di zona."
+          "note": "La pianificazione cantonale/comunale e i cambi di zona"
         },
         {
           "sourceId": "src_story_innenentwicklung",
           "role": "Iter pianificatorio & dialogo",
-          "note": "Attesta il processo per fasi, i concorsi e il dialogo continuo."
+          "note": "Il processo per fasi, i concorsi e il dialogo continuo"
         }
       ],
       "glossaryKeys": [
@@ -561,22 +561,22 @@
         {
           "sourceId": "src_rpg",
           "role": "Pianificazione territoriale",
-          "note": "Attesta il quadro pianificatorio (non la tipologia delle pigioni)."
+          "note": "Il quadro pianificatorio (non la tipologia delle pigioni)"
         },
         {
           "sourceId": "src_zgb_baurecht",
           "role": "Diritto di superficie (CC)",
-          "note": "Attesta la separazione tra suolo ed edificio per terzi."
+          "note": "La separazione tra suolo ed edificio per terzi"
         },
         {
           "sourceId": "src_sbb_gb",
           "role": "Rendicontazione",
-          "note": "Attesta i ricavi settoriali e il quadro di portafoglio."
+          "note": "I ricavi settoriali e il quadro di portafoglio"
         },
         {
           "sourceId": "src_story_innenentwicklung",
           "role": "Obiettivo abitativo & contratto quadro",
-          "note": "Attesta la visione globale di quasi metà di alloggi a pigione moderata e il contratto quadro UFAB."
+          "note": "La visione globale di quasi metà di alloggi a pigione moderata e il contratto quadro UFAB"
         }
       ],
       "glossaryKeys": [
@@ -640,27 +640,27 @@
         {
           "sourceId": "src_sbbg",
           "role": "Forma giuridica",
-          "note": "Attesta forma giuridica e posizione di proprietaria di FFS SA."
+          "note": "Forma giuridica e posizione di proprietaria di FFS SA"
         },
         {
           "sourceId": "src_zgb_baurecht",
           "role": "Diritto di superficie (CC)",
-          "note": "Attesta lo strumento del diritto di superficie (art. 779 segg. CC)."
+          "note": "Lo strumento del diritto di superficie (art. 779 segg. CC)"
         },
         {
           "sourceId": "src_eignerziele",
           "role": "Quadro strategico",
-          "note": "Attesta il quadro generale secondo gli obiettivi strategici del Consiglio federale."
+          "note": "Il quadro generale secondo gli obiettivi strategici del Consiglio federale"
         },
         {
           "sourceId": "src_sbb_gb",
           "role": "Rendicontazione",
-          "note": "Attesta i dati sulla rendicontazione del portafoglio."
+          "note": "I dati sulla rendicontazione del portafoglio"
         },
         {
           "sourceId": "src_story_innenentwicklung",
           "role": "Mantenimento & diritto di superficie",
-          "note": "Attesta orientamento al mantenimento, sviluppo centripeto e concessioni di diritti di superficie."
+          "note": "Orientamento al mantenimento, sviluppo centripeto e concessioni di diritti di superficie"
         }
       ],
       "glossaryKeys": [
@@ -729,27 +729,27 @@
         {
           "sourceId": "src_sbb_gb",
           "role": "Rapporto finanziario & settoriale",
-          "note": "Attesta conti settoriali Immobili, ricavi, costi e risultato."
+          "note": "Conti settoriali Immobili, ricavi, costi e risultato"
         },
         {
           "sourceId": "src_sbb_geschichte",
           "role": "Rapporti di gestione FFS SA",
-          "note": "Attesta il pagamento compensativo annuale a FFS Infrastruttura e l’evoluzione settoriale."
+          "note": "Il pagamento compensativo annuale a FFS Infrastruttura e l’evoluzione settoriale"
         },
         {
           "sourceId": "src_eignerziele",
           "role": "Quadro del proprietario",
-          "note": "Attesta le direttive federali su compensazione e contributi legati alla CP."
+          "note": "Le direttive federali su compensazione e contributi legati alla CP"
         },
         {
           "sourceId": "src_efk_2012",
           "role": "Inquadramento storico (2012)",
-          "note": "Attesta garanzie di credito (RailCity) e meccanismi dell’epoca."
+          "note": "Garanzie di credito (RailCity) e meccanismi dell’epoca"
         },
         {
           "sourceId": "src_story_innenentwicklung",
           "role": "Permanenza nel sistema ferroviario",
-          "note": "Attesta che i ricavi di FFS Immobili rimangono al 100 % nel sistema ferroviario."
+          "note": "Che i ricavi di FFS Immobili rimangono al 100 % nel sistema ferroviario"
         }
       ],
       "glossaryKeys": [

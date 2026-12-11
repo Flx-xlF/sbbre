@@ -165,17 +165,17 @@
         {
           "sourceId": "src_sbbg",
           "role": "Cadre légal 1998/1999",
-          "note": "Atteste la forme juridique, la propriété et le mandat de gestion de CFF SA."
+          "note": "La forme juridique, la propriété et le mandat de gestion de CFF SA"
         },
         {
           "sourceId": "src_sbb_geschichte",
           "role": "Genèse & compensation",
-          "note": "Atteste le paiement compensatoire annuel, les résultats sectoriels et les jalons historiques."
+          "note": "Le paiement compensatoire annuel, les résultats sectoriels et les jalons historiques"
         },
         {
           "sourceId": "src_eignerziele",
           "role": "Mandat actuel",
-          "note": "Atteste les objectifs stratégiques du Conseil fédéral, la compensation et la CP."
+          "note": "Les objectifs stratégiques du Conseil fédéral, la compensation et la CP"
         }
       ],
       "glossaryKeys": [
@@ -242,27 +242,27 @@
         {
           "sourceId": "src_sbbg",
           "role": "Cadre légal",
-          "note": "Atteste la forme juridique et le cadre général de CFF SA."
+          "note": "La forme juridique et le cadre général de CFF SA"
         },
         {
           "sourceId": "src_eignerziele",
           "role": "Pilotage du propriétaire",
-          "note": "Atteste les objectifs stratégiques du Conseil fédéral et leur suivi."
+          "note": "Les objectifs stratégiques du Conseil fédéral et leur suivi"
         },
         {
           "sourceId": "src_sbb_gb",
           "role": "Gouvernance",
-          "note": "Atteste les informations sur le conseil d’administration, la direction et la révision."
+          "note": "Les informations sur le conseil d’administration, la direction et la révision"
         },
         {
           "sourceId": "src_ebg",
           "role": "Droit ferroviaire",
-          "note": "Atteste les compétences sectorielles dans le domaine ferroviaire."
+          "note": "Les compétences sectorielles dans le domaine ferroviaire"
         },
         {
           "sourceId": "src_rpg",
           "role": "Aménagement du territoire",
-          "note": "Atteste les compétences cantonales et communales."
+          "note": "Les compétences cantonales et communales"
         }
       ],
       "glossaryKeys": [
@@ -329,22 +329,22 @@
         {
           "sourceId": "src_sbbg",
           "role": "Cadre légal",
-          "note": "Atteste la forme juridique de CFF SA et le statut de propriétaire."
+          "note": "La forme juridique de CFF SA et le statut de propriétaire"
         },
         {
           "sourceId": "src_eignerziele",
           "role": "Mandat stratégique",
-          "note": "Atteste le mandat global selon les objectifs stratégiques du Conseil fédéral."
+          "note": "Le mandat global selon les objectifs stratégiques du Conseil fédéral"
         },
         {
           "sourceId": "src_sbb_gb",
           "role": "Cadrage économique",
-          "note": "Atteste les comptes sectoriels et résultats du portefeuille."
+          "note": "Les comptes sectoriels et résultats du portefeuille"
         },
         {
           "sourceId": "src_story_innenentwicklung",
           "role": "Rôle dans le système ferroviaire",
-          "note": "Atteste l’intégration au chemin de fer intégré et le maintien des produits."
+          "note": "L’intégration au chemin de fer intégré et le maintien des produits"
         }
       ],
       "glossaryKeys": [
@@ -403,22 +403,22 @@
         {
           "sourceId": "src_ebg",
           "role": "Base de droit ferroviaire",
-          "note": "Atteste l’approbation des plans et les installations annexes en gare."
+          "note": "L’approbation des plans et les installations annexes en gare"
         },
         {
           "sourceId": "src_sbb_gb",
           "role": "Cadrage économique",
-          "note": "Atteste les produits sectoriels et le cadrage financier."
+          "note": "Les produits sectoriels et le cadrage financier"
         },
         {
           "sourceId": "src_story_einkauf",
           "role": "Attribution & appels d’offres",
-          "note": "Atteste les appels d’offres à l’échéance des baux et pour les nouvelles surfaces."
+          "note": "Les appels d’offres à l’échéance des baux et pour les nouvelles surfaces"
         },
         {
           "sourceId": "src_story_aufenthalt",
           "role": "Besoins des voyageurs & mix",
-          "note": "Atteste la qualité de séjour, l’animation et le sentiment de sécurité en gare."
+          "note": "La qualité de séjour, l’animation et le sentiment de sécurité en gare"
         }
       ],
       "glossaryKeys": [
@@ -477,12 +477,12 @@
         {
           "sourceId": "src_sbbg",
           "role": "Forme juridique",
-          "note": "Atteste la forme juridique et le statut de propriétaire de CFF SA."
+          "note": "La forme juridique et le statut de propriétaire de CFF SA"
         },
         {
           "sourceId": "src_ebg",
           "role": "Droit ferroviaire",
-          "note": "Atteste l’approbation fédérale des plans pour installations ferroviaires."
+          "note": "L’approbation fédérale des plans pour installations ferroviaires"
         },
         {
           "sourceId": "src_vpve",
@@ -492,12 +492,12 @@
         {
           "sourceId": "src_rpg",
           "role": "Aménagement du territoire",
-          "note": "Atteste la planification cantonale/communale et les changements de zone."
+          "note": "La planification cantonale/communale et les changements de zone"
         },
         {
           "sourceId": "src_story_innenentwicklung",
           "role": "Processus de planification & dialogue",
-          "note": "Atteste la planification par étapes, les concours et le dialogue continu."
+          "note": "La planification par étapes, les concours et le dialogue continu"
         }
       ],
       "glossaryKeys": [
@@ -561,22 +561,22 @@
         {
           "sourceId": "src_rpg",
           "role": "Aménagement du territoire",
-          "note": "Atteste le cadre d’aménagement (non la typologie des loyers)."
+          "note": "Le cadre d’aménagement (non la typologie des loyers)"
         },
         {
           "sourceId": "src_zgb_baurecht",
           "role": "Droit de superficie (CC)",
-          "note": "Atteste la séparation du sol et des constructions pour tiers."
+          "note": "La séparation du sol et des constructions pour tiers"
         },
         {
           "sourceId": "src_sbb_gb",
           "role": "Rapports financiers",
-          "note": "Atteste les revenus sectoriels et le cadre de portefeuille."
+          "note": "Les revenus sectoriels et le cadre de portefeuille"
         },
         {
           "sourceId": "src_story_innenentwicklung",
           "role": "Objectif logement & contrat-cadre",
-          "note": "Atteste la vue globale d’environ la moitié de logements à loyer modéré et le contrat-cadre OFL."
+          "note": "La vue globale d’environ la moitié de logements à loyer modéré et le contrat-cadre OFL"
         }
       ],
       "glossaryKeys": [
@@ -640,27 +640,27 @@
         {
           "sourceId": "src_sbbg",
           "role": "Forme juridique",
-          "note": "Atteste la forme juridique et le statut de propriétaire de CFF SA."
+          "note": "La forme juridique et le statut de propriétaire de CFF SA"
         },
         {
           "sourceId": "src_zgb_baurecht",
           "role": "Droit de superficie (CC)",
-          "note": "Atteste l’instrument du droit de superficie (art. 779 ss CC)."
+          "note": "L’instrument du droit de superficie (art. 779 ss CC)"
         },
         {
           "sourceId": "src_eignerziele",
           "role": "Cadre stratégique",
-          "note": "Atteste le cadre général fixé par les objectifs stratégiques du Conseil fédéral."
+          "note": "Le cadre général fixé par les objectifs stratégiques du Conseil fédéral"
         },
         {
           "sourceId": "src_sbb_gb",
           "role": "Rapports",
-          "note": "Atteste les données sur le portefeuille."
+          "note": "Les données sur le portefeuille"
         },
         {
           "sourceId": "src_story_innenentwicklung",
           "role": "Détention & droit de superficie",
-          "note": "Atteste l’orientation détention, le développement vers l’intérieur et les droits de superficie."
+          "note": "L’orientation détention, le développement vers l’intérieur et les droits de superficie"
         }
       ],
       "glossaryKeys": [
@@ -729,27 +729,27 @@
         {
           "sourceId": "src_sbb_gb",
           "role": "Rapport financier & sectoriel",
-          "note": "Atteste les comptes sectoriels Immobilier, produits, charges et résultat."
+          "note": "Les comptes sectoriels Immobilier, produits, charges et résultat"
         },
         {
           "sourceId": "src_sbb_geschichte",
           "role": "Rapports de gestion CFF SA",
-          "note": "Atteste le paiement compensatoire annuel à CFF Infrastructure et l’évolution sectorielle."
+          "note": "Le paiement compensatoire annuel à CFF Infrastructure et l’évolution sectorielle"
         },
         {
           "sourceId": "src_eignerziele",
           "role": "Cadre du propriétaire",
-          "note": "Atteste les directives fédérales sur la compensation et la CP."
+          "note": "Les directives fédérales sur la compensation et la CP"
         },
         {
           "sourceId": "src_efk_2012",
           "role": "Cadrage historique (2012)",
-          "note": "Atteste les garanties de crédit (RailCity) et les mécanismes de l’époque."
+          "note": "Les garanties de crédit (RailCity) et les mécanismes de l’époque"
         },
         {
           "sourceId": "src_story_innenentwicklung",
           "role": "Maintien dans le système ferroviaire",
-          "note": "Atteste que les produits de CFF Immobilier restent à 100 % dans le système ferroviaire."
+          "note": "Que les produits de CFF Immobilier restent à 100 % dans le système ferroviaire"
         }
       ],
       "glossaryKeys": [

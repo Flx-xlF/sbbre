@@ -165,17 +165,17 @@
         {
           "sourceId": "src_sbbg",
           "role": "Rechtsrahmen 1998/1999",
-          "note": "Belegt Rechtsform der SBB AG, Eigentümerstellung und betriebswirtschaftlichen Auftrag."
+          "note": "Rechtsform der SBB AG, Eigentümerstellung und betriebswirtschaftlichen Auftrag"
         },
         {
           "sourceId": "src_sbb_geschichte",
           "role": "Entwicklung & Ausgleichszahlung",
-          "note": "Belegt jährliche Ausgleichszahlung, Segmentergebnisse und historische Meilensteine."
+          "note": "Jährliche Ausgleichszahlung, Segmentergebnisse und historische Meilensteine"
         },
         {
           "sourceId": "src_eignerziele",
           "role": "Heutiger Auftrag",
-          "note": "Belegt strategische Ziele des Bundesrates, Infrastruktur-Ausgleich und PK-Beiträge."
+          "note": "Strategische Ziele des Bundesrates, Infrastruktur-Ausgleich und PK-Beiträge"
         }
       ],
       "glossaryKeys": [
@@ -242,27 +242,27 @@
         {
           "sourceId": "src_sbbg",
           "role": "Rechtsrahmen",
-          "note": "Belegt Rechtsform und übergeordneten Unternehmensrahmen der SBB AG."
+          "note": "Rechtsform und übergeordneten Unternehmensrahmen der SBB AG"
         },
         {
           "sourceId": "src_eignerziele",
           "role": "Eignersteuerung",
-          "note": "Belegt die strategischen Ziele des Bundesrates und deren Überprüfung."
+          "note": "Die strategischen Ziele des Bundesrates und deren Überprüfung"
         },
         {
           "sourceId": "src_sbb_gb",
           "role": "Corporate Governance",
-          "note": "Belegt Angaben zu Verwaltungsrat, Konzernleitung und Revisionsstelle."
+          "note": "Angaben zu Verwaltungsrat, Konzernleitung und Revisionsstelle"
         },
         {
           "sourceId": "src_ebg",
           "role": "Eisenbahnrecht",
-          "note": "Belegt sektorspezifische Zuständigkeiten im Eisenbahnbereich."
+          "note": "Sektorspezifische Zuständigkeiten im Eisenbahnbereich"
         },
         {
           "sourceId": "src_rpg",
           "role": "Raumplanung",
-          "note": "Belegt kantonale und kommunale Planungs- und Bewilligungszuständigkeiten."
+          "note": "Kantonale und kommunale Planungs- und Bewilligungszuständigkeiten"
         }
       ],
       "glossaryKeys": [
@@ -329,22 +329,22 @@
         {
           "sourceId": "src_sbbg",
           "role": "Rechtsrahmen",
-          "note": "Belegt Rechtsform der SBB AG und Eigentümerstellung."
+          "note": "Rechtsform der SBB AG und Eigentümerstellung"
         },
         {
           "sourceId": "src_eignerziele",
           "role": "Strategischer Auftrag",
-          "note": "Belegt den Gesamtauftrag gemäss den strategischen Zielen des Bundesrates."
+          "note": "Den Gesamtauftrag gemäss den strategischen Zielen des Bundesrates"
         },
         {
           "sourceId": "src_sbb_gb",
           "role": "Wirtschaftliche Einordnung",
-          "note": "Belegt Segmentberichterstattung und Portfolioergebnisse."
+          "note": "Segmentberichterstattung und Portfolioergebnisse"
         },
         {
           "sourceId": "src_story_innenentwicklung",
           "role": "Rolle im Bahnsystem",
-          "note": "Belegt die Einbindung als Teil der integrierten Bahn und den Verbleib der Erträge."
+          "note": "Die Einbindung als Teil der integrierten Bahn und den Verbleib der Erträge"
         }
       ],
       "glossaryKeys": [
@@ -403,22 +403,22 @@
         {
           "sourceId": "src_ebg",
           "role": "Eisenbahnrechtliche Grundlage",
-          "note": "Belegt Plangenehmigung und Nebenbetriebe am Bahnhof."
+          "note": "Plangenehmigung und Nebenbetriebe am Bahnhof"
         },
         {
           "sourceId": "src_sbb_gb",
           "role": "Wirtschaftliche Einordnung",
-          "note": "Belegt Segmenterträge und wirtschaftliche Einordnung."
+          "note": "Segmenterträge und wirtschaftliche Einordnung"
         },
         {
           "sourceId": "src_story_einkauf",
           "role": "Vergabe & Ausschreibung",
-          "note": "Belegt Ausschreibungen bei auslaufenden Verträgen und neuen Flächen."
+          "note": "Ausschreibungen bei auslaufenden Verträgen und neuen Flächen"
         },
         {
           "sourceId": "src_story_aufenthalt",
           "role": "Kundenbedürfnisse & Mix",
-          "note": "Belegt Aufenthaltsqualität, Belebung und Sicherheitsempfinden am Bahnhof."
+          "note": "Aufenthaltsqualität, Belebung und Sicherheitsempfinden am Bahnhof"
         }
       ],
       "glossaryKeys": [
@@ -477,12 +477,12 @@
         {
           "sourceId": "src_sbbg",
           "role": "Rechtsform & Auftrag",
-          "note": "Belegt Rechtsform und Eigentümerstellung der SBB AG."
+          "note": "Rechtsform und Eigentümerstellung der SBB AG"
         },
         {
           "sourceId": "src_ebg",
           "role": "Eisenbahnrecht",
-          "note": "Belegt bundesrechtliche Plangenehmigung für Eisenbahnanlagen."
+          "note": "Bundesrechtliche Plangenehmigung für Eisenbahnanlagen"
         },
         {
           "sourceId": "src_vpve",
@@ -492,12 +492,12 @@
         {
           "sourceId": "src_rpg",
           "role": "Raumplanung",
-          "note": "Belegt kantonale und kommunale Nutzungsplanung sowie Umzonungen."
+          "note": "Kantonale und kommunale Nutzungsplanung sowie Umzonungen"
         },
         {
           "sourceId": "src_story_innenentwicklung",
           "role": "Planungsablauf & Dialog",
-          "note": "Belegt mehrstufigen Planungsprozess, Wettbewerbe und kontinuierlichen Dialog."
+          "note": "Mehrstufigen Planungsprozess, Wettbewerbe und kontinuierlichen Dialog"
         }
       ],
       "glossaryKeys": [
@@ -561,22 +561,22 @@
         {
           "sourceId": "src_rpg",
           "role": "Raumplanung",
-          "note": "Belegt den planerischen Rahmen (nicht die konkrete Mietzinstypologie)."
+          "note": "Den planerischen Rahmen (nicht die konkrete Mietzinstypologie)"
         },
         {
           "sourceId": "src_zgb_baurecht",
           "role": "Baurecht (ZGB)",
-          "note": "Belegt Trennung von Boden- und Bauwerkseigentum bei externen Trägern."
+          "note": "Trennung von Boden- und Bauwerkseigentum bei externen Trägern"
         },
         {
           "sourceId": "src_sbb_gb",
           "role": "Berichterstattung",
-          "note": "Belegt Segmenterträge und Portfolioeinordnung."
+          "note": "Segmenterträge und Portfolioeinordnung"
         },
         {
           "sourceId": "src_story_innenentwicklung",
           "role": "Wohnraum-Zielbild & Rahmenvertrag",
-          "note": "Belegt Gesamtsicht von knapp der Hälfte preisgünstiger Wohnungen und BWO-Rahmenvertrag."
+          "note": "Gesamtsicht von knapp der Hälfte preisgünstiger Wohnungen und BWO-Rahmenvertrag"
         }
       ],
       "glossaryKeys": [
@@ -640,27 +640,27 @@
         {
           "sourceId": "src_sbbg",
           "role": "Rechtsform",
-          "note": "Belegt Rechtsform und Eigentümerstellung der SBB AG."
+          "note": "Rechtsform und Eigentümerstellung der SBB AG"
         },
         {
           "sourceId": "src_zgb_baurecht",
           "role": "Baurecht (ZGB)",
-          "note": "Belegt das Instrument des Baurechts (Art. 779 ff. ZGB)."
+          "note": "Das Instrument des Baurechts (Art. 779 ff. ZGB)"
         },
         {
           "sourceId": "src_eignerziele",
           "role": "Strategischer Rahmen",
-          "note": "Belegt den übergeordneten Rahmen gemäss den strategischen Zielen des Bundesrates."
+          "note": "Den übergeordneten Rahmen gemäss den strategischen Zielen des Bundesrates"
         },
         {
           "sourceId": "src_sbb_gb",
           "role": "Berichterstattung",
-          "note": "Belegt Teile der Portfolioberichterstattung."
+          "note": "Teile der Portfolioberichterstattung"
         },
         {
           "sourceId": "src_story_innenentwicklung",
           "role": "Halteorientierung & Baurecht",
-          "note": "Belegt Halteorientierung, Innenentwicklung und Baurechtsvergaben."
+          "note": "Halteorientierung, Innenentwicklung und Baurechtsvergaben"
         }
       ],
       "glossaryKeys": [
@@ -729,27 +729,27 @@
         {
           "sourceId": "src_sbb_gb",
           "role": "Segment- & Finanzbericht",
-          "note": "Belegt Segmentrechnung Immobilien, Erträge, Aufwendungen und Ergebnis."
+          "note": "Segmentrechnung Immobilien, Erträge, Aufwendungen und Ergebnis"
         },
         {
           "sourceId": "src_sbb_geschichte",
           "role": "Geschäftsberichte SBB AG",
-          "note": "Belegt jährliche Ausgleichszahlung an SBB Infrastruktur und Segmententwicklung."
+          "note": "Jährliche Ausgleichszahlung an SBB Infrastruktur und Segmententwicklung"
         },
         {
           "sourceId": "src_eignerziele",
           "role": "Eignerpolitischer Rahmen",
-          "note": "Belegt die Vorgaben des Bundesrates zu Ausgleichszahlung und PK-bezogenen Beiträgen."
+          "note": "Die Vorgaben des Bundesrates zu Ausgleichszahlung und PK-bezogenen Beiträgen"
         },
         {
           "sourceId": "src_efk_2012",
           "role": "Historische Einordnung (2012)",
-          "note": "Belegt Kreditsicherheiten (RailCity) und damalige PK-/Infrastrukturmechanismen."
+          "note": "Kreditsicherheiten (RailCity) und damalige PK-/Infrastrukturmechanismen"
         },
         {
           "sourceId": "src_story_innenentwicklung",
           "role": "Verbleib im Bahnsystem",
-          "note": "Belegt, dass die Erträge von SBB Immobilien zu 100 Prozent im Bahnsystem bleiben."
+          "note": "Verbleib der Immobilienerträge zu 100 % im Bahnsystem"
         }
       ],
       "glossaryKeys": [
