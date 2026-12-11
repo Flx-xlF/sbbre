@@ -4,8 +4,8 @@
   "rootSlug": "ffs-immobili-spiegato",
   "ui": {
     "siteTitle": "FFS Immobili spiegato",
-    "seoTitle": "FFS Immobili spiegato: mandato, aree e finanziamento",
-    "seoDescription": "Perché le FFS gestiscono immobili: patrimonio fondiario storico, priorità alla ferrovia, procedure pubbliche e 100 % dei ricavi nel sistema ferroviario.",
+    "seoTitle": "FFS Immobili spiegato: fatti su finanze, affitti e aree",
+    "seoDescription": "Mandato legale di FFS Immobili: patrimonio fondiario storico, priorità alla ferrovia, procedure pubbliche e 100 % dei ricavi nel sistema ferroviario.",
     "siteSubtitle": "Compiti, procedure e distinzioni",
     "skipToContent": "Vai al contenuto principale",
     "kurzantwortLabel": "Risposta breve",
@@ -1049,7 +1049,7 @@
         "moduleId": "M03",
         "question": "Cosa implica l’origine di un terreno per il suo utilizzo attuale?",
         "directAnswer": "Le particelle acquistate, permutate o rilevate contro indennizzo appartengono regolarmente alle FFS. Ogni nuovo utilizzo dipende dal fabbisogno ferroviario a lungo termine, dalle iscrizioni a registro fondiario e dalle ordinarie procedure pianificatorie ed edilizie.",
-        "deepening": "Finché l’esercizio o futuri potenziamenti richiedono il fondo, vige il diritto ferroviario federale. Se tale fabbisogno cessa durevolmente e il terreno viene svincolato, per le FFS valgono le stesse norme comunali di zona ed edilizie applicabili agli altri proprietari, inclusi contratti e servitù esistenti.",
+        "deepening": "Finché l’esercizio o futuri potenziamenti richiedono il fondo, vige il diritto ferroviario federale. Se tale fabbisogno cessa durevolmente e il terreno viene svincolato, per le FFS valgono le stesse norme comunali di zona ed edilizie, stabilite democraticamente, applicabili agli altri proprietari, inclusi contratti e servitù esistenti.",
         "sourceIds": [
           "src_entg",
           "src_neugasse_gutachten"
@@ -1061,8 +1061,8 @@
         "stageLabel": "3 · Mandato",
         "moduleId": "M08",
         "question": "Perché FFS Immobili è stata creata come unità propria?",
-        "directAnswer": "La riforma ferroviaria del 1998/1999 ha istituito le FFS come azienda autonoma. Nel 2001 le FFS hanno riunito le competenze immobiliari e nel 2003 le hanno separate da Infrastruttura, puntando su gestione professionale del portafoglio e chiara suddivisione dei terreni tra esercizio e immobiliare (2003–2006).",
-        "deepening": "Nel 2009 il settore è diventato una propria divisione all’interno delle FFS. I contributi alla Cassa pensioni si sono aggiunti solo dal 2007 come onere finanziario distinto.",
+        "directAnswer": "Con la riforma ferroviaria del 1998/1999 decisa da Parlamento e Consiglio federale, le FFS hanno ottenuto un quadro economico aziendale. La politica intendeva gestire in modo professionale le aree ferroviarie ormai centrali e urbanisticamente strategiche, preservandole a lungo termine per il sistema ferroviario.",
+        "deepening": "Dal 2001 le FFS hanno riunito le competenze immobiliari e nel 2003 le hanno separate da Infrastruttura, puntando su gestione professionale e chiara suddivisione dei terreni (2003–2006). Dal 2009 il settore è una divisione propria, e dal 2007 i ricavi immobiliari contribuiscono in modo mirato e obbligatorio al risanamento finanziario e alla stabilità della Cassa pensioni.",
         "sourceIds": [
           "src_sbbg",
           "src_sbb_geschichte"
@@ -1087,7 +1087,7 @@
         "stageLabel": "4 · Compiti",
         "moduleId": "M02",
         "question": "Come vengono assegnati negozi e ristorazione in stazione, e chi fissa i prezzi?",
-        "directAnswer": "Alla scadenza dei contratti o per nuove superfici, FFS Immobili procede di norma tramite concorso pubblico e rende noti fin dall’inizio i criteri di valutazione. Le imprese interessate presentano le offerte che ritengono sensate ed economicamente sostenibili e stabiliscono in autonomia assortimento e prezzi di vendita.",
+        "directAnswer": "Alla scadenza dei contratti o per nuove superfici, FFS Immobili procede di norma tramite concorso pubblico e rende noti fin dall’inizio in modo trasparente i criteri di valutazione agli offerenti. Le imprese interessate presentano le offerte che ritengono sensate ed economicamente sostenibili e stabiliscono in autonomia assortimento e prezzi di vendita.",
         "deepening": "Nell’assegnazione contano, oltre alle condizioni locative, la qualità del concetto e un mix adatto alla singola località. L’obiettivo è offrire una gamma variegata per ogni esigenza e ogni budget, dal caffè veloce agli acquisti quotidiani, nelle stazioni grandi, medie e piccole.",
         "sourceIds": [
           "src_story_einkauf",
@@ -1115,7 +1115,7 @@
         "moduleId": "M05",
         "question": "Cosa succede alle superfici ferroviarie non più usate allo stesso modo?",
         "directAnswer": "Al mutare dell’uso operativo, le FFS verificano anzitutto il fabbisogno ferroviario attuale e a lungo termine. Solo dopo si decide se la superficie resta quale riserva, viene sviluppata, concessa in diritto di superficie o eccezionalmente venduta.",
-        "deepening": "Esercizio attivo e riserve ferroviarie a lungo termine hanno sempre la precedenza. Solo le porzioni prive di fabbisogno durevole possono essere svincolate dal diritto ferroviario e pianificate da Comune e Cantone.",
+        "deepening": "Esercizio attivo e riserve ferroviarie a lungo termine hanno sempre la precedenza. Solo le porzioni prive di fabbisogno durevole possono essere svincolate dal diritto ferroviario e pianificate da Comune e Cantone in procedura ordinaria, per creare nuovi spazi nel tessuto insediativo esistente.",
         "sourceIds": [
           "src_ebg",
           "src_vpve",
@@ -1183,7 +1183,7 @@
         "stageLabel": "6 · Finanze",
         "moduleId": "M06",
         "question": "Come si finanzia FFS Immobili, e che ruolo hanno i fondi pubblici?",
-        "directAnswer": "FFS Immobili si autofinanzia: copre i propri investimenti con ricavi propri e tramite prestiti remunerati all’interno del Gruppo FFS, che si rifinanzia tra l’altro con prestiti remunerati della Confederazione. Indennità pubbliche e il Fondo per l’infrastruttura ferroviaria (FIF) finanziano in modo mirato il traffico ferroviario e l’infrastruttura.",
+        "directAnswer": "FFS Immobili si autofinanzia: gli investimenti sono coperti con ricavi propri e tramite prestiti remunerati all’interno del Gruppo FFS. Indennità pubbliche e il Fondo per l’infrastruttura ferroviaria (FIF) finanziano in modo mirato il traffico ferroviario e l’infrastruttura.",
         "deepening": "La Confederazione è azionista unica delle FFS; questo ruolo di proprietaria è chiaramente distinto dai fondi pubblici vincolati. Nei progetti misti in stazione e sulle aree, compiti, costi e finanziamenti vengono suddivisi in modo trasparente tra infrastruttura ferroviaria e immobili.",
         "sourceIds": [
           "src_sbb_gb",

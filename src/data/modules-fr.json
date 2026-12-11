@@ -4,8 +4,8 @@
   "rootSlug": "cff-immobilier-explique",
   "ui": {
     "siteTitle": "CFF Immobilier expliqué",
-    "seoTitle": "CFF Immobilier expliqué : mandat, aires et financement",
-    "seoDescription": "Pourquoi les CFF gèrent des immeubles : patrimoine foncier historique, priorité au rail, procédures publiques d’aménagement et 100 % des produits dans le rail.",
+    "seoTitle": "CFF Immobilier expliqué : faits sur finances, loyers et aires",
+    "seoDescription": "Mandat légal de CFF Immobilier : patrimoine foncier historique, priorité au rail, procédures publiques d’aménagement et 100 % des produits dans le rail.",
     "siteSubtitle": "Missions, procédures et distinctions",
     "skipToContent": "Aller au contenu principal",
     "kurzantwortLabel": "Réponse brève",
@@ -1049,7 +1049,7 @@
         "moduleId": "M03",
         "question": "Qu’implique l’origine d’un terrain pour son usage actuel ?",
         "directAnswer": "Les parcelles achetées, échangées ou reprises contre indemnisation appartiennent régulièrement aux CFF. Tout nouvel usage dépend du besoin ferroviaire à long terme, des inscriptions au registre foncier et des procédures ordinaires d’aménagement et d’autorisation de construire.",
-        "deepening": "Tant que l’exploitation ou de futures extensions exigent la surface, le droit ferroviaire fédéral s’applique. Si ce besoin cesse durablement et que le terrain sort du droit ferroviaire, les CFF sont soumis aux mêmes règles communales de zone et de construction que tout autre propriétaire, contrats et servitudes compris.",
+        "deepening": "Tant que l’exploitation ou de futures extensions exigent la surface, le droit ferroviaire fédéral s’applique. Si ce besoin cesse durablement et que le terrain sort du droit ferroviaire, les CFF sont soumis aux mêmes règles communales de zone et de construction, fixées démocratiquement, que tout autre propriétaire, contrats et servitudes compris.",
         "sourceIds": [
           "src_entg",
           "src_neugasse_gutachten"
@@ -1061,8 +1061,8 @@
         "stageLabel": "3 · Mandat",
         "moduleId": "M08",
         "question": "Pourquoi CFF Immobilier a-t-il été créé comme unité propre ?",
-        "directAnswer": "La réforme ferroviaire de 1998/1999 a créé les CFF en tant qu’entreprise autonome. En 2001, les CFF ont regroupé leurs compétences immobilières avant de les détacher d’Infrastructure en 2003, avec au cœur une gestion professionnelle et une répartition claire des terrains entre rail et immobilier (2003–2006).",
-        "deepening": "En 2009, le domaine est devenu une division à part entière au sein des CFF. Les contributions à la caisse de pensions sont venues plus tard, dès 2007, comme charge financière distincte.",
+        "directAnswer": "Avec la réforme ferroviaire de 1998/1999 décidée par le Parlement et le Conseil fédéral, les CFF ont reçu un cadre économique d’entreprise. La politique voulait gérer professionnellement des aires ferroviaires désormais centrales et stratégiques sur le plan urbanistique, et les préserver à long terme pour le système ferroviaire.",
+        "deepening": "Dès 2001, les CFF ont regroupé leurs compétences immobilières avant de les détacher d’Infrastructure en 2003, avec une gestion professionnelle et une répartition claire des terrains (2003–2006). Depuis 2009, le secteur est une division propre, et depuis 2007 les produits immobiliers contribuent de manière ciblée et obligatoire à l’assainissement financier et à la stabilité de la caisse de pensions.",
         "sourceIds": [
           "src_sbbg",
           "src_sbb_geschichte"
@@ -1087,7 +1087,7 @@
         "stageLabel": "4 · Missions",
         "moduleId": "M02",
         "question": "Comment les commerces et restaurants en gare sont-ils attribués, et qui fixe les prix ?",
-        "directAnswer": "À l’échéance des baux ou pour de nouvelles surfaces, CFF Immobilier procède en règle générale par appel d’offres public et communique d’emblée les critères d’évaluation. Les entreprises intéressées soumettent les offres qu’elles jugent pertinentes et économiquement viables ; elles fixent ensuite librement leur assortiment et leurs prix de vente.",
+        "directAnswer": "À l’échéance des baux ou pour de nouvelles surfaces, CFF Immobilier procède en règle générale par appel d’offres public et communique d’emblée de manière transparente les critères d’évaluation aux soumissionnaires. Les entreprises intéressées soumettent les offres qu’elles jugent pertinentes et économiquement viables ; elles fixent ensuite librement leur assortiment et leurs prix de vente.",
         "deepening": "Lors de l’attribution, la qualité du concept et un mix adapté au lieu comptent autant que les conditions locatives. L’objectif est de proposer une offre variée pour tous les besoins et tous les budgets, du café sur le pouce aux achats du quotidien, dans les grandes, moyennes et petites gares.",
         "sourceIds": [
           "src_story_einkauf",
@@ -1115,7 +1115,7 @@
         "moduleId": "M05",
         "question": "Que deviennent les surfaces dont l’exploitation ferroviaire n’a plus le même usage ?",
         "directAnswer": "Lorsque l’usage d’exploitation évolue, les CFF vérifient d’abord les besoins actuels et à long terme du rail. Ensuite seulement se décide si la surface demeure en réserve, est développée, passe en droit de superficie ou est exceptionnellement vendue.",
-        "deepening": "Exploitation active et réserves ferroviaires à long terme priment toujours. Seules les parcelles sans besoin ferroviaire durable peuvent sortir du droit ferroviaire pour être affectées par la commune et le canton en procédure ordinaire.",
+        "deepening": "Exploitation active et réserves ferroviaires à long terme priment toujours. Seules les parcelles sans besoin ferroviaire durable peuvent sortir du droit ferroviaire pour être affectées par la commune et le canton en procédure ordinaire, afin d’y créer de nouveaux espaces dans le tissu bâti existant.",
         "sourceIds": [
           "src_ebg",
           "src_vpve",
@@ -1183,7 +1183,7 @@
         "stageLabel": "6 · Finances",
         "moduleId": "M06",
         "question": "Comment CFF Immobilier se finance-t-il, et quel rôle joue l’argent des contribuables ?",
-        "directAnswer": "CFF Immobilier s’autofinance : elle couvre ses investissements par ses propres revenus et par des prêts rémunérés au sein du groupe CFF, qui se refinance notamment via des prêts rémunérés de la Confédération. Les indemnités publiques et le Fonds d’infrastructure ferroviaire (FIF) financent spécifiquement le trafic ferroviaire et l’infrastructure.",
+        "directAnswer": "CFF Immobilier s’autofinance : les investissements sont couverts par ses propres revenus et par des prêts rémunérés au sein du groupe CFF. Les indemnités publiques et le Fonds d’infrastructure ferroviaire (FIF) financent spécifiquement le trafic ferroviaire et l’infrastructure.",
         "deepening": "La Confédération est l’actionnaire unique des CFF ; ce rôle de propriétaire est clairement distinct des fonds publics affectés. Dans les projets mixtes en gare et sur les aires, tâches, coûts et financements sont proprement répartis entre infrastructure ferroviaire et immobilier.",
         "sourceIds": [
           "src_sbb_gb",
