@@ -470,7 +470,7 @@
         },
         {
           "heading": "Dialogo e partecipazione",
-          "text": "I grandi sviluppi procedono passo dopo passo in stretta collaborazione con città o comune: dai primi studi ai piani di utilizzazione e concorsi di architettura fino alla costruzione. Spesso FFS e comune invitano già presto a incontri informativi, workshop o mandati di studio in parallelo. Quando esiste un progetto concreto seguono la partecipazione legale e il deposito pubblico. In caso di modifica di zona decidono inoltre il parlamento o gli aventi diritto di voto secondo l’ordinamento comunale; chi è toccato può presentare opposizione nell’ambito della procedura."
+          "text": "I grandi sviluppi procedono passo dopo passo in stretta collaborazione con città o comune: dai primi studi ai piani di utilizzazione e concorsi di architettura fino alla costruzione. Spesso FFS e comune invitano già presto a incontri informativi, workshop o mandati di studio in parallelo, anche per chiarire insieme spazi liberi, collegamenti pedonali e integrazione nel quartiere esistente. Quando esiste un progetto concreto seguono la partecipazione legale e il deposito pubblico. In caso di modifica di zona decidono inoltre il parlamento o gli aventi diritto di voto secondo l’ordinamento comunale; chi è toccato può presentare opposizione nell’ambito della procedura."
         }
       ],
       "sourceAttributions": [
@@ -524,7 +524,8 @@
         "src_rpg",
         "src_zgb_baurecht",
         "src_sbb_gb",
-        "src_story_innenentwicklung"
+        "src_story_innenentwicklung",
+        "src_story_drehscheibe"
       ],
       "dependsOn": [
         {
@@ -545,7 +546,7 @@
       "sections": [
         {
           "heading": "Come nasce il mix tra lavoro, commercio e abitazioni",
-          "text": "Il mix di destinazioni nasce per ogni sito in partenariato tra le FFS, le città e i comuni. Lungo le linee ferroviarie sorgono oggi molte abitazioni, perché edifici ben studiati, piante orientate verso il lato calmo e un buon isolamento offrono elevato comfort abitativo. Direttamente lungo i binari uffici, servizi e negozi animano il luogo di giorno, portano posti di lavoro nelle immediate vicinanze del trasporto pubblico e garantiscono dietro un contesto tranquillo per abitazioni e aree verdi."
+          "text": "Il mix di destinazioni nasce per ogni sito in partenariato tra le FFS, le città e i comuni. Lungo le linee ferroviarie sorgono oggi molte abitazioni, perché edifici ben studiati, piante orientate verso il lato calmo e un buon isolamento offrono elevato comfort abitativo. Direttamente lungo i binari uffici, servizi e negozi animano il luogo di giorno, portano posti di lavoro nelle immediate vicinanze del trasporto pubblico e garantiscono dietro un contesto tranquillo per abitazioni e aree verdi.\n\nPoiché le aree di sviluppo sorgono su ex superfici d’esercizio e di binari, nel tessuto insediativo esistente nascono nuovi alloggi, spazi di lavoro e spazi liberi aggiuntivi senza sostituire edifici abitativi esistenti. FFS e comune guidano insieme l’inserimento nel quartiere adiacente tramite spazi pubblici, usi al piano terreno aperti al quartiere e i modelli abitativi seguenti."
         },
         {
           "heading": "Quali modelli abitativi e di pigione nascono sulle aree FFS",
@@ -577,6 +578,11 @@
           "sourceId": "src_story_innenentwicklung",
           "role": "Obiettivo abitativo & contratto quadro",
           "note": "La visione globale di quasi metà di alloggi a pigione moderata e il contratto quadro UFAB"
+        },
+        {
+          "sourceId": "src_story_drehscheibe",
+          "role": "Integrazione nel quartiere & spazi pubblici",
+          "note": "Integrazione urbanistica nei quartieri adiacenti, spazi pubblici verdi e usi complementari"
         }
       ],
       "glossaryKeys": [
@@ -1157,10 +1163,11 @@
         "moduleId": "M04",
         "question": "Quali abitazioni sorgono sulle aree FFS, e cosa significa «a pigione moderata»?",
         "directAnswer": "Sull’intero portafoglio abitativo le FFS perseguono di offrire quasi metà degli alloggi a pigione moderata: sia tramite proprie abitazioni sia tramite abitazioni rese possibili mediante diritti di superficie. «A pigione moderata» significa alle FFS che queste abitazioni sono offerte a un prezzo inferiore rispetto alla metà delle abitazioni comparabili nella zona.",
-        "deepening": "Anche le altre abitazioni proprie delle FFS sono calcolate in modo consapevolmente moderato e restano più convenienti rispetto al terzo superiore delle offerte locali comparabili. Un contratto quadro con l’Ufficio federale delle abitazioni e le cooperative agevola i diritti di superficie per enti di utilità pubblica, rispettivamente cooperative d’abitazione; il modello FFS si distingue da pigione ai costi e sussidi.",
+        "deepening": "Anche le altre abitazioni FFS restano più convenienti del terzo superiore delle offerte locali comparabili. Sorgendo su ex superfici ferroviarie senza sostituire alloggi esistenti, favoriscono quartieri misti insieme ai diritti di superficie concessi a enti di utilità pubblica e cooperative. Un contratto quadro con l’Ufficio federale delle abitazioni e le cooperative agevola tali diritti; il modello FFS si distingue da pigione ai costi e sussidi.",
         "sourceIds": [
           "src_story_innenentwicklung",
-          "src_zgb_baurecht"
+          "src_zgb_baurecht",
+          "src_rpg"
         ]
       },
       {

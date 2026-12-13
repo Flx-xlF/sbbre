@@ -470,7 +470,7 @@
         },
         {
           "heading": "Dialog und Mitwirkung",
-          "text": "Grössere Arealentwicklungen entstehen Schritt für Schritt in enger Partnerschaft mit Stadt oder Gemeinde: von ersten Studien über Nutzungsplanung und Architekturwettbewerbe bis zum Bau. Häufig laden SBB und Gemeinde schon früh zu Informationsanlässen, Workshops oder Testplanungen ein. Liegt ein konkretes Projekt vor, folgen die gesetzliche Mitwirkung und die öffentliche Auflage. Bei Zonenänderungen entscheiden je nach Gemeindeordnung zudem Parlament oder Stimmbevölkerung; wer betroffen ist, kann im Rahmen des Verfahrens Einsprache erheben."
+          "text": "Grössere Arealentwicklungen entstehen Schritt für Schritt in enger Partnerschaft mit Stadt oder Gemeinde: von ersten Studien über Nutzungsplanung und Architekturwettbewerbe bis zum Bau. Häufig laden SBB und Gemeinde schon früh zu Informationsanlässen, Workshops oder Testplanungen ein, um etwa Freiräume, Wegverbindungen und die Einbindung ins bestehende Quartier gemeinsam zu klären. Liegt ein konkretes Projekt vor, folgen die gesetzliche Mitwirkung und die öffentliche Auflage. Bei Zonenänderungen entscheiden je nach Gemeindeordnung zudem Parlament oder Stimmbevölkerung; wer betroffen ist, kann im Rahmen des Verfahrens Einsprache erheben."
         }
       ],
       "sourceAttributions": [
@@ -524,7 +524,8 @@
         "src_rpg",
         "src_zgb_baurecht",
         "src_sbb_gb",
-        "src_story_innenentwicklung"
+        "src_story_innenentwicklung",
+        "src_story_drehscheibe"
       ],
       "dependsOn": [
         {
@@ -545,7 +546,7 @@
       "sections": [
         {
           "heading": "Wie der Nutzungsmix aus Arbeiten, Gewerbe und Wohnen entsteht",
-          "text": "Den Nutzungsmix erarbeiten die SBB sowie die Städte und Gemeinden für jeden Standort partnerschaftlich. Entlang von Bahnstrecken entstehen heute zahlreiche Wohnungen, weil geschickte Gebäudeformen, ruhige Grundrisse und gute Dämmung für hohen Wohnkomfort sorgen. Direkt am Gleis oder über Bahnhofseinfahrten eignen sich Büros, Dienstleistungen und Läden besonders gut: Sie beleben den Ort tagsüber, bringen Arbeitsplätze in die unmittelbare Nähe des öffentlichen Verkehrs und schaffen dahinter eine ruhige Lage für Wohnungen und Grünflächen."
+          "text": "Den Nutzungsmix erarbeiten die SBB sowie die Städte und Gemeinden für jeden Standort partnerschaftlich. Entlang von Bahnstrecken entstehen heute zahlreiche Wohnungen, weil geschickte Gebäudeformen, ruhige Grundrisse und gute Dämmung für hohen Wohnkomfort sorgen. Direkt am Gleis oder über Bahnhofseinfahrten eignen sich Büros, Dienstleistungen und Läden besonders gut: Sie beleben den Ort tagsüber, bringen Arbeitsplätze in die unmittelbare Nähe des öffentlichen Verkehrs und schaffen dahinter eine ruhige Lage für Wohnungen und Grünflächen.\n\nDa Entwicklungsareale auf ehemaligen Betriebs- und Gleisflächen liegen, entsteht im bestehenden Siedlungsgebiet zusätzlicher Wohn-, Arbeits- und Freiraum, ohne dass bestehende Wohnbauten ersetzt werden. Wie sich ein neues Areal ins angrenzende Quartier einfügt, steuern SBB und Gemeinde gemeinsam über öffentliche Freiräume, verbindende Erdgeschossnutzungen sowie die nachfolgenden Wohn- und Mietmodelle."
         },
         {
           "heading": "Welche Wohn- und Mietmodelle auf Arealen der SBB entstehen",
@@ -577,6 +578,11 @@
           "sourceId": "src_story_innenentwicklung",
           "role": "Wohnraum-Zielbild & Rahmenvertrag",
           "note": "Gesamtsicht von knapp der Hälfte preisgünstiger Wohnungen und BWO-Rahmenvertrag"
+        },
+        {
+          "sourceId": "src_story_drehscheibe",
+          "role": "Quartiereinbindung & Freiraum",
+          "note": "Städtebauliche Integration in angrenzende Quartiere, grüne Freiräume und komplementäre Nutzungen"
         }
       ],
       "glossaryKeys": [
@@ -1157,10 +1163,11 @@
         "moduleId": "M04",
         "question": "Welche Wohnungen entstehen auf Arealen der SBB, und was heisst «preisgünstig»?",
         "directAnswer": "Über ihr gesamtes Wohnportfolio strebt die SBB an, knapp die Hälfte der Wohnungen preisgünstig bereitzustellen: sowohl über eigene Wohnungen als auch über Wohnungen, die durch Baurechtsvergaben ermöglicht wurden. «Preisgünstig» bedeutet bei der SBB, dass diese Wohnungen günstiger angeboten werden als die Hälfte der vergleichbaren Wohnungen in der Umgebung.",
-        "deepening": "Auch die übrigen eigenen Wohnungen der SBB sind bewusst moderat kalkuliert und bleiben preislich günstiger als das obere Drittel vergleichbarer lokaler Angebote. Für Baurechte an gemeinnützige Wohnbauträger respektive Wohnbaugenossenschaften besteht ein Rahmenvertrag mit dem Bundesamt für Wohnungswesen und Wohnbaugenossenschaften Schweiz; das eigene Modell «preisgünstig» unterscheidet sich dabei von Kostenmiete und Subventionierung.",
+        "deepening": "Auch die übrigen eigenen Wohnungen der SBB bleiben günstiger als das obere Drittel vergleichbarer lokaler Angebote. Da auf ehemaligen Bahnflächen zusätzlicher Wohnraum entsteht, ohne bestehende Wohnbauten zu ersetzen, fördern sie zusammen mit Baurechten an gemeinnützige Wohnbauträger durchmischte Quartiere. Ein Rahmenvertrag mit dem Bundesamt für Wohnungswesen und Wohnbaugenossenschaften Schweiz erleichtert solche Baurechte; das eigene Modell «preisgünstig» unterscheidet sich von Kostenmiete und Subventionierung.",
         "sourceIds": [
           "src_story_innenentwicklung",
-          "src_zgb_baurecht"
+          "src_zgb_baurecht",
+          "src_rpg"
         ]
       },
       {

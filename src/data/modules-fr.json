@@ -470,7 +470,7 @@
         },
         {
           "heading": "Dialogue et participation",
-          "text": "Les grands développements avancent étape par étape en partenariat étroit avec la ville ou la commune, des premières études aux plans d’affectation et concours d’architecture jusqu’à la construction. CFF et communes invitent souvent très tôt à des séances d’information, ateliers participatifs ou mandats d’étude parallèles. Dès qu’un projet concret existe suivent la participation légale et l’enquête publique. En cas de changement de zone, le parlement ou le corps électoral décide selon l’organisation communale ; les personnes touchées peuvent former opposition dans le cadre de la procédure."
+          "text": "Les grands développements avancent étape par étape en partenariat étroit avec la ville ou la commune, des premières études aux plans d’affectation et concours d’architecture jusqu’à la construction. CFF et communes invitent souvent très tôt à des séances d’information, ateliers participatifs ou mandats d’étude parallèles, notamment pour clarifier ensemble les espaces libres, les cheminements et l’intégration dans le quartier existant. Dès qu’un projet concret existe suivent la participation légale et l’enquête publique. En cas de changement de zone, le parlement ou le corps électoral décide selon l’organisation communale ; les personnes touchées peuvent former opposition dans le cadre de la procédure."
         }
       ],
       "sourceAttributions": [
@@ -524,7 +524,8 @@
         "src_rpg",
         "src_zgb_baurecht",
         "src_sbb_gb",
-        "src_story_innenentwicklung"
+        "src_story_innenentwicklung",
+        "src_story_drehscheibe"
       ],
       "dependsOn": [
         {
@@ -545,7 +546,7 @@
       "sections": [
         {
           "heading": "Comment s’élabore la mixité entre emplois, commerces et logements",
-          "text": "La répartition des usages s’élabore pour chaque site en partenariat entre les CFF, les villes et les communes. De nombreux logements naissent aujourd’hui le long des voies, grâce à une implantation soignée, des plans orientés vers le calme et une bonne isolation offrant un réel confort d’habitat. En bordure directe des voies, bureaux, services et commerces animent le lieu en journée, placent des emplois à proximité immédiate des transports publics et préservent à l’arrière un cadre calme pour logements et espaces verts."
+          "text": "La répartition des usages s’élabore pour chaque site en partenariat entre les CFF, les villes et les communes. De nombreux logements naissent aujourd’hui le long des voies, grâce à une implantation soignée, des plans orientés vers le calme et une bonne isolation offrant un réel confort d’habitat. En bordure directe des voies, bureaux, services et commerces animent le lieu en journée, placent des emplois à proximité immédiate des transports publics et préservent à l’arrière un cadre calme pour logements et espaces verts.\n\nComme les aires de développement se situent sur d’anciennes surfaces d’exploitation et de voies, elles créent dans le tissu bâti existant des logements, des espaces de travail et des espaces libres supplémentaires sans remplacer d’immeubles d’habitation existants. Les CFF et la commune pilotent ensemble l’intégration dans le quartier voisin par des espaces publics, des rez-de-chaussée ouverts sur le quartier et les modèles de logement ci-dessous."
         },
         {
           "heading": "Quels modèles de logement et de loyer naissent sur les aires CFF",
@@ -577,6 +578,11 @@
           "sourceId": "src_story_innenentwicklung",
           "role": "Objectif logement & contrat-cadre",
           "note": "La vue globale d’environ la moitié de logements à loyer modéré et le contrat-cadre OFL"
+        },
+        {
+          "sourceId": "src_story_drehscheibe",
+          "role": "Intégration de quartier & espaces publics",
+          "note": "Intégration urbaine dans les quartiers voisins, espaces publics végétalisés et usages complémentaires"
         }
       ],
       "glossaryKeys": [
@@ -1157,10 +1163,11 @@
         "moduleId": "M04",
         "question": "Quels logements naissent sur les aires CFF, et que signifie « à loyer modéré » ?",
         "directAnswer": "Sur l’ensemble du parc résidentiel, les CFF visent près de la moitié de logements abordables, via leurs propres logements et ceux en droit de superficie. « À loyer modéré » signifie aux CFF que ces logements sont proposés à un prix inférieur à la moitié des logements comparables des environs.",
-        "deepening": "Les autres logements propres des CFF sont eux aussi calculés de manière délibérément modérée et restent meilleur marché que le tiers supérieur des offres locales comparables. Un contrat-cadre avec l’Office fédéral du logement et les coopératives facilite les droits de superficie pour les maîtres d’ouvrage d’utilité publique, respectivement les coopératives d’habitation ; le modèle CFF se distingue du loyer coûtant et des subventions.",
+        "deepening": "Les autres logements CFF restent meilleur marché que le tiers supérieur des offres locales comparables. Construits sur d’anciennes surfaces ferroviaires sans remplacer d’habitat existant, ils favorisent des quartiers mixtes avec les droits de superficie accordés aux coopératives. Un contrat-cadre avec l’Office fédéral du logement et les coopératives facilite ces droits ; le modèle CFF se distingue du loyer coûtant et des subventions.",
         "sourceIds": [
           "src_story_innenentwicklung",
-          "src_zgb_baurecht"
+          "src_zgb_baurecht",
+          "src_rpg"
         ]
       },
       {
