@@ -3118,6 +3118,7 @@ body {
 .iso-panorama-svg .pano-layer-s2-station-core,
 .iso-panorama-svg .pano-layer-s2-station-wings,
 .iso-panorama-svg .pano-layer-s2-city-east,
+.iso-panorama-svg .pano-layer-s3-city-infill,
 .iso-panorama-svg .pano-layer-s2-reserve,
 .iso-panorama-svg .pano-layer-s2-freed-outline,
 .iso-panorama-svg .pano-layer-s3-freed-parcel,
@@ -3183,6 +3184,7 @@ body {
 .iso-panorama-svg[data-story-stage="3"] .pano-layer-s2-station-core,
 .iso-panorama-svg[data-story-stage="3"] .pano-layer-s2-station-wings,
 .iso-panorama-svg[data-story-stage="3"] .pano-layer-s2-city-east,
+.iso-panorama-svg[data-story-stage="3"] .pano-layer-s3-city-infill,
 .iso-panorama-svg[data-story-stage="3"] .pano-layer-workshop,
 .iso-panorama-svg[data-story-stage="3"] .pano-layer-s2-reserve,
 .iso-panorama-svg[data-story-stage="3"] .pano-layer-s3-freed-parcel {
@@ -3205,6 +3207,7 @@ body {
 .iso-panorama-svg[data-story-stage="4"] .pano-layer-s2-station-core,
 .iso-panorama-svg[data-story-stage="4"] .pano-layer-s2-station-wings,
 .iso-panorama-svg[data-story-stage="4"] .pano-layer-s2-city-east,
+.iso-panorama-svg[data-story-stage="4"] .pano-layer-s3-city-infill,
 .iso-panorama-svg[data-story-stage="4"] .pano-layer-s2-reserve,
 .iso-panorama-svg[data-story-stage="4"] .pano-callouts-s4 {
   opacity: 1;
@@ -3229,7 +3232,8 @@ body {
 .iso-panorama-svg[data-story-stage="5"] .pano-layer-tracks-multi-bed,
 .iso-panorama-svg[data-story-stage="5"] .pano-layer-tracks-multi,
 .iso-panorama-svg[data-story-stage="5"] .pano-layer-s2-city-west,
-.iso-panorama-svg[data-story-stage="5"] .pano-layer-s2-city-east {
+.iso-panorama-svg[data-story-stage="5"] .pano-layer-s2-city-east,
+.iso-panorama-svg[data-story-stage="5"] .pano-layer-s3-city-infill {
   opacity: 0.45;
 }
 .iso-panorama-svg[data-story-stage="5"] .pano-layer-s2-station-core,
@@ -3295,6 +3299,7 @@ body {
 .iso-panorama-svg[data-story-stage="6"] .pano-layer-s2-station-core,
 .iso-panorama-svg[data-story-stage="6"] .pano-layer-s2-station-wings,
 .iso-panorama-svg[data-story-stage="6"] .pano-layer-s2-city-east,
+.iso-panorama-svg[data-story-stage="6"] .pano-layer-s3-city-infill,
 .iso-panorama-svg[data-story-stage="6"] .pano-layer-s2-reserve,
 .iso-panorama-svg[data-story-stage="6"] .pano-layer-s3-freed-parcel {
   opacity: 1;

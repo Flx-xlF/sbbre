@@ -903,36 +903,40 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <path class="pano-layer pano-layer-track-1-bed" d="M 320 0 C 318 78, 306 126, 306 184 V 426 C 306 492, 294 550, 290 640" stroke="#D5DBE5" stroke-width="20" fill="none"/>
             <path class="pano-layer pano-layer-tracks-multi-bed" d="M 347 0 C 345 78, 333 126, 333 184 V 426 C 333 492, 321 550, 317 640" stroke="#D5DBE5" stroke-width="68" fill="none"/>
 
-            <!-- STAGES 2–6: DENSE 2.5D EXTRUDED CITY CENTER WEST -->
+            <!-- STAGES 2–6: CORE 2.5D CITY CENTER WEST (Growing town advancing toward the railway) -->
             <g class="pano-layer pano-layer-s2-city-west">
               ${mapExtrude([[28, 38], [110, 38], [110, 146], [82, 146], [82, 70], [28, 70]], 24, { roof: '#F8FAFC', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#5A6577' })}
-              ${mapExtrude([[124, 40], [150, 40], [150, 162], [124, 162]], 26, { roof: '#FFFFFF', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#5A6577' })}
               ${mapBox(176, 50, 32, 56, 28, { roof: '#F8FAFC', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#5A6577' })}
               ${mapBox(236, 58, 34, 58, 22, { roof: '#FFFFFF', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#5A6577' })}
               ${mapExtrude([[34, 208], [146, 208], [146, 298], [34, 298]], 26, {
                 roof: '#FFFFFF', wallS: '#C4CDDC', wallW: '#DCE3EE', stroke: '#5A6577',
                 courtyard: [[62, 232], [118, 232], [118, 274], [62, 274]]
               })}
-              ${mapExtrude([[174, 212], [202, 212], [202, 300], [174, 300]], 22, { roof: '#F8FAFC', wallS: '#C4CDDC', wallW: '#DCE3EE', stroke: '#5A6577' })}
-              ${mapBox(38, 342, 108, 52, 24, { roof: '#FFFFFF', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#5A6577' })}
               ${mapTree(178, 156, 6)}${mapTree(182, 432, 6)}${mapTree(236, 154, 6)}
             </g>
 
-            <!-- STAGES 2–6: CITY CENTER EAST (Zone 3: Bewirtschaftung & Erträge) -->
+            <!-- STAGES 2–6: CORE CITY CENTER EAST (Zone 3: Bewirtschaftung & Erträge) -->
             <g class="pano-layer pano-layer-s2-city-east">
               ${mapExtrude([[392, 34], [472, 34], [472, 162], [392, 162]], 26, {
                 roof: '#FFFFFF', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#4A5568',
                 courtyard: [[414, 62], [450, 62], [450, 134], [414, 134]]
               })}
-              ${mapBox(502, 50, 48, 104, 22, { roof: '#F8FAFC', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#5A6577' })}
               ${mapExtrude([[380, 204], [472, 204], [472, 298], [380, 298]], 32, {
                 roof: '#FFFFFF', wallS: '#BFC9DB', wallW: '#DCE3EF', stroke: '#1E293B', sw: 1.25,
                 courtyard: [[406, 230], [446, 230], [446, 272], [406, 272]]
               })}
+              ${mapTree(526, 276, 6.5)}${mapTree(542, 282, 6)}
+            </g>
+
+            <!-- STAGES 3–6: URBAN DENSIFICATION & INFILL (City fills remaining pockets around railway) -->
+            <g class="pano-layer pano-layer-s3-city-infill">
+              ${mapExtrude([[124, 40], [150, 40], [150, 162], [124, 162]], 26, { roof: '#FFFFFF', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#5A6577' })}
+              ${mapExtrude([[174, 212], [202, 212], [202, 300], [174, 300]], 22, { roof: '#F8FAFC', wallS: '#C4CDDC', wallW: '#DCE3EE', stroke: '#5A6577' })}
+              ${mapBox(38, 342, 108, 52, 24, { roof: '#FFFFFF', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#5A6577' })}
+              ${mapBox(502, 50, 48, 104, 22, { roof: '#F8FAFC', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#5A6577' })}
               ${mapExtrude([[502, 206], [588, 206], [588, 298], [550, 298], [550, 248], [502, 248]], 28, {
                 roof: '#F8FAFC', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#4A5568'
               })}
-              ${mapTree(526, 276, 6.5)}${mapTree(542, 282, 6)}
             </g>
 
             <!-- SINGLE CONTINUOUS PIONEER TRACK (Always visible across Stages 1–6!) -->
