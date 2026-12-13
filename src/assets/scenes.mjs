@@ -674,13 +674,30 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
           }
           if (ridge) {
             const [[rx1, ry1], [rx2, ry2], rh] = ridge;
-            const px1 = rx1 + dx, py1 = ry1 + dy - rh * 0.56;
-            const px2 = rx2 + dx, py2 = ry2 + dy - rh * 0.56;
-            out += `<line x1="${px1.toFixed(1)}" y1="${py1.toFixed(1)}" x2="${px2.toFixed(1)}" y2="${py2.toFixed(1)}" stroke="${stroke}" stroke-width="1"/>`;
-            out += `<line x1="${roofPts[0][0].toFixed(1)}" y1="${roofPts[0][1].toFixed(1)}" x2="${px1.toFixed(1)}" y2="${py1.toFixed(1)}" stroke="${stroke}" stroke-width="0.7" opacity="0.55"/>`;
-            out += `<line x1="${roofPts[3][0].toFixed(1)}" y1="${roofPts[3][1].toFixed(1)}" x2="${px1.toFixed(1)}" y2="${py1.toFixed(1)}" stroke="${stroke}" stroke-width="0.7" opacity="0.55"/>`;
-            out += `<line x1="${roofPts[1][0].toFixed(1)}" y1="${roofPts[1][1].toFixed(1)}" x2="${px2.toFixed(1)}" y2="${py2.toFixed(1)}" stroke="${stroke}" stroke-width="0.7" opacity="0.55"/>`;
-            out += `<line x1="${roofPts[2][0].toFixed(1)}" y1="${roofPts[2][1].toFixed(1)}" x2="${px2.toFixed(1)}" y2="${py2.toFixed(1)}" stroke="${stroke}" stroke-width="0.7" opacity="0.55"/>`;
+            const rdx = rh * 0.28;
+            const rdy = -rh * 0.56;
+            const px1 = rx1 + dx + rdx, py1 = ry1 + dy + rdy;
+            const px2 = rx2 + dx + rdx, py2 = ry2 + dy + rdy;
+            const isVertical = Math.abs(ry2 - ry1) > Math.abs(rx2 - rx1);
+            if (isVertical) {
+              const [topP, botP] = py1 <= py2 ? [[px1, py1], [px2, py2]] : [[px2, py2], [px1, py1]];
+              out += `<polygon points="${toPts([topP, roofPts[1], roofPts[2], botP])}" fill="#2D327D" opacity="0.07"/>`;
+              out += `<polygon points="${toPts([botP, roofPts[2], roofPts[3]])}" fill="#151515" opacity="0.09"/>`;
+              out += `<line x1="${roofPts[0][0].toFixed(1)}" y1="${roofPts[0][1].toFixed(1)}" x2="${topP[0].toFixed(1)}" y2="${topP[1].toFixed(1)}" stroke="${stroke}" stroke-width="0.75" opacity="0.6"/>`;
+              out += `<line x1="${roofPts[1][0].toFixed(1)}" y1="${roofPts[1][1].toFixed(1)}" x2="${topP[0].toFixed(1)}" y2="${topP[1].toFixed(1)}" stroke="${stroke}" stroke-width="0.75" opacity="0.6"/>`;
+              out += `<line x1="${roofPts[3][0].toFixed(1)}" y1="${roofPts[3][1].toFixed(1)}" x2="${botP[0].toFixed(1)}" y2="${botP[1].toFixed(1)}" stroke="${stroke}" stroke-width="0.75" opacity="0.6"/>`;
+              out += `<line x1="${roofPts[2][0].toFixed(1)}" y1="${roofPts[2][1].toFixed(1)}" x2="${botP[0].toFixed(1)}" y2="${botP[1].toFixed(1)}" stroke="${stroke}" stroke-width="0.75" opacity="0.6"/>`;
+              out += `<line x1="${topP[0].toFixed(1)}" y1="${topP[1].toFixed(1)}" x2="${botP[0].toFixed(1)}" y2="${botP[1].toFixed(1)}" stroke="${stroke}" stroke-width="1.05"/>`;
+            } else {
+              const [leftP, rightP] = px1 <= px2 ? [[px1, py1], [px2, py2]] : [[px2, py2], [px1, py1]];
+              out += `<polygon points="${toPts([leftP, rightP, roofPts[2], roofPts[3]])}" fill="#151515" opacity="0.07"/>`;
+              out += `<polygon points="${toPts([rightP, roofPts[1], roofPts[2]])}" fill="#151515" opacity="0.04"/>`;
+              out += `<line x1="${roofPts[0][0].toFixed(1)}" y1="${roofPts[0][1].toFixed(1)}" x2="${leftP[0].toFixed(1)}" y2="${leftP[1].toFixed(1)}" stroke="${stroke}" stroke-width="0.7" opacity="0.55"/>`;
+              out += `<line x1="${roofPts[3][0].toFixed(1)}" y1="${roofPts[3][1].toFixed(1)}" x2="${leftP[0].toFixed(1)}" y2="${leftP[1].toFixed(1)}" stroke="${stroke}" stroke-width="0.7" opacity="0.55"/>`;
+              out += `<line x1="${roofPts[1][0].toFixed(1)}" y1="${roofPts[1][1].toFixed(1)}" x2="${rightP[0].toFixed(1)}" y2="${rightP[1].toFixed(1)}" stroke="${stroke}" stroke-width="0.7" opacity="0.55"/>`;
+              out += `<line x1="${roofPts[2][0].toFixed(1)}" y1="${roofPts[2][1].toFixed(1)}" x2="${rightP[0].toFixed(1)}" y2="${rightP[1].toFixed(1)}" stroke="${stroke}" stroke-width="0.7" opacity="0.55"/>`;
+              out += `<line x1="${leftP[0].toFixed(1)}" y1="${leftP[1].toFixed(1)}" x2="${rightP[0].toFixed(1)}" y2="${rightP[1].toFixed(1)}" stroke="${stroke}" stroke-width="1"/>`;
+            }
           }
           if (roofGrid && pts.length === 4) {
             const [a, b, c, d] = roofPts;
@@ -853,7 +870,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
               ${mapBox(34, 58, 22, 18, 12, { roof: '#FAF7F2', wallS: '#CBD2DC', wallW: '#E2E7EE', stroke: '#5A6577', ridge: [[37, 67], [53, 67], 6] })}
               ${mapBox(64, 50, 24, 20, 13, { roof: '#FAF7F2', wallS: '#CBD2DC', wallW: '#E2E7EE', stroke: '#5A6577', ridge: [[67, 60], [85, 60], 7] })}
               ${mapBox(46, 94, 22, 22, 11, { roof: '#FAF7F2', wallS: '#CBD2DC', wallW: '#E2E7EE', stroke: '#5A6577', ridge: [[49, 105], [65, 105], 6] })}
-              ${mapBox(82, 104, 20, 18, 18, { roof: '#F3EFEA', wallS: '#C4CCD8', wallW: '#DCE2EB', stroke: '#4A5568', ridge: [[85, 113], [99, 113], 10] })}
+              ${mapBox(82, 104, 20, 18, 18, { roof: '#F3EFEA', wallS: '#C4CCD8', wallW: '#DCE2EB', stroke: '#4A5568', ridge: [[85, 113], [98, 113], 7] })}
               ${mapBox(98, 142, 22, 18, 11, { roof: '#FAF7F2', wallS: '#CBD2DC', wallW: '#E2E7EE', stroke: '#5A6577', ridge: [[101, 151], [117, 151], 6] })}
               ${mapTree(32, 132, 6.5)}${mapTree(122, 90, 7)}${mapTree(76, 150, 6)}
               <!-- East hamlet in the farmland north of the freight parcel (outside the acquired railway land) -->
@@ -882,6 +899,10 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
               <path d="M 634 316 H 680 M 634 328 H 680" stroke="#94A3B8" stroke-width="0.9"/>
             </g>
 
+            <!-- BALLAST GRAVEL BED (Ground-level below 2.5D buildings; expands from 1 track -> 4 parallel tracks) -->
+            <path class="pano-layer pano-layer-track-1-bed" d="M 320 0 C 318 78, 306 126, 306 184 V 426 C 306 492, 294 550, 290 640" stroke="#D5DBE5" stroke-width="20" fill="none"/>
+            <path class="pano-layer pano-layer-tracks-multi-bed" d="M 347 0 C 345 78, 333 126, 333 184 V 426 C 333 492, 321 550, 317 640" stroke="#D5DBE5" stroke-width="68" fill="none"/>
+
             <!-- STAGES 2–6: DENSE 2.5D EXTRUDED CITY CENTER WEST -->
             <g class="pano-layer pano-layer-s2-city-west">
               ${mapExtrude([[28, 38], [110, 38], [110, 146], [82, 146], [82, 70], [28, 70]], 24, { roof: '#F8FAFC', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#5A6577' })}
@@ -899,30 +920,20 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
 
             <!-- STAGES 2–6: CITY CENTER EAST (Zone 3: Bewirtschaftung & Erträge) -->
             <g class="pano-layer pano-layer-s2-city-east">
-              ${mapExtrude([[382, 34], [468, 34], [468, 162], [382, 162]], 26, {
+              ${mapExtrude([[392, 34], [472, 34], [472, 162], [392, 162]], 26, {
                 roof: '#FFFFFF', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#4A5568',
-                courtyard: [[406, 62], [444, 62], [444, 134], [406, 134]]
+                courtyard: [[414, 62], [450, 62], [450, 134], [414, 134]]
               })}
               ${mapBox(502, 50, 48, 104, 22, { roof: '#F8FAFC', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#5A6577' })}
               ${mapExtrude([[380, 204], [472, 204], [472, 298], [380, 298]], 32, {
                 roof: '#FFFFFF', wallS: '#BFC9DB', wallW: '#DCE3EF', stroke: '#1E293B', sw: 1.25,
                 courtyard: [[406, 230], [446, 230], [446, 272], [406, 272]]
               })}
-              <line x1="382" y1="298" x2="470" y2="298" stroke="#2D327D" stroke-width="2.6"/>
-              <line x1="380" y1="208" x2="380" y2="294" stroke="#2D327D" stroke-width="2.6"/>
-              <!-- SBB Red ground-floor storefront awnings (Zone 3 retail cue) -->
-              <rect x="386" y="298" width="22" height="4" rx="1" fill="#EB0000"/>
-              <rect x="414" y="298" width="22" height="4" rx="1" fill="#EB0000"/>
-              <rect x="442" y="298" width="22" height="4" rx="1" fill="#EB0000"/>
               ${mapExtrude([[502, 206], [588, 206], [588, 298], [550, 298], [550, 248], [502, 248]], 28, {
                 roof: '#F8FAFC', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#4A5568'
               })}
               ${mapTree(526, 276, 6.5)}${mapTree(542, 282, 6)}
             </g>
-
-            <!-- BALLAST GRAVEL BED (Expands cleanly from 1 track -> 4 parallel tracks top to bottom) -->
-            <path class="pano-layer pano-layer-track-1-bed" d="M 320 0 C 318 78, 306 126, 306 184 V 426 C 306 492, 294 550, 290 640" stroke="#D5DBE5" stroke-width="20" fill="none"/>
-            <path class="pano-layer pano-layer-tracks-multi-bed" d="M 347 0 C 345 78, 333 126, 333 184 V 426 C 333 492, 321 550, 317 640" stroke="#D5DBE5" stroke-width="76" fill="none"/>
 
             <!-- SINGLE CONTINUOUS PIONEER TRACK (Always visible across Stages 1–6!) -->
             <g class="pano-layer pano-layer-track-1">
@@ -932,7 +943,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <!-- STAGE 1 PIONEER STATION & HISTORIC TRAIN (Locomotive + Tender + Coaches) -->
             <g class="pano-layer pano-layer-s1-train">
               ${mapBox(290, 242, 10, 68, 2, { roof: '#E2E8F0', wallS: '#CBD5E1', wallW: '#E2E8F0', stroke: '#94A3B8', shadow: false })}
-              ${mapBox(264, 248, 26, 56, 17, { roof: '#EDF2FB', wallS: '#B6C5E2', wallW: '#D5DFF2', stroke: '#2D327D', sw: 1.3, ridge: [[277, 253], [277, 299], 6] })}
+              ${mapBox(264, 248, 26, 56, 17, { roof: '#EDF2FB', wallS: '#B6C5E2', wallW: '#D5DFF2', stroke: '#2D327D', sw: 1.3, ridge: [[277, 258], [277, 294], 5] })}
               ${mapBox(301, 232, 10, 22, 9, { roof: '#1E293B', wallS: '#0F172A', wallW: '#334155', stroke: '#151515' })}
               <circle cx="306" cy="237" r="2.6" fill="#0F172A" stroke="#CBD5E1" stroke-width="0.8"/>
               ${mapBox(301, 257, 10, 14, 7, { roof: '#334155', wallS: '#1E293B', wallW: '#475569', stroke: '#151515' })}
@@ -969,9 +980,12 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
               <rect x="114" y="504" width="16" height="5" rx="1" fill="#1E293B"/>
               <rect x="150" y="504" width="16" height="5" rx="1" fill="#1E293B"/>
               ${mapBox(152, 518, 42, 28, 15, { roof: '#FFFFFF', wallS: '#BAC8E3', wallW: '#D8E1F2', stroke: '#2D327D', sw: 1.15 })}
-              <!-- Signaling mast on Stellwerk -->
-              <line x1="190" y1="518" x2="190" y2="504" stroke="#1E293B" stroke-width="1.5"/>
-              <circle cx="190" cy="503" r="2.2" fill="#16A34A" stroke="#1E293B" stroke-width="0.7"/>
+              <!-- 2.5D Signaling mast on Stellwerk roof (aligned to +0.28h / -0.56h extrusion & shadow vector) -->
+              <line x1="186.2" y1="517.6" x2="193.0" y2="522.0" stroke="#151515" stroke-width="1.3" stroke-linecap="round" opacity="0.16"/>
+              <ellipse cx="186.2" cy="517.6" rx="2.6" ry="1.6" fill="#CBD5E1" stroke="#2D327D" stroke-width="0.8"/>
+              <line x1="186.2" y1="517.6" x2="191.8" y2="506.4" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round"/>
+              <line x1="188.6" y1="509.6" x2="192.6" y2="509.6" stroke="#1E293B" stroke-width="1.05" stroke-linecap="round"/>
+              <circle cx="191.8" cy="505.8" r="2.1" fill="#16A34A" stroke="#1E293B" stroke-width="0.75"/>
             </g>
 
             <!-- MULTIMODAL STATION HUB & VERKEHRSDREHSCHEIBE (Zone 1: Zugang zur Bahn) -->
@@ -998,7 +1012,6 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
                   ${mapBox(229, 330, 23, 56, 10, { roof: '#DCE6F7', wallS: '#9BB0D6', wallW: '#B8C8E6', stroke: '#2D327D', sw: 0.95, shadow: false, roofGrid: true })}
                 </g>
 
-                <path d="M 164 184 H 236 V 214" stroke="#EB0000" stroke-width="2.4" stroke-dasharray="5 3" fill="none"/>
                 ${mapBox(228, 202, 26, 24, 8, { roof: '#FFFFFF', wallS: '#CBD5E1', wallW: '#E2E8F0', stroke: '#4A5568', sw: 1, roofGrid: true })}
                 <!-- Permeable green public square & Schwammstadt planting islands on Bahnhofplatz -->
                 <rect x="228" y="238" width="28" height="32" rx="4" fill="#DDEADF" stroke="#8EB197" stroke-width="1"/>
@@ -1009,14 +1022,14 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
 
               <!-- Historic Station Aufnahmegebäude (fades in Stage 3 via pano-layer-s2-station-core) -->
               <g class="pano-layer pano-layer-s2-station-core">
-                ${mapBox(264, 248, 26, 56, 17, { roof: '#EDF2FB', wallS: '#B6C5E2', wallW: '#D5DFF2', stroke: '#2D327D', sw: 1.3, ridge: [[277, 253], [277, 299], 6] })}
+                ${mapBox(264, 248, 26, 56, 17, { roof: '#EDF2FB', wallS: '#B6C5E2', wallW: '#D5DFF2', stroke: '#2D327D', sw: 1.3, ridge: [[277, 258], [277, 294], 5] })}
               </g>
 
               <g class="pano-layer pano-layer-s2-station-wings">
                 ${mapBox(266, 204, 22, 40, 14, { roof: '#FFFFFF', wallS: '#B8C7E3', wallW: '#D9E3F4', stroke: '#2D327D', sw: 1.15, roofGrid: true })}
                 ${mapBox(266, 310, 22, 36, 13, { roof: '#FFFFFF', wallS: '#B8C7E3', wallW: '#D9E3F4', stroke: '#2D327D', sw: 1.15, roofGrid: true })}
-                <circle cx="282" cy="264" r="5" fill="#FFFFFF" stroke="#151515" stroke-width="1.15"/>
-                <path d="M 282 261 V 264 L 284 265.2" stroke="#151515" stroke-width="1" stroke-linecap="round"/>
+                <circle cx="283.2" cy="264" r="5" fill="#FFFFFF" stroke="#151515" stroke-width="1.15"/>
+                <path d="M 283.2 261 V 264 L 285.2 265.2" stroke="#151515" stroke-width="1" stroke-linecap="round"/>
               </g>
             </g>
 
@@ -1027,28 +1040,29 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
               <text x="394" y="400" text-anchor="middle" transform="rotate(-90 394 400)" fill="#2D327D" font-family="${sans}" font-size="12.2" font-weight="700" letter-spacing="0.06em">${t('BAHNRESERVE', 'RÉSERVE RAIL', 'RISERVA RAIL')}</text>
 
               <!-- Stage 2: dashed contour of the freeing former freight parcel -->
-              <rect class="pano-layer pano-layer-s2-freed-outline" x="424" y="332" width="166" height="136" rx="3" fill="#F4F6F5" fill-opacity="0.45" stroke="#64748B" stroke-width="1.3" stroke-dasharray="5 3"/>
+              <rect class="pano-layer pano-layer-s2-freed-outline" x="424" y="332" width="166" height="136" rx="3" fill="#FEF3C7" fill-opacity="0.35" stroke="#B45309" stroke-width="1.5" stroke-dasharray="5 3"/>
 
               <g class="pano-layer pano-layer-s3-freed-parcel">
                 <rect class="pano-freed-ground-slab" x="424" y="332" width="166" height="136" rx="3" fill="#F4F6F5" stroke="#475569" stroke-width="1.4" stroke-dasharray="5 3"/>
-                <!-- Track-side building: Büro / Gewerbe as noise buffer -->
-                ${mapBox(436, 346, 56, 44, 20, { roof: '#EDF2FB', wallS: '#B6C5E2', wallW: '#D5DFF2', stroke: '#2D327D', sw: 1.15 })}
-                <!-- Shielded courtyard block: Wohnen & Mix + green Freiraum -->
-                ${mapExtrude([[506, 346], [576, 346], [576, 444], [506, 444]], 22, {
+                <!-- Full-length track-side barrier building (Büro / Gewerbe) shielding the entire parcel as Lärmpuffer -->
+                ${mapBox(434, 348, 32, 98, 24, { roof: '#EDF2FB', wallS: '#B6C5E2', wallW: '#D5DFF2', stroke: '#2D327D', sw: 1.15 })}
+                <!-- Quiet planted green pocket park sheltered directly behind the Lärmpuffer -->
+                ${mapTree(486, 374, 6)}${mapTree(486, 406, 6.5)}${mapTree(486, 436, 6)}
+                <!-- Lower shielded courtyard block: Wohnen & Freiraum fully behind the Lärmpuffer -->
+                ${mapExtrude([[502, 352], [578, 352], [578, 442], [502, 442]], 18, {
                   roof: '#FFFFFF', wallS: '#CBD5E1', wallW: '#E2E8F0', stroke: '#475569', sw: 1,
-                  courtyard: [[528, 370], [554, 370], [554, 420], [528, 420]]
+                  courtyard: [[522, 374], [558, 374], [558, 420], [522, 420]]
                 })}
-                ${mapTree(454, 428, 7)}${mapTree(476, 438, 6.5)}${mapTree(494, 416, 7)}
               </g>
 
               <!-- Stage 5 Use-Mix & Noise-Buffer Visual + Labels on Freed Parcel -->
               <g class="pano-layer pano-layer-s5-parcel-labels">
-                <!-- Acoustic wave arcs radiating east from Track 4 and stopping at the Lärmpuffer block -->
-                <path d="M 366 356 A 14 14 0 0 1 366 378 M 373 352 A 20 20 0 0 1 373 382 M 380 348 A 26 26 0 0 1 380 386" fill="none" stroke="#EB0000" stroke-width="1.5" stroke-linecap="round" opacity="0.85"/>
-                <rect x="424" y="346" width="80" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#2D327D" stroke-width="0.8"/>
-                <text x="464" y="357.5" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.5" font-weight="700">${t('Lärmpuffer', 'Tampon bruit', 'Filtro rumore')}</text>
-                <rect x="488" y="448" width="106" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#6E9472" stroke-width="0.8"/>
-                <text x="541" y="459.5" text-anchor="middle" fill="#1E293B" font-family="${sans}" font-size="9.5" font-weight="700">${t('Wohnen & Freiraum', 'Logement & parc', 'Abitare & verde')}</text>
+                <!-- Acoustic wave arcs radiating east across the reserve and stopping at the continuous Lärmpuffer wall -->
+                <path d="M 412 390 A 18 18 0 0 1 412 406 M 418 385 A 22 22 0 0 1 418 411 M 424 380 A 26 26 0 0 1 424 416" fill="none" stroke="#EB0000" stroke-width="1.55" stroke-linecap="round" opacity="0.85"/>
+                <rect x="424" y="334" width="82" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#2D327D" stroke-width="0.85"/>
+                <text x="465" y="345.5" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.5" font-weight="700">${t('Lärmpuffer', 'Tampon bruit', 'Filtro rumore')}</text>
+                <rect x="486" y="445" width="104" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#6E9472" stroke-width="0.85"/>
+                <text x="538" y="456.5" text-anchor="middle" fill="#1E293B" font-family="${sans}" font-size="9.5" font-weight="700">${t('Wohnen & Freiraum', 'Logement & parc', 'Abitare & verde')}</text>
               </g>
             </g>
 
@@ -1067,21 +1081,24 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
 
             <!-- STAGE 2 BADGES -->
             <g class="pano-layer pano-callouts-s2">
+              <!-- Operational rail perimeters showing clearly what belongs to "Für den Bahnbetrieb benötigt" -->
+              <rect x="256" y="192" width="114" height="224" rx="6" fill="#2D327D" fill-opacity="0.06" stroke="#2D327D" stroke-width="1.6" stroke-dasharray="5 3"/>
+              <rect x="60" y="448" width="142" height="104" rx="6" fill="#2D327D" fill-opacity="0.06" stroke="#2D327D" stroke-width="1.6" stroke-dasharray="5 3"/>
               <!-- Subtle inward urban-growth chevrons toward the station spine -->
               <path d="M 212 184 L 222 184 M 218 180 L 223 184 L 218 188" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
               <path d="M 412 184 L 402 184 M 406 180 L 401 184 L 406 188" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-              <line x1="137" y1="127" x2="137" y2="152" stroke="#475569" stroke-width="1.4" stroke-dasharray="3 2"/>
-              <circle cx="137" cy="152" r="3.2" fill="#475569"/>
-              ${mapBadge(14, 104, 'village', t('Die Stadt wächst an die Bahn', 'La ville rejoint la gare', 'La città raggiunge la ferrovia'), t('Zentrale Lagen gewinnen an Bedeutung', 'Les sites centraux gagnent en importance', 'Le posizioni centrali acquistano importanza'), { accent: '#475569', align: 'left' })}
-              <line x1="350" y1="108" x2="342" y2="152" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="3 2"/>
-              <circle cx="342" cy="152" r="3.4" fill="#2D327D"/>
-              ${mapBadge(350, 104, 'train', t('Für den Bahnbetrieb benötigt', 'Surfaces nécessaires au rail', 'Superfici necessarie ai treni'), t('Gleise, Bahnhof und Unterhaltsanlagen', 'Voies, gare et installations d’entretien', 'Binari, stazione e impianti tecnici'), { accent: '#2D327D', align: 'left', nr: '1' })}
+              <line x1="137" y1="85" x2="137" y2="134" stroke="#475569" stroke-width="1.4" stroke-dasharray="3 2"/>
+              <circle cx="137" cy="134" r="3.2" fill="#475569"/>
+              ${mapBadge(14, 62, 'village', t('Die Stadt wächst an die Bahn', 'La ville rejoint la gare', 'La città raggiunge la ferrovia'), t('Zentrale Lagen gewinnen an Bedeutung', 'Les sites centraux gagnent en importance', 'Le posizioni centrali acquistano importanza'), { accent: '#475569', align: 'left' })}
+              <line x1="344" y1="139" x2="344" y2="192" stroke="#2D327D" stroke-width="1.5" stroke-dasharray="3 2"/>
+              <circle cx="344" cy="192" r="3.4" fill="#2D327D"/>
+              ${mapBadge(326, 116, 'train', t('Für den Bahnbetrieb benötigt', 'Surfaces nécessaires au rail', 'Superfici necessarie ai treni'), t('Gleise, Bahnhof und Unterhaltsanlagen', 'Voies, gare et installations d’entretien', 'Binari, stazione e impianti tecnici'), { accent: '#2D327D', align: 'left' })}
               <line x1="394" y1="468" x2="394" y2="553" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="3 2"/>
               <circle cx="394" cy="468" r="3.2" fill="#2D327D"/>
-              ${mapBadge(373, 576, 'switch', t('Reserve für Bahnausbauten', 'Réserve pour futurs besoins', 'Riserva per futuri ampliamenti'), t('Freigehalten für künftige Gleise und Technik', 'Gardée libre pour extensions et technique', 'Tenuta libera per nuovi binari e tecnica'), { accent: '#2D327D', align: 'left', nr: '2' })}
+              ${mapBadge(373, 576, 'switch', t('Reserve für Bahnausbauten', 'Réserve pour futurs besoins', 'Riserva per futuri ampliamenti'), t('Freigehalten für künftige Gleise und Technik', 'Gardée libre pour extensions et technique', 'Tenuta libera per nuovi binari e tecnica'), { accent: '#2D327D', align: 'left' })}
               <line x1="498" y1="468" x2="498" y2="492" stroke="#B45309" stroke-width="1.4" stroke-dasharray="3 2"/>
               <circle cx="498" cy="468" r="3.2" fill="#B45309"/>
-              ${mapBadge(373, 515, 'layers', t('Frei werdende Flächen', 'Surfaces devenues libres', 'Superfici che si liberano'), t('Nicht mehr für den Bahnbetrieb benötigt', 'Plus nécessaires à l’exploitation du rail', 'Non più necessarie all’esercizio ferroviario'), { accent: '#B45309', align: 'left', nr: '3' })}
+              ${mapBadge(403, 515, 'layers', t('Nicht mehr benötigte Flächen', 'Surfaces plus nécessaires', 'Superfici non più necessarie'), t('Kein dauerhafter Bahnbedarf mehr', 'Sans besoin ferroviaire durable', 'Nessun fabbisogno ferroviario'), { accent: '#B45309', align: 'left' })}
             </g>
 
             <!-- STAGE 4 CALLOUTS & CLICKABLE VERKEHRSDREHSCHEIBE BADGES (4 Primary Tasks + 3 Compact Feeders) -->
@@ -1202,7 +1219,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <!-- Anchored Callouts Linking Mandate Directly to On-Site Buildings & Ownership Perimeter -->
             <line x1="184" y1="165" x2="256" y2="216" stroke="#2D327D" stroke-width="1.6"/>
             <circle cx="256" cy="216" r="3.5" fill="#2D327D"/>
-            ${mapBadge(14, 142, 'building', t('2001–2009 · SBB Immobilien', '2001–2009 · CFF Immobilier', '2001–2009 · FFS Immobili'), t('Eigene Einheit innerhalb der SBB AG', 'Unité propre au sein de CFF SA', 'Unità propria all’interno di FFS SA'), { accent: '#2D327D', align: 'left' })}
+            ${mapBadge(14, 142, 'building', t('SBB Immobilien', 'CFF Immobilier', 'FFS Immobili'), t('Eigene Division seit 2009', 'Division propre depuis 2009', 'Divisione propria dal 2009'), { accent: '#2D327D', align: 'left' })}
 
             <line x1="478" y1="165" x2="444" y2="204" stroke="#2D327D" stroke-width="1.6"/>
             <circle cx="444" cy="204" r="3.5" fill="#2D327D"/>
@@ -1281,18 +1298,18 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <text x="560" y="484" text-anchor="middle" fill="#4A5568" font-family="${sans}" font-size="11.8">${t('Zeitlich definierte Pflichten', 'Engagements définis', 'Impegni definiti nel tempo')}</text>
 
             <!-- Split Visual Firewall Bar: Bund/BIF || SBB Immobilien -->
-            <rect x="20" y="534" width="292" height="64" rx="4" fill="#F8FAFC" stroke="#475569" stroke-width="1.3"/>
-            <text x="166" y="558" text-anchor="middle" fill="#1E293B" font-family="${sans}" font-size="12" font-weight="700">${t('Bund / BIF → Schienennetz', 'Confédération / FIF → Réseau', 'Confederazione / FIF → Rete')}</text>
-            <text x="166" y="579" text-anchor="middle" fill="#475569" font-family="${sans}" font-size="11">${t('Öffentliche Mittel · SBB Infrastruktur', 'Fonds publics · CFF Infrastructure', 'Fondi pubblici · FFS Infrastruttura')}</text>
+            <rect x="20" y="534" width="276" height="64" rx="4" fill="#F8FAFC" stroke="#475569" stroke-width="1.3"/>
+            <text x="158" y="558" text-anchor="middle" fill="#1E293B" font-family="${sans}" font-size="11.8" font-weight="700">${t('Bund / BIF → Schienennetz', 'Confédération / FIF → Réseau', 'Confederazione / FIF → Rete')}</text>
+            <text x="158" y="579" text-anchor="middle" fill="#475569" font-family="${sans}" font-size="10.8">${t('Öffentliche Mittel · SBB Infrastruktur', 'Fonds publics · CFF Infrastructure', 'Fondi pubblici · FFS Infrastruttura')}</text>
 
             <line x1="336" y1="530" x2="336" y2="602" stroke="#EB0000" stroke-width="2.2"/>
             <line x1="344" y1="530" x2="344" y2="602" stroke="#EB0000" stroke-width="2.2"/>
-            <rect x="314" y="554" width="52" height="20" rx="10" fill="#EB0000"/>
+            <rect x="302" y="553" width="76" height="22" rx="11" fill="#EB0000"/>
             <text x="340" y="567.5" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="9.5" font-weight="700">${t('TRENNUNG', 'SÉPARÉ', 'SEPARATI')}</text>
 
-            <rect x="368" y="534" width="292" height="64" rx="4" fill="#FFFFFF" stroke="#2D327D" stroke-width="1.4"/>
-            <text x="514" y="558" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="12" font-weight="700">${t('Eigene Erträge → SBB Immobilien', 'Produits propres → CFF Immobilier', 'Ricavi propri → FFS Immobili')}</text>
-            <text x="514" y="579" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="11">${t('Verzinsliche Konzernfinanzierung', 'Financement du groupe rémunéré', 'Finanziamento di Gruppo remunerato')}</text>
+            <rect x="384" y="534" width="276" height="64" rx="4" fill="#FFFFFF" stroke="#2D327D" stroke-width="1.4"/>
+            <text x="522" y="558" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="11.8" font-weight="700">${t('Eigene Erträge → SBB Immobilien', 'Produits propres → CFF Immobilier', 'Ricavi propri → FFS Immobili')}</text>
+            <text x="522" y="579" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="10.8">${t('Verzinsliche Konzernfinanzierung', 'Financement du groupe rémunéré', 'Finanziamento di Gruppo remunerato')}</text>
           </g>
 
         </svg>`;
