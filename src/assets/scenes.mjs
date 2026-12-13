@@ -734,7 +734,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
         `;
 
         // Swiss Cartographic Callout Badge (auto-fitted width, meaningful glyphs, crisp rx=8 SBB aesthetic)
-        const mapBadge = (x, y, glyph, title, sub = '', { accent = '#2D327D', align = 'left', w = 0, zone = '' } = {}) => {
+        const mapBadge = (x, y, glyph, title, sub = '', { accent = '#2D327D', align = 'left', w = 0, zone = '', nr = '' } = {}) => {
           const h = sub ? 46 : 32;
           const iconBox = sub ? 30 : 22;
           const iconX = 8;
@@ -763,15 +763,19 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             building: `<rect x="-4.4" y="-5.4" width="8.8" height="10.8" rx="1" fill="none" stroke="#FFFFFF" stroke-width="1.45"/><rect x="-2.6" y="-3.4" width="1.9" height="1.9" fill="#FFFFFF"/><rect x="0.8" y="-3.4" width="1.9" height="1.9" fill="#FFFFFF"/><rect x="-2.6" y="-0.2" width="1.9" height="1.9" fill="#FFFFFF"/><rect x="0.8" y="-0.2" width="1.9" height="1.9" fill="#FFFFFF"/><path d="M-1 5.4 V3.2 H1 V5.4" fill="none" stroke="#FFFFFF" stroke-width="1.1"/>`,
             pin: `<circle cx="0" cy="0" r="3.2" fill="#FFFFFF"/>`
           };
-          const cls = 'map-poi-badge';
+          const cls = zone ? 'map-poi-badge is-interactive' : 'map-poi-badge';
+          const zoneAttrs = zone ? ` data-zone="${zone}" data-fn-target="${zone}" tabindex="0" role="button"` : '';
           const cx = iconX + iconBox / 2;
           const cy = iconY + iconBox / 2;
+          const iconInner = nr
+            ? `<text x="0" y="${sub ? 5.2 : 4.4}" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="${sub ? 15 : 13}" font-weight="800">${nr}</text>`
+            : (glyphs[glyph] || glyphs.pin);
           return `
-            <g class="${cls}" transform="translate(${bx.toFixed(1)}, ${by.toFixed(1)})">
+            <g class="${cls}"${zoneAttrs} transform="translate(${bx.toFixed(1)}, ${by.toFixed(1)})">
               <rect x="1.5" y="2.2" width="${finalW}" height="${h}" rx="8" fill="#151515" opacity="0.09"/>
               <rect class="map-poi-pill-bg" width="${finalW}" height="${h}" rx="8" fill="#FFFFFF" stroke="${accent}" stroke-width="1.4"/>
               <rect x="${iconX}" y="${iconY.toFixed(1)}" width="${iconBox}" height="${iconBox}" rx="5.5" fill="${accent}"/>
-              <g transform="translate(${cx.toFixed(1)}, ${cy.toFixed(1)})">${glyphs[glyph] || glyphs.pin}</g>
+              <g transform="translate(${cx.toFixed(1)}, ${cy.toFixed(1)})">${iconInner}</g>
               <text x="${textX}" y="${sub ? 19.2 : 20.6}" fill="#151515" font-family="${sans}" font-size="13.5" font-weight="700">${title}</text>
               ${sub ? `<text x="${textX}" y="35.6" fill="#334155" font-family="${sans}" font-size="11.5">${sub}</text>` : ''}
             </g>
@@ -822,8 +826,22 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
               <polygon points="348,22 625,22 614,188 348,188" fill="#E5ECE3" stroke="#BFD0C0" stroke-width="1"/>
               <polygon points="24,248 276,248 270,424 24,424" fill="#E7ECE7" stroke="#C7D2C7" stroke-width="1" stroke-dasharray="4 3"/>
               <polygon points="346,202 610,202 610,328 346,328" fill="#DCE6DC" stroke="#B7CCB8" stroke-width="1"/>
-              <polygon points="372,332 590,332 590,468 372,468" fill="url(#soil-grey-${uid})" stroke="#64748B" stroke-width="1.1" stroke-dasharray="4 3"/>
+              <!-- Acquired Railway Corridor (warm cadastral survey tint + Grenzsteine) -->
+              <polygon points="282,18 352,18 352,472 276,472" fill="#F2ECE1" stroke="#8B7355" stroke-width="1.2" stroke-dasharray="4 2"/>
+              <polygon points="372,332 590,332 590,468 372,468" fill="#F2ECE1" stroke="#8B7355" stroke-width="1.2" stroke-dasharray="4 2"/>
+              <polygon points="372,332 590,332 590,468 372,468" fill="url(#soil-grey-${uid})" opacity="0.45"/>
               <polygon points="24,438 264,438 256,604 24,604" fill="#E1EAE1" stroke="#BFD0C0" stroke-width="1"/>
+              <!-- Grenzsteine (cadastral corner markers) & Land-swap symbol -->
+              <circle cx="282" cy="18" r="2.6" fill="#FFFFFF" stroke="#8B7355" stroke-width="1.3"/>
+              <circle cx="352" cy="18" r="2.6" fill="#FFFFFF" stroke="#8B7355" stroke-width="1.3"/>
+              <circle cx="372" cy="332" r="2.8" fill="#FFFFFF" stroke="#8B7355" stroke-width="1.4"/>
+              <circle cx="590" cy="332" r="2.8" fill="#FFFFFF" stroke="#8B7355" stroke-width="1.4"/>
+              <circle cx="590" cy="468" r="2.8" fill="#FFFFFF" stroke="#8B7355" stroke-width="1.4"/>
+              <circle cx="372" cy="468" r="2.8" fill="#FFFFFF" stroke="#8B7355" stroke-width="1.4"/>
+              <g transform="translate(362, 266)">
+                <rect x="-11" y="-9" width="22" height="18" rx="4" fill="#FFFFFF" stroke="#8B7355" stroke-width="1.1"/>
+                <text x="0" y="4" text-anchor="middle" fill="#8B7355" font-family="${sans}" font-size="11" font-weight="700">⇄</text>
+              </g>
               <path d="M 0 138 Q 115 144 230 180 T 370 190 T 680 182" stroke="#F7F8F6" stroke-width="7.5" fill="none"/>
               <path d="M 0 470 Q 160 442 306 458 T 668 482" stroke="#F7F8F6" stroke-width="6.5" fill="none"/>
             </g>
@@ -892,6 +910,10 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
               })}
               <line x1="382" y1="298" x2="470" y2="298" stroke="#2D327D" stroke-width="2.6"/>
               <line x1="380" y1="208" x2="380" y2="294" stroke="#2D327D" stroke-width="2.6"/>
+              <!-- SBB Red ground-floor storefront awnings (Zone 3 retail cue) -->
+              <rect x="386" y="298" width="22" height="4" rx="1" fill="#EB0000"/>
+              <rect x="414" y="298" width="22" height="4" rx="1" fill="#EB0000"/>
+              <rect x="442" y="298" width="22" height="4" rx="1" fill="#EB0000"/>
               ${mapExtrude([[502, 206], [588, 206], [588, 298], [550, 298], [550, 248], [502, 248]], 28, {
                 roof: '#F8FAFC', wallS: '#C5CEDC', wallW: '#DEE4EE', stroke: '#4A5568'
               })}
@@ -907,10 +929,15 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
               ${mapTrackPath(track1D, { ballastW: 0 })}
             </g>
 
-            <!-- STAGE 1 PIONEER TRAIN -->
+            <!-- STAGE 1 PIONEER STATION & HISTORIC TRAIN (Locomotive + Tender + Coaches) -->
             <g class="pano-layer pano-layer-s1-train">
-              ${mapBox(301, 246, 10, 24, 8, { roof: '#4A5568', wallS: '#1E293B', wallW: '#334155', stroke: '#151515' })}
-              ${mapBox(301, 276, 10, 32, 8, { roof: '#FFFFFF', wallS: '#CBD5E1', wallW: '#E2E8F0', stroke: '#2D327D' })}
+              ${mapBox(290, 242, 10, 68, 2, { roof: '#E2E8F0', wallS: '#CBD5E1', wallW: '#E2E8F0', stroke: '#94A3B8', shadow: false })}
+              ${mapBox(264, 248, 26, 56, 17, { roof: '#EDF2FB', wallS: '#B6C5E2', wallW: '#D5DFF2', stroke: '#2D327D', sw: 1.3, ridge: [[277, 253], [277, 299], 6] })}
+              ${mapBox(301, 232, 10, 22, 9, { roof: '#1E293B', wallS: '#0F172A', wallW: '#334155', stroke: '#151515' })}
+              <circle cx="306" cy="237" r="2.6" fill="#0F172A" stroke="#CBD5E1" stroke-width="0.8"/>
+              ${mapBox(301, 257, 10, 14, 7, { roof: '#334155', wallS: '#1E293B', wallW: '#475569', stroke: '#151515' })}
+              ${mapBox(301, 274, 10, 24, 8, { roof: '#FFFFFF', wallS: '#CBD5E1', wallW: '#E2E8F0', stroke: '#2D327D' })}
+              ${mapBox(301, 301, 10, 24, 8, { roof: '#FFFFFF', wallS: '#CBD5E1', wallW: '#E2E8F0', stroke: '#2D327D' })}
             </g>
 
             <!-- STAGE 1–2 EARLY FREIGHT SHED & SPUR ON EAST PARCEL (clear of Bahnreserve!) -->
@@ -933,10 +960,18 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <!-- WORKSHOP TRACK BRANCH & OPERATIONAL FACILITIES (Zone 2: Räume für betriebliche Aufgaben) -->
             <g class="pano-layer pano-layer-workshop">
               ${mapTrackPath(sidingD, { ballastW: 11, sleeperW: 7 })}
+              <!-- 3 parallel entry spurs + dark rolling-stock bay doors on workshop halls -->
+              <path d="M 158 482 V 508 M 122 482 V 508 M 86 482 V 508" stroke="#475569" stroke-width="2" fill="none"/>
               ${mapBox(68, 456, 36, 52, 16, { roof: '#EDF2FB', wallS: '#B6C5E2', wallW: '#D4DEF0', stroke: '#2D327D', sw: 1.2, ridge: [[72, 482], [100, 482], 5] })}
               ${mapBox(104, 456, 36, 52, 16, { roof: '#EDF2FB', wallS: '#B6C5E2', wallW: '#D4DEF0', stroke: '#2D327D', sw: 1.2, ridge: [[108, 482], [136, 482], 5] })}
               ${mapBox(140, 456, 36, 52, 16, { roof: '#EDF2FB', wallS: '#B6C5E2', wallW: '#D4DEF0', stroke: '#2D327D', sw: 1.2, ridge: [[144, 482], [172, 482], 5] })}
+              <rect x="78" y="504" width="16" height="5" rx="1" fill="#1E293B"/>
+              <rect x="114" y="504" width="16" height="5" rx="1" fill="#1E293B"/>
+              <rect x="150" y="504" width="16" height="5" rx="1" fill="#1E293B"/>
               ${mapBox(152, 518, 42, 28, 15, { roof: '#FFFFFF', wallS: '#BAC8E3', wallW: '#D8E1F2', stroke: '#2D327D', sw: 1.15 })}
+              <!-- Signaling mast on Stellwerk -->
+              <line x1="190" y1="518" x2="190" y2="504" stroke="#1E293B" stroke-width="1.5"/>
+              <circle cx="190" cy="503" r="2.2" fill="#16A34A" stroke="#1E293B" stroke-width="0.7"/>
             </g>
 
             <!-- MULTIMODAL STATION HUB & VERKEHRSDREHSCHEIBE (Zone 1: Zugang zur Bahn) -->
@@ -946,6 +981,8 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
                 <rect x="242" y="280" width="138" height="26" fill="#2D327D" opacity="0.16" stroke="#2D327D" stroke-width="1.3" stroke-dasharray="4 2"/>
                 <path d="M 244 284 V 302 M 248 284 V 302 M 252 284 V 302 M 370 284 V 302 M 374 284 V 302 M 378 284 V 302" stroke="#2D327D" stroke-width="1"/>
                 <path d="M 264 293 H 362" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="5 3"/>
+                <!-- Bidirectional pedestrian flow arrows through Personenunterführung -->
+                <path d="M 264 293 L 270 289.5 M 264 293 L 270 296.5 M 362 293 L 356 289.5 M 362 293 L 356 296.5" stroke="#2D327D" stroke-width="1.4" stroke-linecap="round" fill="none"/>
 
                 <path d="M 218 0 V 640" stroke="#64748B" stroke-width="5.5" fill="none"/>
                 <path d="M 218 0 V 640" stroke="#FFFFFF" stroke-width="2" fill="none"/>
@@ -986,7 +1023,8 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <!-- ZONE 4: BAHNRESERVE (EBG) & FREED DEVELOPMENT PARCEL (RPG) -->
             <g class="pano-layer pano-layer-s2-reserve">
               <rect x="372" y="332" width="44" height="136" fill="url(#soil-hatch-${uid})" stroke="#2D327D" stroke-width="1.35"/>
-              <text x="394" y="400" text-anchor="middle" transform="rotate(-90 394 400)" fill="#2D327D" font-family="${sans}" font-size="12.8" font-weight="700" letter-spacing="0.06em">${t('BAHNRESERVE', 'RÉSERVE RAIL', 'RISERVA RAIL')}</text>
+              <rect x="383" y="346" width="22" height="108" rx="4" fill="#FFFFFF" fill-opacity="0.92"/>
+              <text x="394" y="400" text-anchor="middle" transform="rotate(-90 394 400)" fill="#2D327D" font-family="${sans}" font-size="12.2" font-weight="700" letter-spacing="0.06em">${t('BAHNRESERVE', 'RÉSERVE RAIL', 'RISERVA RAIL')}</text>
 
               <!-- Stage 2: dashed contour of the freeing former freight parcel -->
               <rect class="pano-layer pano-layer-s2-freed-outline" x="424" y="332" width="166" height="136" rx="3" fill="#F4F6F5" fill-opacity="0.45" stroke="#64748B" stroke-width="1.3" stroke-dasharray="5 3"/>
@@ -1003,11 +1041,14 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
                 ${mapTree(454, 428, 7)}${mapTree(476, 438, 6.5)}${mapTree(494, 416, 7)}
               </g>
 
-              <!-- Stage 5 Use-Mix & Noise-Buffer Labels on Freed Parcel -->
+              <!-- Stage 5 Use-Mix & Noise-Buffer Visual + Labels on Freed Parcel -->
               <g class="pano-layer pano-layer-s5-parcel-labels">
-                <text x="465" y="354" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="7.8" font-weight="700">${t('Büro/Gewerbe', 'Bureaux/act.', 'Uffici/att.')}</text>
-                <text x="470" y="365" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="8.2">${t('Lärmpuffer', 'Tampon bruit', 'Filtro rumore')}</text>
-                <text x="476" y="458" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.2" font-weight="700">${t('Wohnen & Freiraum', 'Logement & parc', 'Abitare & verde')}</text>
+                <!-- Acoustic wave arcs radiating east from Track 4 and stopping at the Lärmpuffer block -->
+                <path d="M 366 356 A 14 14 0 0 1 366 378 M 373 352 A 20 20 0 0 1 373 382 M 380 348 A 26 26 0 0 1 380 386" fill="none" stroke="#EB0000" stroke-width="1.5" stroke-linecap="round" opacity="0.85"/>
+                <rect x="424" y="346" width="80" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#2D327D" stroke-width="0.8"/>
+                <text x="464" y="357.5" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="9.5" font-weight="700">${t('Lärmpuffer', 'Tampon bruit', 'Filtro rumore')}</text>
+                <rect x="488" y="448" width="106" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#6E9472" stroke-width="0.8"/>
+                <text x="541" y="459.5" text-anchor="middle" fill="#1E293B" font-family="${sans}" font-size="9.5" font-weight="700">${t('Wohnen & Freiraum', 'Logement & parc', 'Abitare & verde')}</text>
               </g>
             </g>
 
@@ -1026,33 +1067,41 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
 
             <!-- STAGE 2 BADGES -->
             <g class="pano-layer pano-callouts-s2">
+              <!-- Subtle inward urban-growth chevrons toward the station spine -->
+              <path d="M 212 184 L 222 184 M 218 180 L 223 184 L 218 188" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <path d="M 412 184 L 402 184 M 406 180 L 401 184 L 406 188" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
               <line x1="137" y1="127" x2="137" y2="152" stroke="#475569" stroke-width="1.4" stroke-dasharray="3 2"/>
               <circle cx="137" cy="152" r="3.2" fill="#475569"/>
               ${mapBadge(14, 104, 'village', t('Die Stadt wächst an die Bahn', 'La ville rejoint la gare', 'La città raggiunge la ferrovia'), t('Zentrale Lagen gewinnen an Bedeutung', 'Les sites centraux gagnent en importance', 'Le posizioni centrali acquistano importanza'), { accent: '#475569', align: 'left' })}
               <line x1="350" y1="108" x2="342" y2="152" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="3 2"/>
               <circle cx="342" cy="152" r="3.4" fill="#2D327D"/>
-              ${mapBadge(350, 104, 'train', t('Für den Bahnbetrieb benötigt', 'Surfaces nécessaires au rail', 'Superfici necessarie ai treni'), t('Gleise, Bahnhof und Unterhaltsanlagen', 'Voies, gare et installations d’entretien', 'Binari, stazione e impianti tecnici'), { accent: '#2D327D', align: 'left' })}
-              <line x1="394" y1="468" x2="246" y2="554" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="3 2"/>
+              ${mapBadge(350, 104, 'train', t('Für den Bahnbetrieb benötigt', 'Surfaces nécessaires au rail', 'Superfici necessarie ai treni'), t('Gleise, Bahnhof und Unterhaltsanlagen', 'Voies, gare et installations d’entretien', 'Binari, stazione e impianti tecnici'), { accent: '#2D327D', align: 'left', nr: '1' })}
+              <line x1="394" y1="468" x2="394" y2="553" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="3 2"/>
               <circle cx="394" cy="468" r="3.2" fill="#2D327D"/>
-              ${mapBadge(14, 576, 'switch', t('Reserve für Bahnausbauten', 'Réserve pour futurs besoins', 'Riserva per futuri ampliamenti'), t('Freigehalten für künftige Gleise und Technik', 'Gardée libre pour extensions et technique', 'Tenuta libera per nuovi binari e tecnica'), { accent: '#2D327D', align: 'left' })}
-              <line x1="498" y1="468" x2="498" y2="492" stroke="#475569" stroke-width="1.4" stroke-dasharray="3 2"/>
-              <circle cx="498" cy="468" r="3.2" fill="#475569"/>
-              ${mapBadge(373, 515, 'layers', t('Frei werdende Flächen', 'Surfaces devenues libres', 'Superfici che si liberano'), t('Nicht mehr für den Bahnbetrieb benötigt', 'Plus nécessaires à l’exploitation du rail', 'Non più necessarie all’esercizio ferroviario'), { accent: '#475569', align: 'left' })}
+              ${mapBadge(373, 576, 'switch', t('Reserve für Bahnausbauten', 'Réserve pour futurs besoins', 'Riserva per futuri ampliamenti'), t('Freigehalten für künftige Gleise und Technik', 'Gardée libre pour extensions et technique', 'Tenuta libera per nuovi binari e tecnica'), { accent: '#2D327D', align: 'left', nr: '2' })}
+              <line x1="498" y1="468" x2="498" y2="492" stroke="#B45309" stroke-width="1.4" stroke-dasharray="3 2"/>
+              <circle cx="498" cy="468" r="3.2" fill="#B45309"/>
+              ${mapBadge(373, 515, 'layers', t('Frei werdende Flächen', 'Surfaces devenues libres', 'Superfici che si liberano'), t('Nicht mehr für den Bahnbetrieb benötigt', 'Plus nécessaires à l’exploitation du rail', 'Non più necessarie all’esercizio ferroviario'), { accent: '#B45309', align: 'left', nr: '3' })}
             </g>
 
             <!-- STAGE 4 CALLOUTS & CLICKABLE VERKEHRSDREHSCHEIBE BADGES (4 Primary Tasks + 3 Compact Feeders) -->
             <g class="pano-layer pano-callouts-s4">
               <line x1="240" y1="119" x2="277" y2="204" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="3 2"/>
               <circle cx="277" cy="204" r="3.2" fill="#2D327D"/>
-              ${mapBadge(14, 96, 'train', t('Zugang zur Bahn', 'Accès au train', 'Accesso alla ferrovia'), t('Bahnhof, Durchgänge und öffentlicher Raum', 'Gare, passages et espace public', 'Stazione, sottopassi e spazio pubblico'), { accent: '#2D327D', align: 'left', zone: 'fn-mobility' })}
-              ${mapBadge(204, 182, 'bike', t('Velostation', 'Vélostation', 'Velostazione'), '', { accent: '#EB0000', align: 'right', zone: 'fn-mobility' })}
-              ${mapBadge(204, 258, 'tram', t('Tram', 'Tram', 'Tram'), '', { accent: '#EB0000', align: 'right', zone: 'fn-mobility' })}
-              ${mapBadge(204, 360, 'bus', t('Bushof', 'Gare routière', 'Autostazione'), '', { accent: '#EB0000', align: 'right', zone: 'fn-mobility' })}
-              ${mapBadge(14, 574, 'layers', t('Betriebliche Gebäude', 'Bâtiments d’exploitation', 'Edifici d’esercizio'), t('Werkstätten, Stellwerke und Technikräume', 'Ateliers, enclenchements et locaux techniques', 'Officine, apparati centrali e tecnica'), { accent: '#2D327D', align: 'left', zone: 'fn-rail' })}
+              ${mapBadge(14, 96, 'train', t('Zugang zur Bahn', 'Accès au train', 'Accesso alla ferrovia'), t('Bahnhof, Durchgänge und öffentlicher Raum', 'Gare, passages et espace public', 'Stazione, sottopassi e spazio pubblico'), { accent: '#2D327D', align: 'left', zone: 'fn-mobility', nr: '1' })}
+              ${mapBadge(204, 182, 'bike', t('Velostation', 'Vélostation', 'Velostazione'), '', { accent: '#475569', align: 'right', zone: 'fn-mobility' })}
+              ${mapBadge(204, 258, 'tram', t('Tram', 'Tram', 'Tram'), '', { accent: '#475569', align: 'right', zone: 'fn-mobility' })}
+              ${mapBadge(204, 360, 'bus', t('Bushof', 'Gare routière', 'Autostazione'), '', { accent: '#475569', align: 'right', zone: 'fn-mobility' })}
+              <line x1="160" y1="551" x2="160" y2="542" stroke="#2D327D" stroke-width="1.4" stroke-dasharray="3 2"/>
+              <circle cx="160" cy="542" r="3.2" fill="#2D327D"/>
+              ${mapBadge(14, 574, 'layers', t('Betriebliche Gebäude', 'Bâtiments d’exploitation', 'Edifici d’esercizio'), t('Werkstätten, Stellwerke und Technikräume', 'Ateliers, enclenchements et locaux techniques', 'Officine, apparati centrali e tecnica'), { accent: '#2D327D', align: 'left', zone: 'fn-rail', nr: '2' })}
               <line x1="430" y1="187" x2="430" y2="198" stroke="#334155" stroke-width="1.4" stroke-dasharray="3 2"/>
               <circle cx="430" cy="198" r="3.2" fill="#334155"/>
-              ${mapBadge(350, 164, 'building', t('Bewirtschaftung und Erträge', 'Gestion et produits', 'Gestione e ricavi'), t('Läden am Bahnhof, Büros und Wohnungen', 'Commerces en gare, bureaux et logements', 'Negozi in stazione, uffici e abitazioni'), { accent: '#334155', align: 'left', zone: 'fn-portfolio' })}
-              ${mapBadge(340, 506, 'switch', t('Entwicklung und Reserve', 'Développement et réserve', 'Sviluppo e riserva'), t('Bahnreserve sichern, Areale mit Gemeinden planen', 'Réserve assurée, aires planifiées avec les communes', 'Riserva garantita, aree pianificate con i Comuni'), { accent: '#475569', align: 'left', zone: 'fn-development' })}
+              ${mapBadge(350, 164, 'building', t('Bewirtschaftung und Erträge', 'Gestion et produits', 'Gestione e ricavi'), t('Läden am Bahnhof, Büros und Wohnungen', 'Commerces en gare, bureaux et logements', 'Negozi in stazione, uffici e abitazioni'), { accent: '#334155', align: 'left', zone: 'fn-portfolio', nr: '3' })}
+              <path d="M 426 483 V 474 H 394 V 468 M 426 474 H 480 V 468" stroke="#475569" stroke-width="1.4" stroke-dasharray="3 2" fill="none"/>
+              <circle cx="394" cy="468" r="3.2" fill="#475569"/>
+              <circle cx="480" cy="468" r="3.2" fill="#475569"/>
+              ${mapBadge(340, 506, 'switch', t('Entwicklung und Reserve', 'Développement et réserve', 'Sviluppo e riserva'), t('Bahnreserve sichern, Areale mit Gemeinden planen', 'Réserve assurée, aires planifiées avec les communes', 'Riserva garantita, aree pianificate con i Comuni'), { accent: '#475569', align: 'left', zone: 'fn-development', nr: '4' })}
             </g>
 
             <!-- STAGE 5 CALLOUTS (Clean EBG/RPG Split Line + Side-by-side Badges + 5-Step Rail) -->
@@ -1060,14 +1109,16 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
               <line class="pano-s5-jurisdiction-line" x1="420" y1="328" x2="420" y2="470" stroke="#EB0000" stroke-width="1.6" stroke-dasharray="4 3"/>
               <line x1="394" y1="454" x2="318" y2="470" stroke="#2D327D" stroke-width="1.6"/>
               <circle cx="394" cy="454" r="3.2" fill="#2D327D"/>
-              ${mapBadge(328, 492, 'switch', t('Eisenbahnrecht (Bund / BAV)', 'Droit ferroviaire (Conféd. / OFT)', 'Diritto ferroviario (Confed. / UFT)'), t('Sichert Bahnbedarf und Reserven', 'Garantit besoins et réserves du rail', 'Garantisce fabbisogno e riserve'), { accent: '#2D327D', align: 'right' })}
+              ${mapBadge(328, 492, 'switch', t('Eisenbahnrecht · Bund/BAV', 'Droit rail · Conféd./OFT', 'Diritto rail · Confed./UFT'), t('Sichert Bahnbedarf & Reserven', 'Garantit besoins & réserves', 'Garantisce fabbisogno & riserve'), { accent: '#2D327D', align: 'right' })}
 
               <line x1="510" y1="464" x2="510" y2="470" stroke="#334155" stroke-width="1.6"/>
               <circle cx="510" cy="464" r="3.2" fill="#334155"/>
-              ${mapBadge(342, 492, 'building', t('Raumplanung (Gemeinde / Kanton)', 'Aménagement (commune / canton)', 'Pianificazione (Comune / Cantone)'), t('Regelt Nutzung, Dichte & Freiraum', 'Règle usages, densité & espaces verts', 'Regola usi, densità & spazi verdi'), { accent: '#334155', align: 'left' })}
+              ${mapBadge(342, 492, 'building', t('Raumplanung · Kanton/Gem.', 'Aménagement · Canton/Com.', 'Pianificazione · Cant./Com.'), t('Regelt Nutzung, Dichte & Grün', 'Règle usages, densité & vert', 'Regola usi, densità & verde'), { accent: '#334155', align: 'left' })}
 
-              <rect x="14" y="526" width="652" height="102" rx="6" fill="#FFFFFF" opacity="0.96" stroke="#CBD5E1" stroke-width="1"/>
+              <rect x="14" y="532" width="652" height="96" rx="6" fill="#FFFFFF" opacity="0.96" stroke="#CBD5E1" stroke-width="1"/>
               <line x1="${n1x}" y1="${n1y}" x2="${n5x}" y2="${n5y}" stroke="#BDBDBD" stroke-width="2.5"/>
+              <!-- Directional flow chevrons between the 5 stepper nodes -->
+              <path d="M 140 562 L 146 566 L 140 570 M 266 562 L 272 566 L 266 570 M 392 562 L 398 566 L 392 570 M 518 562 L 524 566 L 518 570" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
               ${s5Node(n1x, n1y, '1', t('Bahnbedarf', 'Besoin rail', 'Fabbisogno'))}
               ${s5Node(n2x, n2y, '2', t('Rahmen', 'Cadre', 'Quadro'))}
               ${s5Node(n3x, n3y, '3', t('Varianten', 'Variantes', 'Varianti'))}
@@ -1131,25 +1182,31 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <text x="340" y="108" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="11.2" font-weight="700" letter-spacing="0.06em">${t('BUNDESHAUS · BERN', 'PALAIS FÉDÉRAL · BERNE', 'PALAZZO FEDERALE · BERNA')}</text>
 
             <!-- Parliament (Left inside Header Banner) -->
-            <rect x="26" y="24" width="228" height="72" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-            <text x="38" y="47" fill="#2D327D" font-family="${sans}" font-size="13.2" font-weight="700">${t('1998/99 · PARLAMENT', '1998/99 · PARLEMENT', '1998/99 · PARLAMENTO')}</text>
-            <text x="38" y="66" fill="#151515" font-family="${sans}" font-size="11.6" font-weight="700">${t('Spezialgesetzliche SBB AG', 'CFF SA de droit spécial', 'FFS SA di diritto speciale')}</text>
-            <text x="38" y="83" fill="#4A5568" font-family="${sans}" font-size="11.2">${t('100 % Bund · Auftrag nach SBBG', '100 % Confédération · mandat LCFF', '100 % Confederazione · mandato LFFS')}</text>
+            <rect x="26" y="24" width="234" height="72" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+            <text x="36" y="46" fill="#2D327D" font-family="${sans}" font-size="12" font-weight="700">${t('1998/99 · PARLAMENT', '1998/99 · PARLEMENT', '1998/99 · PARLAMENTO')}</text>
+            <text x="36" y="65" fill="#151515" font-family="${sans}" font-size="11" font-weight="700">${t('Spezialgesetzliche SBB AG', 'CFF SA de droit spécial', 'FFS SA di diritto speciale')}</text>
+            <text x="36" y="82" fill="#4A5568" font-family="${sans}" font-size="10.5">${t('100 % Bund · Auftrag nach SBBG', '100 % Confédération · LCFF', '100 % Confederazione · LFFS')}</text>
 
             <!-- Federal Council (Right inside Header Banner) -->
-            <rect x="414" y="24" width="248" height="72" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-            <text x="424" y="47" fill="#2D327D" font-family="${sans}" font-size="11" font-weight="700">${t('EIGNERSTEUERUNG · BUNDESRAT', 'PILOTAGE · CONSEIL FÉDÉRAL', 'REGIA · CONSIGLIO FEDERALE')}</text>
-            <text x="424" y="66" fill="#151515" font-family="${sans}" font-size="10.2" font-weight="700">${t('Strategische Ziele des Bundesrates', 'Objectifs stratégiques du Conseil fédéral', 'Obiettivi strategici del Consiglio federale')}</text>
-            <text x="424" y="83" fill="#4A5568" font-family="${sans}" font-size="10.8">${t('Bahnhöfe, Erträge & Ausgleich', 'Gares, produits & compensation', 'Stazioni, ricavi & compensazione')}</text>
+            <rect x="420" y="24" width="234" height="72" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+            <text x="430" y="46" fill="#2D327D" font-family="${sans}" font-size="12" font-weight="700">${t('EIGNERSTEUERUNG · BUNDESRAT', 'PILOTAGE · CONSEIL FÉDÉRAL', 'REGIA · CONSIGLIO FEDERALE')}</text>
+            <text x="430" y="65" fill="#151515" font-family="${sans}" font-size="11" font-weight="700">${t('Strategische Ziele Bundesrat', 'Objectifs du Conseil fédéral', 'Obiettivi Consiglio federale')}</text>
+            <text x="430" y="82" fill="#4A5568" font-family="${sans}" font-size="10.5">${t('Bahnhöfe, Erträge & Ausgleich', 'Gares, produits & compensation', 'Stazioni, ricavi & compensazione')}</text>
+
+            <!-- Compact On-Track Key: Gleise = SBB Infrastruktur -->
+            <g transform="translate(333, 382)">
+              <rect x="-74" y="-11" width="148" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.95" stroke="#475569" stroke-width="1.2"/>
+              <text x="0" y="3.8" text-anchor="middle" fill="#1E293B" font-family="${sans}" font-size="10" font-weight="700">${t('Gleise = SBB Infrastruktur', 'Voies = CFF Infrastructure', 'Binari = FFS Infrastruttura')}</text>
+            </g>
 
             <!-- Anchored Callouts Linking Mandate Directly to On-Site Buildings & Ownership Perimeter -->
-            <line x1="184" y1="185" x2="256" y2="216" stroke="#2D327D" stroke-width="1.6"/>
+            <line x1="184" y1="165" x2="256" y2="216" stroke="#2D327D" stroke-width="1.6"/>
             <circle cx="256" cy="216" r="3.5" fill="#2D327D"/>
-            ${mapBadge(14, 162, 'building', t('2001–2009 · SBB Immobilien', '2001–2009 · CFF Immobilier', '2001–2009 · FFS Immobili'), t('Eigene Einheit innerhalb der SBB AG', 'Unité propre au sein de CFF SA', 'Unità propria all’interno di FFS SA'), { accent: '#2D327D', align: 'left' })}
+            ${mapBadge(14, 142, 'building', t('2001–2009 · SBB Immobilien', '2001–2009 · CFF Immobilier', '2001–2009 · FFS Immobili'), t('Eigene Einheit innerhalb der SBB AG', 'Unité propre au sein de CFF SA', 'Unità propria all’interno di FFS SA'), { accent: '#2D327D', align: 'left' })}
 
-            <line x1="478" y1="185" x2="444" y2="204" stroke="#2D327D" stroke-width="1.6"/>
+            <line x1="478" y1="165" x2="444" y2="204" stroke="#2D327D" stroke-width="1.6"/>
             <circle cx="444" cy="204" r="3.5" fill="#2D327D"/>
-            ${mapBadge(654, 162, 'train', t('Wirtschaftlicher Auftrag', 'Mandat économique', 'Mandato economico'), t('Alle Erträge verbleiben im Bahnsystem', 'Tous les produits restent dans le rail', 'Tutti i ricavi restano nella ferrovia'), { accent: '#2D327D', align: 'right' })}
+            ${mapBadge(666, 142, 'train', t('Wirtschaftlicher Auftrag', 'Mandat économique', 'Mandato economico'), t('Alle Erträge verbleiben im Bahnsystem', 'Tous les produits restent dans le rail', 'Tutti i ricavi restano nella ferrovia'), { accent: '#2D327D', align: 'right' })}
 
             <line x1="468" y1="520" x2="468" y2="476" stroke="#EB0000" stroke-width="1.8"/>
             <circle cx="468" cy="476" r="3.8" fill="#EB0000"/>
@@ -1178,6 +1235,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <circle cx="114" cy="268" r="2.8" fill="#2D327D"/>
             <circle cx="340" cy="268" r="2.8" fill="#64748B"/>
             <rect x="20" y="268" width="188" height="106" fill="#FFFFFF" stroke="#444444" stroke-width="1.5"/>
+            <rect x="24" y="274" width="6" height="94" rx="2" fill="#2D327D" opacity="0.85"/>
             <text x="114" y="295" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="15" font-weight="700">${t('Erträge', 'Produits', 'Ricavi')}</text>
             <text x="114" y="318" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="12.2">${t('Mieten (Dritte &amp; intern)', 'Loyers (tiers &amp; internes)', 'Affitti (terzi &amp; interni)')}</text>
             <text x="114" y="336" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="12.2">${t('Baurechtszinsen', 'Rentes de superficie', 'Canoni di superficie')}</text>
@@ -1187,6 +1245,7 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <text x="227" y="326.5" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="17" font-weight="700">−</text>
 
             <rect x="246" y="268" width="188" height="106" fill="#FFFFFF" stroke="#444444" stroke-width="1.5"/>
+            <rect x="250" y="307" width="6" height="61" rx="2" fill="#64748B" opacity="0.85"/>
             <text x="340" y="295" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="15" font-weight="700">${t('Aufwendungen', 'Charges', 'Oneri')}</text>
             <text x="340" y="318" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="12.2">${t('Betrieb &amp; Unterhalt', 'Exploit. &amp; entretien', 'Esercizio &amp; manut.')}</text>
             <text x="340" y="336" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="12.2">${t('Abschreibungen', 'Amortissements', 'Ammortamenti')}</text>
@@ -1196,9 +1255,15 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <text x="453" y="326.5" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="17" font-weight="700">=</text>
 
             <rect x="472" y="268" width="188" height="106" fill="#F6F6F6" stroke="#2D327D" stroke-width="1.8"/>
+            <rect x="476" y="335" width="6" height="33" rx="2" fill="#EB0000"/>
             <text x="566" y="298" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="15" font-weight="700">${t('Divisionsergebnis', 'Résultat de division', 'Risultato di divisione')}</text>
             <text x="566" y="324" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="12.2">${t('Teil Konzernergebnis', 'Partie résultat du groupe', 'Parte risultato del Gruppo')}</text>
             <text x="566" y="345" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="12.2" font-weight="700">${t('Stabilität &amp; Schuldenabbau', 'Stabilité &amp; désendettement', 'Stabilità &amp; riduzione debito')}</text>
+
+            <!-- Flow arrows: Divisionsergebnis -> System outputs & Investment feedback loop -> Aufwendungen -->
+            <path d="M 560 374 V 424 M 556 419 L 560 425 L 564 419" stroke="#2D327D" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 560 398 H 340 V 424 M 336 419 L 340 425 L 344 419" stroke="#2D327D" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 120 428 V 398 H 294 V 376 M 290 381 L 294 375 L 298 381" stroke="#64748B" stroke-width="1.4" stroke-dasharray="3 2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 
             <line x1="20" y1="394" x2="660" y2="394" stroke="#DCDCDC" stroke-width="1.2" stroke-dasharray="5 3"/>
             <text x="20" y="416" fill="#4A5568" font-family="${sans}" font-size="11.6" font-weight="700">${t('INVESTITIONEN &amp; BEITRÄGE · EIGENE REGELN', 'INVESTISSEMENTS &amp; CONTRIBUTIONS · RÈGLES PROPRES', 'INVESTIMENTI &amp; CONTRIBUTI · REGOLE PROPRIE')}</text>
@@ -1215,9 +1280,19 @@ export function renderScene(sceneId, ariaLabel = '', lang = 'de', opts = {}) {
             <text x="560" y="458" text-anchor="middle" fill="#151515" font-family="${sans}" font-size="13.5" font-weight="700">${t('PK-bezogene Beiträge', 'Contributions liées à la CP', 'Contributi legati alla CP')}</text>
             <text x="560" y="484" text-anchor="middle" fill="#4A5568" font-family="${sans}" font-size="11.8">${t('Zeitlich definierte Pflichten', 'Engagements définis', 'Impegni definiti nel tempo')}</text>
 
-            <rect x="20" y="534" width="640" height="64" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-            <text x="340" y="559" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="11.8" font-weight="700">${t('Abgrenzung zu öffentlichen Mitteln &amp; Bahninfrastrukturfonds (BIF)', 'Délimitation face aux fonds publics &amp; au fonds d’infrastructure ferroviaire (FIF)', 'Delimitazione rispetto ai fondi pubblici &amp; al Fondo infrastruttura (FIF)')}</text>
-            <text x="340" y="581" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="11.4">${t('BIF finanziert die Bundesinfrastruktur; Immobilien laufen über Konzernfinanzierung.', 'Le FIF finance l’infrastructure fédérale ; l’immobilier passe par le financement du groupe.', 'Il FIF finanzia l’infrastruttura federale; gli immobili passano per il finanziamento di Gruppo.')}</text>
+            <!-- Split Visual Firewall Bar: Bund/BIF || SBB Immobilien -->
+            <rect x="20" y="534" width="292" height="64" rx="4" fill="#F8FAFC" stroke="#475569" stroke-width="1.3"/>
+            <text x="166" y="558" text-anchor="middle" fill="#1E293B" font-family="${sans}" font-size="12" font-weight="700">${t('Bund / BIF → Schienennetz', 'Confédération / FIF → Réseau', 'Confederazione / FIF → Rete')}</text>
+            <text x="166" y="579" text-anchor="middle" fill="#475569" font-family="${sans}" font-size="11">${t('Öffentliche Mittel · SBB Infrastruktur', 'Fonds publics · CFF Infrastructure', 'Fondi pubblici · FFS Infrastruttura')}</text>
+
+            <line x1="336" y1="530" x2="336" y2="602" stroke="#EB0000" stroke-width="2.2"/>
+            <line x1="344" y1="530" x2="344" y2="602" stroke="#EB0000" stroke-width="2.2"/>
+            <rect x="314" y="554" width="52" height="20" rx="10" fill="#EB0000"/>
+            <text x="340" y="567.5" text-anchor="middle" fill="#FFFFFF" font-family="${sans}" font-size="9.5" font-weight="700">${t('TRENNUNG', 'SÉPARÉ', 'SEPARATI')}</text>
+
+            <rect x="368" y="534" width="292" height="64" rx="4" fill="#FFFFFF" stroke="#2D327D" stroke-width="1.4"/>
+            <text x="514" y="558" text-anchor="middle" fill="#2D327D" font-family="${sans}" font-size="12" font-weight="700">${t('Eigene Erträge → SBB Immobilien', 'Produits propres → CFF Immobilier', 'Ricavi propri → FFS Immobili')}</text>
+            <text x="514" y="579" text-anchor="middle" fill="#334155" font-family="${sans}" font-size="11">${t('Verzinsliche Konzernfinanzierung', 'Financement du groupe rémunéré', 'Finanziamento di Gruppo remunerato')}</text>
           </g>
 
         </svg>`;
